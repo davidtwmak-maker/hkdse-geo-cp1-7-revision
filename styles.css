@@ -1167,6 +1167,46 @@ kbd {
 }
 
 /* ==================== RESPONSIVE ==================== */
+.guide-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+.guide-pill:hover {
+  background: var(--accent);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+[data-theme="dark"] .guide-pill:hover { color: #0b1424; }
+.guide-play { font-size: 10px; line-height: 1; }
+
+.video-modal-card {
+  max-width: 880px;
+}
+.guide-video-wrap {
+  width: 100%;
+  background: #0b1322;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+.guide-video-wrap video {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
 @media (max-width: 768px) {
   .masthead-inner { padding: 10px 14px; }
   .toolbar-inner, .cp-rail-inner { padding-left: 14px; padding-right: 14px; }

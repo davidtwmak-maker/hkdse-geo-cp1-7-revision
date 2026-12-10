@@ -15,5 +15,6 @@ Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** 
 - **8 Timed Exam Workouts** (7-min DBQ a–b & 8-min DBQ c / Essay) with live countdown timers & self-marking checklists
 - **Global Search, CP1–CP7 Filter Rail & Light/Dark Reading Mode**
 
-## Live Site
-Visit via GitHub Pages: `https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/`
+## Live Site & Video Guide
+- **Interactive Revision Hub:** https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/
+- **Student Video Guide (2m 18s 1080p MP4):** Click **▶ Study Guide** inside the website header, or stream directly at https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/media/study-guide.mp4

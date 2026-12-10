@@ -30,6 +30,11 @@
             <button id="clearSearch" class="clear-btn hidden" type="button" aria-label="Clear search">&times;</button>
           </div>
 
+          <button id="guideBtn" class="guide-pill" type="button" title="Watch 2-Min How-to-Use Video Guide" aria-label="Watch study guide video">
+            <span class="guide-play" aria-hidden="true">&#9654;</span>
+            <span>Study Guide</span>
+          </button>
+
           <button id="progressBtn" class="progress-pill" type="button" aria-label="View revision progress">
             <span class="progress-ring-wrap" aria-hidden="true">
               <svg viewBox="0 0 36 36" class="ring-svg">
@@ -101,6 +106,27 @@
       <div class="modal-footer">
         <button id="resetProgressBtn" class="btn btn-danger-ghost" type="button">Reset All Progress</button>
         <button id="doneProgressBtn" class="btn btn-primary" type="button">Back to Study</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Study Guide Video Modal -->
+  <div id="guideModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+    <div class="modal-card video-modal-card">
+      <div class="modal-header">
+        <h2 id="guideModalTitle">How to Use Your Printed Booklets &amp; Online Hub (2m 18s)</h2>
+        <button id="closeGuideModal" class="icon-btn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-video-wrap">
+          <video id="guideVideo" controls playsinline preload="metadata" src="media/study-guide.mp4">
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a class="btn" href="media/study-guide.mp4" download="F6-Geography-CP1-CP7-Study-Guide.mp4">Download MP4</a>
+        <button id="doneGuideBtn" class="btn btn-primary" type="button">Start Revising</button>
       </div>
     </div>
   </div>

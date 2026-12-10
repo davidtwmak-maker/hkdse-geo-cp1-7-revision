@@ -922,6 +922,21 @@
       saveProgress();
     });
 
+    const closeGuide = () => {
+      const m = $("#guideModal");
+      const v = $("#guideVideo");
+      if (v) v.pause();
+      if (m) m.classList.add("hidden");
+    };
+    $("#guideBtn")?.addEventListener("click", () => {
+      $("#guideModal")?.classList.remove("hidden");
+    });
+    $("#closeGuideModal")?.addEventListener("click", closeGuide);
+    $("#doneGuideBtn")?.addEventListener("click", closeGuide);
+    $("#guideModal")?.addEventListener("click", (e) => {
+      if (e.target === $("#guideModal")) closeGuide();
+    });
+
     $("#progressBtn").addEventListener("click", openProgressModal);
     $("#closeProgressModal").addEventListener("click", () => $("#progressModal").classList.add("hidden"));
     $("#doneProgressBtn").addEventListener("click", () => $("#progressModal").classList.add("hidden"));
