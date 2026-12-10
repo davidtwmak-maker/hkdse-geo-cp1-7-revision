@@ -1,0 +1,967 @@
+(function () {
+  "use strict";
+
+  const DATA = window.GEO_DATA;
+  const STORAGE_KEY = "nplc_hkdse_geo_cp1_7_v1";
+
+  const defaultProgress = {
+    cards: {},       // uid -> "review" | "learning" | "mastered"
+    compares: {},    // uid -> true (got it)
+    drills: {},      // uid -> { text, done }
+    traps: {},       // uid -> { text, done }
+    upgrades: {},    // uid -> { text, done }
+    workouts: {},    // uid -> { steps: [], checks: [] }
+    theme: "light",
+  };
+
+  function loadProgress() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return structuredClone(defaultProgress);
+      return Object.assign(structuredClone(defaultProgress), JSON.parse(raw));
+    } catch {
+      return structuredClone(defaultProgress);
+    }
+  }
+
+  let progress = loadProgress();
+  function saveProgress() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+    } catch {}
+    updateMasteryRing();
+  }
+
+  const state = {
+    booklet: "all",     // "all" | "concepts" | "eval"
+    mode: "flashcards", // flashcards | matrices | compare | drills | traps | upgrades | workouts
+    cp: "ALL",          // ALL | CP1..CP7
+    search: "",
+    fcStatus: "all",    // all | unseen | review | learning | mastered
+    fcIndex: 0,
+    fcFlipped: false,
+    fcOrder: null,      // array of uids when shuffled
+  };
+
+  const timers = {}; // workout uid -> { remaining, running, intervalId }
+
+  // DOM helpers
+  const $ = (sel) => document.querySelector(sel);
+  const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+  function esc(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function cpMeta(code) {
+    return DATA.meta.cps.find((c) => c.code === code) || { code, name: code, short: code, color: "#1B365D" };
+  }
+
+  function matchesFilter(item, textFields) {
+    if (state.booklet !== "all" && item.booklet && item.booklet !== state.booklet) return false;
+    if (state.cp !== "ALL" && item.cp && item.cp !== state.cp && item.cp !== "ALL") return false;
+    if (state.search.trim()) {
+      const q = state.search.trim().toLowerCase();
+      const hay = textFields.join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+
+  // ==================== FILTERED COLLECTIONS ====================
+  function getFilteredFlashcards() {
+    let list = DATA.flashcards.filter((c) =>
+      matchesFilter(c, [c.cp, c.tag, c.frontTitle, c.frontQ, c.name, ...c.sections.map((s) => s.text)])
+    );
+    if (state.fcStatus !== "all") {
+      list = list.filter((c) => {
+        const st = progress.cards[c.uid] || "unseen";
+        return st === state.fcStatus;
+      });
+    }
+    if (state.fcOrder) {
+      const rank = new Map(state.fcOrder.map((id, i) => [id, i]));
+      list = [...list].sort((a, b) => (rank.get(a.uid) ?? 9999) - (rank.get(b.uid) ?? 9999));
+    }
+    return list;
+  }
+
+  function getFilteredMatrices() {
+    let items = [];
+    if (state.booklet === "all" || state.booklet === "concepts") {
+      items.push(...DATA.matrices.concepts.map((m) => ({ ...m, booklet: "concepts", cp: m.code })));
+    }
+    if (state.booklet === "all" || state.booklet === "eval") {
+      items.push(...DATA.matrices.eval.map((m) => ({ ...m, booklet: "eval", cp: m.code })));
+    }
+    return items.filter((m) =>
+      matchesFilter(m, [m.code, m.title, m.subtitle, m.tipBody, ...m.rows.flat()])
+    );
+  }
+
+  function getFilteredCompares() {
+    return DATA.compares.filter((x) => matchesFilter(x, [x.cp, x.prompt, x.answer]));
+  }
+  function getFilteredDrills() {
+    return DATA.drills.filter((x) => matchesFilter(x, [x.cp, x.clue, x.prompt, x.answer]));
+  }
+  function getFilteredTraps() {
+    return DATA.traps.filter((x) => matchesFilter(x, [x.cp, x.tag, x.statement, x.fix]));
+  }
+  function getFilteredUpgrades() {
+    return DATA.upgrades.filter((x) => matchesFilter(x, [x.cp, x.tag, x.weak, x.cue, x.model]));
+  }
+  function getFilteredWorkouts() {
+    return DATA.workouts.filter((x) => matchesFilter(x, [x.cp, x.tag, x.question]));
+  }
+
+  function updateTabCounts() {
+    $("#cnt-flashcards").textContent = DATA.flashcards.filter((c) =>
+      matchesFilter(c, [c.cp, c.tag, c.frontTitle, c.frontQ, c.name, ...c.sections.map((s) => s.text)])
+    ).length;
+    $("#cnt-matrices").textContent = getFilteredMatrices().length;
+    $("#cnt-compare").textContent = getFilteredCompares().length;
+    $("#cnt-drills").textContent = getFilteredDrills().length;
+    $("#cnt-traps").textContent = getFilteredTraps().length;
+    $("#cnt-upgrades").textContent = getFilteredUpgrades().length;
+    $("#cnt-workouts").textContent = getFilteredWorkouts().length;
+  }
+
+  function updateMasteryRing() {
+    const total = DATA.flashcards.length;
+    const mastered = DATA.flashcards.filter((c) => progress.cards[c.uid] === "mastered").length;
+    const pct = total ? Math.round((mastered / total) * 100) : 0;
+    $("#masteryPct").textContent = `${pct}%`;
+    const circumference = 94.25;
+    $("#masteryRing").style.strokeDashoffset = (circumference * (1 - pct / 100)).toFixed(2);
+  }
+
+  // ==================== BUILD CP RAIL ====================
+  function renderCpRail() {
+    const bar = $("#cpFilterBar");
+    const chips = [
+      `<button class="cp-chip ${state.cp === "ALL" ? "active" : ""}" data-cp="ALL">All CP1–CP7</button>`,
+      ...DATA.meta.cps.map(
+        (c) =>
+          `<button class="cp-chip ${state.cp === c.code ? "active" : ""}" data-cp="${c.code}">
+            <span class="cp-dot" style="background:${c.color}"></span>${c.code} &middot; ${esc(c.short)}
+          </button>`
+      ),
+    ];
+    bar.innerHTML = chips.join("");
+    bar.querySelectorAll(".cp-chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.cp = btn.dataset.cp;
+        state.fcIndex = 0;
+        state.fcFlipped = false;
+        renderCpRail();
+        render();
+      });
+    });
+  }
+
+  // ==================== VIEW: FLASHCARDS ====================
+  function renderFlashcards(stage) {
+    const cards = getFilteredFlashcards();
+    const totalFiltered = cards.length;
+    if (state.fcIndex >= totalFiltered) state.fcIndex = Math.max(0, totalFiltered - 1);
+
+    const statusCounts = { review: 0, learning: 0, mastered: 0 };
+    DATA.flashcards.forEach((c) => {
+      const st = progress.cards[c.uid];
+      if (st && statusCounts[st] !== undefined) statusCounts[st]++;
+    });
+
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>Active Recall Flashcards</h2>
+          <p class="section-desc">Say the process, merits, limits, or exam trap aloud before flipping. Rate each card to track mastery.</p>
+        </div>
+        <div class="controls-inline">
+          <select id="fcStatusSelect" class="select-pill" aria-label="Filter cards by mastery">
+            <option value="all" ${state.fcStatus === "all" ? "selected" : ""}>All Status</option>
+            <option value="unseen" ${state.fcStatus === "unseen" ? "selected" : ""}>Not Reviewed Yet</option>
+            <option value="review" ${state.fcStatus === "review" ? "selected" : ""}>Needs Review (${statusCounts.review})</option>
+            <option value="learning" ${state.fcStatus === "learning" ? "selected" : ""}>Getting There (${statusCounts.learning})</option>
+            <option value="mastered" ${state.fcStatus === "mastered" ? "selected" : ""}>Mastered (${statusCounts.mastered})</option>
+          </select>
+          <button id="shuffleBtn" class="btn" type="button">${state.fcOrder ? "Reset Order" : "Shuffle Deck"}</button>
+        </div>
+      </div>
+    `;
+
+    if (!totalFiltered) {
+      html += `<div class="empty-state"><h3>No flashcards match this filter</h3><p>Try switching Booklet, CP topic, status filter, or clearing your search.</p></div>`;
+      stage.innerHTML = html;
+      bindFlashcardControls();
+      return;
+    }
+
+    const card = cards[state.fcIndex];
+    const cp = cpMeta(card.cp);
+    const curStatus = progress.cards[card.uid] || "";
+    const pct = Math.round(((state.fcIndex + 1) / totalFiltered) * 100);
+    const bookletLabel = card.booklet === "concepts" ? "Booklet 1 · Core Concepts" : "Booklet 2 · Evaluation";
+    const bookletClass = card.booklet === "concepts" ? "badge-concepts" : "badge-eval";
+
+    html += `
+      <div class="fc-layout">
+        <div class="fc-meta-row">
+          <span>Card <strong>${state.fcIndex + 1}</strong> of <strong>${totalFiltered}</strong></span>
+          <span>${curStatus ? `Status: <strong>${curStatus === "review" ? "Needs Review" : curStatus === "learning" ? "Getting There" : "Mastered"}</strong>` : "Not rated yet"}</span>
+        </div>
+        <div class="fc-progress-bar"><div class="fc-progress-fill" style="width:${pct}%"></div></div>
+
+        <div class="fc-scene">
+          <div id="activeFlashcard" class="fc-card ${state.fcFlipped ? "flipped" : ""}" tabindex="0" role="button" aria-label="Flip flashcard">
+            <div class="fc-face fc-front">
+              <div class="fc-front-top">
+                <span class="badge" style="background:${cp.color}18;color:${cp.color}">${esc(card.tag)}</span>
+                <span class="badge ${bookletClass}">${bookletLabel}</span>
+              </div>
+              <div class="fc-front-body">
+                <h3 class="fc-front-title">${esc(card.frontTitle)}</h3>
+                <p class="fc-front-q">${esc(card.frontQ)}</p>
+              </div>
+              <div class="fc-flip-hint">Tap card or press <kbd>Space</kbd> to flip &amp; check answer</div>
+            </div>
+
+            <div class="fc-face fc-back">
+              <div class="fc-back-head">
+                <h3>${esc(card.name)}</h3>
+                <span class="badge" style="background:${cp.color}18;color:${cp.color}">${card.cp} · #${card.num}</span>
+              </div>
+              ${card.sections
+                .map(
+                  (s) => `
+                  <div class="fc-block type-${s.type}">
+                    <span class="fc-block-label">${esc(s.label)}</span>
+                    ${esc(s.text)}
+                  </div>`
+                )
+                .join("")}
+            </div>
+          </div>
+        </div>
+
+        <div class="fc-actions">
+          <div class="controls-inline">
+            <button id="prevCardBtn" class="btn" type="button" ${state.fcIndex === 0 ? "disabled" : ""}>&larr; Prev</button>
+            <button id="flipCardBtn" class="btn btn-primary" type="button">Flip Card</button>
+            <button id="nextCardBtn" class="btn" type="button" ${state.fcIndex >= totalFiltered - 1 ? "disabled" : ""}>Next &rarr;</button>
+          </div>
+          <div class="fc-rate-group" role="group" aria-label="Rate mastery">
+            <button class="rate-btn ${curStatus === "review" ? "active-review" : ""}" data-rate="review" type="button">1 · Needs Review</button>
+            <button class="rate-btn ${curStatus === "learning" ? "active-learning" : ""}" data-rate="learning" type="button">2 · Getting There</button>
+            <button class="rate-btn ${curStatus === "mastered" ? "active-mastered" : ""}" data-rate="mastered" type="button">3 · Mastered ✓</button>
+          </div>
+        </div>
+      </div>
+    `;
+
+    stage.innerHTML = html;
+    bindFlashcardControls(card, totalFiltered);
+  }
+
+  function bindFlashcardControls(card, totalFiltered) {
+    const sel = $("#fcStatusSelect");
+    if (sel) {
+      sel.addEventListener("change", () => {
+        state.fcStatus = sel.value;
+        state.fcIndex = 0;
+        state.fcFlipped = false;
+        render();
+      });
+    }
+    const shuf = $("#shuffleBtn");
+    if (shuf) {
+      shuf.addEventListener("click", () => {
+        if (state.fcOrder) {
+          state.fcOrder = null;
+        } else {
+          const ids = DATA.flashcards.map((c) => c.uid);
+          for (let i = ids.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [ids[i], ids[j]] = [ids[j], ids[i]];
+          }
+          state.fcOrder = ids;
+        }
+        state.fcIndex = 0;
+        state.fcFlipped = false;
+        render();
+      });
+    }
+    if (!card) return;
+
+    const flip = () => {
+      state.fcFlipped = !state.fcFlipped;
+      $("#activeFlashcard")?.classList.toggle("flipped", state.fcFlipped);
+    };
+    $("#activeFlashcard")?.addEventListener("click", flip);
+    $("#flipCardBtn")?.addEventListener("click", flip);
+    $("#prevCardBtn")?.addEventListener("click", () => {
+      if (state.fcIndex > 0) {
+        state.fcIndex--;
+        state.fcFlipped = false;
+        render();
+      }
+    });
+    $("#nextCardBtn")?.addEventListener("click", () => {
+      if (state.fcIndex < totalFiltered - 1) {
+        state.fcIndex++;
+        state.fcFlipped = false;
+        render();
+      }
+    });
+    $$(".rate-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        progress.cards[card.uid] = btn.dataset.rate;
+        saveProgress();
+        if (state.fcIndex < totalFiltered - 1 && state.fcStatus === "all") {
+          state.fcIndex++;
+          state.fcFlipped = false;
+        }
+        render();
+      });
+    });
+  }
+
+  // ==================== VIEW: MATRICES ====================
+  function renderMatrices(stage) {
+    const items = getFilteredMatrices();
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>CP1–CP7 Master Reference Matrices</h2>
+          <p class="section-desc">Complete one-page process chains, exam traps, merits, limitations &amp; case studies from Booklets 1 &amp; 2.</p>
+        </div>
+      </div>
+    `;
+    if (!items.length) {
+      stage.innerHTML = html + `<div class="empty-state"><h3>No matching matrices</h3><p>Adjust your search or CP filter.</p></div>`;
+      return;
+    }
+
+    html += items
+      .map((m) => {
+        const bLabel = m.booklet === "concepts" ? "Booklet 1 · Core Concepts & Processes" : "Booklet 2 · Evaluation of Measures";
+        const bClass = m.booklet === "concepts" ? "badge-concepts" : "badge-eval";
+        return `
+          <article class="matrix-card">
+            <div class="matrix-head">
+              <div>
+                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                  <span class="badge" style="background:${m.color}18;color:${m.color}">${esc(m.code)}</span>
+                  <span class="badge ${bClass}">${bLabel}</span>
+                </div>
+                <h3>${esc(m.title)}</h3>
+                <p>${esc(m.subtitle)}</p>
+              </div>
+            </div>
+            <div class="matrix-table-wrap">
+              <table class="matrix-table">
+                <thead>
+                  <tr>${m.headers.map((h) => `<th>${esc(h)}</th>`).join("")}</tr>
+                </thead>
+                <tbody>
+                  ${m.rows
+                    .map(
+                      (row) =>
+                        `<tr>${row
+                          .map((cell, idx) => `<td data-label="${esc(m.headers[idx] || "")}">${esc(cell)}</td>`)
+                          .join("")}</tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+            <div class="matrix-tip"><strong>${esc(m.tipTitle)}</strong> ${esc(m.tipBody)}</div>
+          </article>
+        `;
+      })
+      .join("");
+    stage.innerHTML = html;
+  }
+
+  // ==================== VIEW: COMPARE PAIRS ====================
+  function renderCompare(stage) {
+    const items = getFilteredCompares();
+    const doneCount = items.filter((x) => progress.compares[x.uid]).length;
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>Distinguish &amp; Compare Pairs (${doneCount}/${items.length} mastered)</h2>
+          <p class="section-desc">Interactive version of the Fold-and-Test sheets: explain the exact difference aloud, then reveal.</p>
+        </div>
+        <div class="controls-inline">
+          <button id="revealAllCompare" class="btn" type="button">Reveal All</button>
+          <button id="hideAllCompare" class="btn" type="button">Hide All</button>
+        </div>
+      </div>
+    `;
+    if (!items.length) {
+      stage.innerHTML = html + `<div class="empty-state"><h3>No matching pairs</h3></div>`;
+      return;
+    }
+
+    html += `<div class="card-grid-2">` + items
+      .map((item) => {
+        const cp = cpMeta(item.cp);
+        const done = !!progress.compares[item.uid];
+        const bClass = item.booklet === "concepts" ? "badge-concepts" : "badge-eval";
+        const bText = item.booklet === "concepts" ? "Core Concepts" : "Evaluation";
+        return `
+          <div class="compare-card" data-uid="${item.uid}">
+            <div class="compare-top">
+              <span class="badge" style="background:${cp.color}18;color:${cp.color}">${item.cp}</span>
+              <span class="badge ${bClass}">${bText}</span>
+            </div>
+            <p class="compare-prompt">${esc(item.prompt)}</p>
+            <div class="compare-answer hidden" id="ans-${item.uid}">${esc(item.answer)}</div>
+            <div class="compare-footer">
+              <button class="btn toggle-ans-btn" data-target="ans-${item.uid}" type="button">Reveal Answer</button>
+              <button class="btn ${done ? "btn-emerald" : ""} mark-compare-btn" data-uid="${item.uid}" type="button">${done ? "Got It ✓" : "Mark Got It"}</button>
+            </div>
+          </div>
+        `;
+      })
+      .join("") + `</div>`;
+
+    stage.innerHTML = html;
+
+    $$(".toggle-ans-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const box = document.getElementById(btn.dataset.target);
+        const hidden = box.classList.toggle("hidden");
+        btn.textContent = hidden ? "Reveal Answer" : "Hide Answer";
+      });
+    });
+    $("#revealAllCompare")?.addEventListener("click", () => {
+      $$(".compare-answer").forEach((b) => b.classList.remove("hidden"));
+      $$(".toggle-ans-btn").forEach((b) => (b.textContent = "Hide Answer"));
+    });
+    $("#hideAllCompare")?.addEventListener("click", () => {
+      $$(".compare-answer").forEach((b) => b.classList.add("hidden"));
+      $$(".toggle-ans-btn").forEach((b) => (b.textContent = "Reveal Answer"));
+    });
+    $$(".mark-compare-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.uid;
+        progress.compares[id] = !progress.compares[id];
+        saveProgress();
+        render();
+      });
+    });
+  }
+
+  // ==================== VIEW: CASE DRILLS ====================
+  function renderDrills(stage) {
+    const items = getFilteredDrills();
+    const doneCount = items.filter((x) => progress.drills[x.uid]?.done).length;
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>Data, Diagram &amp; Scenario Drills (${doneCount}/${items.length} completed)</h2>
+          <p class="section-desc">Write your diagnosis or measure recommendation first, then check the exact HKDSE key.</p>
+        </div>
+      </div>
+    `;
+    if (!items.length) {
+      stage.innerHTML = html + `<div class="empty-state"><h3>No matching drills</h3></div>`;
+      return;
+    }
+    html += `<div class="stack-list">` + items
+      .map((d) => {
+        const cp = cpMeta(d.cp);
+        const saved = progress.drills[d.uid] || { text: "", done: false };
+        const bClass = d.booklet === "concepts" ? "badge-concepts" : "badge-eval";
+        const bText = d.booklet === "concepts" ? "DBQ Parts a–b Diagnosis" : "DBQ Part c Evaluation";
+        return `
+          <div class="drill-card">
+            <div class="drill-head">
+              <div style="display:flex;gap:7px;flex-wrap:wrap">
+                <span class="badge" style="background:${cp.color}18;color:${cp.color}">${d.cp}</span>
+                <span class="badge ${bClass}">${bText}</span>
+              </div>
+              <button class="btn ${saved.done ? "btn-emerald" : ""} drill-done-btn" data-uid="${d.uid}" type="button">${saved.done ? "Completed ✓" : "Mark Complete"}</button>
+            </div>
+            <p class="drill-clue">${esc(d.clue)}</p>
+            <p class="drill-prompt">${esc(d.prompt.replace(/_+/g, " ___ "))}</p>
+            <textarea class="scratchpad drill-input" data-uid="${d.uid}" placeholder="Type your concise key terms / arrow chain here before checking...">${esc(saved.text)}</textarea>
+            <button class="btn btn-primary reveal-model-btn" data-target="model-${d.uid}" type="button">Check Model Answer</button>
+            <div class="model-box hidden" id="model-${d.uid}">
+              <strong>Self-Check Model Answer</strong>
+              ${esc(d.answer)}
+            </div>
+          </div>
+        `;
+      })
+      .join("") + `</div>`;
+    stage.innerHTML = html;
+
+    $$(".drill-input").forEach((ta) => {
+      ta.addEventListener("input", () => {
+        const id = ta.dataset.uid;
+        progress.drills[id] = { ...(progress.drills[id] || {}), text: ta.value };
+        saveProgress();
+      });
+    });
+    $$(".reveal-model-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const box = document.getElementById(btn.dataset.target);
+        const h = box.classList.toggle("hidden");
+        btn.textContent = h ? "Check Model Answer" : "Hide Model Answer";
+      });
+    });
+    $$(".drill-done-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.uid;
+        const prev = progress.drills[id] || { text: "", done: false };
+        progress.drills[id] = { ...prev, done: !prev.done };
+        saveProgress();
+        render();
+      });
+    });
+  }
+
+  // ==================== VIEW: SPOT-THE-TRAP ====================
+  function renderTraps(stage) {
+    const items = getFilteredTraps();
+    const doneCount = items.filter((x) => progress.traps[x.uid]?.done).length;
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>Spot-the-Exam-Trap Surgery (${doneCount}/${items.length} fixed)</h2>
+          <p class="section-desc">Every statement below contains a classic HKDSE misconception or over-generalisation. Write the exact correction.</p>
+        </div>
+      </div>
+    `;
+    if (!items.length) {
+      stage.innerHTML = html + `<div class="empty-state"><h3>No matching traps</h3></div>`;
+      return;
+    }
+    html += `<div class="stack-list">` + items
+      .map((t) => {
+        const cp = cpMeta(t.cp);
+        const saved = progress.traps[t.uid] || { text: "", done: false };
+        const bClass = t.booklet === "concepts" ? "badge-concepts" : "badge-eval";
+        const bText = t.booklet === "concepts" ? "Concept Trap" : "Evaluation Trap";
+        return `
+          <div class="drill-card">
+            <div class="drill-head">
+              <div style="display:flex;gap:7px;flex-wrap:wrap">
+                <span class="badge" style="background:${cp.color}18;color:${cp.color}">${esc(t.tag)}</span>
+                <span class="badge ${bClass}">${bText}</span>
+              </div>
+              <button class="btn ${saved.done ? "btn-emerald" : ""} trap-done-btn" data-uid="${t.uid}" type="button">${saved.done ? "Trap Fixed ✓" : "Mark Fixed"}</button>
+            </div>
+            <p class="trap-quote">${esc(t.statement)}</p>
+            <textarea class="scratchpad trap-input" data-uid="${t.uid}" placeholder="Spot the error and write your geographical fix...">${esc(saved.text)}</textarea>
+            <button class="btn btn-primary reveal-model-btn" data-target="trap-${t.uid}" type="button">Reveal Exact Fix</button>
+            <div class="model-box hidden" id="trap-${t.uid}">
+              <strong>Geographical Correction</strong>
+              ${esc(t.fix)}
+            </div>
+          </div>
+        `;
+      })
+      .join("") + `</div>`;
+    stage.innerHTML = html;
+
+    $$(".trap-input").forEach((ta) => {
+      ta.addEventListener("input", () => {
+        const id = ta.dataset.uid;
+        progress.traps[id] = { ...(progress.traps[id] || {}), text: ta.value };
+        saveProgress();
+      });
+    });
+    $$(".reveal-model-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const box = document.getElementById(btn.dataset.target);
+        const h = box.classList.toggle("hidden");
+        btn.textContent = h ? "Reveal Exact Fix" : "Hide Fix";
+      });
+    });
+    $$(".trap-done-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.uid;
+        const prev = progress.traps[id] || { text: "", done: false };
+        progress.traps[id] = { ...prev, done: !prev.done };
+        saveProgress();
+        render();
+      });
+    });
+  }
+
+  // ==================== VIEW: UPGRADE LAB ====================
+  function renderUpgrades(stage) {
+    const items = getFilteredUpgrades();
+    const doneCount = items.filter((x) => progress.upgrades[x.uid]?.done).length;
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>Weak-to-Top-Band Answer Upgrade Lab (${doneCount}/${items.length} upgraded)</h2>
+          <p class="section-desc">Rebuild 1-mark / Band-2 sentences into full causal chains and balanced conditional judgements.</p>
+        </div>
+      </div>
+    `;
+    if (!items.length) {
+      stage.innerHTML = html + `<div class="empty-state"><h3>No matching upgrades</h3></div>`;
+      return;
+    }
+    html += `<div class="stack-list">` + items
+      .map((u) => {
+        const cp = cpMeta(u.cp);
+        const saved = progress.upgrades[u.uid] || { text: "", done: false };
+        const bClass = u.booklet === "concepts" ? "badge-concepts" : "badge-eval";
+        const bText = u.booklet === "concepts" ? "Causal-Chain Upgrade" : "Band-2 → Top-Band Evaluation";
+        return `
+          <div class="drill-card">
+            <div class="drill-head">
+              <div style="display:flex;gap:7px;flex-wrap:wrap">
+                <span class="badge" style="background:${cp.color}18;color:${cp.color}">${esc(u.tag)}</span>
+                <span class="badge ${bClass}">${bText}</span>
+              </div>
+              <button class="btn ${saved.done ? "btn-emerald" : ""} upg-done-btn" data-uid="${u.uid}" type="button">${saved.done ? "Upgraded ✓" : "Mark Upgraded"}</button>
+            </div>
+            <p class="weak-quote">${esc(u.weak)}</p>
+            <p class="drill-prompt"><strong>${esc(u.cue)}</strong></p>
+            <textarea class="scratchpad upg-input" data-uid="${u.uid}" style="min-height:84px" placeholder="Write your full-mark upgraded paragraph here...">${esc(saved.text)}</textarea>
+            <button class="btn btn-primary reveal-model-btn" data-target="upg-${u.uid}" type="button">Compare With Model Top-Band Answer</button>
+            <div class="model-box hidden" id="upg-${u.uid}">
+              <strong>Model Top-Band Answer</strong>
+              ${esc(u.model)}
+            </div>
+          </div>
+        `;
+      })
+      .join("") + `</div>`;
+    stage.innerHTML = html;
+
+    $$(".upg-input").forEach((ta) => {
+      ta.addEventListener("input", () => {
+        const id = ta.dataset.uid;
+        progress.upgrades[id] = { ...(progress.upgrades[id] || {}), text: ta.value };
+        saveProgress();
+      });
+    });
+    $$(".reveal-model-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const box = document.getElementById(btn.dataset.target);
+        const h = box.classList.toggle("hidden");
+        btn.textContent = h ? "Compare With Model Top-Band Answer" : "Hide Model Answer";
+      });
+    });
+    $$(".upg-done-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.uid;
+        const prev = progress.upgrades[id] || { text: "", done: false };
+        progress.upgrades[id] = { ...prev, done: !prev.done };
+        saveProgress();
+        render();
+      });
+    });
+  }
+
+  // ==================== VIEW: TIMED WORKOUTS ====================
+  function fmtTime(sec) {
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  }
+
+  function renderWorkouts(stage) {
+    const items = getFilteredWorkouts();
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>Timed DBQ &amp; Essay Exam Workouts</h2>
+          <p class="section-desc">Start the countdown timer, plan all 6 moves under exam pressure, then audit with the self-marking checklist.</p>
+        </div>
+      </div>
+    `;
+    if (!items.length) {
+      stage.innerHTML = html + `<div class="empty-state"><h3>No matching workouts</h3></div>`;
+      return;
+    }
+
+    html += items
+      .map((w) => {
+        const cp = cpMeta(w.cp);
+        if (!timers[w.uid]) timers[w.uid] = { remaining: w.mins * 60, running: false, intervalId: null };
+        const t = timers[w.uid];
+        const saved = progress.workouts[w.uid] || { steps: [], checks: [] };
+        const bClass = w.booklet === "concepts" ? "badge-concepts" : "badge-eval";
+        const bText = w.booklet === "concepts" ? "Booklet 1 · DBQ Parts (a)–(b)" : "Booklet 2 · DBQ Part (c) / Essay";
+        return `
+          <section class="workout-card">
+            <div class="workout-top">
+              <div>
+                <div style="display:flex;gap:7px;flex-wrap:wrap">
+                  <span class="badge" style="background:${cp.color}18;color:${cp.color}">${esc(w.tag)}</span>
+                  <span class="badge ${bClass}">${bText}</span>
+                </div>
+                <p class="workout-q">${esc(w.question)}</p>
+              </div>
+              <div class="timer-box">
+                <span class="timer-display ${t.remaining <= 60 ? "urgent" : ""}" id="timer-${w.uid}">${fmtTime(t.remaining)}</span>
+                <button class="btn btn-primary timer-toggle-btn" data-uid="${w.uid}" type="button">${t.running ? "Pause" : "Start"}</button>
+                <button class="btn timer-reset-btn" data-uid="${w.uid}" data-mins="${w.mins}" type="button">Reset</button>
+              </div>
+            </div>
+
+            <div class="steps-grid">
+              ${w.steps
+                .map(
+                  (st, i) => `
+                  <div class="step-box">
+                    <label for="w-${w.uid}-${i}">${esc(st)}</label>
+                    <textarea id="w-${w.uid}-${i}" class="scratchpad wk-step-input" data-uid="${w.uid}" data-idx="${i}" placeholder="Write bullet points / arrow chain...">${esc((saved.steps || [])[i] || "")}</textarea>
+                  </div>`
+                )
+                .join("")}
+            </div>
+
+            <div class="checklist-box">
+              <h4>Self-Marking Checklist</h4>
+              ${w.checklist
+                .map(
+                  (c, i) => `
+                  <label class="check-row">
+                    <input type="checkbox" class="wk-check-input" data-uid="${w.uid}" data-idx="${i}" ${(saved.checks || [])[i] ? "checked" : ""} />
+                    <span>${esc(c)}</span>
+                  </label>`
+                )
+                .join("")}
+            </div>
+          </section>
+        `;
+      })
+      .join("");
+
+    stage.innerHTML = html;
+
+    $$(".wk-step-input").forEach((ta) => {
+      ta.addEventListener("input", () => {
+        const id = ta.dataset.uid, idx = Number(ta.dataset.idx);
+        const cur = progress.workouts[id] || { steps: [], checks: [] };
+        cur.steps[idx] = ta.value;
+        progress.workouts[id] = cur;
+        saveProgress();
+      });
+    });
+
+    $$(".wk-check-input").forEach((cb) => {
+      cb.addEventListener("change", () => {
+        const id = cb.dataset.uid, idx = Number(cb.dataset.idx);
+        const cur = progress.workouts[id] || { steps: [], checks: [] };
+        cur.checks[idx] = cb.checked;
+        progress.workouts[id] = cur;
+        saveProgress();
+      });
+    });
+
+    $$(".timer-toggle-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.uid;
+        const t = timers[id];
+        if (t.running) {
+          clearInterval(t.intervalId);
+          t.running = false;
+          btn.textContent = "Start";
+        } else {
+          t.running = true;
+          btn.textContent = "Pause";
+          t.intervalId = setInterval(() => {
+            if (t.remaining > 0) {
+              t.remaining--;
+              const el = document.getElementById(`timer-${id}`);
+              if (el) {
+                el.textContent = fmtTime(t.remaining);
+                el.classList.toggle("urgent", t.remaining <= 60);
+              }
+            } else {
+              clearInterval(t.intervalId);
+              t.running = false;
+              btn.textContent = "Time Up";
+            }
+          }, 1000);
+        }
+      });
+    });
+
+    $$(".timer-reset-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.uid;
+        const mins = Number(btn.dataset.mins);
+        const t = timers[id];
+        clearInterval(t.intervalId);
+        t.running = false;
+        t.remaining = mins * 60;
+        render();
+      });
+    });
+  }
+
+  // ==================== PROGRESS MODAL ====================
+  function openProgressModal() {
+    const totalCards = DATA.flashcards.length;
+    const mastered = DATA.flashcards.filter((c) => progress.cards[c.uid] === "mastered").length;
+    const learning = DATA.flashcards.filter((c) => progress.cards[c.uid] === "learning").length;
+    const review = DATA.flashcards.filter((c) => progress.cards[c.uid] === "review").length;
+    const drillsDone =
+      Object.values(progress.compares).filter(Boolean).length +
+      Object.values(progress.drills).filter((x) => x.done).length +
+      Object.values(progress.traps).filter((x) => x.done).length +
+      Object.values(progress.upgrades).filter((x) => x.done).length;
+    const drillsTotal = DATA.compares.length + DATA.drills.length + DATA.traps.length + DATA.upgrades.length;
+
+    const cpBars = DATA.meta.cps
+      .map((cp) => {
+        const cpCards = DATA.flashcards.filter((c) => c.cp === cp.code);
+        const cpMastered = cpCards.filter((c) => progress.cards[c.uid] === "mastered").length;
+        const pct = Math.round((cpMastered / cpCards.length) * 100);
+        return `
+          <div class="cp-stat-item">
+            <div class="cp-stat-head">
+              <span>${cp.code} &middot; ${esc(cp.name)}</span>
+              <span>${cpMastered} / ${cpCards.length} cards (${pct}%)</span>
+            </div>
+            <div class="cp-bar"><div class="cp-bar-fill" style="width:${pct}%;background:${cp.color}"></div></div>
+          </div>
+        `;
+      })
+      .join("");
+
+    $("#progressModalBody").innerHTML = `
+      <div class="stat-row">
+        <div class="stat-tile"><strong style="color:var(--emerald)">${mastered}/${totalCards}</strong><span>Cards Mastered</span></div>
+        <div class="stat-tile"><strong style="color:var(--crimson)">${review}</strong><span>Needs Review</span></div>
+        <div class="stat-tile"><strong style="color:var(--accent)">${drillsDone}/${drillsTotal}</strong><span>Drills Completed</span></div>
+      </div>
+      <h3 style="margin:0 0 10px;font-size:14px;color:var(--ink-secondary)">Flashcard Mastery by Topic (Booklet 1 + Booklet 2)</h3>
+      ${cpBars}
+      <p style="margin:14px 0 0;font-size:12.5px;color:var(--ink-muted)">Getting There: ${learning} cards. Filter Flashcards by "Needs Review" before tests to focus on weak spots.</p>
+    `;
+    $("#progressModal").classList.remove("hidden");
+  }
+
+  // ==================== MAIN RENDER ====================
+  function render() {
+    updateTabCounts();
+    updateMasteryRing();
+    const stage = $("#mainStage");
+    if (state.mode === "flashcards") renderFlashcards(stage);
+    else if (state.mode === "matrices") renderMatrices(stage);
+    else if (state.mode === "compare") renderCompare(stage);
+    else if (state.mode === "drills") renderDrills(stage);
+    else if (state.mode === "traps") renderTraps(stage);
+    else if (state.mode === "upgrades") renderUpgrades(stage);
+    else if (state.mode === "workouts") renderWorkouts(stage);
+  }
+
+  // ==================== INIT EVENTS ====================
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    $("#themeIcon").innerHTML = theme === "dark" ? "&#9728;" : "&#9790;";
+  }
+
+  function init() {
+    applyTheme(progress.theme || "light");
+    renderCpRail();
+
+    $$(".booklet-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        $$(".booklet-btn").forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-selected", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-selected", "true");
+        state.booklet = btn.dataset.booklet;
+        state.fcIndex = 0;
+        state.fcFlipped = false;
+        render();
+      });
+    });
+
+    $$(".mode-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        $$(".mode-tab").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.mode = btn.dataset.mode;
+        render();
+      });
+    });
+
+    const searchInput = $("#globalSearch");
+    const clearBtn = $("#clearSearch");
+    searchInput.addEventListener("input", () => {
+      state.search = searchInput.value;
+      clearBtn.classList.toggle("hidden", !state.search);
+      state.fcIndex = 0;
+      state.fcFlipped = false;
+      render();
+    });
+    clearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      state.search = "";
+      clearBtn.classList.add("hidden");
+      state.fcIndex = 0;
+      render();
+    });
+
+    $("#themeToggle").addEventListener("click", () => {
+      progress.theme = progress.theme === "dark" ? "light" : "dark";
+      applyTheme(progress.theme);
+      saveProgress();
+    });
+
+    $("#progressBtn").addEventListener("click", openProgressModal);
+    $("#closeProgressModal").addEventListener("click", () => $("#progressModal").classList.add("hidden"));
+    $("#doneProgressBtn").addEventListener("click", () => $("#progressModal").classList.add("hidden"));
+    $("#progressModal").addEventListener("click", (e) => {
+      if (e.target === $("#progressModal")) $("#progressModal").classList.add("hidden");
+    });
+    $("#resetProgressBtn").addEventListener("click", () => {
+      if (confirm("Reset all saved flashcard ratings, drill notes, and checklists?")) {
+        const curTheme = progress.theme;
+        progress = structuredClone(defaultProgress);
+        progress.theme = curTheme;
+        saveProgress();
+        openProgressModal();
+        render();
+      }
+    });
+
+    // Keyboard shortcuts for Flashcards
+    document.addEventListener("keydown", (e) => {
+      if (state.mode !== "flashcards") return;
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+      if (e.code === "Space") {
+        e.preventDefault();
+        state.fcFlipped = !state.fcFlipped;
+        $("#activeFlashcard")?.classList.toggle("flipped", state.fcFlipped);
+      } else if (e.code === "ArrowRight") {
+        $("#nextCardBtn")?.click();
+      } else if (e.code === "ArrowLeft") {
+        $("#prevCardBtn")?.click();
+      } else if (e.key === "1") {
+        document.querySelector('[data-rate="review"]')?.click();
+      } else if (e.key === "2") {
+        document.querySelector('[data-rate="learning"]')?.click();
+      } else if (e.key === "3") {
+        document.querySelector('[data-rate="mastered"]')?.click();
+      }
+    });
+
+    render();
+  }
+
+  init();
+})();

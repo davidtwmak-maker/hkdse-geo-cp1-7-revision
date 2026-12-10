@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F6 HKDSE Geography — CP1–CP7 Interactive Revision Hub</title>
+  <meta name="description" content="Interactive HKDSE Geography CP1–CP7 online revision hub for Po Leung Kuk Ngan Po Ling College: 112 flashcards, 14 reference matrices, 48 compare pairs, 32 case drills, 28 exam traps, 12 answer upgrades & 8 timed exam workouts." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Masthead -->
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">CP1–7</div>
+          <div>
+            <h1>HKDSE Geography Revision Hub</h1>
+            <p class="brand-sub">Po Leung Kuk Ngan Po Ling College &middot; F6 Compulsory Parts 1–7</p>
+          </div>
+        </div>
+
+        <div class="masthead-controls">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M13.6 13.6L17.5 17.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input id="globalSearch" type="search" placeholder="Search concepts, measures, cases (e.g. mafic, salinisation, sponge city)..." aria-label="Search revision content" />
+            <button id="clearSearch" class="clear-btn hidden" type="button" aria-label="Clear search">&times;</button>
+          </div>
+
+          <button id="progressBtn" class="progress-pill" type="button" aria-label="View revision progress">
+            <span class="progress-ring-wrap" aria-hidden="true">
+              <svg viewBox="0 0 36 36" class="ring-svg">
+                <circle cx="18" cy="18" r="15" class="ring-track"/>
+                <circle cx="18" cy="18" r="15" class="ring-fill" id="masteryRing" stroke-dasharray="94.25" stroke-dashoffset="94.25"/>
+              </svg>
+            </span>
+            <span class="progress-text">
+              <strong id="masteryPct">0%</strong>
+              <span>Mastered</span>
+            </span>
+          </button>
+
+          <button id="themeToggle" class="icon-btn" type="button" title="Toggle Light / Dark Reading Mode" aria-label="Toggle theme">
+            <span id="themeIcon" aria-hidden="true">&#9790;</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Booklet Switcher + Mode Navigation -->
+      <div class="toolbar">
+        <div class="toolbar-inner">
+          <div class="booklet-switch" role="tablist" aria-label="Select booklet">
+            <button class="booklet-btn active" data-booklet="all" role="tab" aria-selected="true">All (Booklets 1 &amp; 2)</button>
+            <button class="booklet-btn" data-booklet="concepts" role="tab" aria-selected="false">Booklet 1: Core Concepts (DBQ a–b)</button>
+            <button class="booklet-btn" data-booklet="eval" role="tab" aria-selected="false">Booklet 2: Evaluation of Measures (DBQ c / Essay)</button>
+          </div>
+
+          <nav class="mode-nav" aria-label="Study mode">
+            <button class="mode-tab active" data-mode="flashcards">Flashcards <span class="tab-count" id="cnt-flashcards">112</span></button>
+            <button class="mode-tab" data-mode="matrices">Reference Matrices <span class="tab-count" id="cnt-matrices">14</span></button>
+            <button class="mode-tab" data-mode="compare">Compare Pairs <span class="tab-count" id="cnt-compare">48</span></button>
+            <button class="mode-tab" data-mode="drills">Case Drills <span class="tab-count" id="cnt-drills">32</span></button>
+            <button class="mode-tab" data-mode="traps">Spot-the-Trap <span class="tab-count" id="cnt-traps">28</span></button>
+            <button class="mode-tab" data-mode="upgrades">Answer Upgrade <span class="tab-count" id="cnt-upgrades">12</span></button>
+            <button class="mode-tab" data-mode="workouts">Timed Workouts <span class="tab-count" id="cnt-workouts">8</span></button>
+          </nav>
+        </div>
+      </div>
+
+      <!-- CP1–CP7 Filter Rail -->
+      <div class="cp-rail">
+        <div class="cp-rail-inner" id="cpFilterBar" role="group" aria-label="Filter by topic CP1 to CP7"></div>
+      </div>
+    </header>
+
+    <!-- Main Study Stage -->
+    <main class="stage" id="mainStage">
+      <!-- Dynamic view rendered by app.js -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>F6 HKDSE Geography &middot; CP1–CP7 Core Concepts &amp; Evaluation of Measures</span>
+        <span>Progress saves automatically in your browser &middot; Keyboard: <kbd>Space</kbd> Flip &middot; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> Prev/Next</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Progress Modal -->
+  <div id="progressModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="progressModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="progressModalTitle">Your CP1–CP7 Revision Progress</h2>
+        <button id="closeProgressModal" class="icon-btn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="progressModalBody" class="modal-body"></div>
+      <div class="modal-footer">
+        <button id="resetProgressBtn" class="btn btn-danger-ghost" type="button">Reset All Progress</button>
+        <button id="doneProgressBtn" class="btn btn-primary" type="button">Back to Study</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
