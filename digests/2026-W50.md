@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W50
-*Auto-generated on 2026-12-11 09:30 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-11 09:34 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Gov) and new global evaluation measures (CP1, 3, 5, 6, 7).
 

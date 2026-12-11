@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11 09:30 HKT",
+  "updatedAt": "2026-12-11 09:34 HKT",
   "aiEnabled": false,
   "totalCount": 53,
-  "newToday": 64,
+  "newToday": 21,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -13,8 +13,8 @@
     {
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
       "region": "hk_gov",
-      "ok": false,
-      "matched": 0
+      "ok": true,
+      "matched": 10
     },
     {
       "name": "HK DSD / CEDD — Floods, Coasts & Slopes",
