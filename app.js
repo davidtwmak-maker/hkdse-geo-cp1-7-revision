@@ -73,6 +73,26 @@
       examFocus: "DBQ a–b: Mediterranean dry summer/wet winter, orographic uplift vs rain shadow; DBQ c: water transfer, concrete lining, drip/GIS vs salinisation, subsidence & Salton Sea.",
       keywords: ["southern california", "california", "imperial valley", "coachella", "san joaquin", "mojave", "sierra nevada", "peninsular", "relief", "rain shadow", "orographic", "aqueduct", "canal", "all-american", "salinisation", "subsidence", "salton sea", "cp5", "map", "gis"],
     },
+    {
+      id: "cp7-impacts",
+      cp: "CP7",
+      title: "CP7 Global Climate Change Impacts: 4 Spheres + Human",
+      subtitle: "Atmospheric warming, sea/land ice retreat, permafrost thaw, coral bleaching, CO₂ emissions & 10 5-sphere regional cases",
+      url: "maps/cp7-impacts/",
+      layers: ["NASA GISTEMP Warming (°C)", "Arctic Sea Ice Retreat (1979→2025)", "Land Ice Sheets & Glaciers", "Northern Permafrost Zones", "Coral Reef Bleaching Zones", "CO₂ Emissions by Country (OWID)", "10 Regional 5-Sphere Cases + Student Discovery"],
+      examFocus: "DBQ a–b: Arctic amplification (+2.75 °C vs +0.87 °C tropics), positive albedo feedback, permafrost thaw & coral bleaching; DBQ c: per-capita vs cumulative CO₂ equity, mitigation vs adaptation.",
+      keywords: ["cp7", "climate change", "global warming", "atmospheric", "hydrological", "lithological", "biological", "human", "gistemp", "arctic amplification", "albedo", "sea ice", "nsidc", "glacier", "permafrost", "methane", "coral bleaching", "co2", "emissions", "discovery", "map", "gis"],
+    },
+    {
+      id: "cp7-hong-kong",
+      cp: "CP7",
+      title: "CP7 Hong Kong Local 5-Sphere Climate Impacts",
+      subtitle: "HKO urban vs rural warming, <5 m storm-surge lowlands, 267 DSD flood sites, steep-slope landslides, reefs/mangroves & 2050 Plan",
+      url: "maps/cp7-hong-kong/",
+      layers: ["HKO Urban vs Rural Stations", "Lowland < 5 m (LandsD DTM)", "267 DSD Flood Sites (Surge vs Flash)", "Landslide Susceptibility (200 m)", "Extreme-Rain Slope Cases", "Coral Reefs & Mangroves", "Adaptation & HK 2050 Mitigation + Student Discovery"],
+      examFocus: "DBQ a–b: Urban heat island (+0.18 °C/decade TST vs +0.10 °C/decade Ta Kwu Ling), storm surge vs flash flood, extreme rainfall slope failures; DBQ c: sponge city, Climate Action Plan 2050, net-zero & coastal resilience.",
+      keywords: ["cp7", "hong kong", "hko", "uhi", "urban heat island", "storm surge", "flash flood", "dsd", "landslide", "cedd", "mangrove", "coral", "2050", "mitigation", "adaptation", "tai o", "yuen long", "tai mo shan", "po shan", "ta kwu ling", "discovery", "map", "gis"],
+    },
   ];
 
   // DOM helpers
@@ -1178,8 +1198,8 @@
     stage.innerHTML = `
       <div class="section-bar">
         <div>
-          <h2>CP5 Interactive GIS Maps &mdash; Sahel &amp; Southern California</h2>
-          <p class="section-desc">Toggle layers inside one unified map, read real coordinates under your cursor, and trace physical-to-human causal chains.</p>
+          <h2>CP5 &amp; CP7 Interactive GIS Maps</h2>
+          <p class="section-desc">Toggle layers inside one unified map, read real coordinates under your cursor, trace 5-sphere cascades, and toggle Student Discovery Mode.</p>
         </div>
       </div>
 
@@ -1195,7 +1215,56 @@
         <iframe id="gisMapFrame" class="map-iframe" src="${embedUrl}" title="${esc(active.title)}" loading="lazy"></iframe>
       </div>
 
+      ${active.cp === "CP7" ? `
       <div class="matrix-card">
+        <div class="matrix-head">
+          <div>
+            <h3>CP7 5-Sphere Climate Change Impacts Matrix &mdash; Global vs. Hong Kong</h3>
+            <p>Exam comparison of Atmospheric, Hydrological, Lithological, Biological &amp; Human cascades across global data and Hong Kong local evidence.</p>
+          </div>
+        </div>
+        <div class="matrix-table-wrap">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Sphere / System</th>
+                <th>Global Spatial Signal &amp; Processes</th>
+                <th>Hong Kong Local Evidence &amp; Responses</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1. Atmospheric</td>
+                <td>NASA GISTEMP v4 warming; Arctic amplification (+2.75 &deg;C &ge;70&deg;N vs +0.87 &deg;C tropics, ~3.2&times;) driven by ice-albedo positive feedback.</td>
+                <td>HKO urban vs rural divergence: urban Tsim Sha Tsui (+0.18 &deg;C/decade) warms faster than rural Ta Kwu Ling (+0.10 &deg;C/decade) due to Urban Heat Island (UHI).</td>
+              </tr>
+              <tr>
+                <td>2. Hydrological</td>
+                <td>NSIDC Sep Arctic sea-ice extent shrank 33.7% (6.94 &rarr; 4.61 M km&sup2;, 1979&ndash;2025); land ice &amp; glacier melt accelerates sea-level rise and GLOFs.</td>
+                <td>&lt;5 m coastal lowlands (Yuen Long, Tai O, Tseung Kwan O) exposed to typhoon storm surges; 267 DSD flood sites (37 storm-surge vs 230 extreme-rain flash floods).</td>
+              </tr>
+              <tr>
+                <td>3. Lithological</td>
+                <td>Northern Hemisphere permafrost thaw weakens foundations and pipelines, triggers thermokarst slumping, and releases CH<sub>4</sub> &amp; CO<sub>2</sub> (positive feedback).</td>
+                <td>Extreme monsoon/typhoon rainfall saturates steep colluvial &amp; weathered volcanic/granite slopes (Tai Mo Shan, Po Shan, 2023 Black Rainstorm) &rarr; CEDD/LPMitP stabilisation.</td>
+              </tr>
+              <tr>
+                <td>4. Biological</td>
+                <td>Tropical coral reef thermal bleaching (e.g. Great Barrier Reef), poleward/upslope biome shifts, and phenological mismatch across habitats.</td>
+                <td>Hoi Ha Wan stony corals suffer summer bleaching spikes; Mai Po &amp; Inner Deep Bay intertidal mangroves face sea-level &ldquo;coastal squeeze&rdquo;.</td>
+              </tr>
+              <tr>
+                <td>5. Human</td>
+                <td>Spatial climate-justice mismatch (high per-capita/cumulative CO<sub>2</sub> emitters vs disproportionate coastal/dryland vulnerability); mitigation vs adaptation trade-offs.</td>
+                <td>Storm-surge barriers &amp; pumps (Tai O, Happy Valley underground storage tank), Sponge City permeability, and HK Climate Action Plan 2050 net-zero measures.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="matrix-tip"><strong>DBQ Exam Link:</strong> Always chain <em>Atmospheric warming &rarr; Hydrological/Lithological/Biological impact &rarr; Human hazard or inequity</em>, then evaluate mitigation (CO<sub>2</sub> cuts) vs adaptation (sea walls, LPMitP, urban greening).</div>
+      </div>` : ""}
+
+      <div class="matrix-card"${active.cp === "CP7" ? ' style="display:none"' : ""}>
         <div class="matrix-header">
           <div>
             <h3>CP5 GIS Comparison &mdash; Sahel vs. Southern California Farming Systems</h3>
