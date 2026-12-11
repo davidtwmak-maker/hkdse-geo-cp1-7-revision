@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 538" width="960" height="538" role="img" aria-label="Sustainable Development: Three Pillars &amp; Hong Kong Planning Conflicts">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="538" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0f766e"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Sustainable Development: Three Pillars &amp; Hong Kong Planning Conflicts</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Evaluating urban renewal, land supply and conservation trade-offs across economic, social and environmental pillars</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Left: Three Interlocking Pillars -->
+    <rect x="28" y="80" width="440" height="416" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#0f766e">A. Three Pillars of Sustainable Development</text>
+    <text x="44" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#64748b">WCED (1987): Meet present needs without compromising future generations</text>
+
+    <!-- Venn Circles -->
+    <circle cx="248" cy="216" r="76" fill="#dcfce7" stroke="#15803d" stroke-width="2.2" opacity="0.78"/>
+    <circle cx="192" cy="310" r="76" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2" opacity="0.75"/>
+    <circle cx="304" cy="310" r="76" fill="#fef3c7" stroke="#b45309" stroke-width="2.2" opacity="0.75"/>
+
+    <text x="248" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#15803d">Environmental</text>
+    <text x="248" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Low carbon, clean air,</text>
+    <text x="248" y="212" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">biodiversity &amp; carrying cap.</text>
+
+    <text x="166" y="324" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">Social Equity</text>
+    <text x="166" y="340" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Affordable housing,</text>
+    <text x="166" y="354" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">community &amp; heritage</text>
+
+    <text x="330" y="324" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#b45309">Economic Growth</text>
+    <text x="330" y="340" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Jobs, competitiveness,</text>
+    <text x="330" y="354" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">fiscal feasibility</text>
+
+    <!-- Center sweet spot -->
+    <circle cx="248" cy="276" r="34" fill="#0f766e" opacity="0.92"/>
+    <text x="248" y="273" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Balanced</text>
+    <text x="248" y="287" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">City</text>
+
+    <rect x="44" y="406" width="408" height="76" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="58" y="426" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Two Core Exam Tests:</text>
+    <text x="58" y="445" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">1. <tspan font-weight="700">Inter-generational equity:</tspan> Does today’s policy borrow from tomorrow?</text>
+    <text x="58" y="464" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">2. <tspan font-weight="700">Intra-generational equity:</tspan> Who pays the cost vs. who gets the benefit?</text>
+
+    <!-- Right: HK Planning Conflict Matrix -->
+    <rect x="486" y="80" width="446" height="416" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="502" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b91c1c">B. Hong Kong Planning Conflicts &amp; Trade-Offs</text>
+    <text x="502" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#64748b">Why sustainable planning always involves tough land-use compromises</text>
+
+    <!-- Conflict 1 -->
+    <rect x="502" y="136" width="414" height="106" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/>
+    <text x="516" y="157" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#15803d">1. Development vs. Environmental Conservation</text>
+    <text x="516" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Land-use:</tspan> Housing supply vs. Country Parks, wetlands &amp; marine life.</text>
+    <text x="516" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">HK Cases:</tspan> Northern Metropolis vs. San Tin fishponds; Kau Yi Chau reclamation</text>
+    <text x="526" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">vs. marine ecology &amp; high construction carbon.</text>
+    <text x="516" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">Mitigation: Prioritise brownfield sites + ecological compensation (Wetland Park).</text>
+
+    <!-- Conflict 2 -->
+    <rect x="502" y="254" width="414" height="106" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+    <text x="516" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">2. Urban Renewal vs. Social Equity &amp; Heritage</text>
+    <text x="516" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Gentrification risk:</tspan> Redevelopment upgrades safety &amp; open space, but raises</text>
+    <text x="526" y="310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">rents and displaces elderly &amp; street shops (Wan Chai, Sham Shui Po).</text>
+    <text x="516" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Heritage loss:</tspan> Demolishing historic tong lau destroys community identity.</text>
+    <text x="516" y="348" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">Mitigation: 4R strategy — Rehabilitation &amp; Revitalisation (e.g. Blue House).</text>
+
+    <!-- Conflict 3 -->
+    <rect x="502" y="372" width="414" height="110" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="516" y="393" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">3. Short-Term Cost vs. Long-Term Feasibility</text>
+    <text x="516" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Fiscal &amp; political friction:</tspan> Green transport, sponge-city retrofits &amp; waste</text>
+    <text x="526" y="428" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">charging carry immediate financial/inconvenience costs (NIMBYism).</text>
+    <text x="516" y="446" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Stakeholder clash:</tspan> Developers (profit) vs. NGOs (ecology) vs. residents (rent).</text>
+    <text x="516" y="467" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">Evaluation key: Balance all 3 pillars via consultation &amp; phased funding.</text>
+    
+  <line x1="28" y1="506" x2="932" y2="506" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="525" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP4 Core Syllabus Diagram (4.1 &amp; 4.6)</text>
+</svg>

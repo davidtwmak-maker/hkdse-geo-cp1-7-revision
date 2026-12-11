@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Internal Forces: Folding &amp; Faulting Mechanisms">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#b91c1c"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Internal Forces: Folding &amp; Faulting Mechanisms</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">How compressional, tensional and shearing forces deform crustal rocks into tectonic landforms</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Top Left: Folding (Compression) -->
+    <rect x="28" y="80" width="442" height="208" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b91c1c">A. Folding (Compressional Force)</text>
+    <text x="44" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#64748b">Ductile sedimentary strata bend into arches &amp; troughs</text>
+
+    <!-- Compression arrows -->
+    <line x1="42" y1="185" x2="78" y2="185" stroke="#b91c1c" stroke-width="3.5" marker-end="url(#arr-red)"/>
+    <line x1="454" y1="185" x2="418" y2="185" stroke="#b91c1c" stroke-width="3.5" marker-end="url(#arr-red)"/>
+
+    <!-- Folded strata -->
+    <path d="M 86 190 Q 152 128, 218 182 Q 284 236, 350 164 Q 382 134, 412 162 L 412 225 L 86 225 Z" fill="#fde68a" stroke="#78350f" stroke-width="1.8"/>
+    <path d="M 86 205 Q 152 146, 218 197 Q 284 248, 350 180 Q 382 152, 412 178" fill="none" stroke="#b45309" stroke-width="3.5"/>
+    <path d="M 86 220 Q 152 165, 218 212 Q 284 260, 350 198 Q 382 172, 412 195" fill="none" stroke="#78350f" stroke-width="2.5"/>
+
+    <text x="152" y="143" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Anticline (upfold)</text>
+    <text x="284" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">Syncline (downfold)</text>
+    <text x="44" y="274" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Landforms: Fold mountains (Himalayas, Alps, Andes) · Monocline = single bend</text>
+
+    <!-- Top Right: Normal Fault & Rift Valley (Tension) -->
+    <rect x="490" y="80" width="442" height="208" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="506" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">B. Normal Faulting: Horst &amp; Graben (Tensional Force)</text>
+    <text x="506" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#64748b">Crust stretches and fractures; central block drops along fault planes</text>
+
+    <!-- Tension arrows -->
+    <line x1="548" y1="185" x2="508" y2="185" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#arr-blue)"/>
+    <line x1="874" y1="185" x2="914" y2="185" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#arr-blue)"/>
+
+    <!-- Left Horst -->
+    <polygon points="558,150 648,150 668,236 558,236" fill="#fed7aa" stroke="#78350f" stroke-width="1.8"/>
+    <line x1="558" y1="178" x2="654" y2="178" stroke="#b45309" stroke-width="2.5"/>
+    <!-- Central Graben -->
+    <polygon points="655,186 767,186 755,236 668,236" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <line x1="661" y1="212" x2="761" y2="212" stroke="#1d4ed8" stroke-width="2.5"/>
+    <!-- Right Horst -->
+    <polygon points="774,150 864,150 864,236 755,236" fill="#fed7aa" stroke="#78350f" stroke-width="1.8"/>
+    <line x1="768" y1="178" x2="864" y2="178" stroke="#b45309" stroke-width="2.5"/>
+
+    <!-- Downward arrow in graben -->
+    <line x1="711" y1="146" x2="711" y2="178" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+    <text x="602" y="143" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#78350f">Horst (Block Mtn)</text>
+    <text x="711" y="141" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">Graben (Rift Valley)</text>
+    <text x="820" y="143" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#78350f">Horst</text>
+    <text x="506" y="274" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Landforms: East African Rift Valley, fault scarps, block mountains</text>
+
+    <!-- Bottom Left: Reverse Fault (Compression) -->
+    <rect x="28" y="302" width="442" height="196" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="325" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b45309">C. Reverse Fault (Compressional Force)</text>
+    <text x="44" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#64748b">Brittle rock snaps; hanging wall pushed UP over footwall</text>
+
+    <!-- Compression arrows -->
+    <line x1="48" y1="414" x2="88" y2="414" stroke="#b91c1c" stroke-width="3.5" marker-end="url(#arr-red)"/>
+    <line x1="448" y1="414" x2="408" y2="414" stroke="#b91c1c" stroke-width="3.5" marker-end="url(#arr-red)"/>
+
+    <!-- Hanging wall pushed up -->
+    <polygon points="100,362 276,362 238,448 100,448" fill="#fecaca" stroke="#b91c1c" stroke-width="1.8"/>
+    <line x1="100" y1="392" x2="262" y2="392" stroke="#b91c1c" stroke-width="2.5"/>
+    <!-- Footwall below -->
+    <polygon points="262,394 396,394 396,448 238,448" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+    <line x1="250" y1="422" x2="396" y2="422" stroke="#475569" stroke-width="2.5"/>
+
+    <!-- Up-thrust arrow along fault plane -->
+    <line x1="234" y1="422" x2="255" y2="375" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr-red)"/>
+    <text x="176" y="382" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Hanging wall (pushed UP)</text>
+    <text x="330" y="415" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#475569">Footwall</text>
+    <text x="44" y="476" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Crust shortens &amp; thickens → steep fault scarps &amp; thrust zones</text>
+
+    <!-- Bottom Right: Transform / Tear Fault (Shearing) -->
+    <rect x="490" y="302" width="442" height="196" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="506" y="325" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#6d28d9">D. Transform / Tear Fault (Shearing Force — Plan View)</text>
+    <text x="506" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#64748b">Blocks slide horizontally past each other; offsets rivers &amp; roads</text>
+
+    <!-- Upper block moving right -->
+    <rect x="546" y="356" width="330" height="44" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/>
+    <!-- Lower block moving left -->
+    <rect x="546" y="404" width="330" height="44" fill="#e0e7ff" stroke="#1d4ed8" stroke-width="1.8"/>
+    <!-- Fault line -->
+    <line x1="532" y1="402" x2="890" y2="402" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,3"/>
+    <!-- Offset river -->
+    <path d="M 735 356 L 735 402 L 680 402 L 680 448" fill="none" stroke="#0284c7" stroke-width="4"/>
+    <text x="750" y="374" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0284c7">Offset river</text>
+    <!-- Shear arrows -->
+    <line x1="575" y1="378" x2="645" y2="378" stroke="#6d28d9" stroke-width="3" marker-end="url(#arr-purple)"/>
+    <line x1="845" y1="426" x2="775" y2="426" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arr-blue)"/>
+    <text x="711" y="468" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">No crust created or destroyed → strong shallow earthquakes (e.g. San Andreas Fault)</text>
+    
+  <line x1="28" y1="508" x2="932" y2="508" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="527" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP1 Core Syllabus Diagram (Internal Forces)</text>
+</svg>

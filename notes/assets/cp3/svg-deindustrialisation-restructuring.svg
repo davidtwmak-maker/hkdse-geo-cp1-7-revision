@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 534" width="960" height="534" role="img" aria-label="Deindustrialisation &amp; Post-Industrial Economic Restructuring">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="534" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#6d28d9"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Deindustrialisation &amp; Post-Industrial Economic Restructuring</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">How changing location factors drive manufacturing relocation and sectoral shifts in Hong Kong and MDCs</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Top: Factor-Flipping Chain -->
+    <rect x="28" y="80" width="904" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#6d28d9">A. Why Deindustrialisation Happens: Location Factors Flip Sign (HK → PRD Case)</text>
+
+    <rect x="44" y="118" width="196" height="108" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+    <text x="142" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">1. Push Factors (Core)</text>
+    <text x="56" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Rising HK wages &amp; land rent</text>
+    <text x="56" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Stricter pollution laws</text>
+    <text x="56" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Automation cuts factory jobs</text>
+    <text x="56" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Competition from LDCs</text>
+
+    <line x1="242" y1="172" x2="266" y2="172" stroke="#1b365d" stroke-width="2.5" marker-end="url(#arr-navy)"/>
+
+    <rect x="272" y="118" width="196" height="108" rx="8" fill="#fef3c7" stroke="#b45309"/>
+    <text x="370" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">2. Pull &amp; Enablers</text>
+    <text x="284" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• China Open Door (1978)</text>
+    <text x="284" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Abundant cheap PRD labour</text>
+    <text x="284" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Cheap land &amp; tax breaks</text>
+    <text x="284" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Containers &amp; ICT lower friction</text>
+
+    <line x1="470" y1="172" x2="494" y2="172" stroke="#1b365d" stroke-width="2.5" marker-end="url(#arr-navy)"/>
+
+    <rect x="500" y="118" width="196" height="108" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="598" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">3. Relocation &amp; Impact</text>
+    <text x="512" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• “Front Shop, Back Factory”</text>
+    <text x="512" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Factory closures in HK</text>
+    <text x="512" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Structural unemployment</text>
+    <text x="512" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Vacant industrial estates</text>
+
+    <line x1="698" y1="172" x2="722" y2="172" stroke="#1b365d" stroke-width="2.5" marker-end="url(#arr-navy)"/>
+
+    <rect x="728" y="118" width="188" height="108" rx="8" fill="#ccfbf1" stroke="#0f766e"/>
+    <text x="822" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#0f766e">4. Restructuring</text>
+    <text x="740" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Shift to finance &amp; logistics</text>
+    <text x="740" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Worker retraining (ERB)</text>
+    <text x="740" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Reindustrialisation / R&amp;D</text>
+    <text x="740" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Revitalise old factory blocks</text>
+
+    <!-- Bottom Left: Sectoral Employment Shift Graph -->
+    <rect x="28" y="256" width="522" height="236" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1b365d">B. Structural Shift Model (Employment Share Over Time)</text>
+
+    <rect x="44" y="292" width="490" height="186" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <line x1="88" y1="444" x2="514" y2="444" stroke="#1b365d" stroke-width="1.8"/>
+    <line x1="88" y1="312" x2="88" y2="444" stroke="#1b365d" stroke-width="1.8"/>
+    <text x="64" y="382" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1b365d" transform="rotate(-90 64 382)">% Workforce</text>
+
+    <!-- Vertical stage dividers -->
+    <line x1="226" y1="312" x2="226" y2="444" stroke="#cbd5e1" stroke-dasharray="4,3"/>
+    <line x1="370" y1="312" x2="370" y2="444" stroke="#cbd5e1" stroke-dasharray="4,3"/>
+    <text x="157" y="462" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#64748b">Pre-Industrial</text>
+    <text x="298" y="462" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#64748b">Industrial Peak</text>
+    <text x="442" y="462" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#64748b">Post-Industrial</text>
+
+    <!-- Primary curve -->
+    <path d="M 92 332 Q 180 355, 250 412 T 508 438" fill="none" stroke="#15803d" stroke-width="3"/>
+    <text x="112" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#15803d">Primary</text>
+    <!-- Secondary curve -->
+    <path d="M 92 430 Q 200 410, 296 346 Q 370 368, 508 426" fill="none" stroke="#b91c1c" stroke-width="3.2"/>
+    <text x="296" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Secondary (Manufacturing)</text>
+    <!-- Tertiary / Quaternary curve -->
+    <path d="M 92 436 Q 230 426, 340 374 T 508 322" fill="none" stroke="#1d4ed8" stroke-width="3.2"/>
+    <text x="435" y="324" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">Tertiary &amp; Quaternary</text>
+
+    <!-- Deindustrialisation bracket -->
+    <line x1="322" y1="366" x2="438" y2="404" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#arr-red)"/>
+    <text x="444" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#b91c1c">Deindustrialisation</text>
+
+    <!-- Bottom Right: Short-Run vs Long-Run Impacts -->
+    <rect x="566" y="256" width="366" height="236" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="582" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#0f766e">C. Short-Run Pain vs. Long-Run Gains</text>
+
+    <rect x="582" y="294" width="334" height="86" rx="7" fill="#fee2e2" stroke="#b91c1c"/>
+    <text x="596" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Short-Run Challenges (e.g. UK Rust Belt / 1990s HK)</text>
+    <text x="596" y="333" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Sharp drop in manufacturing jobs &amp; linked suppliers</text>
+    <text x="596" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Skills mismatch → persistent structural unemployment</text>
+    <text x="596" y="367" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Urban decay &amp; widened income gap without retraining</text>
+
+    <rect x="582" y="392" width="334" height="86" rx="7" fill="#dcfce7" stroke="#15803d"/>
+    <text x="596" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#15803d">Long-Run Restructuring Opportunities</text>
+    <text x="596" y="431" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Higher-value GDP (finance, trade, IT, R&amp;D hubs)</text>
+    <text x="596" y="448" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Cleaner local urban air &amp; land freed for redevelopment</text>
+    <text x="596" y="465" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• High-tech reindustrialisation (HK Science Park / InnoPark)</text>
+    
+  <line x1="28" y1="502" x2="932" y2="502" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="521" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP3 Core Syllabus Diagram (1.6 Deindustrialisation)</text>
+</svg>

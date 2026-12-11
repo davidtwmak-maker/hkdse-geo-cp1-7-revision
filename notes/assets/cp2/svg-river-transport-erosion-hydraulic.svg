@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 544" width="960" height="544" role="img" aria-label="River Energy (Hydraulic Radius), Erosion &amp; Transportation">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="544" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#1d4ed8"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">River Energy (Hydraulic Radius), Erosion &amp; Transportation</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">How channel shape controls flow efficiency and how rivers erode and carry sediment downstream</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Top: Hydraulic Radius comparison -->
+    <rect x="28" y="80" width="904" height="148" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1b365d">A. Channel Efficiency &amp; Hydraulic Radius (R = Cross-Sectional Area A ÷ Wetted Perimeter P)</text>
+
+    <!-- Efficient Semi-circular / deep narrow -->
+    <rect x="44" y="116" width="420" height="98" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <path d="M 65 140 L 82 140 L 96 196 L 164 196 L 178 140 L 195 140" fill="none" stroke="#78350f" stroke-width="2.5"/>
+    <polygon points="86,154 174,154 164,196 96,196" fill="#93c5fd" opacity="0.8"/>
+    <polyline points="86,154 96,196 164,196 174,154" fill="none" stroke="#b91c1c" stroke-width="3"/>
+    <text x="212" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#15803d">Deep, Narrow Channel (High R)</text>
+    <text x="212" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Same Area A = 12 m², shorter P = 10 m</text>
+    <text x="212" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">R = 12 / 10 = 1.2 m → Less friction</text>
+    <text x="212" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Higher velocity &amp; higher energy</text>
+
+    <!-- Inefficient wide shallow -->
+    <rect x="484" y="116" width="432" height="98" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <path d="M 498 156 L 510 156 L 518 184 L 642 184 L 650 156 L 662 156" fill="none" stroke="#78350f" stroke-width="2.5"/>
+    <polygon points="512,164 648,164 642,184 518,184" fill="#93c5fd" opacity="0.8"/>
+    <polyline points="512,164 518,184 642,184 648,164" fill="none" stroke="#b91c1c" stroke-width="3"/>
+    <text x="674" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">Wide, Shallow Channel (Low R)</text>
+    <text x="674" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Same Area A = 12 m², longer P = 16 m</text>
+    <text x="674" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">R = 12 / 16 = 0.75 m → More bed friction</text>
+    <text x="674" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Slower flow; more energy lost to friction</text>
+
+    <!-- Bottom Left: Four Modes of Transportation -->
+    <rect x="28" y="242" width="545" height="260" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">B. Four Modes of River Transportation</text>
+
+    <!-- Water body box -->
+    <rect x="44" y="280" width="513" height="162" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+    <!-- Riverbed -->
+    <rect x="44" y="416" width="513" height="26" rx="3" fill="#d6d3d1" stroke="#78350f" stroke-width="1.5"/>
+    <text x="300" y="434" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#78350f">River Bed — Direction of River Flow →→→</text>
+
+    <!-- Solution (top) -->
+    <text x="64" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#6d28d9">1. Solution (溶運) — Invisible dissolved minerals (e.g. CaCO&#8323;)</text>
+    <line x1="430" y1="298" x2="532" y2="298" stroke="#6d28d9" stroke-width="2" stroke-dasharray="3,3" marker-end="url(#arr-purple)"/>
+
+    <!-- Suspension (middle) -->
+    <text x="64" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">2. Suspension (懸運) — Fine silt &amp; clay held in turbulent water</text>
+    <circle cx="445" cy="332" r="2.5" fill="#0f766e"/><circle cx="465" cy="326" r="2.5" fill="#0f766e"/><circle cx="485" cy="338" r="2.5" fill="#0f766e"/><circle cx="505" cy="328" r="2.5" fill="#0f766e"/>
+    <path d="M 435 335 Q 465 322, 495 336 T 540 330" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+    <!-- Saltation (hopping) -->
+    <text x="64" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b45309">3. Saltation (躍運) — Sand &amp; small pebbles bounce along bed</text>
+    <path d="M 380 412 Q 405 375, 430 412 Q 455 375, 480 412 Q 505 375, 530 408" fill="none" stroke="#b45309" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+    <circle cx="405" cy="390" r="5" fill="#d97706"/><circle cx="455" cy="390" r="5" fill="#d97706"/>
+
+    <!-- Traction (rolling) -->
+    <text x="64" y="403" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#78350f">4. Traction (曳運) — Heavy boulders roll/drag</text>
+    <circle cx="362" cy="404" r="11" fill="#a8a29e" stroke="#78350f" stroke-width="2"/>
+    <path d="M 356 397 A 8 8 0 0 1 370 402" fill="none" stroke="#1b365d" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+
+    <text x="44" y="464" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Deposition occurs when velocity/discharge falls → <tspan font-weight="700">Sorting:</tspan> heaviest boulders drop first, fine silt last.</text>
+    <text x="44" y="482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Competence</tspan> = largest particle size carried; <tspan font-weight="700">Capacity</tspan> = total load weight carried.</text>
+
+    <!-- Bottom Right: Four Erosion Processes -->
+    <rect x="588" y="242" width="344" height="260" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="604" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b91c1c">C. Four Fluvial Erosion Processes</text>
+
+    <rect x="604" y="280" width="312" height="48" rx="6" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="616" y="299" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">1. Hydraulic Action (水力作用)</text>
+    <text x="616" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Fast water forces &amp; compresses air into cracks → rock splits.</text>
+
+    <rect x="604" y="336" width="312" height="48" rx="6" fill="#fef3c7" stroke="#b45309"/>
+    <text x="616" y="355" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">2. Abrasion / Corrasion (磨蝕)</text>
+    <text x="616" y="373" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Carried pebbles scrape &amp; scour bed/banks like sandpaper.</text>
+
+    <rect x="604" y="392" width="312" height="48" rx="6" fill="#fee2e2" stroke="#b91c1c"/>
+    <text x="616" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">3. Attrition (撞蝕)</text>
+    <text x="616" y="429" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Rocks collide with each other → smaller &amp; rounder pebbles.</text>
+
+    <rect x="604" y="448" width="312" height="44" rx="6" fill="#ede9fe" stroke="#6d28d9"/>
+    <text x="616" y="466" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#6d28d9">4. Solution / Corrosion (溶蝕)</text>
+    <text x="616" y="483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Weakly acidic river water dissolves soluble rock minerals.</text>
+    
+  <line x1="28" y1="512" x2="932" y2="512" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP2 Core Syllabus Diagram (1.2–1.3)</text>
+</svg>

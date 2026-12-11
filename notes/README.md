@@ -4,18 +4,18 @@ Student-facing revision notes remade from the `MakGeography/DSE Geography` Obsid
 
 ## Modules Included
 
-- **CP1 — Opportunities & Risks**: 13 notes, 32 visual figures (`notes/modules/cp1.json`)
-- **CP2 — River & Coastal Environments**: 9 notes, 20 visual figures (`notes/modules/cp2.json`)
-- **CP3 — Changing Industrial Location**: 8 notes, 19 visual figures (`notes/modules/cp3.json`)
-- **CP4 — Building a Sustainable City**: 7 notes, 10 visual figures (`notes/modules/cp4.json`)
-- **CP5 — Combating Famine**: 9 notes, 15 visual figures (`notes/modules/cp5.json`)
-- **CP6 — Disappearing Green Canopy**: 21 notes, 15 visual figures (`notes/modules/cp6.json`)
-- **CP7 — Climate Change**: 25 notes, 11 visual figures (`notes/modules/cp7.json`)
-- **EP1 — Dynamic Earth (HK)**: 14 notes, 15 visual figures (`notes/modules/ep1.json`)
-- **MAPS_GIS — Map Reading & GIS**: 6 notes, 5 visual figures (`notes/modules/maps_gis.json`)
-- **FIELDWORK — Fieldwork & 2027 Framework**: 5 notes, 2 visual figures (`notes/modules/fieldwork.json`)
+- **CP1 — Opportunities & Risks**: 13 notes, 34 visual figures (`notes/modules/cp1.json`)
+- **CP2 — River & Coastal Environments**: 9 notes, 25 visual figures (`notes/modules/cp2.json`)
+- **CP3 — Changing Industrial Location**: 8 notes, 21 visual figures (`notes/modules/cp3.json`)
+- **CP4 — Building a Sustainable City**: 7 notes, 12 visual figures (`notes/modules/cp4.json`)
+- **CP5 — Combating Famine**: 9 notes, 19 visual figures (`notes/modules/cp5.json`)
+- **CP6 — Disappearing Green Canopy**: 21 notes, 18 visual figures (`notes/modules/cp6.json`)
+- **CP7 — Climate Change**: 25 notes, 16 visual figures (`notes/modules/cp7.json`)
+- **EP1 — Dynamic Earth (HK)**: 14 notes, 19 visual figures (`notes/modules/ep1.json`)
+- **MAPS_GIS — Map Reading & GIS**: 6 notes, 7 visual figures (`notes/modules/maps_gis.json`)
+- **FIELDWORK — Fieldwork & 2027 Framework**: 5 notes, 3 visual figures (`notes/modules/fieldwork.json`)
 
-**Total:** 117 study notes across 10 modules, illustrated with 144 diagrams, maps, and real-world photographs.
+**Total:** 117 study notes across 10 modules, illustrated with 174 diagrams, maps, and real-world photographs.
 
 ## Photograph Credits (Wikimedia Commons / NASA Public Domain)
 

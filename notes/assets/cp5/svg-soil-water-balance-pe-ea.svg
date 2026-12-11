@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 538" width="960" height="538" role="img" aria-label="Soil Water Balance (P / Ep / Ea) &amp; Salinisation Distinction">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="538" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#b45309"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Soil Water Balance (P / Ep / Ea) &amp; Salinisation Distinction</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Reading seasonal surplus/deficit water balance curves and separating natural saline soil from human-induced salinisation</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Left: Seasonal Soil Water Balance Graph -->
+    <rect x="28" y="80" width="576" height="414" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b45309">A. Soil Water Balance Graph (P vs. Ep vs. Ea)</text>
+    <text x="44" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#64748b">Mediterranean / Semi-arid seasonal pattern (e.g. Southern California)</text>
+
+    <!-- Chart area -->
+    <rect x="44" y="134" width="544" height="248" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+
+    <!-- Shaded zones inside chart (x: 92..560, y: 155..345) -->
+    <!-- Surplus (Jan-Mar: x 92..195) -->
+    <path d="M 92 215 Q 145 208, 195 256 L 195 256 Q 145 292, 92 310 Z" fill="#93c5fd" opacity="0.55"/>
+    <!-- Soil Moisture Utilisation (Mar-May: x 195..272) -->
+    <path d="M 195 256 Q 235 210, 272 184 L 272 288 Q 235 278, 195 256 Z" fill="#fde68a" opacity="0.65"/>
+    <!-- Water Deficit (May-Sep: x 272..448) -->
+    <path d="M 272 184 Q 360 148, 448 214 L 448 312 Q 360 338, 272 288 Z" fill="#fecaca" opacity="0.7"/>
+    <!-- Soil Moisture Recharge (Sep-Nov: x 448..510) -->
+    <path d="M 448 264 Q 480 238, 510 220 L 510 296 Q 480 278, 448 264 Z" fill="#bbf7d0" opacity="0.7"/>
+    <!-- Winter Surplus (Nov-Dec: x 510..560) -->
+    <path d="M 510 220 L 560 212 L 560 308 L 510 296 Z" fill="#93c5fd" opacity="0.55"/>
+
+    <!-- Axes -->
+    <line x1="92" y1="346" x2="564" y2="346" stroke="#1b365d" stroke-width="1.8"/>
+    <line x1="92" y1="150" x2="92" y2="346" stroke="#1b365d" stroke-width="1.8"/>
+    <text x="64" y="252" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1b365d" transform="rotate(-90 64 252)">Water (mm / month)</text>
+
+    <!-- Month labels -->
+    <text x="108" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">J</text>
+    <text x="148" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">F</text>
+    <text x="188" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">M</text>
+    <text x="228" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">A</text>
+    <text x="268" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">M</text>
+    <text x="308" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">J</text>
+    <text x="348" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">J</text>
+    <text x="388" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">A</text>
+    <text x="428" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">S</text>
+    <text x="468" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">O</text>
+    <text x="508" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">N</text>
+    <text x="548" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">D</text>
+
+    <!-- Curves: Ep (red), P (blue), Ea (green dashed) -->
+    <!-- Ep: low in winter, peaks in summer -->
+    <path d="M 92 310 Q 150 296, 195 256 Q 275 162, 355 158 Q 435 164, 480 264 Q 515 298, 560 308" fill="none" stroke="#b91c1c" stroke-width="3"/>
+    <!-- P: high in winter, drops to near zero in summer -->
+    <path d="M 92 215 Q 150 208, 195 256 Q 250 315, 355 335 Q 430 326, 480 250 Q 515 220, 560 212" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+    <!-- Ea: follows Ep when wet/utilising, drops to P in deficit -->
+    <path d="M 92 310 Q 150 296, 195 256 Q 238 228, 272 288 Q 355 335, 448 312 Q 480 278, 510 296 L 560 308" fill="none" stroke="#15803d" stroke-width="2.8" stroke-dasharray="6,3"/>
+
+    <!-- Zone Labels -->
+    <text x="136" y="256" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">Surplus</text>
+    <text x="234" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#78350f">Util.</text>
+    <text x="355" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Water Deficit</text>
+    <text x="355" y="253" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#b91c1c">(P &lt; Ep; Ea &lt; Ep)</text>
+    <text x="496" y="284" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#15803d">Rech.</text>
+
+    <!-- Legend strip -->
+    <line x1="104" y1="373" x2="128" y2="373" stroke="#1d4ed8" stroke-width="3"/><text x="133" y="377" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">P (Precipitation)</text>
+    <line x1="242" y1="373" x2="266" y2="373" stroke="#b91c1c" stroke-width="3"/><text x="271" y="377" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">Ep (Potential Evap.)</text>
+    <line x1="398" y1="373" x2="422" y2="373" stroke="#15803d" stroke-width="2.8" stroke-dasharray="5,3"/><text x="427" y="377" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#15803d">Ea (Actual Evap.)</text>
+
+    <!-- Core rules box -->
+    <rect x="44" y="394" width="544" height="88" rx="7" fill="#fef3c7" stroke="#b45309"/>
+    <text x="58" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#78350f">Golden HKDSE Exam Rules (Always True: Ea ≤ Ep)</text>
+    <text x="58" y="433" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">When P &gt; Ep (Wet):</tspan> Soil moisture surplus → <tspan font-weight="700">Ea = Ep</tspan>; excess drains as runoff / leaching.</text>
+    <text x="58" y="451" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">When P &lt; Ep (Dry):</tspan> Soil dries out → <tspan font-weight="700">Ea = P &lt; Ep</tspan>; capillary action pulls salts UP.</text>
+    <text x="58" y="469" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Trap:</tspan> Ea can NEVER exceed Ep (evaporation cannot beat atmospheric demand).</text>
+
+    <!-- Right: Natural Saline Soil vs Human Salinisation -->
+    <rect x="618" y="80" width="314" height="414" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="634" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b91c1c">B. Saline Soil vs. Salinisation</text>
+    <text x="634" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#64748b">Most common CP5 exam distinction</text>
+
+    <!-- Natural -->
+    <rect x="634" y="136" width="282" height="152" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="648" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#b45309">1. Saline Soil (Natural State)</text>
+    <text x="648" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Cause:</tspan> Arid climate (P &lt;&lt; Ep)</text>
+    <text x="648" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Mechanism:</tspan> Little rain to leach natural</text>
+    <text x="658" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">mineral salts downward.</text>
+    <text x="648" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Example:</tspan> Imperial Valley natural</text>
+    <text x="658" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">desert floor before farming.</text>
+    <text x="648" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#64748b">“This land is naturally saline.”</text>
+
+    <!-- Human-induced -->
+    <rect x="634" y="302" width="282" height="180" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+    <text x="648" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#b91c1c">2. Salinisation (Human Process)</text>
+    <text x="648" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Cause:</tspan> Over-irrigation + poor drainage</text>
+    <text x="648" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Step 1:</tspan> Excess water raises water table</text>
+    <text x="648" y="380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Step 2:</tspan> Capillary action pulls dissolved</text>
+    <text x="658" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">NaCl upward through soil pores.</text>
+    <text x="648" y="413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Step 3:</tspan> Intense sun evaporates water →</text>
+    <text x="658" y="428" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">toxic white salt crust left on topsoil.</text>
+    <text x="648" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">Fix: Drip irrigation + subsurface drains +</text>
+    <text x="648" y="468" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">flushing with low-salt water.</text>
+    
+  <line x1="28" y1="506" x2="932" y2="506" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="525" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP5 Common Mistakes &amp; Concepts Guide</text>
+</svg>

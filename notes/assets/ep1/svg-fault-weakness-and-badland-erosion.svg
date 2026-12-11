@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" role="img" aria-label="Fault Zones as Structural Weaknesses &amp; Slope Erosion to Badlands">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="536" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#78350f"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Fault Zones as Structural Weaknesses &amp; Slope Erosion to Badlands</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">How HK faults guide valleys/seepage and how rainstorms erode bare weathered granite slopes into badlands</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Top: Fault Zone as Plane of Weakness -->
+    <rect x="28" y="80" width="904" height="186" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b91c1c">A. Fault Zones as Planes of Weakness in Hong Kong (NE–SW Structural Grain)</text>
+
+    <!-- Cross-section of fault-controlled valley -->
+    <rect x="44" y="118" width="440" height="134" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <!-- Intact rock left & right -->
+    <polygon points="56,144 196,144 236,192 236,242 56,242" fill="#cbd5e1" stroke="#475569" stroke-width="1.6"/>
+    <polygon points="332,144 472,144 472,242 292,242 292,192" fill="#cbd5e1" stroke="#475569" stroke-width="1.6"/>
+    <!-- Crushed fault zone in middle -->
+    <polygon points="236,192 292,192 292,242 236,242" fill="#fecaca" stroke="#b91c1c" stroke-width="1.8"/>
+    <line x1="250" y1="194" x2="246" y2="240" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <line x1="264" y1="194" x2="266" y2="240" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <line x1="278" y1="194" x2="274" y2="240" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <!-- Valley stream -->
+    <polygon points="242,192 286,192 276,204 252,204" fill="#38bdf8"/>
+    <text x="128" y="196" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">Intact Bedrock</text>
+    <text x="404" y="196" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">Intact Bedrock</text>
+    <text x="264" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">Fault-Guided Valley</text>
+    <text x="264" y="148" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#64748b">(Tolo Channel, Shing Mun)</text>
+    <rect x="211" y="217" width="106" height="18" rx="4" fill="#ffffff" opacity="0.9"/><text x="264" y="230" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#b91c1c">Crushed Fault Zone</text>
+
+    <!-- Explanation bullets -->
+    <rect x="500" y="118" width="416" height="134" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="514" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Fault vs. Joint &amp; Landscape Effects:</text>
+    <text x="514" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Fault</tspan> = fracture WITH displacement; <tspan font-weight="700">Joint</tspan> = crack with NO movement.</text>
+    <text x="514" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Crushed rock weathers &amp; erodes much faster → straight valleys &amp; trellis</text>
+    <text x="524" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">drainage aligned along Hong Kong’s <tspan font-weight="700">NE–SW</tspan> fault lines.</text>
+    <text x="514" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Engineering hazard:</tspan> Fault zones channel groundwater seepage &amp; weak</text>
+    <text x="524" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">rock into MTR/road tunnels → needs grouting &amp; steel lining.</text>
+
+    <!-- Bottom: Slope Water Erosion Progression (Rainsplash -> Badlands) -->
+    <rect x="28" y="280" width="904" height="216" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b45309">B. Water Erosion Progression on Bare Weathered Granite Slopes → Badlands</text>
+    <text x="44" y="321" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#64748b">Weathering = breakdown in place  |  Erosion = detachment &amp; transport away (e.g. Castle Peak / Tai Lam)</text>
+
+    <!-- 4 Progressive stages -->
+    <rect x="44" y="336" width="202" height="144" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+    <text x="145" y="357" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">1. Rainsplash</text>
+    <line x1="145" y1="366" x2="145" y2="394" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+    <line x1="145" y1="398" x2="120" y2="380" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+    <line x1="145" y1="398" x2="170" y2="380" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+    <line x1="66" y1="402" x2="224" y2="402" stroke="#78350f" stroke-width="3"/>
+    <text x="56" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Raindrop impact detaches</text>
+    <text x="56" y="439" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">&amp; splashes bare soil grains</text>
+    <text x="56" y="454" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">(blocked by vegetation).</text>
+
+    <line x1="248" y1="408" x2="266" y2="408" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+
+    <rect x="272" y="336" width="202" height="144" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.6"/>
+    <text x="373" y="357" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#0f766e">2. Sheetwash</text>
+    <polygon points="292,398 454,412 454,418 292,404" fill="#38bdf8" opacity="0.8"/>
+    <line x1="292" y1="404" x2="454" y2="418" stroke="#78350f" stroke-width="2.5"/>
+    <line x1="312" y1="394" x2="424" y2="404" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+    <text x="284" y="434" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Thin unchannelled sheet</text>
+    <text x="284" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">of runoff strips uniform</text>
+    <text x="284" y="464" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">topsoil downslope.</text>
+
+    <line x1="476" y1="408" x2="494" y2="408" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+
+    <rect x="500" y="336" width="202" height="144" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="601" y="357" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">3. Rills → Gullies</text>
+    <path d="M 520 398 L 548 398 L 558 412 L 568 398 L 598 398 L 612 418 L 626 398 L 656 398 L 664 409 L 672 398 L 684 398" fill="none" stroke="#78350f" stroke-width="2.5"/>
+    <text x="512" y="434" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Runoff concentrates into</text>
+    <text x="512" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">tiny channels (rills) → cuts</text>
+    <text x="512" y="464" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">deep permanent <tspan font-weight="700">gullies</tspan>.</text>
+
+    <line x1="704" y1="408" x2="722" y2="408" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+
+    <rect x="728" y="336" width="188" height="144" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+    <text x="822" y="357" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">4. Badlands</text>
+    <path d="M 744 404 L 762 384 L 776 414 L 796 382 L 814 416 L 836 384 L 854 414 L 876 386 L 896 408" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+    <text x="740" y="434" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Dense network of bare</text>
+    <text x="740" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">gullies &amp; sharp ridges on</text>
+    <text x="740" y="464" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#b91c1c">weathered HK granite.</text>
+    
+  <line x1="28" y1="504" x2="932" y2="504" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography EP1 Dynamic Earth Core Syllabus (3.3 &amp; 4.2)</text>
+</svg>

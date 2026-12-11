@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" role="img" aria-label="Fluvial Landform Mechanics: Waterfalls, Meanders, Oxbow Lakes &amp; Levees">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="536" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#1d4ed8"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Fluvial Landform Mechanics: Waterfalls, Meanders, Oxbow Lakes &amp; Levees</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Step-by-step physical formation of key upper-, middle- and lower-course river landforms</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Panel A: Waterfall & Gorge Retreat -->
+    <rect x="28" y="80" width="292" height="414" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="42" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1b365d">A. Waterfall Retreat &amp; Gorge</text>
+    <text x="42" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Upper course — vertical erosion</text>
+
+    <!-- Rock strata -->
+    <rect x="44" y="160" width="160" height="32" fill="#94a3b8" stroke="#1b365d" stroke-width="1.5"/>
+    <text x="120" y="180" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#ffffff">Hard Cap Rock</text>
+    <path d="M 44 192 L 175 192 Q 152 222, 186 254 L 304 254 L 304 282 L 44 282 Z" fill="#fde68a" stroke="#78350f" stroke-width="1.5"/>
+    <text x="105" y="232" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#78350f">Less Resistant</text>
+    <text x="105" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#78350f">Soft Rock</text>
+
+    <!-- Water flow & Plunge pool -->
+    <path d="M 44 150 L 204 150 Q 218 150, 222 175 L 222 252 L 304 252" fill="none" stroke="#2563eb" stroke-width="9"/>
+    <ellipse cx="222" cy="260" rx="28" ry="12" fill="#3b82f6" opacity="0.8"/>
+    <text x="255" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">Overhang</text>
+    <line x1="252" y1="216" x2="198" y2="188" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr-red)"/>
+    <text x="232" y="280" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">Plunge Pool</text>
+    <!-- Retreat arrow -->
+    <line x1="205" y1="138" x2="132" y2="138" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr-red)"/>
+    <text x="168" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">Retreats upstream</text>
+
+    <text x="42" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Step-by-Step Mechanism:</text>
+    <text x="42" y="331" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">1. Hydraulic action &amp; abrasion undercut</text>
+    <text x="54" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">softer underlying rock.</text>
+    <text x="42" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">2. Swirling pebbles deepen plunge pool.</text>
+    <text x="42" y="386" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">3. Unsupported hard cap rock collapses.</text>
+    <text x="42" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">4. Repeated upstream retreat carves a</text>
+    <text x="54" y="421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">steep-sided gorge.</text>
+
+    <!-- Panel B: Meander Cross-Section (Helicoidal Flow) -->
+    <rect x="334" y="80" width="292" height="414" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="348" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1d4ed8">B. Meander Bend Cross-Section</text>
+    <text x="348" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Middle course — lateral erosion + deposition</text>
+
+    <!-- Asymmetric channel cross-section -->
+    <path d="M 350 185 L 382 185 L 478 232 Q 525 258, 566 254 L 580 172 L 610 172 L 610 278 L 350 278 Z" fill="#fed7aa" stroke="#78350f" stroke-width="1.8"/>
+    <path d="M 398 193 L 576 193 L 566 254 Q 525 258, 478 232 Z" fill="#60a5fa" opacity="0.78"/>
+    <!-- Point bar deposit -->
+    <path d="M 398 193 L 478 232 L 456 234 L 382 195 Z" fill="#f59e0b"/>
+    <!-- Helicoidal flow loop -->
+    <path d="M 465 204 L 545 204 Q 558 216, 545 234 L 485 224" fill="none" stroke="#1b365d" stroke-width="2" marker-end="url(#arr-navy)"/>
+    <text x="422" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b45309">Inner Bank (Convex)</text>
+    <text x="422" y="175" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Slow flow → Point Bar</text>
+    <text x="556" y="150" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Outer Bank</text>
+    <text x="556" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#b91c1c">Fast flow → River Cliff</text>
+    <text x="528" y="241" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#1b365d">Deep Thalweg</text>
+
+    <text x="348" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Why Meanders Are Asymmetric:</text>
+    <text x="348" y="331" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Outer concave bank:</tspan> fastest current</text>
+    <text x="360" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">(thalweg) undercuts steep <tspan font-weight="700">river cliff</tspan>.</text>
+    <text x="348" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Helicoidal flow:</tspan> corkscrew current</text>
+    <text x="360" y="381" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">sweeps eroded sediment across bed.</text>
+    <text x="348" y="401" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Inner convex bank:</tspan> shallow, high</text>
+    <text x="360" y="416" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">friction → deposition forms <tspan font-weight="700">slip-off slope</tspan>.</text>
+
+    <!-- Panel C: Oxbow Lake Cut-Off & Floodplain Levees -->
+    <rect x="640" y="80" width="292" height="414" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="654" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#0f766e">C. Oxbow Lake &amp; Natural Levees</text>
+    <text x="654" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Middle-to-lower course evolution</text>
+
+    <!-- Oxbow lake plan view box -->
+    <rect x="654" y="132" width="264" height="146" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="664" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">1. Narrow Neck → 2. Flood Cut-Off</text>
+    <!-- Stage 1 tight loop -->
+    <path d="M 664 218 L 692 218 C 692 162, 756 162, 756 218 L 774 218" fill="none" stroke="#3b82f6" stroke-width="8"/>
+    <line x1="704" y1="210" x2="744" y2="210" stroke="#b91c1c" stroke-width="2" stroke-dasharray="3,2"/>
+    <text x="724" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#b91c1c">Neck narrows</text>
+
+    <line x1="782" y1="205" x2="800" y2="205" stroke="#1b365d" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+    <!-- Stage 2 straight channel + oxbow -->
+    <path d="M 808 218 L 908 218" fill="none" stroke="#2563eb" stroke-width="8"/>
+    <path d="M 832 204 C 832 162, 886 162, 886 204" fill="none" stroke="#60a5fa" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="834" cy="208" r="4" fill="#d97706"/><circle cx="884" cy="208" r="4" fill="#d97706"/>
+    <text x="859" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#0f766e">Oxbow Lake</text>
+    <text x="859" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#b45309">Silt seals cut-off</text>
+
+    <!-- Natural Levees cross section -->
+    <rect x="654" y="290" width="264" height="188" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="664" y="310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">Floodplain &amp; Natural Levees</text>
+    <path d="M 664 388 L 728 386 Q 748 358, 760 364 L 770 400 L 802 400 L 812 364 Q 824 358, 844 386 L 908 388 L 908 416 L 664 416 Z" fill="#fde68a" stroke="#78350f" stroke-width="1.6"/>
+    <polygon points="764,376 808,376 802,400 770,400" fill="#3b82f6"/>
+    <text x="744" y="352" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#78350f">Levee</text>
+    <text x="828" y="352" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#78350f">Levee</text>
+    <text x="786" y="434" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Flood overflows → coarse silt drops at banks</text>
+    <text x="786" y="450" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">(raising levees); fine alluvium spreads</text>
+    <text x="786" y="466" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">across flat, fertile floodplain.</text>
+    
+  <line x1="28" y1="504" x2="932" y2="504" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP2 Core Syllabus Diagram (1.4 Fluvial Landforms)</text>
+</svg>

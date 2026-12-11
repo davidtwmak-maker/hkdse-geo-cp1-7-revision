@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 538" width="960" height="538" role="img" aria-label="Cumulative Causation, Agglomeration Economies &amp; Diseconomies">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="538" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#6d28d9"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Cumulative Causation, Agglomeration Economies &amp; Diseconomies</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">How initial advantages spark self-reinforcing clusters — and why overcrowding triggers decentralisation</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Left: Cumulative Causation Loop -->
+    <rect x="28" y="80" width="538" height="416" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#6d28d9">A. Cumulative Causation Loop (“Growth Begets Growth”)</text>
+    <text x="44" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#64748b">Self-reinforcing clustering chain generating external agglomeration economies</text>
+
+    <!-- 5 nodes arranged in a clean pentagon/cycle -->
+    <rect x="195" y="136" width="204" height="54" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/>
+    <text x="297" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#6d28d9">1. Initial Advantage</text>
+    <text x="297" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Port, university, SEZ policy</text>
+
+    <rect x="372" y="220" width="178" height="58" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="461" y="242" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">2. Industrial Linkages</text>
+    <text x="461" y="260" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Backward (suppliers) &amp;</text>
+    <text x="461" y="273" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Forward (customers) move in</text>
+
+    <rect x="340" y="324" width="210" height="56" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8"/>
+    <text x="445" y="346" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#0f766e">3. Skilled Labour Pool</text>
+    <text x="445" y="364" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Specialised workers &amp; training</text>
+
+    <rect x="44" y="324" width="216" height="56" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <text x="152" y="346" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#15803d">4. Knowledge Spillover</text>
+    <text x="152" y="364" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">R&amp;D, ideas &amp; staff mobility</text>
+
+    <rect x="44" y="220" width="184" height="58" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+    <text x="136" y="242" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">5. Shared Infrastructure</text>
+    <text x="136" y="260" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" fill="#1e293b">Ports, roads, power &amp; banks</text>
+
+    <!-- Cycle arrows -->
+    <path d="M 399 168 Q 445 178, 452 216" fill="none" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+    <line x1="454" y1="278" x2="454" y2="320" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+    <line x1="340" y1="352" x2="264" y2="352" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+    <line x1="147" y1="324" x2="147" y2="282" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+    <path d="M 147 220 Q 152 178, 191 168" fill="none" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+
+    <!-- Centre label -->
+    <text x="300" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Lower Unit Costs</text>
+    <text x="300" y="263" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#64748b">Attracts more firms</text>
+
+    <!-- Internal vs External footer -->
+    <rect x="44" y="400" width="506" height="82" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="58" y="420" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Internal vs. External Economies of Scale:</text>
+    <text x="58" y="439" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Internal (within 1 large firm):</tspan> bulk buying, specialist machinery, cheaper bank loans.</text>
+    <text x="58" y="458" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">External (shared by cluster):</tspan> linkages, labour pool, shared utilities, spillover (Silicon Valley, PRD).</text>
+
+    <!-- Right: Agglomeration Diseconomies & Decentralisation -->
+    <rect x="582" y="80" width="350" height="416" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="598" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b91c1c">B. Tipping Point &amp; Decentralisation</text>
+    <text x="598" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#64748b">When overcrowding turns benefits into extra costs</text>
+
+    <!-- U-shaped average cost curve -->
+    <rect x="598" y="136" width="318" height="168" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <line x1="628" y1="278" x2="898" y2="278" stroke="#1b365d" stroke-width="1.8"/>
+    <line x1="628" y1="154" x2="628" y2="278" stroke="#1b365d" stroke-width="1.8"/>
+    <text x="614" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1b365d" transform="rotate(-90 614 220)">Unit Cost</text>
+    <text x="763" y="295" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1b365d">Cluster Size (No. of Firms)</text>
+
+    <path d="M 642 172 Q 748 292, 884 168" fill="none" stroke="#1d4ed8" stroke-width="3.5"/>
+    <line x1="758" y1="158" x2="758" y2="278" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="692" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#15803d">Agglomeration</text>
+    <text x="692" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#15803d">Economies</text>
+    <text x="828" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">Diseconomies</text>
+    <text x="828" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">(Costs Rise)</text>
+    <text x="758" y="152" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#b91c1c">Optimal Point</text>
+
+    <!-- Diseconomies bullets -->
+    <rect x="598" y="316" width="318" height="166" rx="7" fill="#fee2e2" stroke="#b91c1c"/>
+    <text x="612" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Agglomeration Diseconomies:</text>
+    <text x="612" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Land shortage → soaring rent &amp; housing costs</text>
+    <text x="612" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Labour shortage → rising wages &amp; poaching</text>
+    <text x="612" y="394" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Traffic congestion → delayed deliveries</text>
+    <text x="612" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Pollution &amp; strict environmental regulations</text>
+    <line x1="612" y1="426" x2="900" y2="426" stroke="#b91c1c" stroke-width="1" opacity="0.4"/>
+    <text x="612" y="445" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Result → Industrial Decentralisation:</text>
+    <text x="612" y="463" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Firms move production to suburbs / inland / LDCs</text>
+    <text x="612" y="476" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#64748b">(while keeping HQ &amp; R&amp;D in the core = Inertia).</text>
+    
+  <line x1="28" y1="506" x2="932" y2="506" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="525" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP3 Core Syllabus Diagram (1.4 Agglomeration)</text>
+</svg>

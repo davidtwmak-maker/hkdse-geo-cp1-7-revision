@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" role="img" aria-label="Famine Interaction Model: Triggers, Root Causes &amp; Breaking the Cycle">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="536" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#b45309"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Famine Interaction Model: Triggers, Root Causes &amp; Breaking the Cycle</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Distinguishing physical hazards from human root causes, and emergency relief from long-term food security</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Top Row: Physical Triggers vs Human Root Causes -->
+    <rect x="28" y="80" width="432" height="122" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+    <text x="44" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#78350f">Physical Triggers (Hazard ≠ Famine Alone)</text>
+    <text x="44" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#1e293b">• Low, unreliable semi-arid rainfall &amp; prolonged drought (Sahel)</text>
+    <text x="44" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#1e293b">• Extreme heat, climate change &amp; locust/pest outbreaks</text>
+    <text x="44" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#1e293b">• Infertile, sandy soils vulnerable to wind &amp; rain erosion</text>
+    <text x="44" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#b45309">Same drought in California → crop insurance &amp; imports (no famine)</text>
+
+    <rect x="500" y="80" width="432" height="122" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+    <text x="516" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#b91c1c">Human Root Causes (Turn Hazard into Famine)</text>
+    <text x="516" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#1e293b">• Rapid population growth → pressure on marginal dryland</text>
+    <text x="516" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#1e293b">• Poverty &amp; low purchasing power (food access &amp; distribution fail)</text>
+    <text x="516" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" fill="#1e293b">• Armed conflict, weak governance, poor roads &amp; grain storage</text>
+    <text x="516" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#b91c1c">Famine = collapse of BOTH food supply AND food access</text>
+
+    <!-- Converging arrows into vicious cycle -->
+    <line x1="280" y1="202" x2="365" y2="232" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr-amber)"/>
+    <line x1="680" y1="202" x2="595" y2="232" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr-red)"/>
+
+    <!-- Middle: Vicious Cycle of Land Degradation & Famine -->
+    <rect x="28" y="236" width="904" height="154" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="44" y="259" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1b365d">Vicious Cycle of Dryland Degradation &amp; Chronic Famine</text>
+
+    <rect x="44" y="274" width="192" height="72" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/>
+    <text x="140" y="295" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">1. Over-Use of Land</text>
+    <text x="140" y="313" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Overcultivation, overgrazing,</text>
+    <text x="140" y="328" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">fuelwood cutting</text>
+
+    <line x1="236" y1="310" x2="262" y2="310" stroke="#b91c1c" stroke-width="2.4" marker-end="url(#arr-red)"/>
+
+    <rect x="268" y="274" width="192" height="72" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="364" y="295" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b45309">2. Soil Degradation</text>
+    <text x="364" y="313" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Vegetation lost, topsoil</text>
+    <text x="364" y="328" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">eroded → desertification</text>
+
+    <line x1="460" y1="310" x2="486" y2="310" stroke="#b91c1c" stroke-width="2.4" marker-end="url(#arr-red)"/>
+
+    <rect x="492" y="274" width="192" height="72" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/>
+    <text x="588" y="295" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">3. Falling Farm Output</text>
+    <text x="588" y="313" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Crop failure, livestock death,</text>
+    <text x="588" y="328" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">soaring local food prices</text>
+
+    <line x1="684" y1="310" x2="710" y2="310" stroke="#b91c1c" stroke-width="2.4" marker-end="url(#arr-red)"/>
+
+    <rect x="716" y="274" width="200" height="72" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+    <text x="816" y="295" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">4. Poverty &amp; Famine</text>
+    <text x="816" y="313" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Malnutrition, weak labour,</text>
+    <text x="816" y="328" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">no capital to invest</text>
+
+    <!-- Return feedback arrow -->
+    <path d="M 816 346 L 816 374 L 140 374 L 140 350" fill="none" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arr-red)"/>
+    <text x="480" y="368" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">Desperate survival forces even heavier use of marginal land</text>
+
+    <!-- Bottom: Breaking the Cycle (Relief vs Long-Term) -->
+    <rect x="28" y="402" width="442" height="92" rx="9" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="44" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">Short-Term Emergency Relief (Breaks Step 4 Immediately)</text>
+    <text x="44" y="443" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Food aid (WFP), clean water, cash transfers &amp; medical nutrition</text>
+    <text x="44" y="460" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• <tspan font-weight="700">Limitation:</tspan> Saves lives now, but chronic free food aid can</text>
+    <text x="54" y="476" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">undercut local farmers and create dependency.</text>
+
+    <rect x="490" y="402" width="442" height="92" rx="9" fill="#dcfce7" stroke="#15803d"/>
+    <text x="506" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#15803d">Long-Term Solutions (Break Steps 1–3 Permanently)</text>
+    <text x="506" y="443" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Low-cost soil/water conservation (zai pits, stone bunds, Great Green Wall)</text>
+    <text x="506" y="460" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Drought-tolerant seeds, rural roads/storage, family planning &amp; peace</text>
+    <text x="506" y="476" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">• Builds self-reliant yields &amp; household income resilience.</text>
+    
+  <line x1="28" y1="504" x2="932" y2="504" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP5 Core Syllabus Diagram (5.4–5.5)</text>
+</svg>
