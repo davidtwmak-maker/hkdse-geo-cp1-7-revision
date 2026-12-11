@@ -45,11 +45,35 @@
     scanMinScore: 0,    // 0 | 4
     scanAiOnly: false,
     scanSubtopic: "all", // all | river | coast | iron_steel | it_industry
+    activeMapId: "sahel", // sahel | southern-california
   };
 
   let scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: false, error: false };
 
   const timers = {}; // workout uid -> { remaining, running, intervalId }
+
+  const GIS_MAPS = [
+    {
+      id: "sahel",
+      cp: "CP5",
+      title: "Sahel Multi-Layer Agro-Ecological Map",
+      subtitle: "Rainfall distribution, isohyets, major rivers, MODIS natural vegetation zones & cropland in one interactive map",
+      url: "maps/sahel/",
+      layers: ["WorldClim Annual Rainfall & Isohyets", "Major Exotic Rivers & Lakes", "MODIS Natural Vegetation Zones", "MODIS Cropland & Mosaic", "Countries & 8 Case Anchors"],
+      examFocus: "DBQ a–b: P < Ep deficit, 100–600 mm unreliable rain, nomadic herding (<200 mm) vs sedentary rain-fed/irrigated farming; DBQ c: Zaï pits, contour stone bunds, FMNR.",
+      keywords: ["sahel", "rainfall", "isohyet", "niger", "senegal", "nile", "gezira", "chad", "vegetation", "savanna", "steppe", "cropland", "nomadic", "zai", "fmnr", "desertification", "cp5", "map", "gis"],
+    },
+    {
+      id: "southern-california",
+      cp: "CP5",
+      title: "Southern California Farming Systems Map",
+      subtitle: "How rainfall, mountain relief & human water-transfer canals shape commercial farming systems",
+      url: "maps/southern-california/",
+      layers: ["Terrarium DEM Shaded Relief (<0 m Imperial Trough)", "WorldClim Rainfall & Pacific Wind Arrows", "SWP, CVP, All-American, Coachella & LA Aqueducts", "USDA NASS Cropland 2025", "5 Farming Zones + W-E Cross-Section"],
+      examFocus: "DBQ a–b: Mediterranean dry summer/wet winter, orographic uplift vs rain shadow; DBQ c: water transfer, concrete lining, drip/GIS vs salinisation, subsidence & Salton Sea.",
+      keywords: ["southern california", "california", "imperial valley", "coachella", "san joaquin", "mojave", "sierra nevada", "peninsular", "relief", "rain shadow", "orographic", "aqueduct", "canal", "all-american", "salinisation", "subsidence", "salton sea", "cp5", "map", "gis"],
+    },
+  ];
 
   // DOM helpers
   const $ = (sel) => document.querySelector(sel);
@@ -142,6 +166,17 @@
       return true;
     });
   }
+  function getFilteredMaps() {
+    return GIS_MAPS.filter((m) => {
+      if (state.cp !== "ALL" && m.cp !== state.cp) return false;
+      if (state.search.trim()) {
+        const q = state.search.trim().toLowerCase();
+        const hay = [m.cp, m.title, m.subtitle, m.examFocus, ...m.layers, ...m.keywords].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
 
   function updateTabCounts() {
     $("#cnt-flashcards").textContent = DATA.flashcards.filter((c) =>
@@ -155,6 +190,8 @@
     $("#cnt-workouts").textContent = getFilteredWorkouts().length;
     const scEl = $("#cnt-scanner");
     if (scEl) scEl.textContent = getFilteredIssues().length;
+    const mpEl = $("#cnt-maps");
+    if (mpEl) mpEl.textContent = getFilteredMaps().length;
   }
 
   function updateMasteryRing() {
@@ -1092,6 +1129,128 @@
     });
   }
 
+  // ==================== VIEW: GIS MAPS ====================
+  function renderMaps(stage) {
+    const maps = getFilteredMaps();
+    if (!maps.length) {
+      stage.innerHTML = `
+        <div class="section-bar">
+          <div>
+            <h2>CP5 Interactive GIS Maps</h2>
+            <p class="section-desc">Layered interactive maps for Sahel and Southern California farming systems.</p>
+          </div>
+        </div>
+        <div class="empty-state">
+          <h3>No GIS maps match the current CP filter or search</h3>
+          <p>Switch the topic rail to <strong>All CP1–CP7</strong> or <strong>CP5 · Farming</strong>, or clear your search.</p>
+        </div>
+      `;
+      return;
+    }
+
+    if (!maps.some((m) => m.id === state.activeMapId)) {
+      state.activeMapId = maps[0].id;
+    }
+    const active = maps.find((m) => m.id === state.activeMapId) || maps[0];
+    const theme = progress.theme || "light";
+    const embedUrl = `${active.url}?embed=1&theme=${encodeURIComponent(theme)}`;
+
+    const cardsHtml = maps.map((m) => {
+      const cp = cpMeta(m.cp);
+      const isAct = m.id === active.id;
+      return `
+        <article class="map-card ${isAct ? "active" : ""}" data-map-id="${m.id}" tabindex="0" role="button" aria-pressed="${isAct}">
+          <div class="map-card-top">
+            <span class="cp-badge" style="background:${cp.color}">${m.cp} &middot; ${esc(cp.short)}</span>
+            <span class="tag">${m.layers.length} layers</span>
+          </div>
+          <h3>${esc(m.title)}</h3>
+          <p>${esc(m.subtitle)}</p>
+          <p style="font-size:12.2px;color:var(--ink-muted)">${esc(m.examFocus)}</p>
+          <div class="map-card-actions">
+            <span class="btn ${isAct ? "btn-primary" : ""}" style="pointer-events:none">${isAct ? "Viewing Below" : "Load Map"}</span>
+            <a class="btn" href="${m.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Open Full-Screen &nearr;</a>
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    stage.innerHTML = `
+      <div class="section-bar">
+        <div>
+          <h2>CP5 Interactive GIS Maps &mdash; Sahel &amp; Southern California</h2>
+          <p class="section-desc">Toggle layers inside one unified map, read real coordinates under your cursor, and trace physical-to-human causal chains.</p>
+        </div>
+      </div>
+
+      <div class="maps-grid">${cardsHtml}</div>
+
+      <div class="map-frame-shell">
+        <div class="map-frame-bar">
+          <strong>${esc(active.title)}</strong>
+          <div class="controls-inline">
+            <a class="btn btn-primary" href="${active.url}" target="_blank" rel="noopener">Open Full-Screen Map &nearr;</a>
+          </div>
+        </div>
+        <iframe id="gisMapFrame" class="map-iframe" src="${embedUrl}" title="${esc(active.title)}" loading="lazy"></iframe>
+      </div>
+
+      <div class="matrix-card">
+        <div class="matrix-header">
+          <div>
+            <h3>CP5 GIS Comparison &mdash; Sahel vs. Southern California Farming Systems</h3>
+            <div class="matrix-sub">How rainfall, relief, and human modification produce contrasting agricultural trajectories</div>
+          </div>
+        </div>
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Factor</th>
+              <th>Sahel (100&ndash;600 mm/yr)</th>
+              <th>Southern California (Mediterranean &amp; Arid)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Factor">Rainfall &amp; Water Balance</td>
+              <td data-label="Sahel">Brief unreliable summer monsoon; year-round heat (no cold winter) drives high Ep and chronic P &lt; Ep soil moisture deficit.</td>
+              <td data-label="Southern California">Winter cyclonic rain + dry sunny summers; western windward slopes wet (500&ndash;1,000+ mm), inland valleys &lt;100&ndash;250 mm rain shadow.</td>
+            </tr>
+            <tr>
+              <td data-label="Factor">Relief &amp; Soils</td>
+              <td data-label="Sahel">Gentle plains &amp; sandy/crusted soils; low relief allows rapid storm sheet wash unless trapped by zaï pits or stone bunds.</td>
+              <td data-label="Southern California">High Coast, Transverse, Peninsular &amp; Sierra ranges force orographic rain; flat San Joaquin &amp; below-sea-level Imperial Valley (&minus;70 m) enable mechanisation.</td>
+            </tr>
+            <tr>
+              <td data-label="Factor">Human Modification</td>
+              <td data-label="Sahel">Mostly low-capital rain-fed millet/sorghum, nomadic herding (&lt;200 mm), and local exotic-river irrigation (Office du Niger, Gezira).</td>
+              <td data-label="Southern California">Mega water transfers (SWP California Aqueduct 587 m lift, CVP Friant-Kern, All-American &amp; Coachella Canals) + GIS/GPS precision drip.</td>
+            </tr>
+            <tr>
+              <td data-label="Factor">Key Negative Trade-offs</td>
+              <td data-label="Sahel">Overgrazing, shortened fallows &amp; fuelwood clearing trigger desertification; Lake Chad recession intensifies conflict.</td>
+              <td data-label="Southern California">Topsoil salinisation, &gt;8 m groundwater subsidence (Westside), Salton Sea toxic saline runoff &amp; Owens Dry Lake dust.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    `;
+
+    $$(".map-card").forEach((card) => {
+      const select = () => {
+        state.activeMapId = card.dataset.mapId;
+        renderMaps(stage);
+      };
+      card.addEventListener("click", select);
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          select();
+        }
+      });
+    });
+  }
+
   // ==================== MAIN RENDER ====================
   function render() {
     updateTabCounts();
@@ -1105,12 +1264,17 @@
     else if (state.mode === "upgrades") renderUpgrades(stage);
     else if (state.mode === "workouts") renderWorkouts(stage);
     else if (state.mode === "scanner") renderScanner(stage);
+    else if (state.mode === "maps") renderMaps(stage);
   }
 
   // ==================== INIT EVENTS ====================
   function applyTheme(theme) {
     document.documentElement.setAttribute("data-theme", theme);
     $("#themeIcon").innerHTML = theme === "dark" ? "&#9728;" : "&#9790;";
+    const frame = $("#gisMapFrame");
+    if (frame && frame.contentWindow) {
+      frame.contentWindow.postMessage({ type: "setTheme", theme }, "*");
+    }
   }
 
   function init() {

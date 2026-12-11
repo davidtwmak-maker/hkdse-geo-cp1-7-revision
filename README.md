@@ -26,3 +26,10 @@ Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** 
   - **CP3 is split into Iron & Steel** (green steel, coastal steel ports, EAF decarbonisation, Baowu) and **IT Industry** (Silicon Valley, San Tin Technopole, semiconductor/R&D hubs & decentralisation).
 - Publishes live to the website's **Issue Scanner** tab (`issues.json`) with sub-topic filter pills and exports an Obsidian-ready **Weekly Teacher Digest** at `digests/LATEST_WEEKLY_DIGEST.md`.
 - **Optional Gemini AI Exam Angles:** Add a repository secret named `GEMINI_API_KEY` under **Settings → Secrets and variables → Actions** to automatically generate 2-part DBQ hooks and 6-lens Merits/Limits/Conditions snapshots for the top 5 daily cases (falls back gracefully to zero-cost deterministic HKDSE exam angles if unset).
+
+## CP5 Interactive GIS Maps (Sahel & Southern California)
+Accessible directly via the **GIS Maps** tab inside the Revision Hub or standalone:
+- **Sahel Multi-Layer Map** (`maps/sahel/`): Single interactive Leaflet map combining WorldClim v2.1 annual rainfall & isohyets (`100–1,000 mm`), Natural Earth 1:10m major rivers & lakes, NASA MODIS IGBP (2022) natural vegetation zones & cropland mosaic, country borders, 8 HKDSE CP5 case anchors (Senegal Peanut Basin, Office du Niger, Yatenga *zaï* & stone bunds, Maradi FMNR, Kano, Lake Chad, Gezira), a live cursor probe, and a synced North–South rainfall/land-cover transect (`6°N → 23°N`).
+- **Southern California Farming Systems Map** (`maps/southern-california/`): Interactive GIS map demonstrating how rainfall (WorldClim 2.5 arc-min), mountain relief & below-sea-level Imperial Trough (AWS Terrarium DEM), and human water-transfer projects (SWP California Aqueduct, CVP Friant-Kern & Delta-Mendota Canals, All-American & Coachella Canals, Colorado River Aqueduct, LA & San Diego Aqueducts) shape cultivated cropland (USDA NASS CDL 2025) and 5 distinct farming systems, paired with toggleable West–East cross-sections (`32.85°N Imperial Valley` and `35.55°N San Joaquin–Sierra–Mojave`).
+- Rebuilt reproducibly via `scripts/build_cp5_maps.py`.
+
