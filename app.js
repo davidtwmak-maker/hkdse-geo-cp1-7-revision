@@ -46,11 +46,55 @@
     scanMinScore: 0,    // 0 | 4
     scanAiOnly: false,
     scanSubtopic: "all", // all | river | coast | iron_steel | it_industry
+    activeMapId: "sahel", // sahel | southern-california
   };
 
   let scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: false, error: false };
 
   const timers = {}; // workout uid -> { remaining, running, intervalId }
+
+  const GIS_MAPS = [
+    {
+      id: "sahel",
+      cp: "CP5",
+      title: "Sahel Multi-Layer Agro-Ecological Map",
+      subtitle: "Rainfall distribution, isohyets, major rivers, MODIS natural vegetation zones & cropland in one interactive map",
+      url: "maps/sahel/",
+      layers: ["WorldClim Annual Rainfall & Isohyets", "Major Exotic Rivers & Lakes", "MODIS Natural Vegetation Zones", "MODIS Cropland & Mosaic", "Nomadic Herder Transhumance Routes", "Countries & 8 Case Anchors"],
+      examFocus: "DBQ a–b: P < Ep deficit, 100–600 mm unreliable rain, nomadic herding (<200 mm) vs sedentary rain-fed/irrigated farming; DBQ c: Zaï pits, contour stone bunds, FMNR.",
+      keywords: ["sahel", "rainfall", "isohyet", "niger", "senegal", "nile", "gezira", "chad", "vegetation", "savanna", "steppe", "cropland", "nomadic", "herders", "transhumance", "pastoralism", "routes", "zai", "fmnr", "desertification", "cp5", "map", "gis"],
+    },
+    {
+      id: "southern-california",
+      cp: "CP5",
+      title: "Southern California Farming Systems Map",
+      subtitle: "How rainfall, mountain relief & human water-transfer canals shape commercial farming systems",
+      url: "maps/southern-california/",
+      layers: ["Terrarium DEM Shaded Relief (<0 m Imperial Trough)", "WorldClim Rainfall & Pacific Wind Arrows", "SWP, CVP, All-American, Coachella & LA Aqueducts", "USDA NASS Cropland 2025", "5 Farming Zones + W-E Cross-Section"],
+      examFocus: "DBQ a–b: Mediterranean dry summer/wet winter, orographic uplift vs rain shadow; DBQ c: water transfer, concrete lining, drip/GIS vs salinisation, subsidence & Salton Sea.",
+      keywords: ["southern california", "california", "imperial valley", "coachella", "san joaquin", "mojave", "sierra nevada", "peninsular", "relief", "rain shadow", "orographic", "aqueduct", "canal", "all-american", "salinisation", "subsidence", "salton sea", "cp5", "map", "gis"],
+    },
+    {
+      id: "cp7-impacts",
+      cp: "CP7",
+      title: "CP7 Global Climate Change Impacts: 4 Spheres + Human",
+      subtitle: "Atmospheric warming, sea/land ice retreat, permafrost thaw, coral bleaching, CO₂ emissions & 10 5-sphere regional cases",
+      url: "maps/cp7-impacts/",
+      layers: ["NASA GISTEMP Warming (°C)", "Arctic Sea Ice Retreat (1979→2025)", "Land Ice Sheets & Glaciers", "Northern Permafrost Zones", "Coral Reef Bleaching Zones", "CO₂ Emissions by Country (OWID)", "10 Regional 5-Sphere Cases + Student Discovery"],
+      examFocus: "DBQ a–b: Arctic amplification (+2.75 °C vs +0.87 °C tropics), positive albedo feedback, permafrost thaw & coral bleaching; DBQ c: per-capita vs cumulative CO₂ equity, mitigation vs adaptation.",
+      keywords: ["cp7", "climate change", "global warming", "atmospheric", "hydrological", "lithological", "biological", "human", "gistemp", "arctic amplification", "albedo", "sea ice", "nsidc", "glacier", "permafrost", "methane", "coral bleaching", "co2", "emissions", "discovery", "map", "gis"],
+    },
+    {
+      id: "cp7-hong-kong",
+      cp: "CP7",
+      title: "CP7 Hong Kong Local 5-Sphere Climate Impacts",
+      subtitle: "HKO urban vs rural warming, <5 m storm-surge lowlands, 267 DSD flood sites, steep-slope landslides, reefs/mangroves & 2050 Plan",
+      url: "maps/cp7-hong-kong/",
+      layers: ["HKO Urban vs Rural Stations", "Lowland < 5 m (LandsD DTM)", "267 DSD Flood Sites (Surge vs Flash)", "Landslide Susceptibility (200 m)", "Extreme-Rain Slope Cases", "Coral Reefs & Mangroves", "Adaptation & HK 2050 Mitigation + Student Discovery"],
+      examFocus: "DBQ a–b: Urban heat island (+0.18 °C/decade TST vs +0.10 °C/decade Ta Kwu Ling), storm surge vs flash flood, extreme rainfall slope failures; DBQ c: sponge city, Climate Action Plan 2050, net-zero & coastal resilience.",
+      keywords: ["cp7", "hong kong", "hko", "uhi", "urban heat island", "storm surge", "flash flood", "dsd", "landslide", "cedd", "mangrove", "coral", "2050", "mitigation", "adaptation", "tai o", "yuen long", "tai mo shan", "po shan", "ta kwu ling", "discovery", "map", "gis"],
+    },
+  ];
 
   // DOM helpers
   const $ = (sel) => document.querySelector(sel);
@@ -143,6 +187,17 @@
       return true;
     });
   }
+  function getFilteredMaps() {
+    return GIS_MAPS.filter((m) => {
+      if (state.cp !== "ALL" && m.cp !== state.cp) return false;
+      if (state.search.trim()) {
+        const q = state.search.trim().toLowerCase();
+        const hay = [m.cp, m.title, m.subtitle, m.examFocus, ...m.layers, ...m.keywords].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
 
   function updateTabCounts() {
     $("#cnt-flashcards").textContent = DATA.flashcards.filter((c) =>
@@ -156,6 +211,8 @@
     $("#cnt-workouts").textContent = getFilteredWorkouts().length;
     const scEl = $("#cnt-scanner");
     if (scEl) scEl.textContent = getFilteredIssues().length;
+    const mpEl = $("#cnt-maps");
+    if (mpEl) mpEl.textContent = getFilteredMaps().length;
   }
 
   function updateMasteryRing() {
@@ -1093,6 +1150,177 @@
     });
   }
 
+  // ==================== VIEW: GIS MAPS ====================
+  function renderMaps(stage) {
+    const maps = getFilteredMaps();
+    if (!maps.length) {
+      stage.innerHTML = `
+        <div class="section-bar">
+          <div>
+            <h2>CP5 Interactive GIS Maps</h2>
+            <p class="section-desc">Layered interactive maps for Sahel and Southern California farming systems.</p>
+          </div>
+        </div>
+        <div class="empty-state">
+          <h3>No GIS maps match the current CP filter or search</h3>
+          <p>Switch the topic rail to <strong>All CP1–CP7</strong> or <strong>CP5 · Farming</strong>, or clear your search.</p>
+        </div>
+      `;
+      return;
+    }
+
+    if (!maps.some((m) => m.id === state.activeMapId)) {
+      state.activeMapId = maps[0].id;
+    }
+    const active = maps.find((m) => m.id === state.activeMapId) || maps[0];
+    const theme = progress.theme || "light";
+    const embedUrl = `${active.url}?embed=1&theme=${encodeURIComponent(theme)}`;
+
+    const cardsHtml = maps.map((m) => {
+      const cp = cpMeta(m.cp);
+      const isAct = m.id === active.id;
+      return `
+        <article class="map-card ${isAct ? "active" : ""}" data-map-id="${m.id}" tabindex="0" role="button" aria-pressed="${isAct}">
+          <div class="map-card-top">
+            <span class="cp-badge" style="background:${cp.color}">${m.cp} &middot; ${esc(cp.short)}</span>
+            <span class="tag">${m.layers.length} layers</span>
+          </div>
+          <h3>${esc(m.title)}</h3>
+          <p>${esc(m.subtitle)}</p>
+          <p style="font-size:12.2px;color:var(--ink-muted)">${esc(m.examFocus)}</p>
+          <div class="map-card-actions">
+            <span class="btn ${isAct ? "btn-primary" : ""}" style="pointer-events:none">${isAct ? "Viewing Below" : "Load Map"}</span>
+            <a class="btn" href="${m.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Open Full-Screen &nearr;</a>
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    stage.innerHTML = `
+      <div class="section-bar">
+        <div>
+          <h2>CP5 &amp; CP7 Interactive GIS Maps</h2>
+          <p class="section-desc">Toggle layers inside one unified map, read real coordinates under your cursor, trace 5-sphere cascades, and toggle Student Discovery Mode.</p>
+        </div>
+      </div>
+
+      <div class="maps-grid">${cardsHtml}</div>
+
+      <div class="map-frame-shell">
+        <div class="map-frame-bar">
+          <strong>${esc(active.title)}</strong>
+          <div class="controls-inline">
+            <a class="btn btn-primary" href="${active.url}" target="_blank" rel="noopener">Open Full-Screen Map &nearr;</a>
+          </div>
+        </div>
+        <iframe id="gisMapFrame" class="map-iframe" src="${embedUrl}" title="${esc(active.title)}" loading="lazy"></iframe>
+      </div>
+
+      ${active.cp === "CP7" ? `
+      <div class="matrix-card">
+        <div class="matrix-head">
+          <div>
+            <h3>CP7 5-Sphere Climate Change Impacts Matrix &mdash; Global vs. Hong Kong</h3>
+            <p>Exam comparison of Atmospheric, Hydrological, Lithological, Biological &amp; Human cascades across global data and Hong Kong local evidence.</p>
+          </div>
+        </div>
+        <div class="matrix-table-wrap">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Sphere / System</th>
+                <th>Global Spatial Signal &amp; Processes</th>
+                <th>Hong Kong Local Evidence &amp; Responses</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1. Atmospheric</td>
+                <td>NASA GISTEMP v4 warming; Arctic amplification (+2.75 &deg;C &ge;70&deg;N vs +0.87 &deg;C tropics, ~3.2&times;) driven by ice-albedo positive feedback.</td>
+                <td>HKO urban vs rural divergence: urban Tsim Sha Tsui (+0.18 &deg;C/decade) warms faster than rural Ta Kwu Ling (+0.10 &deg;C/decade) due to Urban Heat Island (UHI).</td>
+              </tr>
+              <tr>
+                <td>2. Hydrological</td>
+                <td>NSIDC Sep Arctic sea-ice extent shrank 33.7% (6.94 &rarr; 4.61 M km&sup2;, 1979&ndash;2025); land ice &amp; glacier melt accelerates sea-level rise and GLOFs.</td>
+                <td>&lt;5 m coastal lowlands (Yuen Long, Tai O, Tseung Kwan O) exposed to typhoon storm surges; 267 DSD flood sites (37 storm-surge vs 230 extreme-rain flash floods).</td>
+              </tr>
+              <tr>
+                <td>3. Lithological</td>
+                <td>Northern Hemisphere permafrost thaw weakens foundations and pipelines, triggers thermokarst slumping, and releases CH<sub>4</sub> &amp; CO<sub>2</sub> (positive feedback).</td>
+                <td>Extreme monsoon/typhoon rainfall saturates steep colluvial &amp; weathered volcanic/granite slopes (Tai Mo Shan, Po Shan, 2023 Black Rainstorm) &rarr; CEDD/LPMitP stabilisation.</td>
+              </tr>
+              <tr>
+                <td>4. Biological</td>
+                <td>Tropical coral reef thermal bleaching (e.g. Great Barrier Reef), poleward/upslope biome shifts, and phenological mismatch across habitats.</td>
+                <td>Hoi Ha Wan stony corals suffer summer bleaching spikes; Mai Po &amp; Inner Deep Bay intertidal mangroves face sea-level &ldquo;coastal squeeze&rdquo;.</td>
+              </tr>
+              <tr>
+                <td>5. Human</td>
+                <td>Spatial climate-justice mismatch (high per-capita/cumulative CO<sub>2</sub> emitters vs disproportionate coastal/dryland vulnerability); mitigation vs adaptation trade-offs.</td>
+                <td>Storm-surge barriers &amp; pumps (Tai O, Happy Valley underground storage tank), Sponge City permeability, and HK Climate Action Plan 2050 net-zero measures.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="matrix-tip"><strong>DBQ Exam Link:</strong> Always chain <em>Atmospheric warming &rarr; Hydrological/Lithological/Biological impact &rarr; Human hazard or inequity</em>, then evaluate mitigation (CO<sub>2</sub> cuts) vs adaptation (sea walls, LPMitP, urban greening).</div>
+      </div>` : ""}
+
+      <div class="matrix-card"${active.cp === "CP7" ? ' style="display:none"' : ""}>
+        <div class="matrix-header">
+          <div>
+            <h3>CP5 GIS Comparison &mdash; Sahel vs. Southern California Farming Systems</h3>
+            <div class="matrix-sub">How rainfall, relief, and human modification produce contrasting agricultural trajectories</div>
+          </div>
+        </div>
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Factor</th>
+              <th>Sahel (100&ndash;600 mm/yr)</th>
+              <th>Southern California (Mediterranean &amp; Arid)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Factor">Rainfall &amp; Water Balance</td>
+              <td data-label="Sahel">Brief unreliable summer monsoon; year-round heat (no cold winter) drives high Ep and chronic P &lt; Ep soil moisture deficit.</td>
+              <td data-label="Southern California">Winter cyclonic rain + dry sunny summers; western windward slopes wet (500&ndash;1,000+ mm), inland valleys &lt;100&ndash;250 mm rain shadow.</td>
+            </tr>
+            <tr>
+              <td data-label="Factor">Relief &amp; Soils</td>
+              <td data-label="Sahel">Gentle plains &amp; sandy/crusted soils; low relief allows rapid storm sheet wash unless trapped by zaï pits or stone bunds.</td>
+              <td data-label="Southern California">High Coast, Transverse, Peninsular &amp; Sierra ranges force orographic rain; flat San Joaquin &amp; below-sea-level Imperial Valley (&minus;70 m) enable mechanisation.</td>
+            </tr>
+            <tr>
+              <td data-label="Factor">Human Modification</td>
+              <td data-label="Sahel">Mostly low-capital rain-fed millet/sorghum, nomadic herding (&lt;200 mm), and local exotic-river irrigation (Office du Niger, Gezira).</td>
+              <td data-label="Southern California">Mega water transfers (SWP California Aqueduct 587 m lift, CVP Friant-Kern, All-American &amp; Coachella Canals) + GIS/GPS precision drip.</td>
+            </tr>
+            <tr>
+              <td data-label="Factor">Key Negative Trade-offs</td>
+              <td data-label="Sahel">Overgrazing, shortened fallows &amp; fuelwood clearing trigger desertification; Lake Chad recession intensifies conflict.</td>
+              <td data-label="Southern California">Topsoil salinisation, &gt;8 m groundwater subsidence (Westside), Salton Sea toxic saline runoff &amp; Owens Dry Lake dust.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    `;
+
+    $$(".map-card").forEach((card) => {
+      const select = () => {
+        state.activeMapId = card.dataset.mapId;
+        renderMaps(stage);
+      };
+      card.addEventListener("click", select);
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          select();
+        }
+      });
+    });
+  }
+
   // ==================== MAIN RENDER ====================
   function render() {
     updateTabCounts();
@@ -1106,12 +1334,17 @@
     else if (state.mode === "upgrades") renderUpgrades(stage);
     else if (state.mode === "workouts") renderWorkouts(stage);
     else if (state.mode === "scanner") renderScanner(stage);
+    else if (state.mode === "maps") renderMaps(stage);
   }
 
   // ==================== INIT EVENTS ====================
   function applyTheme(theme) {
     document.documentElement.setAttribute("data-theme", theme);
     $("#themeIcon").innerHTML = theme === "dark" ? "&#9728;" : "&#9790;";
+    const frame = $("#gisMapFrame");
+    if (frame && frame.contentWindow) {
+      frame.contentWindow.postMessage({ type: "setTheme", theme }, "*");
+    }
   }
 
   function init() {

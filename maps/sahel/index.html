@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahel Layered GIS Map — Rainfall, Rivers, Vegetation &amp; Cropland (HKDSE CP5)</title>
+  <meta name="description" content="Interactive multi-layer GIS map of the Sahel showing WorldClim annual rainfall, isohyets, major rivers, MODIS natural vegetation zones, and cropland distribution for HKDSE Geography CP5." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231b365d'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="../map-common.css" />
+  <script src="../map-gate.js"></script>
+</head>
+<body>
+  <header class="map-topbar">
+    <div class="map-topbar-inner">
+      <div class="topbar-left">
+        <a class="back-link" href="../../">&larr; Revision Hub</a>
+        <div class="map-title-block">
+          <h1>Sahel Agro-Ecological &amp; Farming Systems <span class="cp5-pill">CP5 · COMBATING FAMINE</span></h1>
+          <p>Single multi-layer GIS map: Annual Rainfall &amp; Isohyets · Major Rivers · MODIS Vegetation &amp; Cropland</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <nav class="switcher" aria-label="Switch GIS map">
+          <a class="active" href="./">CP5 Sahel</a>
+          <a href="../southern-california/">CP5 S. Cal</a>
+          <a href="../cp7-impacts/">CP7 Global</a>
+          <a href="../cp7-hong-kong/">CP7 HK</a>
+        </nav>
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle Light / Dark Mode" aria-label="Toggle Light or Dark Mode"><span id="themeIcon" aria-hidden="true">&#9790;</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="lens-bar" aria-label="Layer presets">
+    <div class="lens-pills">
+      <span class="lens-label">Guided Views</span>
+      <button class="lens-btn active" data-lens="synthesis" type="button">Synthesis (Rain + Rivers + Cropland)</button>
+      <button class="lens-btn" data-lens="rain" type="button">Rainfall &amp; Isohyets</button>
+      <button class="lens-btn" data-lens="veg" type="button">Vegetation &amp; Cropland</button>
+      <button class="lens-btn" data-lens="hydro" type="button">Exotic Rivers &amp; Case Anchors</button>
+      <button class="lens-btn" data-lens="herders" type="button">Nomadic Transhumance</button>
+    </div>
+    <div class="lens-caption" id="lensCaption">
+      Notice how rain-fed cropland clusters between the 300–800 mm isohyets, while irrigation follows exotic rivers (Niger, Senegal, Nile).
+    </div>
+  </section>
+
+  <main class="map-shell">
+    <div class="map-stage">
+      <div id="map" role="application" aria-label="Interactive multi-layer GIS map of the Sahel"></div>
+
+      <aside class="layer-panel" aria-label="Map layers">
+        <details id="layerDetails" open>
+          <summary>Map Layers</summary>
+          <div class="layer-list">
+            <div class="layer-group-title">Climate &amp; Hydrology</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-rain" checked />
+              <span class="sw-box" style="background:linear-gradient(90deg,#d9a05b,#67bad6,#1c549a)"></span>
+              <span>Annual Rainfall (mm/yr)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-iso" checked />
+              <span class="sw-line" style="border-color:#1e3a8a"></span>
+              <span>Isohyets (100–1000 mm)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-rivers" checked />
+              <span class="sw-line" style="border-color:#0284c7"></span>
+              <span>Major Rivers &amp; Lakes</span>
+            </label>
+
+            <div class="layer-group-title">Vegetation &amp; Farming</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-veg" />
+              <span class="sw-box" style="background:linear-gradient(90deg,#e5d3b3,#9ab85d,#2f6f4e)"></span>
+              <span>Natural Vegetation Zones</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-crop" checked />
+              <span class="sw-box" style="background:#ea580c"></span>
+              <span>Cropland &amp; Crop Mosaic</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-herders" checked />
+              <span class="sw-line" style="border-color:#9333ea;border-top-style:dashed"></span>
+              <span>Nomadic Herder Routes</span>
+            </label>
+
+            <div class="layer-group-title">Boundaries &amp; Cases</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-countries" checked />
+              <span class="sw-line" style="border-color:#64748b;border-top-style:dashed"></span>
+              <span>Country Borders</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-anchors" checked />
+              <span class="sw-dot" style="background:#b45309"></span>
+              <span>HKDSE CP5 Case Anchors</span>
+            </label>
+
+            <div class="opacity-ctl">
+              <div class="opacity-ctl-head">
+                <label for="rasterOpacity">Raster Layer Opacity</label>
+                <span id="opacityVal">72%</span>
+              </div>
+              <input id="rasterOpacity" type="range" min="20" max="100" value="72" />
+            </div>
+          </div>
+        </details>
+      </aside>
+
+      <div class="probe-box" id="probeBox" aria-live="polite">
+        <div class="probe-kicker">
+          <span>Cursor GIS Readout</span>
+          <span id="probeCoords">Move cursor over Sahel</span>
+        </div>
+        <div class="probe-grid">
+          <div class="probe-item">
+            <span>Annual Rainfall</span>
+            <strong id="probeRain">—</strong>
+          </div>
+          <div class="probe-item">
+            <span>MODIS Land Cover</span>
+            <strong id="probeLc">—</strong>
+          </div>
+          <div class="probe-item probe-full">
+            <span>Sahel Agro-Ecological Belt</span>
+            <strong id="probeZone">Hover or tap any land pixel to inspect</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="studio" aria-label="Sahel spatial analysis and legend">
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2>North–South Sahel Transect (6°N &rarr; 23°N, West–Central Sahel 8°W–16°E)</h2>
+          <p>Hover across latitude bands to trace how declining rainfall shifts land cover from cropland &amp; woodland to desert</p>
+        </div>
+      </div>
+      <div class="chart-wrap" id="transectChart"></div>
+      <div class="chart-readout" id="transectReadout">
+        Hover over the transect chart to highlight the corresponding latitude band on the map.
+      </div>
+    </article>
+
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2>Symbology &amp; Layer Key</h2>
+          <p>WorldClim v2.1 precipitation · NASA MODIS IGBP land cover · Natural Earth rivers</p>
+        </div>
+      </div>
+      <div class="legend-grid">
+        <div class="legend-col">
+          <h3>Annual Rainfall (mm/yr)</h3>
+          <ul class="legend-items">
+            <li><span class="sw-box" style="background:#d9a05b"></span> &lt; 100 mm (Hyper-arid Sahara)</li>
+            <li><span class="sw-box" style="background:#eed28d"></span> 100–200 mm (North Sahel margin)</li>
+            <li><span class="sw-box" style="background:#b7e1ec"></span> 200–400 mm (Core semi-arid Sahel)</li>
+            <li><span class="sw-box" style="background:#67bad6"></span> 400–600 mm (South Sahel transition)</li>
+            <li><span class="sw-box" style="background:#2d86c2"></span> 600–800 mm (Sudanian savanna)</li>
+            <li><span class="sw-box" style="background:#1c549a"></span> 800–1200 mm (Sub-humid)</li>
+            <li><span class="sw-box" style="background:#102a68"></span> &gt; 1200 mm (Humid tropics / highlands)</li>
+          </ul>
+        </div>
+        <div class="legend-col">
+          <h3>Vegetation &amp; Cropland</h3>
+          <ul class="legend-items">
+            <li><span class="sw-box" style="background:#e5d3b3"></span> Barren / Sahara desert</li>
+            <li><span class="sw-box" style="background:#d4a373"></span> Sparse steppe &amp; open shrub</li>
+            <li><span class="sw-box" style="background:#9ab85d"></span> Dry savanna &amp; grassland</li>
+            <li><span class="sw-box" style="background:#2f6f4e"></span> Woody savanna &amp; woodland</li>
+            <li><span class="sw-box" style="background:#ea580c"></span> Intensive / pure cropland</li>
+            <li><span class="sw-box" style="background:#f59e0b"></span> Cropland / natural mosaic</li>
+            <li><span class="sw-line" style="border-color:#0284c7"></span> Exotic / perennial major rivers</li>
+            <li><span class="sw-line" style="border-color:#9333ea;border-top-style:dashed"></span> Transhumance corridor (<span style="color:#0f766e;font-weight:700">&#9650; Wet N</span> / <span style="color:#9333ea;font-weight:700">&#9660; Dry S</span>)</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel-card span-2">
+      <div class="panel-head">
+        <div>
+          <h2>HKDSE CP5 Causal Takeaways — Why Farming Systems &amp; Famine Risk Follow This Map</h2>
+          <p>Click any amber case anchor pin or dashed violet herder corridor on the map for local details</p>
+        </div>
+      </div>
+      <div class="causal-grid">
+        <div class="causal-box">
+          <h3>1. Rainfall &amp; Soil Water Deficit (P &lt; Ep)</h3>
+          <p>The Sahel (roughly 100–600 mm/yr) experiences brief seasonal monsoon rains and year-round high heat (<strong>no cold winter limit</strong>). High potential evaporation (Ep) creates chronic soil moisture deficits and high drought variability.</p>
+        </div>
+        <div class="causal-box">
+          <h3>2. North–South Farming Transition</h3>
+          <p>North of the <strong>200 mm isohyet</strong>, rain-fed cropping is unviable so nomadic herding dominates. South of ~300–400 mm (e.g., <strong>Senegal Peanut Basin, Kano</strong>), sedentary millet/sorghum and cash-crop groundnut farming expand rapidly.</p>
+        </div>
+        <div class="causal-box">
+          <h3>3. Exotic Rivers as Irrigation Lifelines</h3>
+          <p>Rivers fed by wetter highlands outside the Sahel — the <strong>Niger</strong> (Office du Niger), <strong>Senegal</strong>, <strong>Chari–Logone</strong> (Lake Chad), and <strong>Blue/White Nile</strong> (Gezira Scheme) — enable flood-recession and canal cropping inside arid zones.</p>
+        </div>
+        <div class="causal-box">
+          <h3>4. Appropriate Tech vs. Desertification</h3>
+          <p>Overgrazing, shortened fallows, and deforestation strip steppe/savanna cover. Low-cost local solutions — <strong>zaï pits &amp; stone bunds</strong> (Burkina Faso) and <strong>FMNR agroforestry</strong> (Niger) — rebuild soil moisture without unaffordable capital.</p>
+        </div>
+      </div>
+      <div class="provenance">
+        <strong>Data Provenance:</strong> WorldClim v2.1 Historical Annual Precipitation (BIO12, 5 arc-min, EPSG:3857 warped) · NASA MODIS MCD12Q1 IGBP Annual Land Cover (2022, NASA GIBS WMTS) · Natural Earth 1:10m Rivers &amp; Lakes and 1:50m Country Boundaries · Generalized seasonal transhumance corridors adapted from FAO / CIRAD / OECD Sahel &amp; West Africa Club regional axes (schematic for teaching).
+      </div>
+    </article>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

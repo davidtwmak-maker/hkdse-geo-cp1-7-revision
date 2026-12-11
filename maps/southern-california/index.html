@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Southern California Farming Systems GIS Map — Rainfall, Relief &amp; Water Transfers (HKDSE CP5)</title>
+  <meta name="description" content="Interactive GIS map of Southern California showing how rainfall, relief (orographic rain shadows & below-sea-level Imperial Valley), and human water-transfer canals shape commercial farming systems." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231b365d'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="../map-common.css" />
+  <script src="../map-gate.js"></script>
+</head>
+<body>
+  <header class="map-topbar">
+    <div class="map-topbar-inner">
+      <div class="topbar-left">
+        <a class="back-link" href="../../">&larr; Revision Hub</a>
+        <div class="map-title-block">
+          <h1>Southern California Farming Systems <span class="cp5-pill">CP5 · COMBATING FAMINE</span></h1>
+          <p>How Rainfall, Mountain Relief &amp; Human Modification (Aqueducts, Canals, Dams) Shape Commercial Farming</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <nav class="switcher" aria-label="Switch GIS map">
+          <a href="../sahel/">CP5 Sahel</a>
+          <a class="active" href="./">CP5 S. Cal</a>
+          <a href="../cp7-impacts/">CP7 Global</a>
+          <a href="../cp7-hong-kong/">CP7 HK</a>
+        </nav>
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle Light / Dark Mode" aria-label="Toggle Light or Dark Mode"><span id="themeIcon" aria-hidden="true">&#9790;</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="lens-bar" aria-label="Causal teaching lenses">
+    <div class="lens-pills">
+      <span class="lens-label">Causal Sequence</span>
+      <button class="lens-btn" data-lens="physical" type="button">1. Physical Constraints (Relief + Rain)</button>
+      <button class="lens-btn" data-lens="human" type="button">2. Human Modification (Canals + Cropland)</button>
+      <button class="lens-btn active" data-lens="full" type="button">3. Full Causal Synthesis</button>
+    </div>
+    <div class="lens-caption" id="lensCaption">
+      Full view: Water transfer canals cross rain-shadow mountains &amp; deserts to turn flat, sun-drenched arid valleys into intensive cropland.
+    </div>
+  </section>
+
+  <main class="map-shell">
+    <div class="map-stage">
+      <div id="map" role="application" aria-label="Interactive Southern California farming systems GIS map"></div>
+
+      <aside class="layer-panel" aria-label="Map layers">
+        <details id="layerDetails" open>
+          <summary>Map Layers</summary>
+          <div class="layer-list">
+            <div class="layer-group-title">Physical Constraints</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-relief" checked />
+              <span class="sw-box" style="background:linear-gradient(90deg,#9ec5ab,#e0d2a8,#a87b51)"></span>
+              <span>Relief &amp; Shaded Terrain (m)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-rain" checked />
+              <span class="sw-box" style="background:linear-gradient(90deg,#d9a05b,#bae6fd,#2563eb)"></span>
+              <span>Annual Rainfall &amp; Isohyets</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-landforms" checked />
+              <span class="sw-line" style="border-color:#0284c7;border-top-style:dashed"></span>
+              <span>Mountain Labels &amp; Wind Flow</span>
+            </label>
+
+            <div class="layer-group-title">Human Modification</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-canals" checked />
+              <span class="sw-line" style="border-color:#e11d48"></span>
+              <span>Aqueducts, Canals &amp; Dams</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-crop" checked />
+              <span class="sw-box" style="background:#16a34a"></span>
+              <span>Cultivated Cropland (USDA 2025)</span>
+            </label>
+
+            <div class="layer-group-title">Farming Systems &amp; Transect</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-zones" checked />
+              <span class="sw-box" style="background:rgba(124,58,237,0.22);border-color:#7c3aed"></span>
+              <span>Farming System Zones (Clickable)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-transect" checked />
+              <span class="sw-line" style="border-color:#f59e0b;border-top-style:dashed"></span>
+              <span>Active W&rarr;E Cross-Section Line</span>
+            </label>
+
+            <div class="opacity-ctl">
+              <div class="opacity-ctl-head">
+                <label for="rainOpacity">Rainfall Overlay Opacity</label>
+                <span id="opacityVal">48%</span>
+              </div>
+              <input id="rainOpacity" type="range" min="0" max="90" value="48" />
+            </div>
+          </div>
+        </details>
+      </aside>
+
+      <div class="probe-box" id="probeBox" aria-live="polite">
+        <div class="probe-kicker">
+          <span>Cursor GIS Readout</span>
+          <span id="probeCoords">Move cursor over S. California</span>
+        </div>
+        <div class="probe-grid">
+          <div class="probe-item">
+            <span>Elevation (Relief)</span>
+            <strong id="probeElev">—</strong>
+          </div>
+          <div class="probe-item">
+            <span>Annual Rainfall</span>
+            <strong id="probeRain">—</strong>
+          </div>
+          <div class="probe-item">
+            <span>USDA Cropland (2025)</span>
+            <strong id="probeCrop">—</strong>
+          </div>
+          <div class="probe-item">
+            <span>Water Balance Context</span>
+            <strong id="probeWb">—</strong>
+          </div>
+          <div class="probe-item probe-full">
+            <span>Farming System Zone</span>
+            <strong id="probeZone">Hover or tap any location on land</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="studio" aria-label="Cross-section and causal synthesis">
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2 id="transectTitle">32.85°N West&rarr;East Cross-Section: Relief, Orographic Rain &amp; Cropland</h2>
+          <p>Hover the cross-section to sync a live position marker along the transect line on the map</p>
+        </div>
+        <div class="lens-pills">
+          <button class="lens-btn active" data-transect="imperial" type="button">32.85°N Imperial Valley</button>
+          <button class="lens-btn" data-transect="san_joaquin" type="button">35.55°N San Joaquin–Sierra</button>
+        </div>
+      </div>
+      <div class="chart-wrap" id="transectChart"></div>
+      <div class="chart-readout" id="transectReadout">
+        Hover across the cross-section to compare elevation, rain-shadow precipitation, and irrigated crop density.
+      </div>
+    </article>
+
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2>Map Key — Relief, Rainfall &amp; Water Projects</h2>
+          <p>Terrarium DEM · WorldClim 2.5' · USDA CDL 2025 · CA DWR / USBR / NHD</p>
+        </div>
+      </div>
+      <div class="legend-grid">
+        <div class="legend-col">
+          <h3>Relief &amp; Cropland</h3>
+          <ul class="legend-items">
+            <li><span class="sw-box" style="background:#9ec5ab"></span> Below sea level (&lt; 0 m Salton Trough)</li>
+            <li><span class="sw-box" style="background:#e8e4c9"></span> Alluvial plains &amp; valleys (0–300 m)</li>
+            <li><span class="sw-box" style="background:#a87b51"></span> Mountain ranges (1,000–2,500+ m)</li>
+            <li><span class="sw-box" style="background:#16a34a"></span> Active cultivated cropland (USDA 2025)</li>
+          </ul>
+          <h3 style="margin-top:8px">Rainfall Gradient</h3>
+          <ul class="legend-items">
+            <li><span class="sw-box" style="background:#d9a05b"></span> &lt; 100 mm (Hyper-arid rain shadow)</li>
+            <li><span class="sw-box" style="background:#eed28d"></span> 100–200 mm (Arid basin floor)</li>
+            <li><span class="sw-box" style="background:#bae6fd"></span> 200–350 mm (Semi-arid coast/foothills)</li>
+            <li><span class="sw-box" style="background:#2563eb"></span> 550–1,000+ mm (Orographic windward)</li>
+          </ul>
+        </div>
+        <div class="legend-col">
+          <h3>Human Water Transfers</h3>
+          <ul class="legend-items">
+            <li><span class="sw-line" style="border-color:#0284c7"></span> State Water Project (California Aqueduct)</li>
+            <li><span class="sw-line" style="border-color:#4f46e5"></span> Central Valley Project (Friant-Kern / DMC)</li>
+            <li><span class="sw-line" style="border-color:#e11d48"></span> All-American &amp; Imperial Canals</li>
+            <li><span class="sw-line" style="border-color:#f43f5e"></span> Coachella Canal Branch</li>
+            <li><span class="sw-line" style="border-color:#db2777"></span> Colorado River Aqueduct (MWD)</li>
+            <li><span class="sw-line" style="border-color:#9333ea"></span> Los Angeles Aqueduct (Owens Valley)</li>
+            <li><span class="sw-dot" style="background:#0f172a"></span> Major Pump, Dam, or Hazard Sink</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel-card span-2">
+      <div class="panel-head">
+        <div>
+          <h2>HKDSE CP5 Synthesis — How Rainfall, Relief &amp; Human Modification Shape S. California Farming</h2>
+          <p>Click any canal, dam/hazard pin, or Farming System Zone polygon on the map to examine mechanisms and trade-offs</p>
+        </div>
+      </div>
+      <div class="causal-grid">
+        <div class="causal-box">
+          <h3>1. Relief Drives Orographic Rain &amp; Rain Shadows</h3>
+          <p>Moist Pacific winter westerlies rise over the <strong>Coast, Transverse, Peninsular &amp; Sierra Nevada ranges</strong> (&gt;500–1,000 mm snow/rain on west slopes), leaving the <strong>San Joaquin Valley (150–250 mm)</strong>, <strong>Mojave (&lt;120 mm)</strong>, and <strong>Imperial Valley (&lt;80 mm)</strong> in deep rain shadows. Summers are hot &amp; dry (Mediterranean climate).</p>
+        </div>
+        <div class="causal-box">
+          <h3>2. Flat Alluvial Basins Enable Mechanization</h3>
+          <p>Whereas steep mountain slopes (&gt;500–3,000 m) restrict land to watershed forestry and grazing, the flat <strong>San Joaquin Valley</strong> and below-sea-level <strong>Imperial–Coachella trough (−70 m to 0 m)</strong> permit huge laser-leveled fields, heavy machinery, and year-round growing seasons.</p>
+        </div>
+        <div class="causal-box">
+          <h3>3. Water Transfers Overcome the Water Deficit</h3>
+          <p>Where P &lt; Ep, massive capital projects import water: the <strong>SWP California Aqueduct</strong> pumps water <strong>587 m</strong> over the Tehachapi Mts (Edmonston Plant), <strong>CVP Friant-Kern</strong> distributes Sierra snowmelt, and the <strong>All-American &amp; Coachella Canals</strong> feed desert agribusiness — while the <strong>un-irrigated Mojave</strong> stays barren.</p>
+        </div>
+        <div class="causal-box">
+          <h3>4. Trade-offs &amp; Scientific Mitigation</h3>
+          <p>Over-irrigation raises water tables causing <strong>salinisation</strong>; saline runoff degrades the <strong>Salton Sea</strong>; deep pumping causes <strong>&gt;8 m subsidence</strong> (Westside); LA diversions dried <strong>Owens Lake</strong>. Responses: concrete canal lining, subsurface tile drains, precision GIS/drip irrigation, and SGMA pumping caps.</p>
+        </div>
+      </div>
+      <div class="provenance">
+        <strong>Data Provenance:</strong> AWS Mapzen Terrarium DEM (z8) · WorldClim v2.1 Precipitation (2.5 arc-min, BIO12) · USDA NASS Cropland Data Layer 2025 (cdl_2025) · CA DWR State Water Project, USBR Federal Canals, Regional Canals &amp; USGS NHD Coachella Canal · Natural Earth 1:10m Hydrography.
+      </div>
+    </article>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

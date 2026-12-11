@@ -27,8 +27,20 @@ Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** 
 - Publishes live to the website's **Issue Scanner** tab (`issues.json`) with sub-topic filter pills and exports an Obsidian-ready **Weekly Teacher Digest** at `digests/LATEST_WEEKLY_DIGEST.md`.
 - **Optional Gemini AI Exam Angles:** Add a repository secret named `GEMINI_API_KEY` under **Settings → Secrets and variables → Actions** to automatically generate 2-part DBQ hooks and 6-lens Merits/Limits/Conditions snapshots for the top 5 daily cases (falls back gracefully to zero-cost deterministic HKDSE exam angles if unset).
 
+## CP5 Interactive GIS Maps (Sahel & Southern California)
+Accessible directly via the **GIS Maps** tab inside the Revision Hub or standalone:
+- **Sahel Multi-Layer Map** (`maps/sahel/`): Single interactive Leaflet map combining WorldClim v2.1 annual rainfall & isohyets (`100–1,000 mm`), Natural Earth 1:10m major rivers & lakes, NASA MODIS IGBP (2022) natural vegetation zones & cropland mosaic, seasonal nomadic herder transhumance routes (wet-season northward vs. dry-season southward corridors), country borders, 8 HKDSE CP5 case anchors (Senegal Peanut Basin, Office du Niger, Yatenga *zaï* & stone bunds, Maradi FMNR, Kano, Lake Chad, Gezira), a live cursor probe, and a synced North–South rainfall/land-cover transect (`6°N → 23°N`).
+- **Southern California Farming Systems Map** (`maps/southern-california/`): Interactive GIS map demonstrating how rainfall (WorldClim 2.5 arc-min), mountain relief & below-sea-level Imperial Trough (AWS Terrarium DEM), and human water-transfer projects (SWP California Aqueduct, CVP Friant-Kern & Delta-Mendota Canals, All-American & Coachella Canals, Colorado River Aqueduct, LA & San Diego Aqueducts) shape cultivated cropland (USDA NASS CDL 2025) and 5 distinct farming systems, paired with toggleable West–East cross-sections (`32.85°N Imperial Valley` and `35.55°N San Joaquin–Sierra–Mojave`).
+- Rebuilt reproducibly via `scripts/build_cp5_maps.py`.
+
+## CP7 Interactive 5-Sphere GIS Maps (Global & Hong Kong)
+Accessible via the **GIS Maps** tab (or `CP7 · Climate` filter) inside the Revision Hub or standalone:
+- **Global Climate Change Impacts: 4 Spheres + Human** (`maps/cp7-impacts/`): Interactive multi-layer GIS map tracing causal cascades across Atmospheric (NASA GISTEMP v4 warming anomaly), Hydrological (NSIDC Sep 1979 vs. Sep 2025 Arctic sea-ice retreat & Natural Earth land ice sheets/glaciers), Lithological (IPA/NSIDC Northern Hemisphere permafrost zones), Biological (UNEP-WCMC coral reef bleaching zones), and Human (OWID per-capita & cumulative CO₂ emissions + 10 regional 5-sphere cases), paired with **Student Discovery Mode** (6 missions) and a synced Latitude Profile / 1880–2025 Trend chart.
+- **Hong Kong Local 5-Sphere Climate Impacts** (`maps/cp7-hong-kong/`): Local-scale Hong Kong GIS map integrating 8 HKO urban vs. rural monitoring stations, LandsD `<5 m` storm-surge lowlands & 267 DSD flood sites (`37` storm-surge vs. `230` flash-flood), CEDD/LandsD `200 m` landslide susceptibility surface & extreme-rain slope cases, Hoi Ha Wan & Mai Po ecology sites, adaptation / Climate Action Plan 2050 sites, **Student Discovery Mode** (5 missions), and the HKO urban vs. rural warming rate comparison chart (CP7 Drill #16).
+- Rebuilt reproducibly via `scripts/build_cp7_maps.py`.
+
 ## Access Control (Passcode Gate)
-- Revision data is stored in AES-256-GCM encrypted form (`data.enc.json`) and unlocked client-side via Web Crypto (`gate.js`).
+- Revision data is stored in AES-256-GCM encrypted form (`data.enc.json`) and unlocked client-side via Web Crypto (`gate.js` and `maps/map-gate.js`).
 - Once unlocked, a student's browser remains signed in permanently until they click **Sign Out** (or until you rotate the passcode, which changes the cryptographic salt and automatically prompts everyone for the new passcode without clearing their study progress).
 - To change the class passcode:
   ```bash

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CP7 Global Climate Change Impacts — 4 Spheres &amp; Human Systems (HKDSE)</title>
+  <meta name="description" content="Interactive 5-sphere global climate change GIS map showing Atmospheric, Hydrological, Lithological, Biological, and Human impacts using NASA GISTEMP, NSIDC Sea Ice, IPA Permafrost, UNEP Coral Reefs, and OWID CO2." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230369a1'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="../map-common.css" />
+  <script src="../map-gate.js"></script>
+</head>
+<body>
+  <header class="map-topbar">
+    <div class="map-topbar-inner">
+      <div class="topbar-left">
+        <a class="back-link" href="../../">&larr; Revision Hub</a>
+        <div class="map-title-block">
+          <h1>Global Climate Change Impacts: 4 Spheres + Human <span class="cp5-pill" style="color:#0369a1;background:#e0f2fe;border-color:rgba(3,105,161,.25)">CP7 · CLIMATE CHANGE</span></h1>
+          <p>Trace Atmospheric, Hydrological, Lithological, Biological &amp; Human cascades across real NASA, NSIDC &amp; OWID layers</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <nav class="switcher" aria-label="Switch GIS map">
+          <a href="../sahel/">CP5 Sahel</a>
+          <a href="../southern-california/">CP5 S. Cal</a>
+          <a class="active" href="./">CP7 Global</a>
+          <a href="../cp7-hong-kong/">CP7 HK</a>
+        </nav>
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle Light / Dark Mode" aria-label="Toggle Light or Dark Mode"><span id="themeIcon" aria-hidden="true">&#9790;</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="lens-bar" aria-label="Sphere lenses and discovery mode">
+    <div class="lens-pills">
+      <span class="lens-label">Sphere Lens</span>
+      <button class="lens-btn active" data-lens="all" type="button">All 5 Spheres</button>
+      <button class="lens-btn" data-lens="atm" type="button">1. Atmospheric</button>
+      <button class="lens-btn" data-lens="hyd" type="button">2. Hydrological</button>
+      <button class="lens-btn" data-lens="lit" type="button">3. Lithological</button>
+      <button class="lens-btn" data-lens="bio" type="button">4. Biological</button>
+      <button class="lens-btn" data-lens="hum" type="button">5. Human &amp; CO₂</button>
+    </div>
+    <div class="lens-pills">
+      <button id="discoveryBtn" class="discovery-toggle" type="button" aria-pressed="false">&#128269; Student Discovery Mode: OFF</button>
+    </div>
+  </section>
+
+  <section class="discovery-bar">
+    <div class="discovery-card" id="discoveryCard" hidden>
+      <div class="discovery-mission">
+        <div id="discoveryPrompt"><strong>Mission 1 of 6:</strong> Turn on relevant sphere layers and click the matching mystery pin (<code>?</code>) on the map.</div>
+        <div class="discovery-feedback" id="discoveryFeedback"></div>
+      </div>
+      <div class="discovery-actions">
+        <span class="discovery-score" id="discoveryScore">0 / 6 Discovered</span>
+        <button class="lens-btn" id="discoveryNext" type="button">Next Mission &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="map-shell">
+    <div class="map-stage">
+      <div id="map" role="application" aria-label="Interactive 5-sphere global climate change GIS map"></div>
+
+      <aside class="layer-panel" aria-label="Map layers">
+        <details id="layerDetails" open>
+          <summary>5-Sphere Layers</summary>
+          <div class="layer-list">
+            <div class="layer-group-title">1. Atmospheric Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-atm" checked />
+              <span class="sw-box" style="background:linear-gradient(90deg,#fef08a,#f97316,#7f1d1d)"></span>
+              <span>NASA GISTEMP Warming (°C)</span>
+            </label>
+
+            <div class="layer-group-title">2. Hydrological Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-ice-sea" checked />
+              <span class="sw-box" style="background:linear-gradient(90deg,#0284c7,#f0f9ff)"></span>
+              <span>Arctic Sea Ice Retreat (79→25)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-ice-land" checked />
+              <span class="sw-box" style="background:#bae6fd;border-color:#0369a1"></span>
+              <span>Land Ice Sheets &amp; Glaciers</span>
+            </label>
+
+            <div class="layer-group-title">3. Lithological Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-permafrost" checked />
+              <span class="sw-box" style="background:#d97706"></span>
+              <span>Northern Permafrost Zones</span>
+            </label>
+
+            <div class="layer-group-title">4. Biological Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-coral" checked />
+              <span class="sw-dot" style="background:#15803d"></span>
+              <span>Coral Reef Bleaching Zones</span>
+            </label>
+
+            <div class="layer-group-title">5. Human Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-co2" />
+              <span class="sw-box" style="background:linear-gradient(90deg,#e9d5ff,#9333ea,#4c1d95)"></span>
+              <span>CO₂ Emissions by Country</span>
+            </label>
+            <label class="layer-row" style="padding-left:22px;font-size:11.5px">
+              <select id="co2Metric" aria-label="CO2 metric" style="width:100%;padding:2px 6px;border-radius:6px;border:1px solid var(--border);background:var(--surface);color:var(--ink)">
+                <option value="co2_pc">Per Capita CO₂ (t / person)</option>
+                <option value="cum_gt">Cumulative CO₂ (Gt total)</option>
+              </select>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-hotspots" checked />
+              <span class="sw-dot" style="background:#7c3aed"></span>
+              <span>10 Regional 5-Sphere Cases</span>
+            </label>
+
+            <div class="opacity-ctl">
+              <div class="opacity-ctl-head">
+                <label for="rasterOpacity">Warming &amp; Ice Opacity</label>
+                <span id="opacityVal">72%</span>
+              </div>
+              <input id="rasterOpacity" type="range" min="20" max="100" value="72" />
+            </div>
+          </div>
+        </details>
+      </aside>
+
+      <div class="probe-box" id="probeBox" aria-live="polite">
+        <div class="probe-kicker">
+          <span>Cursor Climate Readout</span>
+          <span id="probeCoords">Move cursor over globe</span>
+        </div>
+        <div class="probe-grid">
+          <div class="probe-item">
+            <span>Recent Warming Anomaly</span>
+            <strong id="probeAnom">—</strong>
+          </div>
+          <div class="probe-item">
+            <span>Thermal Belt</span>
+            <strong id="probeBelt">—</strong>
+          </div>
+          <div class="probe-item probe-full">
+            <span>Dominant Sphere Signal</span>
+            <strong id="probeSignal">Hover any grid cell or click a case hotspot</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="studio" aria-label="Global warming profile and 5-sphere key">
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2 id="chartTitle">Latitude vs. NASA GISTEMP Warming Anomaly (60°S &rarr; 80°N)</h2>
+          <p>Hover across latitudes to trace Arctic amplification (+2.75 °C vs +0.87 °C tropics) and sync a parallel line on the map</p>
+        </div>
+        <div class="lens-pills">
+          <button class="lens-btn active" data-chart="lat" type="button">Latitude Profile</button>
+          <button class="lens-btn" data-chart="ts" type="button">1880–2025 Trend</button>
+        </div>
+      </div>
+      <div class="chart-wrap" id="globalChart"></div>
+      <div class="chart-readout" id="chartReadout">
+        Hover across the chart to inspect zonal warming and Arctic amplification.
+      </div>
+    </article>
+
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2>5-Sphere Symbology &amp; Key Indicators</h2>
+          <p>NASA GISTEMP v4 · NSIDC Sea Ice v4.0 · IPA Permafrost · UNEP-WCMC · OWID</p>
+        </div>
+      </div>
+      <div class="legend-grid">
+        <div class="legend-col">
+          <h3>Atmospheric &amp; Hydrological</h3>
+          <ul class="legend-items">
+            <li><span class="sw-box" style="background:#fef08a"></span> +0.5 to +1.0 °C (Moderate warming)</li>
+            <li><span class="sw-box" style="background:#f97316"></span> +1.5 to +2.2 °C (Strong warming)</li>
+            <li><span class="sw-box" style="background:#7f1d1d"></span> &gt; +3.0 °C (Arctic amplification)</li>
+            <li><span class="sw-box" style="background:#0284c7"></span> Sea ice lost 1979→2025 (Albedo drop)</li>
+            <li><span class="sw-box" style="background:#f0f9ff;border-color:#0369a1"></span> Remaining Sept sea ice (2025)</li>
+            <li><span class="sw-box" style="background:#bae6fd;border-color:#0369a1"></span> Land ice sheets &amp; glaciers (Raises sea level)</li>
+          </ul>
+        </div>
+        <div class="legend-col">
+          <h3>Litho, Bio &amp; Human</h3>
+          <ul class="legend-items">
+            <li><span class="sw-box" style="background:#b45309"></span> Continuous permafrost (90–100%)</li>
+            <li><span class="sw-box" style="background:#f59e0b"></span> Discontinuous permafrost (50–90%)</li>
+            <li><span class="sw-dot" style="background:#15803d"></span> Coral reef bleaching &amp; acidification zones</li>
+            <li><span class="sw-box" style="background:#7c3aed"></span> High CO₂ emissions (MDC vs LDC gap)</li>
+            <li><span class="sw-dot" style="background:#7c3aed"></span> 5-Sphere regional case cascade</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel-card span-2">
+      <div class="panel-head">
+        <div>
+          <h2>HKDSE CP7 Causal Framework — Tracing Climate Impacts Across All 5 Spheres</h2>
+          <p>Switch on Student Discovery Mode above to test students on connecting physical sphere layers to human consequences</p>
+        </div>
+      </div>
+      <div class="causal-grid">
+        <div class="causal-box">
+          <h3>1. Atmospheric &rarr; Positive Feedbacks</h3>
+          <p>Enhanced GHG trapping heats high latitudes <strong>~3× faster</strong> than the tropics, shifting storm tracks, amplifying heatwaves &amp; super-typhoons, and weakening tropical carbon sinks.</p>
+        </div>
+        <div class="causal-box">
+          <h3>2. Hydrological (Sea Ice vs Land Ice)</h3>
+          <p>Floating Arctic sea-ice melt triggers the <strong>ice–albedo feedback</strong> without directly raising seas; <strong>ocean thermal expansion + melting LAND ice</strong> (Greenland, Antarctica, glaciers) raise sea level.</p>
+        </div>
+        <div class="causal-box">
+          <h3>3. Lithological (Permafrost, Slopes &amp; Soil)</h3>
+          <p>Thawing permafrost causes thermokarst <strong>subsidence</strong> &amp; releases <strong>CH₄</strong>; storm surges accelerate coastal erosion; extreme rain triggers landslides while drier belts suffer soil crusting.</p>
+        </div>
+        <div class="causal-box">
+          <h3>4. Biological &amp; 5. Human Justice</h3>
+          <p>Marine heatwaves &amp; acidification bleach coral reefs; biomes &amp; pests shift poleward. Low-emission LDCs (<strong>Bangladesh, Sahel, Tuvalu &lt;1 t/cap CO₂</strong>) suffer disproportionately from high-emitter MDC warming.</p>
+        </div>
+      </div>
+      <div class="provenance">
+        <strong>Data Provenance:</strong> NASA GISTEMP v4 (2°×2° recent 10-yr anomaly vs 1951–1980 baseline) · NSIDC Sea Ice Index v4.0 (Sep 1979 vs Sep 2025, EPSG:3413→3857) · Natural Earth 1:50m Glaciated Areas &amp; 1:110m Countries · IPA/NSIDC Northern Permafrost · UNEP-WCMC Warm-Water Coral Reefs · Our World in Data (OWID) CO₂ Dataset.
+      </div>
+    </article>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

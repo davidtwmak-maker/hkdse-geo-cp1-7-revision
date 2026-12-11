@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CP7 Hong Kong 5-Sphere Climate Change Impacts — UHI, Storm Surge, Landslides &amp; 2050 (HKDSE)</title>
+  <meta name="description" content="Interactive Hong Kong CP7 climate change GIS map integrating HKO urban vs rural warming, LandsD <5m storm-surge lowlands, 267 DSD flood sites, CEDD landslide susceptibility, coral/mangrove ecology, and HK Climate Action Plan 2050." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230369a1'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="../map-common.css" />
+  <script src="../map-gate.js"></script>
+</head>
+<body>
+  <header class="map-topbar">
+    <div class="map-topbar-inner">
+      <div class="topbar-left">
+        <a class="back-link" href="../../">&larr; Revision Hub</a>
+        <div class="map-title-block">
+          <h1>Hong Kong Local 5-Sphere Climate Impacts <span class="cp5-pill" style="color:#0369a1;background:#e0f2fe;border-color:rgba(3,105,161,.25)">CP7 · HK LOCAL</span></h1>
+          <p>HKO Urban vs Rural Warming · &lt;5 m Lowland &amp; 267 DSD Flood Sites · Steep-Slope Landslides · Ecology &amp; 2050 Plan</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <nav class="switcher" aria-label="Switch GIS map">
+          <a href="../sahel/">CP5 Sahel</a>
+          <a href="../southern-california/">CP5 S. Cal</a>
+          <a href="../cp7-impacts/">CP7 Global</a>
+          <a class="active" href="./">CP7 HK</a>
+        </nav>
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle Light / Dark Mode" aria-label="Toggle Light or Dark Mode"><span id="themeIcon" aria-hidden="true">&#9790;</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="lens-bar" aria-label="Hong Kong 5-sphere lenses">
+    <div class="lens-pills">
+      <span class="lens-label">Sphere Lens</span>
+      <button class="lens-btn active" data-lens="all" type="button">All 5 Spheres</button>
+      <button class="lens-btn" data-lens="atm" type="button">1. Atmospheric (UHI)</button>
+      <button class="lens-btn" data-lens="hyd" type="button">2. Hydrological (&lt;5 m &amp; Floods)</button>
+      <button class="lens-btn" data-lens="lit" type="button">3. Lithological (Slopes)</button>
+      <button class="lens-btn" data-lens="bio" type="button">4. Biological (Reefs &amp; Mangroves)</button>
+      <button class="lens-btn" data-lens="hum" type="button">5. Human (Adapt &amp; 2050)</button>
+    </div>
+    <div class="lens-pills">
+      <button id="discoveryBtn" class="discovery-toggle" type="button" aria-pressed="false">&#128269; Student Discovery Mode: OFF</button>
+    </div>
+  </section>
+
+  <section class="discovery-bar">
+    <div class="discovery-card" id="discoveryCard" hidden>
+      <div class="discovery-mission">
+        <div id="discoveryPrompt"><strong>HK Mission 1 of 5:</strong> Explore the 5 spheres and click the matching mystery marker (<code>?</code>) in Hong Kong.</div>
+        <div class="discovery-feedback" id="discoveryFeedback"></div>
+      </div>
+      <div class="discovery-actions">
+        <span class="discovery-score" id="discoveryScore">0 / 5 Discovered</span>
+        <button class="lens-btn" id="discoveryNext" type="button">Next Mission &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="map-shell">
+    <div class="map-stage">
+      <div id="map" role="application" aria-label="Interactive Hong Kong 5-sphere climate change GIS map"></div>
+
+      <aside class="layer-panel" aria-label="Map layers">
+        <details id="layerDetails" open>
+          <summary>HK 5-Sphere Layers</summary>
+          <div class="layer-list">
+            <div class="layer-group-title">1. Atmospheric Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-atm" checked />
+              <span class="sw-dot" style="background:#dc2626"></span>
+              <span>HKO Urban vs Rural Stations</span>
+            </label>
+
+            <div class="layer-group-title">2. Hydrological Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-lowland" checked />
+              <span class="sw-box" style="background:#0284c7"></span>
+              <span>Lowland &lt; 5 m (LandsD DTM)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-floods" checked />
+              <span class="sw-dot" style="background:#0ea5e9"></span>
+              <span>267 DSD Flood Sites (Surge vs Flash)</span>
+            </label>
+
+            <div class="layer-group-title">3. Lithological Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-landslide" checked />
+              <span class="sw-box" style="background:linear-gradient(90deg,#f59e0b,#b45309,#7f1d1d)"></span>
+              <span>Landslide Susceptibility (200 m)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-lit-pts" checked />
+              <span class="sw-dot" style="background:#b45309"></span>
+              <span>Extreme-Rain Slope Cases</span>
+            </label>
+
+            <div class="layer-group-title">4. Biological Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-bio" checked />
+              <span class="sw-dot" style="background:#15803d"></span>
+              <span>Coral Reefs &amp; Mangroves</span>
+            </label>
+
+            <div class="layer-group-title">5. Human Sphere</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-hum" checked />
+              <span class="sw-dot" style="background:#7c3aed"></span>
+              <span>Adaptation &amp; 2050 Mitigation</span>
+            </label>
+
+            <div class="opacity-ctl">
+              <div class="opacity-ctl-head">
+                <label for="rasterOpacity">Terrain Overlay Opacity</label>
+                <span id="opacityVal">76%</span>
+              </div>
+              <input id="rasterOpacity" type="range" min="20" max="100" value="76" />
+            </div>
+          </div>
+        </details>
+      </aside>
+
+      <div class="probe-box" id="probeBox" aria-live="polite">
+        <div class="probe-kicker">
+          <span>HK Cursor Hazard Readout</span>
+          <span id="probeCoords">Move cursor over HK</span>
+        </div>
+        <div class="probe-grid">
+          <div class="probe-item">
+            <span>Coastal Lowland (&lt;5 m)</span>
+            <strong id="probeLow">—</strong>
+          </div>
+          <div class="probe-item">
+            <span>Landslide Susceptibility</span>
+            <strong id="probeLs">—</strong>
+          </div>
+          <div class="probe-item probe-full">
+            <span>Dominant Local Climate Exposure</span>
+            <strong id="probeExposure">Hover terrain or click any station/site</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="studio" aria-label="HK warming comparison and legend">
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2>HKO Urban vs. Rural Warming Rate (Separating Global Warming from UHI)</h2>
+          <p>Compares urban TST (+0.18 °C/decade) against rural Ta Kwu Ling (+0.10 °C/decade) — key evidence for HKDSE CP7 Drill #16</p>
+        </div>
+      </div>
+      <div class="chart-wrap" id="hkChart"></div>
+      <div class="chart-readout" id="hkChartReadout">
+        Notice: Urban TST warms ~80% faster than rural Ta Kwu Ling because concrete canyons, low sky view factor &amp; AC waste heat trap outgoing long-wave heat at night.
+      </div>
+    </article>
+
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2>Hong Kong 5-Sphere Symbology</h2>
+          <p>LandsD 5 m DTM · DSD 267 flood sites · CEDD/LandsD susceptibility · HKO normals</p>
+        </div>
+      </div>
+      <div class="legend-grid">
+        <div class="legend-col">
+          <h3>Atmospheric, Hydro &amp; Litho</h3>
+          <ul class="legend-items">
+            <li><span class="sw-dot" style="background:#dc2626"></span> HKO Urban / New Town station</li>
+            <li><span class="sw-dot" style="background:#2563eb"></span> HKO Rural / Maritime reference</li>
+            <li><span class="sw-box" style="background:#0284c7"></span> Land &lt; 5 m above sea level (60.6 km²)</li>
+            <li><span class="sw-dot" style="background:#0369a1"></span> DSD storm-surge flood site (37)</li>
+            <li><span class="sw-dot" style="background:#38bdf8"></span> DSD flash-flood site (230)</li>
+            <li><span class="sw-box" style="background:#7f1d1d"></span> High / Very High landslide susceptibility</li>
+          </ul>
+        </div>
+        <div class="legend-col">
+          <h3>Biological &amp; Human</h3>
+          <ul class="legend-items">
+            <li><span class="sw-dot" style="background:#b45309"></span> Extreme-rain slope failure site</li>
+            <li><span class="sw-dot" style="background:#15803d"></span> Coral bleaching / mangrove squeeze site</li>
+            <li><span class="sw-dot" style="background:#7c3aed"></span> Coastal adaptation / Sponge City / 2050 hub</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel-card span-2">
+      <div class="panel-head">
+        <div>
+          <h2>HKDSE CP7 Local Synthesis — How Global Climate Change Interacts with Hong Kong's Terrain &amp; City Form</h2>
+          <p>Switch on Student Discovery Mode above to locate rural vs urban UHI, &lt;5 m storm-surge risk, coral bleaching, and 2050 mitigation limits</p>
+        </div>
+      </div>
+      <div class="causal-grid">
+        <div class="causal-box">
+          <h3>1. Atmospheric (UHI Amplification)</h3>
+          <p>Global warming (+0.10 °C/dec rural Ta Kwu Ling) plus high-rise Urban Heat Island (+0.18 °C/dec TST) causes sharp spikes in <strong>Very Hot Days (≥33 °C)</strong> and <strong>Hot Nights (≥28 °C)</strong>.</p>
+        </div>
+        <div class="causal-box">
+          <h3>2. Hydrological (5.4% Land &lt; 5 m)</h3>
+          <p>60.6 km² of Hong Kong sits &lt;5 m above sea level (Yuen Long, Tai O, Tolo Harbour, Heng Fa Chuen). Rising sea level + stronger typhoon storm surges + 230 flash-flood hotspots escalate inundation.</p>
+        </div>
+        <div class="causal-box">
+          <h3>3. Lithological (Steep Slopes)</h3>
+          <p>More frequent extreme Black Rainstorms (e.g., Sep 2023 Shau Kei Wan 158 mm/hr) saturate deeply weathered slopes steeper than 30°, sharply raising landslide trigger pressure.</p>
+        </div>
+        <div class="causal-box">
+          <h3>4. Bio &amp; 5. Human 2050 Limits</h3>
+          <p>Summer marine heatwaves bleach Sai Kung/Tung Ping Chau corals while sea-level rise squeezes Mai Po mangroves. Dense hilly HK adapts via <strong>TKO eco-shorelines</strong> &amp; <strong>Happy Valley tank</strong>, while facing land limits on utility solar/wind.</p>
+        </div>
+      </div>
+      <div class="provenance">
+        <strong>Data Provenance:</strong> LandsD 5 m DTM (&lt;5 m lowland), DSD 267 flood-prone locations &amp; CEDD/LandsD 200 m landslide susceptibility (via <code>davidtwmak-maker/NPLGIS</code>, warped EPSG:2326→3857) · HKO station trends &amp; AFCD/EPD ecological &amp; Climate Action Plan 2050 cases.
+      </div>
+    </article>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
