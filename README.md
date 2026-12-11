@@ -26,3 +26,12 @@ Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** 
   - **CP3 is split into Iron & Steel** (green steel, coastal steel ports, EAF decarbonisation, Baowu) and **IT Industry** (Silicon Valley, San Tin Technopole, semiconductor/R&D hubs & decentralisation).
 - Publishes live to the website's **Issue Scanner** tab (`issues.json`) with sub-topic filter pills and exports an Obsidian-ready **Weekly Teacher Digest** at `digests/LATEST_WEEKLY_DIGEST.md`.
 - **Optional Gemini AI Exam Angles:** Add a repository secret named `GEMINI_API_KEY` under **Settings → Secrets and variables → Actions** to automatically generate 2-part DBQ hooks and 6-lens Merits/Limits/Conditions snapshots for the top 5 daily cases (falls back gracefully to zero-cost deterministic HKDSE exam angles if unset).
+
+## Access Control (Passcode Gate)
+- Revision data is stored in AES-256-GCM encrypted form (`data.enc.json`) and unlocked client-side via Web Crypto (`gate.js`).
+- Once unlocked, a student's browser remains signed in permanently until they click **Sign Out** (or until you rotate the passcode, which changes the cryptographic salt and automatically prompts everyone for the new passcode without clearing their study progress).
+- To change the class passcode:
+  ```bash
+  node scripts/encrypt_data.mjs rotate "<old_passcode>" "<new_passcode>"
+  ```
+  Then commit and push the updated `data.enc.json`.

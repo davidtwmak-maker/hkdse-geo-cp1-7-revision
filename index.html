@@ -8,7 +8,38 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="app-shell">
+  <!-- Passcode Access Gate -->
+  <div id="authGate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-mark" aria-hidden="true">CP1–7</div>
+        <div>
+          <h1>HKDSE Geography Revision Hub</h1>
+          <p class="brand-sub">Po Leung Kuk Ngan Po Ling College &middot; F6 Compulsory Parts 1–7</p>
+        </div>
+      </div>
+
+      <p class="auth-note">Student access only. Enter the class passcode to unlock flashcards, drills, and the daily Issue Scanner.</p>
+
+      <div id="gateChecking" class="gate-checking">Checking saved access...</div>
+
+      <div id="gateFormWrap" class="hidden">
+        <form id="gateForm" autocomplete="off">
+          <div class="gate-field">
+            <label for="passcodeInput">Class Passcode</label>
+            <div class="gate-input-wrap">
+              <input id="passcodeInput" type="password" placeholder="Enter passcode" autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false" required />
+              <button id="togglePasscodeBtn" type="button" class="gate-toggle-btn" aria-label="Show passcode">Show</button>
+            </div>
+          </div>
+          <p id="gateError" class="gate-error hidden" role="alert"></p>
+          <button id="gateSubmitBtn" type="submit" class="btn btn-primary gate-submit">Unlock Revision Hub</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="app-shell hidden" id="appShell">
     <!-- Top Masthead -->
     <header class="masthead">
       <div class="masthead-inner">
@@ -51,6 +82,7 @@
           <button id="themeToggle" class="icon-btn" type="button" title="Toggle Light / Dark Reading Mode" aria-label="Toggle theme">
             <span id="themeIcon" aria-hidden="true">&#9790;</span>
           </button>
+          <button id="signOutBtn" class="btn signout-btn" type="button" title="Sign out and lock the Revision Hub">Sign Out</button>
         </div>
       </div>
 
@@ -120,7 +152,7 @@
       </div>
       <div class="modal-body">
         <div class="guide-video-wrap">
-          <video id="guideVideo" controls playsinline preload="metadata" poster="media/study-guide-poster.jpg" src="media/study-guide.mp4">
+          <video id="guideVideo" controls playsinline preload="none" poster="media/study-guide-poster.jpg" src="media/study-guide.mp4">
             Your browser does not support HTML5 video.
           </video>
         </div>
@@ -132,7 +164,7 @@
     </div>
   </div>
 
-  <script src="data.js"></script>
   <script src="app.js"></script>
+  <script src="gate.js"></script>
 </body>
 </html>
