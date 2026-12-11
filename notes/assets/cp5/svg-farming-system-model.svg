@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 485" width="960" height="485" role="img" aria-label="The Agricultural System Model &amp; Soil Water Balance Rule">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="485" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#b45309"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">The Agricultural System Model &amp; Soil Water Balance Rule</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Open system linking physical/cultural inputs, processes, useful/unwanted outputs, and reinvestment feedback</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <rect x="40" y="95" width="245" height="235" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+    <text x="162" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#78350f">1. INPUTS</text>
+    <text x="58" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Physical Inputs:</text>
+    <text x="58" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Sunlight, temperature, rainfall</text>
+    <text x="58" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Relief / slope, soil fertility, water</text>
+    <text x="58" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Cultural / Human Inputs:</text>
+    <text x="58" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Capital, labour, land tenure</text>
+    <text x="58" y="247" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Technology: machinery, irrigation,</text>
+    <text x="66" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">chemical fertilisers, pesticides, GM</text>
+    <text x="58" y="282" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Market demand &amp; gov't subsidies</text>
+
+    <line x1="285" y1="212" x2="345" y2="212" stroke="#1b365d" stroke-width="3" marker-end="url(#arr-navy)"/>
+
+    <rect x="352" y="95" width="245" height="235" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="474" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">2. FARMING PROCESSES</text>
+    <text x="370" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Ploughing &amp; land preparation</text>
+    <text x="370" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Sowing / planting &amp; transplanting</text>
+    <text x="370" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Irrigating &amp; water management</text>
+    <text x="370" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Applying fertilisers &amp; pest control</text>
+    <text x="370" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Weeding, pruning &amp; herding</text>
+    <text x="370" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Harvesting, grading &amp; storage</text>
+    <text x="370" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Decision-making links inputs</text>
+    <text x="370" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">to scale &amp; intensity.</text>
+
+    <line x1="597" y1="212" x2="657" y2="212" stroke="#1b365d" stroke-width="3" marker-end="url(#arr-navy)"/>
+
+    <rect x="664" y="95" width="256" height="235" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+    <text x="792" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#15803d">3. OUTPUTS</text>
+    <text x="682" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Useful Outputs:</text>
+    <text x="682" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Crops (food &amp; cash crops)</text>
+    <text x="682" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Livestock (meat, milk, wool)</text>
+    <text x="682" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Farm revenue / profit &amp; seed</text>
+    <text x="682" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Unwanted / Negative Outputs:</text>
+    <text x="682" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Salinisation &amp; waterlogging</text>
+    <text x="682" y="267" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Nitrate/phosphate eutrophication</text>
+    <text x="682" y="284" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Soil erosion &amp; greenhouse gases</text>
+
+    <!-- Feedback loop -->
+    <path d="M 792 330 L 792 385 L 162 385 L 162 337" fill="none" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr-green)"/>
+    <rect x="260" y="366" width="440" height="36" rx="18" fill="#ccfbf1" stroke="#0f766e"/>
+    <text x="480" y="389" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#0f766e">FEEDBACK: Profit reinvested into inputs; land degradation lowers future fertility</text>
+
+    <text x="480" y="438" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Soil Water Balance Rule:  Surplus when P &gt; Ep (Ea = Ep)   |   Deficit when P &lt; Ep (Ea &lt; Ep, never Ea &gt; Ep)</text>
+    
+  <line x1="28" y1="453" x2="932" y2="453" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP5 Core Syllabus Model</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 512" width="960" height="512" role="img" aria-label="Earth&#x27;s Energy Balance &amp; the Enhanced Greenhouse Effect">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="512" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0369a1"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Earth&#x27;s Energy Balance &amp; the Enhanced Greenhouse Effect</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Shortwave solar inflow, ~30% albedo reflection, outgoing longwave radiation &amp; downward greenhouse re-emission</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <rect x="35" y="84" width="890" height="260" rx="10" fill="#f0f9ff" stroke="#cbd5e1"/>
+    <rect x="35" y="135" width="890" height="90" fill="#dbeafe" opacity="0.65"/>
+    <text x="52" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">ATMOSPHERE (Greenhouse Gases: CO₂, CH₄, N₂O, Water Vapour)</text>
+    <rect x="35" y="295" width="890" height="49" fill="#bbf7d0" stroke="#15803d"/>
+    <text x="480" y="325" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#15803d">EARTH SURFACE (Oceans &amp; Land)</text>
+
+    <!-- Incoming shortwave -->
+    <line x1="150" y1="95" x2="215" y2="290" stroke="#f59e0b" stroke-width="5" marker-end="url(#arr-amber)"/>
+    <text x="95" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">Incoming Shortwave Solar (0.2–4 µm)</text>
+
+    <!-- Albedo reflection -->
+    <line x1="175" y1="170" x2="255" y2="98" stroke="#eab308" stroke-width="3" marker-end="url(#arr-amber)"/>
+    <text x="262" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#78350f">Reflected (~30% Albedo: clouds, ice, surface)</text>
+
+    <!-- Outgoing longwave + window -->
+    <line x1="455" y1="295" x2="455" y2="100" stroke="#b91c1c" stroke-width="3.5" marker-end="url(#arr-red)"/>
+    <text x="466" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Atmospheric Window (8–13 µm) → Space</text>
+
+    <!-- Absorption & downward re-emission -->
+    <line x1="585" y1="295" x2="585" y2="188" stroke="#b91c1c" stroke-width="4" marker-end="url(#arr-red)"/>
+    <circle cx="585" cy="180" r="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+    <text x="585" y="184" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">GHG</text>
+    <line x1="598" y1="194" x2="645" y2="290" stroke="#b91c1c" stroke-width="3.5" marker-end="url(#arr-red)"/>
+    <line x1="598" y1="168" x2="650" y2="102" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr-red)"/>
+    <text x="652" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Absorbs outgoing LONGWAVE (4–100 µm)</text>
+    <text x="652" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">&amp; re-emits in ALL directions, incl. DOWNWARD</text>
+    <text x="652" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">More GHGs = less escape → surplus stored as heat</text>
+
+    <!-- 4 surface loss channels -->
+    <rect x="35" y="362" width="890" height="106" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="52" y="386" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#1b365d">Four Ways the Surface Loses Energy (First Law: Energy In = Energy Out + Energy Stored)</text>
+    <text x="52" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">1. Longwave radiation (direct emission)   |   2. Latent heat (evaporation — dominant over oceans &amp; rainforests)</text>
+    <text x="52" y="427" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">3. Sensible heat (conduction &amp; convection into air)   |   4. Ground heat flux (conduction into soil &amp; rock)</text>
+    <text x="52" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Key Exam Rule: Greenhouse gases do NOT block incoming sunlight — they slow outgoing longwave escape!</text>
+    
+  <line x1="28" y1="480" x2="932" y2="480" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="499" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: IPCC AR6 &amp; HKDSE Geography CP7 Section 7.1</text>
+</svg>

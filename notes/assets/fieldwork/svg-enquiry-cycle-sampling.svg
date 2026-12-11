@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 495" width="960" height="495" role="img" aria-label="Geographical Fieldwork Enquiry Cycle &amp; Sampling Methods">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="495" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#1b365d"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Geographical Fieldwork Enquiry Cycle &amp; Sampling Methods</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Paper 1 Section B fieldwork methodology and 2027 assessment modules (Industry, Coastal Environment, Sustainable City)</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- 5-Stage Enquiry Cycle -->
+    <rect x="35" y="88" width="890" height="175" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="55" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1b365d">A. Five-Stage Geographical Enquiry Cycle (Paper 1 Section B Compulsory)</text>
+
+    <rect x="50" y="134" width="154" height="92" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="127" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">1. Planning</text>
+    <text x="127" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Set enquiry question,</text>
+    <text x="127" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">hypothesis, site &amp;</text>
+    <text x="127" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">risk assessment</text>
+
+    <line x1="204" y1="180" x2="224" y2="180" stroke="#1b365d" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+    <rect x="229" y="134" width="154" height="92" rx="8" fill="#ccfbf1" stroke="#0f766e"/>
+    <text x="306" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#0f766e">2. Data Collection</text>
+    <text x="306" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Primary (transect, flow,</text>
+    <text x="306" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">land-use, survey) &amp;</text>
+    <text x="306" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Secondary sources</text>
+
+    <line x1="383" y1="180" x2="403" y2="180" stroke="#1b365d" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+    <rect x="408" y="134" width="154" height="92" rx="8" fill="#dcfce7" stroke="#15803d"/>
+    <text x="485" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#15803d">3. Data Processing</text>
+    <text x="485" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Clean, tabulate, calculate</text>
+    <text x="485" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">mean/discharge &amp; plot</text>
+    <text x="485" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">graphs/transect maps</text>
+
+    <line x1="562" y1="180" x2="582" y2="180" stroke="#1b365d" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+    <rect x="587" y="134" width="154" height="92" rx="8" fill="#fef3c7" stroke="#b45309"/>
+    <text x="664" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">4. Interpretation</text>
+    <text x="664" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Describe patterns,</text>
+    <text x="664" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">explain anomalies &amp;</text>
+    <text x="664" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">test hypothesis</text>
+
+    <line x1="741" y1="180" x2="761" y2="180" stroke="#1b365d" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+    <rect x="766" y="134" width="144" height="92" rx="8" fill="#ede9fe" stroke="#6d28d9"/>
+    <text x="838" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#6d28d9">5. Evaluation</text>
+    <text x="838" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Check validity,</text>
+    <text x="838" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">sampling bias &amp;</text>
+    <text x="838" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">suggest improvements</text>
+
+    <!-- Bottom: Sampling Methods -->
+    <rect x="35" y="280" width="286" height="175" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="53" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">Random Sampling</text>
+    <rect x="55" y="318" width="246" height="58" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="88" cy="336" r="5" fill="#b91c1c"/><circle cx="156" cy="360" r="5" fill="#b91c1c"/><circle cx="195" cy="332" r="5" fill="#b91c1c"/><circle cx="240" cy="355" r="5" fill="#b91c1c"/><circle cx="275" cy="338" r="5" fill="#b91c1c"/>
+    <text x="55" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Unbiased random number selection</text>
+    <text x="55" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Risk: May cluster or miss rare sub-zones</text>
+
+    <rect x="337" y="280" width="286" height="175" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="355" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#0f766e">Systematic Sampling</text>
+    <rect x="357" y="318" width="246" height="58" fill="#ffffff" stroke="#cbd5e1"/>
+    <line x1="370" y1="347" x2="590" y2="347" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="385" cy="347" r="5" fill="#0f766e"/><circle cx="435" cy="347" r="5" fill="#0f766e"/><circle cx="485" cy="347" r="5" fill="#0f766e"/><circle cx="535" cy="347" r="5" fill="#0f766e"/><circle cx="585" cy="347" r="5" fill="#0f766e"/>
+    <text x="357" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Regular intervals (every 10 m / 5th shop)</text>
+    <text x="357" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Best for transects along slopes/coasts/streets</text>
+
+    <rect x="639" y="280" width="286" height="175" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="657" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#b45309">Stratified Sampling</text>
+    <rect x="659" y="318" width="120" height="58" fill="#dcfce7" stroke="#cbd5e1"/>
+    <rect x="781" y="318" width="124" height="58" fill="#fef3c7" stroke="#cbd5e1"/>
+    <circle cx="695" cy="340" r="5" fill="#15803d"/><circle cx="740" cy="356" r="5" fill="#15803d"/>
+    <circle cx="815" cy="336" r="5" fill="#b45309"/><circle cx="848" cy="358" r="5" fill="#b45309"/><circle cx="878" cy="342" r="5" fill="#b45309"/>
+    <text x="659" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Proportional quota per subgroup/zone</text>
+    <text x="659" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Ensures small sub-groups are represented</text>
+    <text x="659" y="434" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1b365d">2027 FBQ: Industry, Coasts &amp; Sustainable City</text>
+    
+  <line x1="28" y1="463" x2="932" y2="463" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKEAA HKDSE Geography 2027 Assessment Framework &amp; FBQ Manual</text>
+</svg>

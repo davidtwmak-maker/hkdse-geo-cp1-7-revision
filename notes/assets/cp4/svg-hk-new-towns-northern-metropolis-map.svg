@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Hong Kong Spatial Planning Map: Main Urban Core, New Towns &amp; Northern Metropolis">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="520" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0f766e"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Hong Kong Spatial Planning Map: Main Urban Core, New Towns &amp; Northern Metropolis</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Multi-polar polycentric expansion from Victoria Harbour core toward New Territories New Development Areas (NDAs)</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <rect x="35" y="84" width="890" height="395" rx="10" fill="#e0f2fe" stroke="#cbd5e1"/>
+    <!-- Mainland Shenzhen border -->
+    <path d="M 35 84 L 925 84 L 925 145 Q 760 120, 620 135 Q 430 140, 260 155 Q 140 165, 35 190 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="6,4"/>
+    <text x="480" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#64748b">SHENZHEN (Mainland China) — Cross-Boundary Integration</text>
+
+    <!-- New Territories & Kowloon landmass -->
+    <path d="M 155 215 Q 250 150, 440 140 Q 650 125, 810 175 L 770 250 L 660 260 L 650 310 L 580 325 L 545 305 L 485 335 L 415 320 L 340 290 L 210 285 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <!-- Lantau Island -->
+    <path d="M 140 360 Q 210 320, 315 340 Q 345 375, 295 405 Q 200 420, 140 390 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <!-- Hong Kong Island -->
+    <path d="M 415 365 Q 505 345, 595 368 Q 585 415, 480 415 Q 420 405, 415 365 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+
+    <!-- Country Park / Green Shield -->
+    <ellipse cx="470" cy="245" rx="75" ry="38" fill="#86efac" stroke="#16a34a" stroke-dasharray="4,3"/>
+    <text x="470" y="249" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#15803d">Tai Mo Shan / Country Parks (~40% HK)</text>
+
+    <!-- Northern Metropolis Belt -->
+    <rect x="240" y="148" width="380" height="44" rx="22" fill="#ede9fe" fill-opacity="0.88" stroke="#6d28d9" stroke-width="1.8"/>
+    <text x="430" y="166" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#6d28d9">Northern Metropolis (New Development Areas)</text>
+    <text x="430" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Hung Shui Kiu (Logistics) · San Tin Technopole (IT/R&amp;D) · Kwu Tung North</text>
+
+    <!-- Markers: New Towns & Urban Core -->
+    <circle cx="215" cy="260" r="6" fill="#0f766e"/><text x="205" y="254" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Tuen Mun</text>
+    <circle cx="295" cy="222" r="6" fill="#0f766e"/><text x="295" y="212" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Yuen Long / Tin Shui Wai</text>
+    <circle cx="570" cy="205" r="6" fill="#0f766e"/><text x="580" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Tai Po / Fanling</text>
+    <circle cx="555" cy="255" r="6" fill="#0f766e"/><text x="565" y="259" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Sha Tin / Ma On Shan</text>
+    <circle cx="645" cy="308" r="6" fill="#0f766e"/><text x="655" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Tseung Kwan O</text>
+    <circle cx="255" cy="350" r="6" fill="#0f766e"/><text x="255" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Tung Chung (New Town)</text>
+
+    <!-- Urban Core & Renewal Sites -->
+    <circle cx="485" cy="316" r="7" fill="#b91c1c"/><text x="475" y="312" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Mong Kok / Sham Shui Po (Decay)</text>
+    <circle cx="536" cy="310" r="6" fill="#b45309"/><text x="546" y="303" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b45309">Kai Tak &amp; Kwun Tong</text>
+    <circle cx="468" cy="368" r="7" fill="#b91c1c"/><text x="468" y="388" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">CBD: Central &amp; Wan Chai</text>
+
+    <!-- Legend -->
+    <rect x="655" y="370" width="255" height="96" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#cbd5e1"/>
+    <text x="670" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Map Key (Schematic)</text>
+    <circle cx="678" cy="408" r="5" fill="#b91c1c"/><text x="690" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Main Urban Core / Renewal Zone</text>
+    <circle cx="678" cy="428" r="5" fill="#0f766e"/><text x="690" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">9 New Towns (Decentralisation)</text>
+    <rect x="672" y="442" width="12" height="10" rx="3" fill="#ede9fe" stroke="#6d28d9"/><text x="690" y="451" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Northern Metropolis NDA Belt</text>
+    
+  <line x1="28" y1="488" x2="932" y2="488" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="507" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HK Planning Department (HK2030+ &amp; Northern Metropolis Action Agenda, schematic)</text>
+</svg>

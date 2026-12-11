@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="960" height="530" role="img" aria-label="River Long Profile: Energy, Processes &amp; Fluvial Landforms">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="530" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#1d4ed8"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">River Long Profile: Energy, Processes &amp; Fluvial Landforms</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">From steep upper source to gentle lower mouth (Bradshaw model trends)</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Long profile curve -->
+    <path d="M 60 115 Q 240 245, 510 305 T 890 340" fill="none" stroke="#1d4ed8" stroke-width="4.5"/>
+    <path d="M 60 115 Q 240 245, 510 305 T 890 340 L 890 365 L 60 365 Z" fill="#dbeafe" opacity="0.45"/>
+    <line x1="330" y1="84" x2="330" y2="480" stroke="#cbd5e1" stroke-dasharray="5,4" stroke-width="1.5"/>
+    <line x1="630" y1="84" x2="630" y2="480" stroke="#cbd5e1" stroke-dasharray="5,4" stroke-width="1.5"/>
+
+    <text x="195" y="98" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1b365d">UPPER COURSE (Source)</text>
+    <text x="480" y="98" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1b365d">MIDDLE COURSE</text>
+    <text x="775" y="98" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1b365d">LOWER COURSE (Mouth)</text>
+
+    <!-- Valley cross-section insets -->
+    <rect x="65" y="160" width="90" height="62" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <polyline points="75,172 110,210 145,172" fill="none" stroke="#78350f" stroke-width="2.5"/>
+    <text x="110" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">V-shaped valley</text>
+
+    <rect x="435" y="160" width="90" height="62" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <polyline points="445,175 468,205 492,205 515,175" fill="none" stroke="#78350f" stroke-width="2.5"/>
+    <text x="480" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Wider open valley</text>
+
+    <rect x="730" y="160" width="110" height="62" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <polyline points="738,185 758,205 822,205 842,185" fill="none" stroke="#78350f" stroke-width="2.5"/>
+    <text x="785" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Flat wide floodplain</text>
+
+    <!-- Process summary boxes -->
+    <rect x="45" y="380" width="265" height="102" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="60" y="401" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Gradient: Steep &middot; Discharge: Low</text>
+    <text x="60" y="421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Dominant: Vertical erosion (hydraulic</text>
+    <text x="60" y="437" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">action, abrasion) + pothole drilling</text>
+    <text x="60" y="457" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="600" fill="#1b365d">Landforms: Interlocking spurs,</text>
+    <text x="60" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="600" fill="#1b365d">waterfalls, rapids, gorges</text>
+
+    <rect x="348" y="380" width="265" height="102" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="363" y="401" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Gradient: Moderate &middot; Discharge: Rising</text>
+    <text x="363" y="421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Dominant: Lateral erosion (outer bank)</text>
+    <text x="363" y="437" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">+ deposition (inner bank) &amp; transport</text>
+    <text x="363" y="457" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="600" fill="#1b365d">Landforms: Meanders, river cliffs,</text>
+    <text x="363" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="600" fill="#1b365d">slip-off slopes, oxbow lakes</text>
+
+    <rect x="650" y="380" width="265" height="102" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="665" y="401" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Gradient: Gentle &middot; Discharge: Highest</text>
+    <text x="665" y="421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Dominant: Deposition of fine silt &amp; mud;</text>
+    <text x="665" y="437" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">high suspension &amp; solution load</text>
+    <text x="665" y="457" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="600" fill="#1b365d">Landforms: Floodplains, natural</text>
+    <text x="665" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="600" fill="#1b365d">levees, braided channels, deltas</text>
+    
+  <line x1="28" y1="498" x2="932" y2="498" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="517" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP2 Core Syllabus Diagram</text>
+</svg>

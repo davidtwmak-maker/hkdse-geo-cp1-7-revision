@@ -12,6 +12,7 @@
     traps: {},       // uid -> { text, done }
     upgrades: {},    // uid -> { text, done }
     workouts: {},    // uid -> { steps: [], checks: [] }
+    notesRead: {},   // noteId -> true
     theme: "light",
   };
 
@@ -47,9 +48,13 @@
     scanAiOnly: false,
     scanSubtopic: "all", // all | river | coast | iron_steel | it_industry
     activeMapId: "sahel", // sahel | southern-california
+    activeNoteMod: "CP1",
+    activeNoteId: null,
   };
 
   let scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: false, error: false };
+  let notesIndex = { totalNotes: 0, totalFigures: 0, modules: [], loaded: false, error: false };
+  const notesModuleCache = {}; // modCode -> { notes: [...] }
 
   const timers = {}; // workout uid -> { remaining, running, intervalId }
 
@@ -198,6 +203,23 @@
       return true;
     });
   }
+  function getFilteredNoteItems(modCode) {
+    const q = state.search.trim().toLowerCase();
+    const mods = notesIndex.modules || [];
+    const targetMods = modCode ? mods.filter((m) => m.code === modCode) : mods;
+    const out = [];
+    targetMods.forEach((m) => {
+      (m.notes || []).forEach((n) => {
+        if (state.cp !== "ALL" && !modCode && n.module !== state.cp) return;
+        if (q && !(n.search || n.title.toLowerCase()).includes(q)) return;
+        out.push(n);
+      });
+    });
+    return out;
+  }
+  function getFilteredNoteCount() {
+    return getFilteredNoteItems(null).length;
+  }
 
   function updateTabCounts() {
     $("#cnt-flashcards").textContent = DATA.flashcards.filter((c) =>
@@ -213,6 +235,8 @@
     if (scEl) scEl.textContent = getFilteredIssues().length;
     const mpEl = $("#cnt-maps");
     if (mpEl) mpEl.textContent = getFilteredMaps().length;
+    const ntEl = $("#cnt-notes");
+    if (ntEl) ntEl.textContent = getFilteredNoteCount();
   }
 
   function updateMasteryRing() {
@@ -243,6 +267,13 @@
         state.scanSubtopic = "all";
         state.fcIndex = 0;
         state.fcFlipped = false;
+        if (state.mode === "notes" && state.cp !== "ALL") {
+          state.activeNoteMod = state.cp;
+          const modObj = (notesIndex.modules || []).find((m) => m.code === state.cp);
+          if (modObj && modObj.notes.length) {
+            state.activeNoteId = modObj.notes[0].id;
+          }
+        }
         renderCpRail();
         render();
       });
@@ -1321,6 +1352,313 @@
     });
   }
 
+  // ==================== VIEW: ILLUSTRATED STUDY NOTES ====================
+  async function loadNotesIndex() {
+    try {
+      const resp = await fetch("notes/index.json", { cache: "no-store" });
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      const data = await resp.json();
+      notesIndex = { ...data, loaded: true, error: false };
+      if (!state.activeNoteId && notesIndex.modules?.length && notesIndex.modules[0].notes?.length) {
+        state.activeNoteMod = notesIndex.modules[0].code;
+        state.activeNoteId = notesIndex.modules[0].notes[0].id;
+      }
+      handleNotesHash();
+    } catch {
+      notesIndex = { totalNotes: 0, totalFigures: 0, modules: [], loaded: true, error: true };
+    }
+    updateTabCounts();
+    if (state.mode === "notes") render();
+  }
+
+  async function loadNotesModule(modCode) {
+    if (notesModuleCache[modCode]) return notesModuleCache[modCode];
+    const resp = await fetch(`notes/modules/${modCode.toLowerCase()}.json`, { cache: "no-store" });
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    const data = await resp.json();
+    notesModuleCache[modCode] = data;
+    return data;
+  }
+
+  function findNoteModuleById(noteId) {
+    for (const m of notesIndex.modules || []) {
+      if ((m.notes || []).some((n) => n.id === noteId)) return m.code;
+    }
+    return null;
+  }
+
+  function handleNotesHash() {
+    const h = window.location.hash || "";
+    if (!h.startsWith("#notes")) return;
+    const targetId = h.slice("#notes/".length).trim();
+    if (targetId) {
+      const foundMod = findNoteModuleById(targetId);
+      if (foundMod) {
+        state.activeNoteMod = foundMod;
+        state.activeNoteId = targetId;
+        if (["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(foundMod)) {
+          state.cp = foundMod;
+          renderCpRail();
+        }
+      }
+    }
+    state.mode = "notes";
+    $$(".mode-tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === "notes"));
+  }
+
+  function openLightbox(imgEl) {
+    const modal = $("#lightboxModal");
+    if (!modal || !imgEl) return;
+    const kind = (imgEl.dataset.kind || "Figure").toLowerCase();
+    const badge = $("#lightboxBadge");
+    if (badge) {
+      badge.textContent = imgEl.dataset.kind || "Figure";
+      badge.className = `fig-badge fig-badge-${kind === "map" || kind === "photo" ? kind : "diagram"}`;
+    }
+    $("#lightboxTitle").textContent = imgEl.dataset.caption || imgEl.alt || "Figure";
+    const lbImg = $("#lightboxImg");
+    lbImg.src = imgEl.getAttribute("src");
+    lbImg.alt = imgEl.alt || "";
+    $("#lightboxCaption").textContent = imgEl.dataset.caption || "";
+    $("#lightboxCredit").textContent = imgEl.dataset.credit ? `Source: ${imgEl.dataset.credit}` : "";
+    modal.classList.remove("hidden");
+  }
+
+  function closeLightbox() {
+    $("#lightboxModal")?.classList.add("hidden");
+  }
+
+  function renderNotes(stage) {
+    if (!notesIndex.loaded) {
+      stage.innerHTML = `<div class="empty-state"><h3>Loading illustrated HKDSE Geography study notes...</h3></div>`;
+      return;
+    }
+    if (notesIndex.error || !(notesIndex.modules || []).length) {
+      stage.innerHTML = `<div class="empty-state"><h3>Could not load Study Notes</h3><p>Check that <code>notes/index.json</code> is present.</p></div>`;
+      return;
+    }
+
+    const q = state.search.trim().toLowerCase();
+    const mods = notesIndex.modules;
+
+    if (q) {
+      const modWithHits = mods.find((m) => getFilteredNoteItems(m.code).length > 0);
+      if (modWithHits && getFilteredNoteItems(state.activeNoteMod).length === 0) {
+        state.activeNoteMod = modWithHits.code;
+      }
+    }
+
+    const activeMod = mods.find((m) => m.code === state.activeNoteMod) || mods[0];
+    state.activeNoteMod = activeMod.code;
+
+    const visibleNotes = getFilteredNoteItems(activeMod.code);
+    if (visibleNotes.length && !visibleNotes.some((n) => n.id === state.activeNoteId)) {
+      state.activeNoteId = visibleNotes[0].id;
+    }
+
+    const readCountTotal = mods.reduce((acc, m) => acc + m.notes.filter((n) => progress.notesRead?.[n.id]).length, 0);
+
+    const modBarHtml = mods.map((m) => {
+      const cnt = q ? getFilteredNoteItems(m.code).length : m.noteCount;
+      const isAct = m.code === activeMod.code;
+      return `
+        <button class="notes-mod-pill ${isAct ? "active" : ""}" data-note-mod="${esc(m.code)}" type="button">
+          <span class="notes-mod-dot" style="background:${esc(m.color)}"></span>
+          <span>${esc(m.code === "MAPS_GIS" ? "Map & GIS" : m.code === "FIELDWORK" ? "Fieldwork" : m.code)} &middot; ${esc(m.short)} (${cnt})</span>
+        </button>
+      `;
+    }).join("");
+
+    const tocHtml = visibleNotes.length
+      ? visibleNotes.map((n) => {
+          const isAct = n.id === state.activeNoteId;
+          const isRead = Boolean(progress.notesRead?.[n.id]);
+          const pills = [];
+          if (n.counts?.diagram) pills.push(`${n.counts.diagram} diag`);
+          if (n.counts?.map) pills.push(`${n.counts.map} map`);
+          if (n.counts?.photo) pills.push(`${n.counts.photo} photo`);
+          return `
+            <button class="notes-toc-item ${isAct ? "active" : ""}" data-note-id="${esc(n.id)}" type="button">
+              <div class="notes-toc-title">
+                <span>${esc(n.title)}</span>
+                ${isRead ? `<span class="notes-toc-read" title="Marked as read">&#10003;</span>` : ""}
+              </div>
+              ${pills.length ? `<div class="notes-toc-meta">${pills.map((p) => `<span class="notes-mini-pill">${esc(p)}</span>`).join("")}</div>` : ""}
+            </button>
+          `;
+        }).join("")
+      : `<div style="padding:14px;font-size:13px;color:var(--ink-muted)">No notes in ${esc(activeMod.code)} match &ldquo;${esc(state.search)}&rdquo;.</div>`;
+
+    stage.innerHTML = `
+      <div class="section-bar">
+        <div>
+          <h2>Illustrated HKDSE Study Notes (${readCountTotal}/${notesIndex.totalNotes} read)</h2>
+          <p class="section-desc">${esc(activeMod.desc)} Click any diagram, map, or photograph to zoom in.</p>
+        </div>
+      </div>
+      <div class="notes-mod-bar" role="tablist" aria-label="Study note modules">${modBarHtml}</div>
+      <div class="notes-shell">
+        <aside class="notes-sidebar" aria-label="Module table of contents">
+          <div class="notes-sidebar-head">
+            <h3>${esc(activeMod.code)} &mdash; ${esc(activeMod.name)}</h3>
+            <p>${visibleNotes.length} note${visibleNotes.length === 1 ? "" : "s"} &middot; ${activeMod.figureCount} visuals</p>
+          </div>
+          <div class="notes-toc-list">${tocHtml}</div>
+        </aside>
+        <article class="notes-reader" id="notesReaderPane">
+          <div class="empty-state"><h3>Loading note content...</h3></div>
+        </article>
+      </div>
+    `;
+
+    $$(".notes-mod-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextMod = btn.dataset.noteMod;
+        state.activeNoteMod = nextMod;
+        if (["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(nextMod)) {
+          state.cp = nextMod;
+          renderCpRail();
+        }
+        const modObj = mods.find((m) => m.code === nextMod);
+        const list = getFilteredNoteItems(nextMod);
+        state.activeNoteId = (list[0] || modObj?.notes?.[0])?.id || null;
+        renderNotes(stage);
+      });
+    });
+
+    $$(".notes-toc-item").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.activeNoteId = btn.dataset.noteId;
+        window.history.replaceState(null, "", `#notes/${state.activeNoteId}`);
+        renderNotes(stage);
+        $("#notesReaderPane")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    const reader = $("#notesReaderPane");
+    if (!visibleNotes.length || !state.activeNoteId) {
+      reader.innerHTML = `<div class="empty-state"><h3>Select a module or clear your search</h3><p>Try picking another module pill above or clearing the search bar.</p></div>`;
+      return;
+    }
+
+    const reqId = state.activeNoteId;
+    const reqMod = activeMod.code;
+    loadNotesModule(reqMod)
+      .then((modData) => {
+        if (state.mode !== "notes" || state.activeNoteId !== reqId) return;
+        const note = (modData.notes || []).find((n) => n.id === reqId);
+        if (!note) {
+          reader.innerHTML = `<div class="empty-state"><h3>Note not found</h3></div>`;
+          return;
+        }
+        const isRead = Boolean(progress.notesRead?.[note.id]);
+        const idx = visibleNotes.findIndex((x) => x.id === note.id);
+        const prevNote = idx > 0 ? visibleNotes[idx - 1] : null;
+        const nextNote = idx >= 0 && idx < visibleNotes.length - 1 ? visibleNotes[idx + 1] : null;
+
+        const gisHtml = note.gisMap
+          ? `
+            <div class="notes-gis-banner">
+              <div>
+                <strong>Interactive GIS Map Available</strong>
+                <p>${esc(note.gisMap.desc)}</p>
+              </div>
+              <button class="btn btn-primary" data-open-map="${esc(note.gisMap.id)}" type="button">${esc(note.gisMap.label)} &rarr;</button>
+            </div>
+          `
+          : "";
+
+        const galleryHtml = (note.gallery || []).length
+          ? `
+            <section class="notes-gallery-section">
+              <h3>Diagrams, Maps &amp; Field Photographs</h3>
+              <div class="notes-gallery-grid">
+                ${note.gallery.map((g) => {
+                  const kLabel = g.kind === "map" ? "Map" : g.kind === "photo" ? "Photo" : "Diagram";
+                  const creditHtml = g.sourceUrl
+                    ? `<a href="${esc(g.sourceUrl)}" target="_blank" rel="noopener">${esc(g.credit)}</a>`
+                    : esc(g.credit || "");
+                  return `
+                    <figure class="note-figure" data-fig-kind="${esc(g.kind)}">
+                      <img src="${esc(g.src)}" alt="${esc(g.caption)}" loading="lazy" class="note-zoom-img" data-caption="${esc(g.caption)}" data-credit="${esc(g.credit || "")}" data-kind="${esc(kLabel)}" />
+                      <figcaption>
+                        <span class="fig-badge fig-badge-${esc(g.kind)}">${esc(kLabel)}</span>
+                        ${esc(g.caption)}
+                        ${creditHtml ? `<span class="fig-credit">(${creditHtml})</span>` : ""}
+                      </figcaption>
+                    </figure>
+                  `;
+                }).join("")}
+              </div>
+            </section>
+          `
+          : "";
+
+        reader.innerHTML = `
+          <div class="notes-article-head">
+            <div>
+              <span class="badge" style="background:${esc(activeMod.color)}18;color:${esc(activeMod.color)}">${esc(activeMod.code)} &middot; ${esc(activeMod.name)}</span>
+              <h2>${esc(note.title)}</h2>
+            </div>
+            <div class="notes-article-actions">
+              <button id="toggleNoteReadBtn" class="btn ${isRead ? "btn-emerald" : ""}" type="button">${isRead ? "Read ✓" : "Mark as Read"}</button>
+              <button id="printNoteBtn" class="btn" type="button">Print</button>
+            </div>
+          </div>
+          ${gisHtml}
+          <div class="notes-body">${note.html}</div>
+          ${galleryHtml}
+          <div class="notes-footer-nav">
+            <div>${prevNote ? `<button class="btn note-jump-btn" data-jump-id="${esc(prevNote.id)}" type="button">&larr; ${esc(prevNote.title)}</button>` : ""}</div>
+            <div>${nextNote ? `<button class="btn btn-primary note-jump-btn" data-jump-id="${esc(nextNote.id)}" type="button">${esc(nextNote.title)} &rarr;</button>` : ""}</div>
+          </div>
+        `;
+
+        $("#toggleNoteReadBtn")?.addEventListener("click", () => {
+          progress.notesRead = progress.notesRead || {};
+          progress.notesRead[note.id] = !progress.notesRead[note.id];
+          saveProgress();
+          renderNotes(stage);
+        });
+        $("#printNoteBtn")?.addEventListener("click", () => window.print());
+
+        reader.querySelectorAll(".note-zoom-img").forEach((img) => {
+          img.addEventListener("click", () => openLightbox(img));
+        });
+
+        reader.querySelectorAll(".note-xref, .note-jump-btn").forEach((el) => {
+          el.addEventListener("click", (e) => {
+            e.preventDefault();
+            const tid = el.dataset.noteId || el.dataset.jumpId;
+            if (!tid) return;
+            const targetMod = findNoteModuleById(tid);
+            if (targetMod) state.activeNoteMod = targetMod;
+            state.activeNoteId = tid;
+            window.history.replaceState(null, "", `#notes/${tid}`);
+            renderNotes(stage);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        });
+
+        reader.querySelectorAll("[data-open-map]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.activeMapId = btn.dataset.openMap;
+            state.cp = "CP5";
+            state.mode = "maps";
+            $$(".mode-tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === "maps"));
+            renderCpRail();
+            render();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        });
+      })
+      .catch(() => {
+        if (state.mode === "notes" && state.activeNoteId === reqId) {
+          reader.innerHTML = `<div class="empty-state"><h3>Failed to load note module</h3><p>Please refresh and try again.</p></div>`;
+        }
+      });
+  }
+
   // ==================== MAIN RENDER ====================
   function render() {
     updateTabCounts();
@@ -1335,6 +1673,7 @@
     else if (state.mode === "workouts") renderWorkouts(stage);
     else if (state.mode === "scanner") renderScanner(stage);
     else if (state.mode === "maps") renderMaps(stage);
+    else if (state.mode === "notes") renderNotes(stage);
   }
 
   // ==================== INIT EVENTS ====================
@@ -1356,6 +1695,19 @@
     applyTheme(progress.theme || "light");
     renderCpRail();
     loadIssues();
+    loadNotesIndex();
+
+    $("#closeLightboxModal")?.addEventListener("click", closeLightbox);
+    $("#lightboxModal")?.addEventListener("click", (e) => {
+      if (e.target === $("#lightboxModal")) closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+    window.addEventListener("hashchange", () => {
+      handleNotesHash();
+      render();
+    });
 
     $$(".booklet-btn").forEach((btn) => {
       btn.addEventListener("click", () => {

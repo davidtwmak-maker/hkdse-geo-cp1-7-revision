@@ -106,6 +106,7 @@
             <button class="mode-tab" data-mode="workouts">Timed Workouts <span class="tab-count" id="cnt-workouts">8</span></button>
             <button class="mode-tab mode-tab-scanner" data-mode="scanner">Issue Scanner <span class="tab-count" id="cnt-scanner">0</span></button>
             <button class="mode-tab mode-tab-maps" data-mode="maps">GIS Maps <span class="tab-count" id="cnt-maps">4</span></button>
+            <button class="mode-tab mode-tab-notes" data-mode="notes">Study Notes <span class="tab-count" id="cnt-notes">0</span></button>
           </nav>
         </div>
       </div>
@@ -162,6 +163,24 @@
       <div class="modal-footer">
         <a class="btn" style="text-decoration:none" href="media/study-guide.mp4" download="F6-Geography-CP1-CP7-Study-Guide.mp4">Download MP4</a>
         <button id="doneGuideBtn" class="btn btn-primary" type="button">Start Revising</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightboxModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-card lightbox-modal-card">
+      <div class="modal-header">
+        <div class="lightbox-head-title">
+          <span id="lightboxBadge" class="fig-badge fig-badge-diagram">Diagram</span>
+          <h2 id="lightboxTitle">Figure</h2>
+        </div>
+        <button id="closeLightboxModal" class="icon-btn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body lightbox-body">
+        <img id="lightboxImg" src="" alt="" />
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+        <p id="lightboxCredit" class="lightbox-credit"></p>
       </div>
     </div>
   </div>

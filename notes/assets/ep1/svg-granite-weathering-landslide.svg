@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 495" width="960" height="495" role="img" aria-label="Granite Spheroidal Weathering &amp; Hong Kong Landslide Mechanics">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="495" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#78350f"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Granite Spheroidal Weathering &amp; Hong Kong Landslide Mechanics</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">How tropical chemical weathering creates corestones/deep regolith and why rainstorms trigger slope failure</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Left: Spheroidal Weathering -->
+    <rect x="35" y="88" width="435" height="365" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="55" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b45309">A. Spheroidal Weathering &amp; Tor Formation in Granite</text>
+    <rect x="55" y="140" width="395" height="195" rx="6" fill="#fef3c7" stroke="#b45309"/>
+    <!-- Joint grid & rounded corestones -->
+    <line x1="185" y1="140" x2="185" y2="335" stroke="#92400e" stroke-dasharray="4,3"/>
+    <line x1="315" y1="140" x2="315" y2="335" stroke="#92400e" stroke-dasharray="4,3"/>
+    <line x1="55" y1="235" x2="450" y2="235" stroke="#92400e" stroke-dasharray="4,3"/>
+    <ellipse cx="120" cy="188" rx="34" ry="26" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+    <ellipse cx="250" cy="188" rx="36" ry="28" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+    <ellipse cx="380" cy="188" rx="32" ry="25" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+    <ellipse cx="250" cy="282" rx="44" ry="30" fill="#64748b" stroke="#334155" stroke-width="2"/>
+    <text x="250" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#ffffff">Corestone</text>
+    <text x="250" y="286" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#ffffff">Unweathered Rock</text>
+    <text x="120" y="285" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#78350f">Deep Regolith</text>
+    <text x="120" y="301" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#78350f">(Kaolin clay + quartz)</text>
+
+    <text x="55" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Hot humid HK climate drives hydrolysis of feldspar along granite joints.</text>
+    <text x="55" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Corners weather fastest (3 faces exposed) → rounded corestones.</text>
+    <text x="55" y="402" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Sheet erosion washes away loose regolith → exposes tors (Lion Rock)</text>
+    <text x="55" y="418" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">  and deep badlands where vegetation is stripped (Castle Peak).</text>
+
+    <!-- Right: Slope Failure & Mitigation -->
+    <rect x="490" y="88" width="435" height="365" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="510" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b91c1c">B. Rain-Triggered Landslide Mechanics &amp; HK Slope Fixes</text>
+    <polygon points="520,165 650,165 835,310 520,310" fill="#fde68a" stroke="#78350f" stroke-width="2"/>
+    <path d="M 645 165 Q 725 200, 775 262" fill="none" stroke="#b91c1c" stroke-width="3" stroke-dasharray="6,3"/>
+    <text x="720" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Shear Plane (Slip Surface)</text>
+    <!-- Soil nails & weep holes -->
+    <line x1="695" y1="200" x2="620" y2="232" stroke="#1b365d" stroke-width="3"/>
+    <line x1="740" y1="236" x2="665" y2="268" stroke="#1b365d" stroke-width="3"/>
+    <circle cx="712" cy="214" r="4" fill="#1d4ed8"/><circle cx="755" cy="248" r="4" fill="#1d4ed8"/>
+    <text x="545" y="235" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">Soil Nails</text>
+    <text x="775" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">Weep Holes</text>
+    <text x="775" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1d4ed8">(drain water)</text>
+
+    <text x="510" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Failure Condition: Shear Stress &gt; Shear Strength</text>
+    <text x="510" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Intense rain saturates regolith → adds weight (higher shear stress) +</text>
+    <text x="520" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">  raises pore water pressure → cuts inter-grain friction (lower strength).</text>
+    <text x="510" y="404" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">HK GEO Slope Stabilisation:</text>
+    <text x="510" y="422" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Soil nails + retaining walls (raise shear strength); surface channels &amp;</text>
+    <text x="520" y="438" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">  weep holes (drain pore water); flexible debris-resisting barriers.</text>
+    
+  <line x1="28" y1="463" x2="932" y2="463" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HK Geotechnical Engineering Office (GEO) &amp; EP1 Syllabus</text>
+</svg>

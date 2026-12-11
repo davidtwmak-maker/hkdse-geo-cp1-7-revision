@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 495" width="960" height="495" role="img" aria-label="The Rock Cycle Mapped to Hong Kong Rock Types">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="495" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#78350f"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">The Rock Cycle Mapped to Hong Kong Rock Types</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">How Igneous (~85%), Sedimentary (~15%), and Metamorphic (&lt;1%) rocks transform and shape Hong Kong&#x27;s relief</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <rect x="355" y="92" width="250" height="68" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+    <text x="480" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#b91c1c">IGNEOUS ROCKS (~85% of HK)</text>
+    <text x="480" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Intrusive: Granite (~35%) — Lion Rock, Lamma</text>
+    <text x="480" y="153" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Extrusive: Volcanic Tuff (~50%) — Sai Kung, Tai Mo Shan</text>
+
+    <rect x="65" y="295" width="280" height="80" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="205" y="321" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#78350f">SEDIMENTARY ROCKS (~15%)</text>
+    <text x="205" y="341" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Sandstone &amp; Conglomerate (Pat Sin Leng, Bluff Head)</text>
+    <text x="205" y="357" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Siltstone &amp; Mudstone (Tung Ping Chau)</text>
+
+    <rect x="615" y="295" width="280" height="80" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+    <text x="755" y="321" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#6d28d9">METAMORPHIC ROCKS (&lt;1%)</text>
+    <text x="755" y="341" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Marble (Yuen Long / Tin Shui Wai / Ma On Shan)</text>
+    <text x="755" y="357" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Hornfels &amp; Quartzite (contact metamorphism)</text>
+
+    <!-- Arrows -->
+    <path d="M 355 135 Q 200 175, 200 288" fill="none" stroke="#b45309" stroke-width="2.5" marker-end="url(#arr-amber)"/>
+    <text x="155" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b45309">Weathering, erosion, transport,</text>
+    <text x="155" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b45309">deposition &amp; lithification</text>
+
+    <line x1="345" y1="335" x2="608" y2="335" stroke="#6d28d9" stroke-width="2.5" marker-end="url(#arr-navy)"/>
+    <text x="480" y="325" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#6d28d9">High Heat + Pressure (no melting)</text>
+
+    <path d="M 755 295 Q 755 185, 612 135" fill="none" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr-red)"/>
+    <text x="765" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Melting → Magma →</text>
+    <text x="765" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Cooling &amp; crystallisation</text>
+
+    <rect x="45" y="395" width="870" height="58" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="65" y="418" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Key HK Geology Fact: Most Hong Kong rocks formed in the Late Jurassic–Early Cretaceous (~165–140 Ma) volcanic eruptions &amp; granite intrusions.</text>
+    <text x="65" y="438" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Engineering link: Buried karst marble in Yuen Long/Ma On Shan requires deep foundation piling checks; weathered granite causes steep-slope landslides.</text>
+    
+  <line x1="28" y1="463" x2="932" y2="463" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HK Civil Engineering and Development Department (CEDD) &amp; EP1 Syllabus</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 485" width="960" height="485" role="img" aria-label="Global Distribution of Tropical Rainforests &amp; Key Deforestation Fronts">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="485" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#15803d"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Global Distribution of Tropical Rainforests &amp; Key Deforestation Fronts</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Concentrated between 10°N and 10°S across the Amazon, Congo Basin, and Maritime Southeast Asia</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <rect x="40" y="88" width="880" height="350" rx="10" fill="#e0f2fe" stroke="#cbd5e1"/>
+    <!-- Grid lines: Equator & Tropics -->
+    <line x1="40" y1="263" x2="920" y2="263" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6,4"/>
+    <text x="52" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Equator (0°)</text>
+    <line x1="40" y1="190" x2="920" y2="190" stroke="#94a3b8" stroke-dasharray="3,4"/>
+    <text x="52" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#64748b">Tropic of Cancer (23.5°N)</text>
+    <line x1="40" y1="336" x2="920" y2="336" stroke="#94a3b8" stroke-dasharray="3,4"/>
+    <text x="52" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#64748b">Tropic of Capricorn (23.5°S)</text>
+
+    <!-- Simplified continents -->
+    <!-- Americas -->
+    <path d="M 110 120 L 245 120 L 235 215 L 185 235 L 165 220 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+    <path d="M 215 235 L 325 255 L 305 350 L 245 415 L 210 340 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+    <!-- Africa & Eurasia -->
+    <path d="M 415 115 L 555 115 L 555 190 L 420 190 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+    <path d="M 420 200 L 560 205 L 570 280 L 520 365 L 470 365 L 445 280 L 405 255 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+    <!-- Asia & Maritime SE Asia / Australia -->
+    <path d="M 555 115 L 840 115 L 820 225 L 690 245 L 590 215 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+    <path d="M 710 325 L 840 325 L 845 395 L 725 395 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+
+    <!-- Three major rainforest basins -->
+    <ellipse cx="265" cy="272" rx="46" ry="26" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+    <text x="265" y="276" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#ffffff">Amazon Basin</text>
+    <text x="265" y="314" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">Cattle ranching, soya, roads</text>
+
+    <ellipse cx="490" cy="268" rx="34" ry="22" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+    <text x="490" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">Congo Basin</text>
+    <text x="490" y="306" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">Logging, subsistence, mining</text>
+
+    <ellipse cx="745" cy="268" rx="52" ry="24" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+    <text x="745" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">SE Asia &amp; Borneo</text>
+    <text x="745" y="306" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">Oil palm, pulpwood, peat fires</text>
+
+    <text x="480" y="425" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Equatorial Belt (10°N–10°S): Hot (26–28 °C), annual range &lt;3 °C, convectional rain &gt;2,000 mm/yr</text>
+    
+  <line x1="28" y1="453" x2="932" y2="453" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: FAO Global Forest Resources Assessment &amp; CP6 Syllabus</text>
+</svg>

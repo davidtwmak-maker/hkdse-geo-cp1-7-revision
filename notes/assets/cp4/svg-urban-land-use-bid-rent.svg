@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Bid-Rent Theory &amp; Hong Kong Urban Land-Use Gradient">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="520" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0f766e"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Bid-Rent Theory &amp; Hong Kong Urban Land-Use Gradient</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Competition for central accessibility shapes vertical building height, rents, and Hong Kong&#x27;s urban zones</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Axes -->
+    <line x1="85" y1="360" x2="880" y2="360" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+    <line x1="85" y1="360" x2="85" y2="95" stroke="#1b365d" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+    <text x="45" y="220" transform="rotate(-90 45 220)" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#1b365d">Bid Rent (HK$/m²)</text>
+    <text x="480" y="392" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#1b365d">Distance from Central Business District (CBD) → Rural–Urban Fringe</text>
+
+    <!-- Bid rent lines -->
+    <line x1="85" y1="110" x2="310" y2="360" stroke="#b91c1c" stroke-width="3.5"/>
+    <line x1="85" y1="195" x2="620" y2="360" stroke="#b45309" stroke-width="3.2"/>
+    <line x1="85" y1="265" x2="860" y2="360" stroke="#0f766e" stroke-width="3.2"/>
+
+    <text x="175" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#b91c1c">Commercial / Finance (Steepest)</text>
+    <text x="360" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#b45309">Industrial / Logistics</text>
+    <text x="645" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">Residential (Highest at suburbs/New Towns)</text>
+
+    <!-- Zone markers -->
+    <line x1="215" y1="110" x2="215" y2="360" stroke="#cbd5e1" stroke-dasharray="4,4" stroke-width="1.5"/>
+    <line x1="455" y1="110" x2="455" y2="360" stroke="#cbd5e1" stroke-dasharray="4,4" stroke-width="1.5"/>
+    <line x1="715" y1="110" x2="715" y2="360" stroke="#cbd5e1" stroke-dasharray="4,4" stroke-width="1.5"/>
+
+    <rect x="92" y="408" width="118" height="68" rx="6" fill="#fee2e2"/>
+    <text x="151" y="428" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">CBD (Central)</text>
+    <text x="151" y="446" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Peak accessibility;</text>
+    <text x="151" y="462" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">tall office towers</text>
+
+    <rect x="225" y="408" width="220" height="68" rx="6" fill="#fef3c7"/>
+    <text x="335" y="428" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">Inner-City Mixed / Decay Zone</text>
+    <text x="335" y="446" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Sham Shui Po, To Kwa Wan, Kwun Tong;</text>
+    <text x="335" y="462" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">ageing tenements &amp; incompatible mix</text>
+
+    <rect x="465" y="408" width="240" height="68" rx="6" fill="#ccfbf1"/>
+    <text x="585" y="428" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#0f766e">Suburbs &amp; New Towns</text>
+    <text x="585" y="446" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Sha Tin, Tuen Mun, Tseung Kwan O;</text>
+    <text x="585" y="462" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Rail + Property public/private estates</text>
+
+    <rect x="725" y="408" width="195" height="68" rx="6" fill="#dcfce7"/>
+    <text x="822" y="428" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#15803d">Rural–Urban Fringe</text>
+    <text x="822" y="446" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Farmland, wetlands, brownfields</text>
+    <text x="822" y="462" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">&amp; open storage (encroachment)</text>
+    
+  <line x1="28" y1="488" x2="932" y2="488" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="507" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: Alonso Bid-Rent Model adapted to Hong Kong CP4 Syllabus</text>
+</svg>

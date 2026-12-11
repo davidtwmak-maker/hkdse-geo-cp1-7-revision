@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 495" width="960" height="495" role="img" aria-label="Hong Kong&#x27;s Climate Action Plan 2050: Four Decarbonisation Pillars &amp; Adaptation">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="495" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0369a1"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Hong Kong&#x27;s Climate Action Plan 2050: Four Decarbonisation Pillars &amp; Adaptation</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Why Hong Kong needs both emissions mitigation and local drainage/coastal/slope adaptation</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <rect x="40" y="88" width="880" height="58" rx="9" fill="#1b365d"/>
+    <text x="480" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700" fill="#ffffff">Hong Kong's Climate Action Plan 2050 — Target: Carbon Neutrality Before 2050 (Interim: −50% by 2035 vs. 2005)</text>
+    <text x="480" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#cbd5e1">Local emissions come ~60%+ from electricity generation, ~18–20% from transport, and ~7–8% from waste</text>
+
+    <!-- Four pillars -->
+    <rect x="40" y="164" width="208" height="150" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+    <text x="144" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">1. Net-Zero Electricity</text>
+    <text x="54" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Phase out coal by 2035</text>
+    <text x="54" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Shift to natural gas, nuclear</text>
+    <text x="62" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">&amp; zero-carbon regional imports</text>
+    <text x="54" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Offshore wind &amp; solar FiT</text>
+    <text x="54" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Limit: High land/import reliance</text>
+
+    <rect x="264" y="164" width="208" height="150" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/>
+    <text x="368" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#0f766e">2. Energy Saving &amp; Green</text>
+    <text x="278" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Buildings use ~90% of</text>
+    <text x="286" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">HK's electricity (AC/lifts)</text>
+    <text x="278" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• District cooling (Kai Tak)</text>
+    <text x="278" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• BEAM Plus green buildings</text>
+    <text x="278" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Limit: Slow old-building retrofit</text>
+
+    <rect x="488" y="164" width="208" height="150" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+    <text x="592" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#15803d">3. Green Transport</text>
+    <text x="502" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• No new fuel-propelled</text>
+    <text x="510" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">private cars by 2035</text>
+    <text x="502" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• MTR rail backbone (~90%</text>
+    <text x="510" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">public transit share) + E-buses</text>
+    <text x="502" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Limit: Charger &amp; grid limits</text>
+
+    <rect x="712" y="164" width="208" height="150" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+    <text x="816" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#b45309">4. Waste Reduction</text>
+    <text x="726" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Cut landfill CH₄ emissions</text>
+    <text x="726" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• I·PARK1 waste-to-energy</text>
+    <text x="734" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">incineration + O·PARK</text>
+    <text x="726" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Recycling &amp; producer schemes</text>
+    <text x="726" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Limit: Low recycling rate; NIMBY</text>
+
+    <!-- Mitigation vs Adaptation bar -->
+    <rect x="40" y="334" width="430" height="118" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="58" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#1b365d">Mitigation (Slow the Cause — Cut GHGs)</text>
+    <text x="58" y="378" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Targets root cause (outgoing longwave imbalance).</text>
+    <text x="58" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Suffers global free-rider &amp; MDC–LDC equity disputes.</text>
+    <text x="58" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Ocean thermal inertia means warming lags decades behind net zero.</text>
+
+    <rect x="490" y="334" width="430" height="118" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="508" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#0f766e">Adaptation (Manage Locked-In Impacts in HK)</text>
+    <text x="508" y="378" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• DSD drainage tunnels/storage tanks for fiercer black rainstorms.</text>
+    <text x="508" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• CEDD higher seawalls, flood barriers &amp; coastal eco-shorelines.</text>
+    <text x="508" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Heat warnings &amp; slope strengthening (GEO Landslip Preventive Programme).</text>
+    
+  <line x1="28" y1="463" x2="932" y2="463" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKSAR Environment and Ecology Bureau (Climate Action Plan 2050)</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="River Management: Concrete Channelisation vs. Blue-Green Revitalisation">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="520" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#1d4ed8"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">River Management: Concrete Channelisation vs. Blue-Green Revitalisation</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Comparing traditional fast-drainage channels against Hong Kong Drainage Services Department (DSD) revitalised channels</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Left Panel: Hard Engineering -->
+    <rect x="35" y="88" width="425" height="390" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="55" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700" fill="#b91c1c">A. Traditional Concrete Channelisation (Hard)</text>
+    <text x="55" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#64748b">Straightened, deepened, smooth concrete trapezoidal channel</text>
+    <!-- Trapezoid cross section -->
+    <polygon points="90,185 150,185 190,290 310,290 350,185 410,185 410,320 90,320" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+    <polygon points="168,232 332,232 310,290 190,290" fill="#60a5fa" opacity="0.75"/>
+    <text x="250" y="266" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Fast, smooth water flow</text>
+    <text x="250" y="310" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">Impermeable concrete bed &amp; banks</text>
+    <text x="55" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Merits:</text>
+    <text x="55" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• High discharge capacity in narrow urban space; drains fast</text>
+    <text x="55" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Limitations &amp; Problem-Shifting:</text>
+    <text x="55" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Accelerates flow velocity → shifts higher peak flood downstream</text>
+    <text x="55" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Destroys aquatic habitats, raises heat &amp; cuts public access</text>
+    <text x="55" y="450" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Low dry-season water quality &amp; poor visual landscape</text>
+
+    <!-- Right Panel: Blue-Green Revitalisation -->
+    <rect x="495" y="88" width="430" height="390" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="515" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700" fill="#0f766e">B. Blue-Green River Revitalisation (e.g. Kai Tak River)</text>
+    <text x="515" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#64748b">Paired with underground box culverts / flood-storage tanks</text>
+    <!-- Terraced green banks + natural bed -->
+    <path d="M 530 185 L 595 185 L 620 230 L 650 230 L 668 288 L 762 288 L 780 230 L 810 230 L 835 185 L 895 185 L 895 320 L 530 320 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+    <polygon points="658,255 772,255 762,288 668,288" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="580" cy="172" r="14" fill="#16a34a"/>
+    <circle cx="845" cy="172" r="14" fill="#16a34a"/>
+    <rect x="688" y="294" width="54" height="20" rx="3" fill="#475569"/>
+    <text x="715" y="308" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#ffffff">Box Culvert</text>
+    <text x="715" y="276" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Natural substrate &amp; pools</text>
+    <text x="515" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Merits:</text>
+    <text x="515" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Restores fish/bird habitats, cools urban air &amp; adds greenway</text>
+    <text x="515" y="388" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Hidden box culverts/upstream storage protect against 1-in-200-yr floods</text>
+    <text x="515" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">Limitations:</text>
+    <text x="515" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• High engineering cost in dense urban corridors; needs maintenance</text>
+    <text x="515" y="450" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Insufficient alone under extreme black rainstorms without hard storage</text>
+    
+  <line x1="28" y1="488" x2="932" y2="488" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="507" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: Hong Kong Drainage Services Department (DSD) design principles &amp; CP2 Syllabus</text>
+</svg>

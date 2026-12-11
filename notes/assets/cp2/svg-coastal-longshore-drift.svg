@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="Longshore Drift, Spit Formation &amp; Coastal Engineering Trade-offs">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#1d4ed8"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Longshore Drift, Spit Formation &amp; Coastal Engineering Trade-offs</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Oblique swash + perpendicular backwash drives sediment transport; groynes intercept the sediment budget</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Coastline plan view -->
+    <rect x="40" y="90" width="880" height="235" rx="10" fill="#e0f2fe" stroke="#cbd5e1"/>
+    <path d="M 40 230 L 580 230 Q 670 230, 740 200 Q 775 186, 758 172" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+    <path d="M 40 230 L 80 230 L 80 325 L 40 325 Z" fill="#d9f99d"/>
+    <rect x="40" y="230" width="540" height="95" fill="#fef3c7"/>
+    <text x="160" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#78350f">BEACH &amp; LAND (Sand Supply)</text>
+    <text x="690" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">Sheltered Estuary / Salt Marsh</text>
+
+    <!-- Prevailing wind & zigzag LSD arrows -->
+    <line x1="95" y1="120" x2="175" y2="195" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arr-blue)"/>
+    <text x="65" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Prevailing Wind &amp; Swash (oblique)</text>
+
+    <polyline points="175,230 225,180 225,230 275,180 275,230 325,180 325,230" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+    <line x1="225" y1="180" x2="225" y2="224" stroke="#1b365d" stroke-width="2" marker-end="url(#arr-navy)"/>
+    <text x="278" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Backwash (90° gravity)</text>
+
+    <!-- Groyne & Terminal Groyne Syndrome -->
+    <rect x="390" y="175" width="12" height="75" fill="#475569"/>
+    <text x="396" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Wooden/Rock Groyne</text>
+    <polygon points="345,230 390,230 390,192" fill="#f59e0b" opacity="0.65"/>
+    <text x="342" y="218" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="600" fill="#78350f">Sand trapped updrift</text>
+    <text x="412" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Downdrift beach starved (Terminal Groyne Syndrome)</text>
+
+    <!-- Spit & hook -->
+    <text x="690" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#78350f">Spit + Curved Hook (secondary wind)</text>
+    <line x1="560" y1="120" x2="640" y2="120" stroke="#b91c1c" stroke-width="3" marker-end="url(#arr-red)"/>
+    <text x="600" y="110" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Net Longshore Drift</text>
+
+    <!-- Bottom summary cards -->
+    <rect x="40" y="345" width="428" height="125" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="58" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1b365d">Hard Engineering ("Hold the Line")</text>
+    <text x="58" y="392" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Seawalls: reflect waves → strong basal beach scour</text>
+    <text x="58" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Groynes: trap longshore drift → starve downdrift beaches</text>
+    <text x="58" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Offshore breakwaters / rip-rap: cut wave energy near shore</text>
+    <text x="58" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="600" fill="#b91c1c">Best for: High-value ports, CBD waterfronts &amp; dense estates</text>
+
+    <rect x="492" y="345" width="428" height="125" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="510" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#0f766e">Soft Engineering &amp; HK CEDD 4-Tier Strategy</text>
+    <text x="510" y="392" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Beach nourishment: preserves scenery, needs repeated dredging</text>
+    <text x="510" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Mangrove / eco-shoreline: absorbs surges &amp; boosts biodiversity</text>
+    <text x="510" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" fill="#1e293b">• Managed retreat &amp; setback zoning: moves assets out of danger</text>
+    <text x="510" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="600" fill="#0f766e">HK CEDD 4 Tiers: Avoid → Reduce → Adapt → Protect</text>
+    
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP2 &amp; HK CEDD Shoreline Management Framework</text>
+</svg>

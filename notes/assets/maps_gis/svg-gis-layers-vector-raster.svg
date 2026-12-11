@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 495" width="960" height="495" role="img" aria-label="GIS Data Models (Vector vs. Raster) &amp; Multi-Layer Overlay">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="960" height="495" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#1b365d"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">GIS Data Models (Vector vs. Raster) &amp; Multi-Layer Overlay</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">How Geographic Information Systems combine spatial layers and satellite remote sensing in Hong Kong</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- Left: Multi-layer stack -->
+    <rect x="35" y="88" width="445" height="365" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="55" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#1b365d">A. Geographic Information System (GIS) Overlay Stack</text>
+
+    <polygon points="105,155 345,130 410,165 170,190" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+    <text x="255" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Layer 4: Hazard / Land-Use Zones</text>
+
+    <polygon points="105,215 345,190 410,225 170,250" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="255" y="224" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Layer 3: Roads, MTR &amp; Rivers</text>
+
+    <polygon points="105,275 345,250 410,285 170,310" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <text x="255" y="284" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#15803d">Layer 2: Vegetation / Soil / Geology</text>
+
+    <polygon points="105,335 345,310 410,345 170,370" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+    <text x="255" y="344" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#78350f">Layer 1: Digital Elevation Model (DEM)</text>
+
+    <text x="55" y="404" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Layers share a common coordinate system → spatial overlay &amp; buffering</text>
+    <text x="55" y="423" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Links spatial geometry with attribute tables (e.g. slope angle, risk)</text>
+
+    <!-- Right: Vector vs Raster + Remote Sensing -->
+    <rect x="498" y="88" width="427" height="365" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="518" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#0f766e">B. Vector vs. Raster Data &amp; Remote Sensing</text>
+
+    <rect x="518" y="134" width="188" height="142" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="612" y="155" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">Vector Data</text>
+    <circle cx="550" cy="182" r="5" fill="#b91c1c"/><text x="564" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Point (School, well)</text>
+    <line x1="542" y1="210" x2="572" y2="200" stroke="#1d4ed8" stroke-width="3"/><text x="582" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Line (Road, river)</text>
+    <polygon points="542,230 568,225 574,248 544,250" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/><text x="582" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#1e293b">Polygon (Park, zone)</text>
+    <text x="612" y="266" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#64748b">Sharp boundaries; compact file</text>
+
+    <rect x="718" y="134" width="188" height="142" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="812" y="155" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#b45309">Raster Data (Pixels)</text>
+    <rect x="752" y="168" width="22" height="22" fill="#bbf7d0" stroke="#94a3b8"/>
+    <rect x="774" y="168" width="22" height="22" fill="#86efac" stroke="#94a3b8"/>
+    <rect x="796" y="168" width="22" height="22" fill="#93c5fd" stroke="#94a3b8"/>
+    <rect x="818" y="168" width="22" height="22" fill="#60a5fa" stroke="#94a3b8"/>
+    <rect x="752" y="190" width="22" height="22" fill="#86efac" stroke="#94a3b8"/>
+    <rect x="774" y="190" width="22" height="22" fill="#93c5fd" stroke="#94a3b8"/>
+    <rect x="796" y="190" width="22" height="22" fill="#60a5fa" stroke="#94a3b8"/>
+    <rect x="818" y="190" width="22" height="22" fill="#93c5fd" stroke="#94a3b8"/>
+    <rect x="752" y="212" width="22" height="22" fill="#fde68a" stroke="#94a3b8"/>
+    <rect x="774" y="212" width="22" height="22" fill="#bbf7d0" stroke="#94a3b8"/>
+    <rect x="796" y="212" width="22" height="22" fill="#86efac" stroke="#94a3b8"/>
+    <rect x="818" y="212" width="22" height="22" fill="#93c5fd" stroke="#94a3b8"/>
+    <text x="812" y="253" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Grid cells (Elevation, NDVI)</text>
+    <text x="812" y="267" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#64748b">Satellite imagery; continuous surfaces</text>
+
+    <rect x="518" y="290" width="388" height="145" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="535" y="313" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#1b365d">HK Remote Sensing &amp; CSDI Applications</text>
+    <text x="535" y="335" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• Landsat / Sentinel-2 track Deep Bay reclamation &amp; Borneo peat fires</text>
+    <text x="535" y="355" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• LiDAR &amp; aerial photos map landslide scars under dense tree cover</text>
+    <text x="535" y="375" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" fill="#1e293b">• CSDI (Common Spatial Data Infrastructure) shares HK open map layers</text>
+    <text x="535" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#0f766e">Watch spatial resolution: finer pixels show detail but enlarge files.</text>
+    
+  <line x1="28" y1="463" x2="932" y2="463" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography Map &amp; GIS Notes (M5–M6)</text>
+</svg>
