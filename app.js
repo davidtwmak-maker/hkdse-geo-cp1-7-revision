@@ -1,7 +1,8 @@
 (function () {
   "use strict";
 
-  const DATA = window.GEO_DATA;
+  let DATA = null;
+  let initialized = false;
   const STORAGE_KEY = "nplc_hkdse_geo_cp1_7_v1";
 
   const defaultProgress = {
@@ -1347,6 +1348,11 @@
   }
 
   function init() {
+    if (initialized) return;
+    DATA = window.GEO_DATA;
+    if (!DATA) return;
+    initialized = true;
+
     applyTheme(progress.theme || "light");
     renderCpRail();
     loadIssues();
@@ -1396,6 +1402,10 @@
       progress.theme = progress.theme === "dark" ? "light" : "dark";
       applyTheme(progress.theme);
       saveProgress();
+    });
+
+    $("#signOutBtn")?.addEventListener("click", () => {
+      window.signOutGeoApp?.();
     });
 
     const closeGuide = () => {
@@ -1454,5 +1464,5 @@
     render();
   }
 
-  init();
+  window.initGeoApp = init;
 })();

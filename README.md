@@ -39,3 +39,11 @@ Accessible via the **GIS Maps** tab (or `CP7 · Climate` filter) inside the Revi
 - **Hong Kong Local 5-Sphere Climate Impacts** (`maps/cp7-hong-kong/`): Local-scale Hong Kong GIS map integrating 8 HKO urban vs. rural monitoring stations, LandsD `<5 m` storm-surge lowlands & 267 DSD flood sites (`37` storm-surge vs. `230` flash-flood), CEDD/LandsD `200 m` landslide susceptibility surface & extreme-rain slope cases, Hoi Ha Wan & Mai Po ecology sites, adaptation / Climate Action Plan 2050 sites, **Student Discovery Mode** (5 missions), and the HKO urban vs. rural warming rate comparison chart (CP7 Drill #16).
 - Rebuilt reproducibly via `scripts/build_cp7_maps.py`.
 
+## Access Control (Passcode Gate)
+- Revision data is stored in AES-256-GCM encrypted form (`data.enc.json`) and unlocked client-side via Web Crypto (`gate.js` and `maps/map-gate.js`).
+- Once unlocked, a student's browser remains signed in permanently until they click **Sign Out** (or until you rotate the passcode, which changes the cryptographic salt and automatically prompts everyone for the new passcode without clearing their study progress).
+- To change the class passcode:
+  ```bash
+  node scripts/encrypt_data.mjs rotate "<old_passcode>" "<new_passcode>"
+  ```
+  Then commit and push the updated `data.enc.json`.
