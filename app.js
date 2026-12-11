@@ -44,6 +44,7 @@
     scanRegion: "all",  // all | hk_gov | global
     scanMinScore: 0,    // 0 | 4
     scanAiOnly: false,
+    scanSubtopic: "all", // all | river | coast | iron_steel | it_industry
   };
 
   let scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: false, error: false };
@@ -127,11 +128,15 @@
     return (scannerData.issues || []).filter((it) => {
       if (state.cp !== "ALL" && it.cp !== state.cp && !(it.cps || []).includes(state.cp)) return false;
       if (state.scanRegion !== "all" && it.region !== state.scanRegion) return false;
+      if (state.scanSubtopic !== "all" && it.subtopic !== state.scanSubtopic) return false;
       if (state.scanMinScore && (it.score || 0) < state.scanMinScore) return false;
       if (state.scanAiOnly && !it.aiEnriched) return false;
       if (state.search.trim()) {
         const q = state.search.trim().toLowerCase();
-        const hay = [it.title, it.summary, it.source, it.cp, it.examHook, ...(it.keywords || []), it.aiAngle?.dbq_q || ""].join(" ").toLowerCase();
+        const hay = [
+          it.title, it.summary, it.source, it.cp, it.subtopic, it.subtopicLabel,
+          it.examHook, ...(it.keywords || []), it.aiAngle?.dbq_q || "",
+        ].join(" ").toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -177,6 +182,7 @@
     bar.querySelectorAll(".cp-chip").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.cp = btn.dataset.cp;
+        state.scanSubtopic = "all";
         state.fcIndex = 0;
         state.fcFlipped = false;
         renderCpRail();
@@ -890,16 +896,62 @@
     const items = getFilteredIssues();
     const aiCount = (scannerData.issues || []).filter((x) => x.aiEnriched).length;
 
+    const q = state.search.trim().toLowerCase();
+    const baseIssues = (scannerData.issues || []).filter((it) => {
+      if (state.scanMinScore && (it.score || 0) < state.scanMinScore) return false;
+      if (state.scanAiOnly && !it.aiEnriched) return false;
+      if (q) {
+        const hay = [
+          it.title, it.summary, it.source, it.cp, it.subtopic, it.subtopicLabel,
+          it.examHook, ...(it.keywords || []), it.aiAngle?.dbq_q || "",
+        ].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const cp2River = baseIssues.filter((x) => x.cp === "CP2" && x.subtopic === "river").length;
+    const cp2Coast = baseIssues.filter((x) => x.cp === "CP2" && x.subtopic === "coast").length;
+    const cp3Steel = baseIssues.filter((x) => x.cp === "CP3" && x.subtopic === "iron_steel").length;
+    const cp3It = baseIssues.filter((x) => x.cp === "CP3" && x.subtopic === "it_industry").length;
+
+    let subRailHtml = "";
+    if (state.cp === "CP2") {
+      subRailHtml = `
+        <div class="scanner-subrail" role="group" aria-label="CP2 Hong Kong local subtopics">
+          <button class="sub-pill ${state.scanSubtopic === "all" ? "active" : ""}" data-subtopic="all" type="button">All CP2 &middot; HK Local (${cp2River + cp2Coast})</button>
+          <button class="sub-pill ${state.scanSubtopic === "river" ? "active" : ""}" data-subtopic="river" type="button">River (${cp2River})</button>
+          <button class="sub-pill ${state.scanSubtopic === "coast" ? "active" : ""}" data-subtopic="coast" type="button">Coast (${cp2Coast})</button>
+          <span class="badge badge-hk">HK Local Cases Only</span>
+        </div>`;
+    } else if (state.cp === "CP3") {
+      subRailHtml = `
+        <div class="scanner-subrail" role="group" aria-label="CP3 industry subtopics">
+          <button class="sub-pill ${state.scanSubtopic === "all" ? "active" : ""}" data-subtopic="all" type="button">All CP3 (${cp3Steel + cp3It})</button>
+          <button class="sub-pill ${state.scanSubtopic === "iron_steel" ? "active" : ""}" data-subtopic="iron_steel" type="button">Iron &amp; Steel (${cp3Steel})</button>
+          <button class="sub-pill ${state.scanSubtopic === "it_industry" ? "active" : ""}" data-subtopic="it_industry" type="button">IT Industry (${cp3It})</button>
+        </div>`;
+    } else if (state.cp === "ALL") {
+      subRailHtml = `
+        <div class="scanner-subrail" role="group" aria-label="Split topic shortcuts">
+          <span class="subrail-label">Split Topics:</span>
+          <button class="sub-pill" data-jump-cp="CP2" data-subtopic="river" type="button">CP2 &middot; River (HK) (${cp2River})</button>
+          <button class="sub-pill" data-jump-cp="CP2" data-subtopic="coast" type="button">CP2 &middot; Coast (HK) (${cp2Coast})</button>
+          <button class="sub-pill" data-jump-cp="CP3" data-subtopic="iron_steel" type="button">CP3 &middot; Iron &amp; Steel (${cp3Steel})</button>
+          <button class="sub-pill" data-jump-cp="CP3" data-subtopic="it_industry" type="button">CP3 &middot; IT Industry (${cp3It})</button>
+        </div>`;
+    }
+
     let html = `
       <div class="section-bar">
         <div>
           <h2>HKDSE Geography Issue Scanner</h2>
-          <p class="section-desc">Daily automated scout of HK Government technical data (CEDD/DSD/PlanD/URA/HKO) &amp; global solutions for DBQs &amp; essays.</p>
+          <p class="section-desc">Daily automated scout of HK local cases (CP2 River &amp; Coast, CP4, CP7) &amp; global industry/hazard solutions (CP3 Iron &amp; Steel / IT Industry, CP1, CP5, CP6, CP7).</p>
         </div>
         <div class="controls-inline">
           <select id="scanRegionSel" class="select-pill" aria-label="Filter source region">
             <option value="all" ${state.scanRegion === "all" ? "selected" : ""}>All Sources</option>
-            <option value="hk_gov" ${state.scanRegion === "hk_gov" ? "selected" : ""}>HK Gov &amp; Technical (CP2/4/7)</option>
+            <option value="hk_gov" ${state.scanRegion === "hk_gov" ? "selected" : ""}>HK Local &amp; Technical (CP2/4/7)</option>
             <option value="global" ${state.scanRegion === "global" ? "selected" : ""}>Global Issues &amp; Measures</option>
           </select>
           <select id="scanScoreSel" class="select-pill" aria-label="Filter DBQ potential">
@@ -920,6 +972,7 @@
         </div>
         <span style="font-size:12.5px;color:var(--ink-muted)">Showing <strong>${items.length}</strong> scouted cases</span>
       </div>
+      ${subRailHtml}
     `;
 
     if (!scannerData.loaded) {
@@ -928,14 +981,16 @@
     }
 
     if (!items.length) {
-      stage.innerHTML = html + `<div class="empty-state"><h3>No scouted issues match this filter</h3><p>Try switching to "All Sources", "All CP1–CP7", or lowering the star threshold.</p></div>`;
+      const emptyMsg = state.cp === "CP2" && state.scanRegion === "global"
+        ? "CP2 only tracks Hong Kong local river &amp; coastal cases. Switch the source filter to &ldquo;All Sources&rdquo; or &ldquo;HK Local &amp; Technical&rdquo;."
+        : "Try switching to &ldquo;All Sources&rdquo;, &ldquo;All CP1–CP7&rdquo;, or lowering the star threshold.";
+      stage.innerHTML = html + `<div class="empty-state"><h3>No scouted issues match this filter</h3><p>${emptyMsg}</p></div>`;
       bindScannerControls();
       return;
     }
 
     html += `<div class="stack-list">` + items
       .map((it) => {
-        const cp = cpMeta(it.cp);
         const stars = "★".repeat(it.score || 3) + "☆".repeat(5 - (it.score || 3));
         const regionBadge = it.region === "hk_gov"
           ? `<span class="badge badge-hk">HK Gov / Technical</span>`
@@ -954,7 +1009,7 @@
             </div>`
           : `
             <div class="issue-angle">
-              <strong>HKDSE DBQ &amp; Evaluation Angle (${esc(it.cp)})</strong>
+              <strong>HKDSE DBQ &amp; Evaluation Angle (${esc(it.cp)}${it.subtopicLabel ? " &middot; " + esc(it.subtopicLabel) : ""})</strong>
               ${esc(it.examHook)}
             </div>`;
 
@@ -966,6 +1021,7 @@
                   const m = cpMeta(c);
                   return `<span class="badge" style="background:${m.color}18;color:${m.color}">${esc(c)}</span>`;
                 }).join("")}
+                ${it.subtopicLabel ? `<span class="badge badge-subtopic badge-sub-${esc(it.subtopic)}">${esc(it.subtopicLabel)}</span>` : ""}
                 ${regionBadge}
                 ${it.aiEnriched ? `<span class="badge badge-ai">AI Enriched</span>` : ""}
               </div>
@@ -1008,9 +1064,23 @@
       state.scanAiOnly = !state.scanAiOnly;
       render();
     });
+    $$(".sub-pill[data-subtopic]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.jumpCp) {
+          state.cp = btn.dataset.jumpCp;
+        }
+        if (state.cp === "CP2" && state.scanRegion === "global") {
+          state.scanRegion = "all";
+        }
+        state.scanSubtopic = btn.dataset.subtopic;
+        renderCpRail();
+        render();
+      });
+    });
     $$(".jump-cp-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.cp = btn.dataset.cp;
+        state.scanSubtopic = "all";
         state.mode = "flashcards";
         state.fcIndex = 0;
         state.fcFlipped = false;
