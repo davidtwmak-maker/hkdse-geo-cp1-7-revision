@@ -21,6 +21,8 @@ Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** 
 
 ## Automated Daily HKDSE Issue Scanner
 - Runs automatically every morning at **07:30 HKT** via GitHub Actions (`.github/workflows/daily-issue-scanner.yml`) and can also be triggered manually under **Actions → Daily HKDSE Geography Issue Scanner → Run workflow**.
-- Scouts **HK Government & Technical Sources** (`info.gov.hk`, CEDD, DSD, PlanD, URA, HKO) for `CP2, CP4, CP7` and **Global Hazard / Sustainability / Solutions Feeds** (USGS, Smithsonian GVP, Mongabay, Carbon Brief, Green Steel & Sustainable Farming) for `CP1, CP3, CP5, CP6, CP7`.
-- Publishes live to the website's **Issue Scanner** tab (`issues.json`) and exports an Obsidian-ready **Weekly Teacher Digest** at `digests/LATEST_WEEKLY_DIGEST.md`.
+- Scouts **HK Local & Technical Sources** (`info.gov.hk`, CEDD, DSD, PlanD, URA, HKO) and **Global Hazard / Industrial / Sustainability Feeds** (USGS, Smithsonian GVP, Mongabay, Carbon Brief, Iron & Steel, IT Industry & Sustainable Farming):
+  - **CP2 is strictly Hong Kong local cases only** and split into **River** (DSD flood resilience, drainage tunnels, underground storage tanks, river revitalisation) and **Coast** (CEDD shoreline management, eco-shorelines, storm surges, seawalls & Tai O / Tseung Kwan O cases).
+  - **CP3 is split into Iron & Steel** (green steel, coastal steel ports, EAF decarbonisation, Baowu) and **IT Industry** (Silicon Valley, San Tin Technopole, semiconductor/R&D hubs & decentralisation).
+- Publishes live to the website's **Issue Scanner** tab (`issues.json`) with sub-topic filter pills and exports an Obsidian-ready **Weekly Teacher Digest** at `digests/LATEST_WEEKLY_DIGEST.md`.
 - **Optional Gemini AI Exam Angles:** Add a repository secret named `GEMINI_API_KEY` under **Settings → Secrets and variables → Actions** to automatically generate 2-part DBQ hooks and 6-lens Merits/Limits/Conditions snapshots for the top 5 daily cases (falls back gracefully to zero-cost deterministic HKDSE exam angles if unset).

@@ -1272,6 +1272,73 @@ kbd {
 }
 [data-theme="dark"] .badge-hk { background: #133532; color: #5eead4; }
 [data-theme="dark"] .badge-ai { background: #362912; color: #fcd34d; }
+
+.scanner-subrail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.subrail-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+  margin-right: 2px;
+}
+.sub-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.sub-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--surface-tint);
+}
+.sub-pill.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+[data-theme="dark"] .sub-pill.active {
+  color: #0b1424;
+}
+
+.badge-subtopic {
+  font-weight: 700;
+}
+.badge-sub-river {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+.badge-sub-coast {
+  background: #cffafe;
+  color: #0e7490;
+}
+.badge-sub-iron_steel {
+  background: #fef3c7;
+  color: #b45309;
+}
+.badge-sub-it_industry {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+[data-theme="dark"] .badge-sub-river { background: #0c2d48; color: #7dd3fc; }
+[data-theme="dark"] .badge-sub-coast { background: #0d3338; color: #67e8f9; }
+[data-theme="dark"] .badge-sub-iron_steel { background: #3b2810; color: #fcd34d; }
+[data-theme="dark"] .badge-sub-it_industry { background: #2c1e4a; color: #c4b5fd; }
 .star-rating {
   font-size: 13px;
   letter-spacing: 0.06em;
