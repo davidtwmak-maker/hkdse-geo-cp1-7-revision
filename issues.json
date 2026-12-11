@@ -1,0 +1,1690 @@
+{
+  "updatedAt": "2026-12-11 09:30 HKT",
+  "aiEnabled": false,
+  "totalCount": 53,
+  "newToday": 64,
+  "feeds": [
+    {
+      "name": "HKSAR Gov Press Releases",
+      "region": "hk_gov",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "name": "HKSAR Gov (info.gov.hk) Technical Archive",
+      "region": "hk_gov",
+      "ok": false,
+      "matched": 0
+    },
+    {
+      "name": "HK DSD / CEDD — Floods, Coasts & Slopes",
+      "region": "hk_gov",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "name": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "name": "Hong Kong Observatory & Climate Policy",
+      "region": "hk_gov",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "name": "USGS Significant Earthquakes",
+      "region": "global",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "name": "Smithsonian GVP Volcanoes",
+      "region": "global",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "name": "Global Solutions — CP3 Industry & Green Steel",
+      "region": "global",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "name": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "name": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "name": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "ok": true,
+      "matched": 8
+    }
+  ],
+  "issues": [
+    {
+      "id": "28646c164fab",
+      "title": "Greensteel Announces Plans for $3 Billion Green Steel Precinct in Wagga Wagga - rdariverina.org.au",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHRQaGFXRGVuWFFiUUxWejc1WFhGMEJyWEZxeUR1VWlwV01EbTRhMjVIUFhINEd3NU9xeHJOaGRveVhIUjZZNXI3Z2xVVlNvaFlES012dW1fellKQUg2VXZhWHBLbDc4NFRJUkJ5emN1VGhkYnpIVm5tVEhDRDdSUUMzbnRCSVBWUEZwNFpBS1B4SDV6VkYxOFBYQjczczZiRWNKUk9keGMyRGVvNzl5SWMwT3RGZVRGUkVF?oc=5",
+      "summary": "Greensteel Announces Plans for $3 Billion Green Steel Precinct in Wagga Wagga rdariverina.org.au",
+      "published": "2026-12-11",
+      "source": "Global Solutions — CP3 Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "score": 4,
+      "signals": [
+        "Quantitative Figures",
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "green steel"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-21",
+        "c-23",
+        "e-17",
+        "e-19",
+        "e-21"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors (agglomeration, R&D, port/market, policy) driving this shift. Part (c): Evaluate whether green upgrading / high-tech transition balances industrial competitiveness with jobs, capital cost, and environmental regulation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "8456d2b4bff7",
+      "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
+      "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
+      "summary": "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar project is cutting them off from the mountains where they rebuilt their lives, according to a grassroots environment and community assessment. “Our culture is in the trees",
+      "published": "2026-12-11",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "eruption"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "1494fe1a5389",
+      "title": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
+      "url": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/",
+      "summary": "JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by prolonged drought. “Statistics for November over the past five years show that rainfall is the most frequent disaster,” said Berto",
+      "published": "2026-12-11",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP2",
+      "cps": [
+        "CP2",
+        "CP5"
+      ],
+      "score": 2,
+      "signals": [
+        "Cross-Topic (CP2 + CP5)"
+      ],
+      "keywords": [
+        "flooding"
+      ],
+      "relatedCards": [
+        "c-9",
+        "c-10",
+        "c-15",
+        "e-9",
+        "e-11",
+        "e-14"
+      ],
+      "examHook": "Part (a)–(b): Explain how urban runoff or coastal wave/surge processes elevate flood or erosion risk. Part (c): Weigh hard engineering (storage tanks, seawalls, channelisation) against soft/ecological measures (sponge city, river revitalisation, mangroves) using cost, side-effects & extreme-event limits.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "d84483da3ee0",
+      "title": "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia - https://megaproject.com/",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0VNNnUxMXpEZTdOa1BxLURZcGxadFl2NThmcVluY3BpQTZpc1ZiMjkzV0dqNDRQZFhqdVd3aVFYOVZnRk4tbEh6dll3SVI2VjZGNXF3WEI1ZXFXb0RnQWRoUW12MkJaMDdLWVBfVXFVVFdHNzhvdkxJRXhqMzNZZ09MNno3dElzamZ3aElCVHhBUlNoZUFzY011cENta2xXVVdUVDRDTjZwTEtjb1ZR?oc=5",
+      "summary": "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia https://megaproject.com/",
+      "published": "2026-12-11",
+      "source": "Global Solutions — CP3 Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "electric arc furnace"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-21",
+        "c-23",
+        "e-17",
+        "e-19",
+        "e-21"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors (agglomeration, R&D, port/market, policy) driving this shift. Part (c): Evaluate whether green upgrading / high-tech transition balances industrial competitiveness with jobs, capital cost, and environmental regulation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "57540ae1b57a",
+      "title": "PepsiCo uses sound to assess soil health for regenerative agriculture - FoodNavigator.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVg0cUhGRFFyQUw0eTZzLXd4SmY0MWdjTW56alllSFg3UzBNVDhwV3o1bWVURGE0ZTNmejlkTkowX1FnUzFTRVNUNE5ON2t3LU5vRzJLNUZoMzM3ZkdwV0E0U0ZtXzJBeE9uRG1BTi1OMUpiejZ4SWpKOW1uSGs2YWNlMjFHQlJuZXVQcFNUQTlvUm1vemdUTGFyQnYzUFNzVXRhRkVlc0kwYnhYLU1LMzZ1QnY4QQ?oc=5",
+      "summary": "PepsiCo uses sound to assess soil health for regenerative agriculture FoodNavigator.com",
+      "published": "2026-12-11",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "d0973889a9f8",
+      "title": "Scientists predict when to plant native nuts in Southern Africa",
+      "url": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/",
+      "summary": "Scientists studying indigenous crops recently completed a study to advise farmers on the best time to plant bambara groundnuts, a neglected African crop. Such underutilized native plants have the potential to diversify crop production and improve food security in Southern Africa.",
+      "published": "2026-12-11",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "food security"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c1c18b0270b7",
+      "title": "Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon",
+      "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
+      "summary": "The sky looks slightly overcast, but there are no signs of rain. Efraín Alvarado walks through his chakra — a traditional agroforestry system — in the Kichwa community of Santa Rita, in Napo province. A breeze carries the scent of fruit trees, while bird songs echo across this part of the Ecuadorian Amazon forest. Here",
+      "published": "2026-12-11",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5",
+        "CP6"
+      ],
+      "score": 2,
+      "signals": [
+        "Cross-Topic (CP5 + CP6)"
+      ],
+      "keywords": [
+        "agroforestry"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c0ed9e3cc84b",
+      "title": "In Brazil’s burning Amazon, residents take a growing role in fighting fires",
+      "url": "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires/",
+      "summary": "When governments fail to stop the flames, Amazon locals take the front lines.",
+      "published": "2026-12-11",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "75325f6e627f",
+      "title": "DNA from soil and streams reveals how life rebounds in a restored rainforest",
+      "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
+      "summary": "In El Silencio Nature Reserve in Colombia, rangers occasionally stumble upon a paw print freshly pressed into the damp rainforest floor, a rare sign of an elusive animal like a jaguar. On the luckiest days, they spot a big cat in action as it lopes through the trees. These chance sightings bode well for this […]",
+      "published": "2026-12-11",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "rainforest"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "48d5f959bd22",
+      "title": "Greensteel Australia to build $2 billion green steel plant - GMK Center",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUTE3Mk5BNjlOSl9TRWMyejBWZTJNemQyZ1dqY0c5Y3NXNW1GRVFLOTdQX0RBU2dNbUdCUFd0a3Z4WXpWYzlIbEtiQ3FkMWstTnVwRVZTNk9FaDBMV3hiS2cyd1cxMEpEei1IY3g4M1ZvVWxpVER1U0sycnJZU3FmTWNvS0liNDVxWnprLW5R0gGTAUFVX3lxTE5DenlBaDdBUVdRb21SUFZpOERHdzZESE9mQXJ2Vmx3QkptaXY4Si0taHRVVkpBN19zWGtvdWhhMlVKdWlKeGd0VUUyMWVSNmtpR3VOeFM3YmI0NzV0ZWNfVTJVdklYa2lXdi1rQVlXaW55TVVTUk5CMEJpUFJMYVVOYlZzQ1huMEc4alotNHZpdTFyWQ?oc=5",
+      "summary": "Greensteel Australia to build $2 billion green steel plant GMK Center",
+      "published": "2026-12-10",
+      "source": "Global Solutions — CP3 Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "score": 4,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "green steel",
+        "steel plant"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-21",
+        "c-23",
+        "e-17",
+        "e-19",
+        "e-21"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors (agglomeration, R&D, port/market, policy) driving this shift. Part (c): Evaluate whether green upgrading / high-tech transition balances industrial competitiveness with jobs, capital cost, and environmental regulation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "010f35e86715",
+      "title": "Meranti Green Steel moves forward with $1.5 billion low-carbon iron project in Oman - Yieh Corp.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcTZWUkRfYU5rcHZ5a1BkQTJhaEdwZnpLc0lqSDM4V0h4cnpXeDdUOUFqV3A0bklOZ3R1akFwVXNDd0Y2bGw5eTRITGlRRzNwR1Y5WkE2TDdoSUw2Nko3U2FORVhFM0JiTDE1Ymc3djNzV2Zra1p3ZDZmU0x3ck54LW1DdFhHTTBobzg1dEJXaDZDWGtUazNISmhPeUtWZk9qYl9IVHI1NmlZNDNNSEtwRXdsVQ?oc=5",
+      "summary": "Meranti Green Steel moves forward with $1.5 billion low-carbon iron project in Oman Yieh Corp.",
+      "published": "2026-12-10",
+      "source": "Global Solutions — CP3 Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "green steel"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-21",
+        "c-23",
+        "e-17",
+        "e-19",
+        "e-21"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors (agglomeration, R&D, port/market, policy) driving this shift. Part (c): Evaluate whether green upgrading / high-tech transition balances industrial competitiveness with jobs, capital cost, and environmental regulation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "2cf3c1a69011",
+      "title": "Donalam to invest in green steel production with up to 24 million euros in EBRD financing - The Diplomat Bucharest",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3VXekozbmVEUlpGNHFqYmppbkkxbFlZT1R6di1aMzZSMkhOWE1kWnhKdGYxeGN5TlIxVU1wX3NPQ1dOWGItRUJkbU1LMmhDMzYyZGV4Q21tYUx6VEVqUldSYmxpTnJrWThUM09FbVBBUFlaTzdnQ3ljTncwb25LYkpYdFE5MjA4MDh4ZGlCTVVUX0RvWE1SSlNUWmhmLUo3b1AwZjFmMjZsNHIwWHEwYlVCUHdwTnhmY3VQWC1yXzVWeHBLS2VR?oc=5",
+      "summary": "Donalam to invest in green steel production with up to 24 million euros in EBRD financing The Diplomat Bucharest",
+      "published": "2026-12-10",
+      "source": "Global Solutions — CP3 Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "green steel"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-21",
+        "c-23",
+        "e-17",
+        "e-19",
+        "e-21"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors (agglomeration, R&D, port/market, policy) driving this shift. Part (c): Evaluate whether green upgrading / high-tech transition balances industrial competitiveness with jobs, capital cost, and environmental regulation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "61bdf6c62b52",
+      "title": "Meranti Green Steel signs investment and land agreements for $1.5 billion DRI and HBI project in Oman - https://megaproject.com/",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTF9iMU5ndEdENDZqRmR6NW12MUdESXMtRVptdnpMV00ydlN0SVZCdGxlLVpsbUZHOEYyelNRV3NiSldsRjBWcFRUTVFPaDBHM3lTTU1fdUI2eVliT0puVFBVNTdib1dWOE9seDk5VjNjOV9MR3NRMjhQcEhHLU5HY1lQaVVkUTJSOG4tOUVjakI1Ul9MV3VTXzM1M01FZmdOOXEyUzlUQXFMYjBFc1gtXy00NmZNVnhxWGFDYXFHMjVtNGctQVpmVS13eFZHVWFk?oc=5",
+      "summary": "Meranti Green Steel signs investment and land agreements for $1.5 billion DRI and HBI project in Oman https://megaproject.com/",
+      "published": "2026-12-10",
+      "source": "Global Solutions — CP3 Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "green steel"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-21",
+        "c-23",
+        "e-17",
+        "e-19",
+        "e-21"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors (agglomeration, R&D, port/market, policy) driving this shift. Part (c): Evaluate whether green upgrading / high-tech transition balances industrial competitiveness with jobs, capital cost, and environmental regulation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "fd02912eecb2",
+      "title": "OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture - FoodBev Media",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ2xySWlvOEQ3OE5LTDVHTG1uVlFsXzUxWmRESnl6TUc1V0VqMHl0bldteEM0Tmw1QUN2RHlnOHB3dVNyZ01HVDQtLWRFUkswa2pNVjRpTjRSNFhNd1hWZ3hWSVIycWNZNjZqbWc2MXVFak40U2NTM3VyYVpZc0lLWi1EMHRmcE93TzVEaTFjZkQ0N0lkZlEyeF9USUtORGFPR0k3Q2F4UHo3Rl92cWxJ?oc=5",
+      "summary": "OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture FoodBev Media",
+      "published": "2026-12-10",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "ca05219b8069",
+      "title": "ofi identifies for first time 745,000 hectares of cocoa farmland under regenerative agriculture in new Cocoa Compass report - Farmers Review Africa",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQejBQcU9ndmI4Nzh2SGZ6U0M0dzFSbk1ZTHRrRzhIVWlzUWtLQUp2LXhRNHEzbGhlczYwMDdBR1Q5d3dmMTUzdjRucmZDc29PVjZfSGZPX3JvTEdJSjZ0cHBRN21ydUNaLTMwTlg3ZVZha3lOcHlHTnZ3T0Fibzd5M0RadGRSODVvT1c0V0tjNjNBYnpBaDh5RUNKamZoQTVJenRNempWVnBkM0t2TlVPZDM0MnB1VEhuRlR1NE5lOFFNWFFLb3RqMGpJMVdlUWw1eXRuWXlLQVBPbEYzQlcwVm80cldVYVN0Z0FB?oc=5",
+      "summary": "ofi identifies for first time 745,000 hectares of cocoa farmland under regenerative agriculture in new Cocoa Compass report Farmers Review Africa",
+      "published": "2026-12-10",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "0ab217281a11",
+      "title": "Ghana could earn millions from verified reductions in deforestation",
+      "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+      "summary": "After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an international scheme. The finance will flow through the LEAF Coalition, a partnership of governments and private companies that can now buy carbon credits recently issued to Ghana to",
+      "published": "2026-12-10",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "deforestation"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "314dd089e754",
+      "title": "Mars & Danone: US$2.8m for Regenerative Agriculture in Dairy - Sustainability Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1NBYXFtaVJKLVhwYkltN3N0bFVySXlpcmpRZGFmZzl2WnZkeGotbnNWa0JxM2Qwb3RQWlp2eGN2ODR4WHBNTzZXd3QyeHptb2FXZmVtR3BkdGloRzE3OURMQjFIY01KUFdkM1VhODY5ZlRlVl9pVkR1eE5QNjZpQTg4Sk1lMmJzQVgtQTljN0FDLVJIQWVCY1dyY1JCRTFScGVldHNtdW5VUUFVUVdqSC1QNnZaU3pJ?oc=5",
+      "summary": "Mars & Danone: US$2.8m for Regenerative Agriculture in Dairy Sustainability Magazine",
+      "published": "2026-12-10",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "26abffa01cb7",
+      "title": "UN land report: Five key takeaways for climate, food, nature and people",
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+      "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climate, food, nature and people appeared first on Carbon Brief .",
+      "published": "2026-12-10",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "desertification"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c9312008f748",
+      "title": "Malaysia touts palm oil-derived coolant that could help data centers cut water use",
+      "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
+      "summary": "KUALA LUMPUR — As concerns grow over the vast amounts of water consumed by Malaysia’s expanding data center industry, an unlikely solution could emerge from one of the country’s most important agricultural commodities: palm oil. Researchers at the Malaysian Palm Oil Board (MPOB), a government agency that promotes and d",
+      "published": "2026-12-10",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "palm oil"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "b361e3d312a9",
+      "title": "China Merchants Shekou wins tender for HSITP in Northern Metropolis, with total investment of HK$2.6 billion, further advancing its “Rooted in Hong Kong” strategy - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQeTJ2WHhUWF9UbWNCOTI3b2QyeDlwQzFLd0VrUFRtczZZcjhRR3hBd1ZHY2JKNGhPd05YamFyUkNybUQyMFFtSDZxc3JYUTI5OVN2Ylcwa3hLX1F6RUxNcU1QaU9rZms1OU1oVmx2QzFsY0M5RTFreHV5NVAya1c3a1Fqc1VQTDZPbFBUUmVtaFRvWUc5bTN6S3cwWGpHcDlxS1NfQWNNbW11VWo3Z2VwRGJuNnV4WnUtQVROOWE0LVhIdWRJUDNQc05tLUNxV1dYa2t0WHFxaXBrQTc1REEzb1ItTHBGRUFQUVUyMVdxNTQwTXU1RnNiWEdaU2x6cjZhUG81Z1VCaWd5ZzZ5TG1zTEpJZVB1c1A5OFBIQThPLWhUWlJoM2NsUGdRbFhGcGQ1elBabEpNdw?oc=5",
+      "summary": "China Merchants Shekou wins tender for HSITP in Northern Metropolis, with total investment of HK$2.6 billion, further advancing its “Rooted in Hong Kong” strategy TradingView",
+      "published": "2026-12-09",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "score": 5,
+      "signals": [
+        "HK Gov / Technical Data",
+        "Quantitative Figures",
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "61eb4d8e28a9",
+      "title": "Mars, Danone USA Partner on $2.8M Regenerative Agriculture Program for Dairy Farmers - Food Engineering Magazine",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRzBjcGI5UmRPVzhmV2J4d2VscExUNVRTZlJMa3NWUTc0VkVlRDctX1dEaF9oVnJrR18taC11a0dtek1BNHBEeHh4aUNfaUhoc2tmaUM4akRNY0dqYnhrWlIxNk9Wa2V1LU1aLUMyb3F1SVJybjNCQm1LX0VBM19EZGF1RlVST1BvdFlPVnp0cXM3V3lxUWk4Z2xsbjVWM1hyWEZGd2JiZlRlWjdMeVU5Tks3LV83R25aUG5wY3FEVExWOGRhNU9GcFpNMnE?oc=5",
+      "summary": "Mars, Danone USA Partner on $2.8M Regenerative Agriculture Program for Dairy Farmers Food Engineering Magazine",
+      "published": "2026-12-09",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "02aa06d7fcd5",
+      "title": "Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa2dobUNLbDNZVzJPMFFhQlVNOHNMYTNhNHVQWWp0QXNVWGpqUlBYakMyNDBvdTdaM2gzOHlGdW5tOUY3c2paZTFBbHczX2NqUzUyMkotRHBIZ1JfY0FzOFJoMDdKUEJSX0toR3BBTFVNTENlcm5tTnVDdER2Z3hOTjQtVEd2VzVybnRHdENGNmFoTWQzYzY1VHRzbFdxU19xeHNUOXlma2dNZ29scWVNdFBQeG96UkJQVDNFWE90OTBsTU9yZUdCc1BkQW8xUQ?oc=5",
+      "summary": "Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong The Standard (HK)",
+      "published": "2026-12-08",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "5970c9593338",
+      "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+      "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called… The post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Carbon Brief .",
+      "published": "2026-12-08",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "climate change"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "d25dc591fdee",
+      "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+      "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+      "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be… The post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 appeared first on Carbon Brief .",
+      "published": "2026-12-08",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "sea level rise"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "d63a7ab869bc",
+      "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
+      "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+      "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim… The post Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next appeared first on Carbon Brief .",
+      "published": "2026-12-08",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "climate change"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "7ad9a38025fa",
+      "title": "5 bidders pay HK$1.2b for sites at Northern Metropolis tech park - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT0RRc1lqdldTemQ2TllzX3dYNng0dDF4ZkhONWZPZ0tNcjBaOHNkYWdKTDQ1a3IwQXVDYnhSdnZfLXJ4a25YY2NMdHVTNkRjc0RYOVdkajYzbHdwNlo2LU1seVVSajJud2JHOHhpdk1hWVNMYTJyMElSYzRVRmlTYnQ0S3k5dDE4TExpc0xSNGFlTTFDbFB5Y0NJdG1OT0xodFIxNkVtdlpMQWI0ZUFkMGwtLXRwamhjY2ZjMmx4aTliUGpVSG5RbzhNWF9BN3BtTlHSAdIBQVVfeXFMTkJvZXY3UXhWYTZoMmRTZ3pzajkyZkFsTV9SaVc0c2htNklrRElxTHE5TnBVMFkwSWdiaFFsNlpJN21OeTFwNlZKOEU3ZUZhbkF3bFlDQnNwaEM0ZDRRZGtsbUZleW4zQ1UxLVBxakhCT1VVQ1g3UlkyLTdqVnhMajNSU2VZTVhzUURHcEJ4cEk1QkRLZm1CN20xZTh4bmFmckFnZGdxLU9Ob0F3c05keGhpalZfeXdKYXQ0ZDFrZ0h1NFM3YVltblBhQlF6SFBpbTZn?oc=5",
+      "summary": "5 bidders pay HK$1.2b for sites at Northern Metropolis tech park South China Morning Post",
+      "published": "2026-12-07",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "4e52f4eab044",
+      "title": "USDA Raises Regenerative Agriculture Pilot to $1 Billion for 2027 - Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WUDZOakNKdlZ5d1dFeXNPbnR4c185YWxWcTZtaVU0OGRPUms4UF95cnFsM1E2Sl9aVzZkdmxLZEg3VXV6OE1PYWNBOHZTbWFsd19PZEtQaERVN1RjSllr?oc=5",
+      "summary": "USDA Raises Regenerative Agriculture Pilot to $1 Billion for 2027 Oklahoma Farm Report",
+      "published": "2026-12-06",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "b335fb311048",
+      "title": "Hong Kong’s ESF weighs campus bid in Northern Metropolis as site nears roll-out - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDU3MjZkRHRWakdoaUUwRHdKWWV1WWZhTHI0WDhlZGFWa0twZFVQN0xHdGhLR2xmNVB0VTlxUTVQQTBhbWM0b2RXNEtLZmxWRXh6WklsdWl6dkM0dUtNemYzRjNhUGd5Q2xjYmkySEhZWUtsbFluTnBsZF9MOFVHNUdZN2lRUDhSQVJlN2VLRnhxUEVsSWx6bWh1SWZGV3ZObDJvaHQzN04tQTFwb0h3OG5fYjF6OTBZY1Uwd2xVbklYUHB5VUtuN1pUcmFERW0tZmZMQXRB0gHWAUFVX3lxTE5MMmR1SkptQlFsWVZ1c2liTWdfYmlTdUxsUzFvZkZmeEJvcHEzTENmc1Y0ZEJVZ01XdXVNbzdoaWNtV3pSVE4zMjlMY2hwb1lRRDdNcVdfOVhYN1pMOGdHdHl5czBvaFZaN05rb2xaQlBKc3NoNEczblZnQksxUGpZWjlKa2JCTVNsRTRLc0VCbUxzbGVWMzF0SzA0UkgwbzIxTjlnT2V5UGVWSDNqSG1EQ1B4NGV4NUUxV1IzRzh2Znh0VUh6YjNYVGN1U1l2RTVWZkxDSXc?oc=5",
+      "summary": "Hong Kong’s ESF weighs campus bid in Northern Metropolis as site nears roll-out South China Morning Post",
+      "published": "2026-12-04",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "6e90d9306459",
+      "title": "Hong Kong’s CLP pledges enough power to fuel AI hub, Northern Metropolis - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORVo3cndnRWYyQmNJbE8yR0h5ODctcFhMYktHOThJdWx5TXUwUi1BVnJSRXh5dFVJZ09aR1JkM3dEM0JzWWI5c2ZQZE9ENFFGQm5UMzdfaVI3bzZwNW84UVZ3T2dnYlVBYmhZNEE0U0RJZGh4bU5zek9pM2otOVZ3YVVGMTByR1hmMHF4RG9sMHk0a3hRT2F2WC1zQkRaT3RQQXotLWc1cEVTRnpTVVNjdktoWDR0d3EyUWlPWnVNWGRwc3NoTlBTQjZEWDZ2U3hwX1VVNDdUNEU0alJqYkRtdjFXZjVRZ9IB5gFBVV95cUxOczl4eFJIbUdFbERuSjRfMnhpc3JveWtXWUU5SHpsZVh0Z09objhZWnFBd084cU9jQUk2a3ZPN1JCRndQUGVxOTQ4V2JQRnB0a2VjUGpPYnp2OGhocmJKY1NSeV82SkU2aFp4M29pUjFDd1ZYcEw5cjRVWE9VQVM3T2JLTjFCdWxXWHdxQ0dRTXRFdTJXTUdQTU9uNkdNbG9yZk4tVTRzSlo1Sy1ZSTUzNlRSRTRJZnhrcHY0NHhlOGdCcXNoNlc2Qm1JLTd0SmY5a3EtMWZULUhBbHRSTkdEdUFxYktkUQ?oc=5",
+      "summary": "Hong Kong’s CLP pledges enough power to fuel AI hub, Northern Metropolis South China Morning Post",
+      "published": "2026-12-04",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "49b181d99723",
+      "title": "Hong Kong Observatory to launch AI-powered cyclone probability forecast next summer - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelhIckU2X3U4Wmg1NEtwTmRKU1A2UmJWS0JhQVNmYnNFNWVCa1d5WjhaXzF0cGRIbkR5THpvVEdkLWRkdnNId3RsU1VTenFYR2NLRU5UbDRJZUxGSWUyNXRnSUwtRVRCZTlsdXY2VC1CTFpxTE1US0JGb1ZpYnhTcnRTXzdra1IwZmN0NFJKYmFUMUpEQkJOM0dXNkpuWVZsZjFVRW8tS0ozQ1VsaE5ZWHFxVQ?oc=5",
+      "summary": "Hong Kong Observatory to launch AI-powered cyclone probability forecast next summer China Labour Bulletin",
+      "published": "2026-12-03",
+      "source": "Hong Kong Observatory & Climate Policy",
+      "region": "hk_gov",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "hong kong observatory"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "a4cb4e29174d",
+      "title": "Mayon (Philippines) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity",
+      "url": "https://volcano.si.edu/reports_weekly.cfm",
+      "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 24 November-2 December. The seismic network recorded 3-15 daily volcanic earthquakes and 2-19 daily rockfalls. Sulfur dioxide emissions averaged 1,766-2,652 tonnes per day. Emissions rose as high as 450 ",
+      "published": "2026-12-02",
+      "source": "Smithsonian GVP Volcanoes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 4,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "volcanic",
+        "seismic"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "20549ef45821",
+      "title": "M5.2 Earthquake — 33 km WSW of Nanwalek, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
+      "summary": "USGS Significant Event: Magnitude 5.2 earthquake near 33 km WSW of Nanwalek, Alaska. Focus depth: 69.7 km (shallow). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-12-02",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "earthquake",
+        "tsunami"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "e20426782ddd",
+      "title": "Ambae (Vanuatu) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity",
+      "url": "https://volcano.si.edu/reports_weekly.cfm",
+      "summary": "The Vanuatu Meteorology and Geohazards Department (VMGD) reported that minor eruptive activity continued at Ambae during November. Persistent volcanic tremor and continuous volcano-seismic events were detected. Satellite and webcam images as well as visual observations indicated ongoing emissions from the active vents,",
+      "published": "2026-12-02",
+      "source": "Smithsonian GVP Volcanoes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "volcano",
+        "volcanic",
+        "seismic"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "a3fb84a6c09c",
+      "title": "Great Sitkin (United States) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity",
+      "url": "https://volcano.si.edu/reports_weekly.cfm",
+      "summary": "The Alaska Volcano Observatory (AVO) reported that there was no discernible movement of the thick flow in Great Sitkin?s summit crater during 21-27 November based on satellite images. Occasional small volcanic earthquakes were recorded. Cloudy weather conditions obscured satellite and webcam views. The Volcano Alert Le",
+      "published": "2026-12-02",
+      "source": "Smithsonian GVP Volcanoes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "volcano",
+        "volcanic"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "b57fd923a304",
+      "title": "Kanlaon (Philippines) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity",
+      "url": "https://volcano.si.edu/reports_weekly.cfm",
+      "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported continuing eruptive activity at Kanlaon during 24 November-2 December. The seismic network generally recorded 1-18 daily volcanic earthquakes, including four periods of tremor lasting 3-28 minutes on 26 November. Sulfur dioxide emissions ranged ",
+      "published": "2026-12-02",
+      "source": "Smithsonian GVP Volcanoes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "volcanic",
+        "seismic"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c06b9a3a2d26",
+      "title": "Kilauea (United States) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity",
+      "url": "https://volcano.si.edu/reports_weekly.cfm",
+      "summary": "The Hawaiian Volcano Observatory (HVO) reported that the eruption within Kilauea?s Kaluapele summit caldera, characterized by incandescence, intermittent spatter, lava fountaining, and lava flows from vents along the SW and W margins of Halema`um`u Crater, continued at variable levels during 23 November-1 December. Inc",
+      "published": "2026-12-02",
+      "source": "Smithsonian GVP Volcanoes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "volcano",
+        "eruption"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "6154c7c1e8a3",
+      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+      "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+      "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate… The post Climate change has made powerful El Niño ‘6.5 times more likely’ appeared first on Carbon Brief .",
+      "published": "2026-12-01",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "climate change"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "09b9be2915c7",
+      "title": "M6.8 Earthquake — 3 km S of Nueva Palestina, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+      "summary": "USGS Significant Event: Magnitude 6.8 earthquake near 3 km S of Nueva Palestina, Mexico. Focus depth: 127.0 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-11-30",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "earthquake",
+        "tsunami"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "6e4d2e11666e",
+      "title": "M7.4 Earthquake — 295 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+      "summary": "USGS Significant Event: Magnitude 7.4 earthquake near 295 km ESE of Attu Station, Alaska. Focus depth: 10.0 km (shallow). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-11-30",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "earthquake",
+        "tsunami"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "2b347574b643",
+      "title": "Northern Metropolis to boost housing supply, success relies on university towns - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjdUMW9oWFVCdHVzeHVaQnQ1ZjlsRGFTUFN6Y1hqT05EaDNlekkxQkwtMHphZ1YzTGRKRFZkb1JnMG5HN2Zsa1NMc1lJQWJYZXAxeTJnZlMyNVdGLUxxYnZwdlFYUHVEaXRRMnJiYkhDSm5nbUpJd0ZBWk9hNzBOd1pVdkZOV2RUbUxiOWRyMUJ2OFJTbUUtMDdRR3NFLU5VeUNyM29FbjhQNEJZSkFIeURBcG5YbmVCeXfSAboBQVVfeXFMT1J0LXFHRTgzTEVlNmNaSzNlZEFkNmZ1dktVWnFIOWMySzQyQmhsUUoxSEZCMklZTmxVaWgzZlNrdlZUYlJMZHIwenJtaXA2Q0xzYzZUUGV1cllUUFNiLUdYZTZoMVBKaGNDT0xQYlBkSmQyeVJRaFdtTE5DQlhYcGxBUjY4MG9TYld3Z041UzZNRTB5ZHctcnVOQkprdlJya2Y3NmN6VTd1MjlkWUI5M3hIVGNwWDlBZVBn?oc=5",
+      "summary": "Northern Metropolis to boost housing supply, success relies on university towns South China Morning Post",
+      "published": "2026-11-30",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "58f6bf0ba361",
+      "title": "Hong Kong Northern Metropolis investment targets housing and technology growth - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMThiZGFCT240YnBUQzhCZnE2QS1jY3phX044Z09zSFV6Z3R6aUpzdWVmNzJhOHdwTXdfbi1KVWJQdEVNem9kSjJXNVY1ZU1oZTZaWDB3Z1pVa0g2NVF4VHdQcldISWxzYXhTWXZaRE04aDlmcUl0Qm9wazB0V3FBTVZzWDQteEdSVjZN?oc=5",
+      "summary": "Hong Kong Northern Metropolis investment targets housing and technology growth Beinsure",
+      "published": "2026-11-29",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "score": 4,
+      "signals": [
+        "HK Gov / Technical Data",
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "95e80b9d0adc",
+      "title": "M5.01 Earthquake — 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "summary": "USGS Significant Event: Magnitude 5.01 earthquake near 5 km SW of Manhattan Beach, CA. Focus depth: 12.8 km (shallow). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-11-29",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "earthquake",
+        "tsunami"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c25a67ea2b2c",
+      "title": "M6.7 Earthquake — 62 km NNW of Yelizovo, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+      "summary": "USGS Significant Event: Magnitude 6.7 earthquake near 62 km NNW of Yelizovo, Russia. Focus depth: 191.0 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-11-28",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "earthquake",
+        "tsunami"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "68f782389343",
+      "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
+      "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
+      "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by… The post ‘Sinking’ African megacities will expose seven million people to flooding by 2050 appeared first on Carbon Brief .",
+      "published": "2026-11-28",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP2",
+      "cps": [
+        "CP2"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "flooding"
+      ],
+      "relatedCards": [
+        "c-9",
+        "c-10",
+        "c-15",
+        "e-9",
+        "e-11",
+        "e-14"
+      ],
+      "examHook": "Part (a)–(b): Explain how urban runoff or coastal wave/surge processes elevate flood or erosion risk. Part (c): Weigh hard engineering (storage tanks, seawalls, channelisation) against soft/ecological measures (sponge city, river revitalisation, mangroves) using cost, side-effects & extreme-event limits.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "1a1f562ec08b",
+      "title": "Green steel with F‑gas free substation technology - omterra.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43SmpGSXQ5aG00Y3FjdU9UcHREa0FFUVZYUFpRUzlZbWxfeXhlN1dzUlgybm1kY2lBakhGSk5TTEhtVGdEM19qTzZrb280LVVVRnk0M2RHUWJibnJjcDFkdXV5MnZVZGhqLWZKOUFnRVlYY01UX0N5MHgweHRwZw?oc=5",
+      "summary": "Green steel with F‑gas free substation technology omterra.com",
+      "published": "2026-11-26",
+      "source": "Global Solutions — CP3 Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "green steel"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-21",
+        "c-23",
+        "e-17",
+        "e-19",
+        "e-21"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors (agglomeration, R&D, port/market, policy) driving this shift. Part (c): Evaluate whether green upgrading / high-tech transition balances industrial competitiveness with jobs, capital cost, and environmental regulation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "582cda430233",
+      "title": "Pennsylvania Opens Regenerative Agriculture Center | Conservation and Renewable Energy News - Lancaster Farming",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcE5vcE5oRkdrU2dvUERQdnVmNzQ1ejRfZXVuMm9DaER3OEZyWkNaLUxsRGhvaGxublZHdXhaVVgydU5OTlQxSU5WVGNYY3NrOXYtbWtjOW1ZZXhGVGkwSVd3MmlGb3JqUnlXa1QyRDY0RmMyN2Ezc3dVWWcyWGpaOWlxOG9PRG5hSkctT1FwTU1LTlhQVWhEdkdzNnpuZ1A5UHAyV0FVMk1HQTZlNjBsMzB0bjllVGRBT2Z2VS1lRnZxWWZuY3J5dUU5S25BTjh4TXhoZFM5czNvbXljRXFKejdkdVBNOTBQQUVUd1hmVEk?oc=5",
+      "summary": "Pennsylvania Opens Regenerative Agriculture Center | Conservation and Renewable Energy News Lancaster Farming",
+      "published": "2026-11-26",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5",
+        "CP7"
+      ],
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation",
+        "Cross-Topic (CP5 + CP7)"
+      ],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "f2e1af4a938e",
+      "title": "Media reaction: Who is to blame for COP31 ‘failure’?",
+      "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
+      "summary": "COP31 came to a dramatic close last weekend when a coalition of nations rejected the proposed “Antalya pact”, citing its… The post Media reaction: Who is to blame for COP31 ‘failure’? appeared first on Carbon Brief .",
+      "published": "2026-11-26",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "cop31"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c56641e3cbd2",
+      "title": "Goldman Sachs Cuts Hong Kong Home Price Forecasts; Northern Metropolis Farmland Becomes Key Developer Leverage; Top Picks Henderson Land, Sun Hung Kai, Sino Land - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTejJOSUp3X1dNYlJqQ2NSbDlKa1YyOE1IbGJnTHhGMnZyUU5MeHNvZG10dGxmcGt6Sk15c3c2akJYS2JCWXVqMkdrYngtWENTMUdFZTNhc1ZpUW1QdXh6ckZnbkYxcjEyZ0l6YXl1QXFFUVZNYkE?oc=5",
+      "summary": "Goldman Sachs Cuts Hong Kong Home Price Forecasts; Northern Metropolis Farmland Becomes Key Developer Leverage; Top Picks Henderson Land, Sun Hung Kai, Sino Land BigGo Finance",
+      "published": "2026-11-25",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "e81c0863f68d",
+      "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
+      "url": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
+      "summary": "Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live… The post CB Live: Carbon Brief journalists discuss key COP31 outcomes appeared first on Carbon Brief .",
+      "published": "2026-11-25",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "cop31"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "f952154ce061",
+      "title": "Food, drinks majors sign regenerative agriculture initiative - just-food.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObm9fN01qS2I2SHN2R1ZQNnJMX2NnMHRqeXE1cDN4OU1tbXR4ZUQ3cEd1bS11REZaN1YxMmktaDJzeWxEUDQ2dkhWNmVvd3lSczctdnZQM3BKOXpDemZlTzJaTDJZVzVzaGdCdzNDZ0VwVHVsbVQ2bG5yTExkdEw3UTJaRTRveGltRGNzYUE0X0ZoTlJqSVE?oc=5",
+      "summary": "Food, drinks majors sign regenerative agriculture initiative just-food.com",
+      "published": "2026-11-17",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "fa98a0bcf4cb",
+      "title": "Hong Kong bakes in record October heat as latest-ever Very Hot Weather Warning raised - Hong Kong Free Press HKFP",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3FTa1BtRTQ4VlBPM1Vld0ZNTnhXc2lQZzE3cV8tRl9TNFVjWTZlVC0yZWxZRTdBYXB5SlFVWHI1cVNzeGtRSVUxc3RPaXV5WkVEc2ZUWVVQaEp4N3pxeFczN084cG43aXBLYnJOVWRhNFU3MDVuS2otMzFfTExNZzZMRHZuZno3eFRFT1JucXZRSV9zd1ZHRTkwcndWcHRvSzFsRWxXYzZFY2l0bTRfY1l2aEhUQWg2a1FQNg?oc=5",
+      "summary": "Hong Kong bakes in record October heat as latest-ever Very Hot Weather Warning raised Hong Kong Free Press HKFP",
+      "published": "2026-10-21",
+      "source": "Hong Kong Observatory & Climate Policy",
+      "region": "hk_gov",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "very hot"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "1d480b90b467",
+      "title": "For Hong Kong, climate change is no longer a distant headline - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTRtTklDcWRFUnNnRUJrc1Y0VlhRUzhuM0pPaWJLbFNsaTBoQzljcFZrOUtHeTJnWHAzMy1kZXJPVlhQQUhsS05GeUhnNHNSeG5LdXREMzdrbjRHMmhsXzJMVXFRTnNnTXVHXzNSYXJKSkJlOUlkZ1FZUWtXOE1NX0dTNW1oRFhBcTl2ZGFBVG9lN00wWDY0OWhacjJ3ckpubThZaklXWdIBpwFBVV95cUxQQmdTUHIzS3FndEplSFgteGNJNkNqS3N2cVFLVUZQQloyalRWb2xMc3VuY1F3LUNvNDFtMkxySVNSVVVFSXF0RHhuWGNBVVZDa1hlUmd0NjR3MnFUZS03MEV4djVQd3RILW5jaVFlM1hIWGM2eXZBNkhXVXh4RTJzNGtUa3p1OW8ySEF2WElYTGpIME9QVG4xRVh1MXdnYm1FYWNyRG9aYw?oc=5",
+      "summary": "For Hong Kong, climate change is no longer a distant headline South China Morning Post",
+      "published": "2026-10-17",
+      "source": "Hong Kong Observatory & Climate Policy",
+      "region": "hk_gov",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "climate change"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "d52c6f3b78ab",
+      "title": "China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1g4dzQzSm5lSDdsaGptcEZTcVZBOGVnQkxtOHVVdEhsMERKMHhtNzlHZ1A0ZkZfNHRoMmlpVUQ2YVFIX1N4aFVoRWZ5cUVDSkVxem5sTEpCa1phaThEMzJoR0dsT2tydDl0OGtHRE53MF84VUFseFN6eW1RNWRJU1FUUkZLczNFU09wSWhrcFh5Wm04RE9oR1F0VXp5aTZ1MWJuRnlSZS1NeDE0b253VXVoNWpwNHZ1b1VYUFF2U2h1VDlt0gHEAUFVX3lxTFAtVWxGeDZhY2JULTduUVRsNDBrYXh5b05zMTZjMVB1b2tsYVlSNGk1akItTzBqZTRBcWRlam1Bckc4eEtjaGhpZENPWEp0QW84eGtxOVAyNWI5M182dkR3MWlBSDc4YXhmT05rdEJOZFhjNWJfSDlmb3FPWUJuQVh3Zk9wVVhCMUR5T0pVNE0xM0p1VE9NQ2Q4OE1raWZ3UU1Kc0FBZ2ZyN0xUWHRBdndaVG0yd1daNmxaT2ZDeU5JUk5yUGw?oc=5",
+      "summary": "China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post",
+      "published": "2026-10-11",
+      "source": "Hong Kong Observatory & Climate Policy",
+      "region": "hk_gov",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "score": 4,
+      "signals": [
+        "HK Gov / Technical Data",
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "sea-level rise"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    }
+  ]
+}

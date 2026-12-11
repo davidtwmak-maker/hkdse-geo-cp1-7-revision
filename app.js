@@ -34,14 +34,19 @@
 
   const state = {
     booklet: "all",     // "all" | "concepts" | "eval"
-    mode: "flashcards", // flashcards | matrices | compare | drills | traps | upgrades | workouts
+    mode: "flashcards", // flashcards | matrices | compare | drills | traps | upgrades | workouts | scanner
     cp: "ALL",          // ALL | CP1..CP7
     search: "",
     fcStatus: "all",    // all | unseen | review | learning | mastered
     fcIndex: 0,
     fcFlipped: false,
     fcOrder: null,      // array of uids when shuffled
+    scanRegion: "all",  // all | hk_gov | global
+    scanMinScore: 0,    // 0 | 4
+    scanAiOnly: false,
   };
+
+  let scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: false, error: false };
 
   const timers = {}; // workout uid -> { remaining, running, intervalId }
 
@@ -118,6 +123,20 @@
   function getFilteredWorkouts() {
     return DATA.workouts.filter((x) => matchesFilter(x, [x.cp, x.tag, x.question]));
   }
+  function getFilteredIssues() {
+    return (scannerData.issues || []).filter((it) => {
+      if (state.cp !== "ALL" && it.cp !== state.cp && !(it.cps || []).includes(state.cp)) return false;
+      if (state.scanRegion !== "all" && it.region !== state.scanRegion) return false;
+      if (state.scanMinScore && (it.score || 0) < state.scanMinScore) return false;
+      if (state.scanAiOnly && !it.aiEnriched) return false;
+      if (state.search.trim()) {
+        const q = state.search.trim().toLowerCase();
+        const hay = [it.title, it.summary, it.source, it.cp, it.examHook, ...(it.keywords || []), it.aiAngle?.dbq_q || ""].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
 
   function updateTabCounts() {
     $("#cnt-flashcards").textContent = DATA.flashcards.filter((c) =>
@@ -129,6 +148,8 @@
     $("#cnt-traps").textContent = getFilteredTraps().length;
     $("#cnt-upgrades").textContent = getFilteredUpgrades().length;
     $("#cnt-workouts").textContent = getFilteredWorkouts().length;
+    const scEl = $("#cnt-scanner");
+    if (scEl) scEl.textContent = getFilteredIssues().length;
   }
 
   function updateMasteryRing() {
@@ -851,6 +872,156 @@
     $("#progressModal").classList.remove("hidden");
   }
 
+  // ==================== VIEW: ISSUE SCANNER ====================
+  async function loadIssues() {
+    try {
+      const resp = await fetch("issues.json", { cache: "no-store" });
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      const data = await resp.json();
+      scannerData = { ...data, loaded: true, error: false };
+    } catch {
+      scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: true, error: true };
+    }
+    updateTabCounts();
+    if (state.mode === "scanner") render();
+  }
+
+  function renderScanner(stage) {
+    const items = getFilteredIssues();
+    const aiCount = (scannerData.issues || []).filter((x) => x.aiEnriched).length;
+
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>HKDSE Geography Issue Scanner</h2>
+          <p class="section-desc">Daily automated scout of HK Government technical data (CEDD/DSD/PlanD/URA/HKO) &amp; global solutions for DBQs &amp; essays.</p>
+        </div>
+        <div class="controls-inline">
+          <select id="scanRegionSel" class="select-pill" aria-label="Filter source region">
+            <option value="all" ${state.scanRegion === "all" ? "selected" : ""}>All Sources</option>
+            <option value="hk_gov" ${state.scanRegion === "hk_gov" ? "selected" : ""}>HK Gov &amp; Technical (CP2/4/7)</option>
+            <option value="global" ${state.scanRegion === "global" ? "selected" : ""}>Global Issues &amp; Measures</option>
+          </select>
+          <select id="scanScoreSel" class="select-pill" aria-label="Filter DBQ potential">
+            <option value="0" ${state.scanMinScore === 0 ? "selected" : ""}>All Exam Potential</option>
+            <option value="4" ${state.scanMinScore === 4 ? "selected" : ""}>Top DBQ Picks (4–5★)</option>
+          </select>
+          ${aiCount > 0 ? `<button id="scanAiBtn" class="btn ${state.scanAiOnly ? "btn-primary" : ""}" type="button">AI Angles Only (${aiCount})</button>` : ""}
+          <a class="btn" style="text-decoration:none" href="digests/LATEST_WEEKLY_DIGEST.md" target="_blank" rel="noopener">Weekly Digest (MD)</a>
+        </div>
+      </div>
+
+      <div class="scanner-banner">
+        <div class="scanner-meta">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span><strong>Auto-Scout:</strong> Daily at 07:30 HKT via GitHub Actions</span>
+          ${scannerData.updatedAt ? `<span>&middot; Last scanned: <strong>${esc(scannerData.updatedAt)}</strong></span>` : ""}
+          ${scannerData.aiEnabled ? `<span class="badge badge-ai">Gemini AI DBQ Angles Active</span>` : `<span class="badge">Syllabus Rule Scorer Active</span>`}
+        </div>
+        <span style="font-size:12.5px;color:var(--ink-muted)">Showing <strong>${items.length}</strong> scouted cases</span>
+      </div>
+    `;
+
+    if (!scannerData.loaded) {
+      stage.innerHTML = html + `<div class="empty-state"><h3>Loading latest scouted HKDSE issues...</h3></div>`;
+      return;
+    }
+
+    if (!items.length) {
+      stage.innerHTML = html + `<div class="empty-state"><h3>No scouted issues match this filter</h3><p>Try switching to "All Sources", "All CP1–CP7", or lowering the star threshold.</p></div>`;
+      bindScannerControls();
+      return;
+    }
+
+    html += `<div class="stack-list">` + items
+      .map((it) => {
+        const cp = cpMeta(it.cp);
+        const stars = "★".repeat(it.score || 3) + "☆".repeat(5 - (it.score || 3));
+        const regionBadge = it.region === "hk_gov"
+          ? `<span class="badge badge-hk">HK Gov / Technical</span>`
+          : `<span class="badge badge-global">Global Issue / Measure</span>`;
+
+        const angleBlock = it.aiEnriched && it.aiAngle
+          ? `
+            <div class="issue-angle">
+              <strong>AI-Generated HKDSE DBQ / Essay Angle</strong>
+              ${esc(it.aiAngle.dbq_q)}
+              <div class="ai-lens-grid">
+                <div class="ai-lens-box"><span style="color:var(--emerald)">Merits</span>${esc(it.aiAngle.merits)}</div>
+                <div class="ai-lens-box"><span style="color:var(--crimson)">Limitations</span>${esc(it.aiAngle.limits)}</div>
+                <div class="ai-lens-box"><span style="color:var(--accent)">Condition</span>${esc(it.aiAngle.condition)}</div>
+              </div>
+            </div>`
+          : `
+            <div class="issue-angle">
+              <strong>HKDSE DBQ &amp; Evaluation Angle (${esc(it.cp)})</strong>
+              ${esc(it.examHook)}
+            </div>`;
+
+        return `
+          <article class="issue-card">
+            <div class="issue-top">
+              <div class="issue-badges">
+                ${(it.cps || [it.cp]).map((c) => {
+                  const m = cpMeta(c);
+                  return `<span class="badge" style="background:${m.color}18;color:${m.color}">${esc(c)}</span>`;
+                }).join("")}
+                ${regionBadge}
+                ${it.aiEnriched ? `<span class="badge badge-ai">AI Enriched</span>` : ""}
+              </div>
+              <span class="star-rating" title="DBQ / Essay Exam Potential: ${it.score}/5">${stars}</span>
+            </div>
+
+            <h3 class="issue-title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)} &nearr;</a></h3>
+            ${(it.summary || "").replace(/\W+/g, "").toLowerCase().startsWith((it.title || "").replace(/\W+/g, "").toLowerCase().slice(0, 32))
+              ? ""
+              : `<p class="issue-summary">${esc(it.summary)}</p>`}
+
+            ${angleBlock}
+
+            <div class="issue-foot">
+              <div class="signal-list">
+                <span>${esc(it.source)} &middot; ${esc(it.published)}</span>
+                ${(it.signals || []).map((s) => `<span class="signal-tag">${esc(s)}</span>`).join("")}
+              </div>
+              <button class="btn jump-cp-btn" data-cp="${esc(it.cp)}" type="button">Revise ${esc(it.cp)} Flashcards &rarr;</button>
+            </div>
+          </article>
+        `;
+      })
+      .join("") + `</div>`;
+
+    stage.innerHTML = html;
+    bindScannerControls();
+  }
+
+  function bindScannerControls() {
+    $("#scanRegionSel")?.addEventListener("change", (e) => {
+      state.scanRegion = e.target.value;
+      render();
+    });
+    $("#scanScoreSel")?.addEventListener("change", (e) => {
+      state.scanMinScore = Number(e.target.value);
+      render();
+    });
+    $("#scanAiBtn")?.addEventListener("click", () => {
+      state.scanAiOnly = !state.scanAiOnly;
+      render();
+    });
+    $$(".jump-cp-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.cp = btn.dataset.cp;
+        state.mode = "flashcards";
+        state.fcIndex = 0;
+        state.fcFlipped = false;
+        $$(".mode-tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === "flashcards"));
+        renderCpRail();
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  }
+
   // ==================== MAIN RENDER ====================
   function render() {
     updateTabCounts();
@@ -863,6 +1034,7 @@
     else if (state.mode === "traps") renderTraps(stage);
     else if (state.mode === "upgrades") renderUpgrades(stage);
     else if (state.mode === "workouts") renderWorkouts(stage);
+    else if (state.mode === "scanner") renderScanner(stage);
   }
 
   // ==================== INIT EVENTS ====================
@@ -874,6 +1046,7 @@
   function init() {
     applyTheme(progress.theme || "light");
     renderCpRail();
+    loadIssues();
 
     $$(".booklet-btn").forEach((btn) => {
       btn.addEventListener("click", () => {

@@ -18,3 +18,9 @@ Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** 
 ## Live Site & Video Guide
 - **Interactive Revision Hub:** https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/
 - **Student Video Guide (2m 18s 1080p MP4):** Click **▶ Study Guide** inside the website header, or stream directly at https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/media/study-guide.mp4
+
+## Automated Daily HKDSE Issue Scanner
+- Runs automatically every morning at **07:30 HKT** via GitHub Actions (`.github/workflows/daily-issue-scanner.yml`) and can also be triggered manually under **Actions → Daily HKDSE Geography Issue Scanner → Run workflow**.
+- Scouts **HK Government & Technical Sources** (`info.gov.hk`, CEDD, DSD, PlanD, URA, HKO) for `CP2, CP4, CP7` and **Global Hazard / Sustainability / Solutions Feeds** (USGS, Smithsonian GVP, Mongabay, Carbon Brief, Green Steel & Sustainable Farming) for `CP1, CP3, CP5, CP6, CP7`.
+- Publishes live to the website's **Issue Scanner** tab (`issues.json`) and exports an Obsidian-ready **Weekly Teacher Digest** at `digests/LATEST_WEEKLY_DIGEST.md`.
+- **Optional Gemini AI Exam Angles:** Add a repository secret named `GEMINI_API_KEY` under **Settings → Secrets and variables → Actions** to automatically generate 2-part DBQ hooks and 6-lens Merits/Limits/Conditions snapshots for the top 5 daily cases (falls back gracefully to zero-cost deterministic HKDSE exam angles if unset).
