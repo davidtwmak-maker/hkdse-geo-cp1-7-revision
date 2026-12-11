@@ -59,9 +59,9 @@
       title: "Sahel Multi-Layer Agro-Ecological Map",
       subtitle: "Rainfall distribution, isohyets, major rivers, MODIS natural vegetation zones & cropland in one interactive map",
       url: "maps/sahel/",
-      layers: ["WorldClim Annual Rainfall & Isohyets", "Major Exotic Rivers & Lakes", "MODIS Natural Vegetation Zones", "MODIS Cropland & Mosaic", "Countries & 8 Case Anchors"],
+      layers: ["WorldClim Annual Rainfall & Isohyets", "Major Exotic Rivers & Lakes", "MODIS Natural Vegetation Zones", "MODIS Cropland & Mosaic", "Nomadic Herder Transhumance Routes", "Countries & 8 Case Anchors"],
       examFocus: "DBQ a–b: P < Ep deficit, 100–600 mm unreliable rain, nomadic herding (<200 mm) vs sedentary rain-fed/irrigated farming; DBQ c: Zaï pits, contour stone bunds, FMNR.",
-      keywords: ["sahel", "rainfall", "isohyet", "niger", "senegal", "nile", "gezira", "chad", "vegetation", "savanna", "steppe", "cropland", "nomadic", "zai", "fmnr", "desertification", "cp5", "map", "gis"],
+      keywords: ["sahel", "rainfall", "isohyet", "niger", "senegal", "nile", "gezira", "chad", "vegetation", "savanna", "steppe", "cropland", "nomadic", "herders", "transhumance", "pastoralism", "routes", "zai", "fmnr", "desertification", "cp5", "map", "gis"],
     },
     {
       id: "southern-california",

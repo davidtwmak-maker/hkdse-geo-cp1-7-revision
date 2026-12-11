@@ -30,6 +30,94 @@ import xml.etree.ElementTree as ET
 import zipfile
 from typing import Iterable
 
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SAHEL_OUT = ROOT / "maps" / "sahel" / "data"
+SOCAL_OUT = ROOT / "maps" / "southern-california" / "data"
+SAHEL_OUT.mkdir(parents=True, exist_ok=True)
+SOCAL_OUT.mkdir(parents=True, exist_ok=True)
+
+
+def build_sahel_herder_routes() -> None:
+    """Write 6 seasonal transhumance corridors (ordered South Dry Refuge -> North Wet Rangeland)."""
+    corridors = [
+        {
+            "name": "Mauritania–Senegal (Ferlo & Senegal Valley)",
+            "groups": "Fulani (Peul) & Moor herders · Cattle, sheep, goats & camels",
+            "wet_north": "Jun–Sep (Brakna & northern Ferlo, 150–300 mm): Follow summer ITCZ rains north for fresh annual grasses.",
+            "dry_south": "Nov–May (Senegal River valley & Peanut Basin): Retreat south to river floodplains and graze post-harvest groundnut/millet stubble.",
+            "pressure": "Irrigated rice schemes along the Senegal River and expanding peanut fields block traditional dry-season river access corridors.",
+            "coords": [[-15.2, 13.6], [-15.1, 14.4], [-14.8, 15.3], [-14.3, 16.1], [-13.6, 17.0]],
+        },
+        {
+            "name": "Mali Inland Niger Delta – Gourma / Méma",
+            "groups": "Fulani & Tuareg herders · Cattle, sheep & goats",
+            "wet_north": "Jul–Sep (Méma & Gourma steppe, 150–350 mm): Disperse north to seasonal rain pools and avoid flooded delta insects.",
+            "dry_south": "Dec–May (Inland Niger Delta & S. Mali): Return as floodwaters recede to graze nutrient-rich bourgou floodplain pastures.",
+            "pressure": "Expanding upstream irrigation (Office du Niger) reduces peak floodplain inundation, shrinking dry-season bourgou grazing.",
+            "coords": [[-5.6, 12.1], [-5.2, 13.2], [-4.5, 14.4], [-3.8, 15.5], [-3.1, 16.6]],
+        },
+        {
+            "name": "Burkina Faso (Oudalan) – Niger River – Benin",
+            "groups": "Fulani cross-border pastoralists · Zebu cattle & sheep",
+            "wet_north": "Jun–Sep (Oudalan / northern Sahel, 250–400 mm): Move north during brief monsoon flush.",
+            "dry_south": "Nov–May (Niger River valley & northern Benin): Cross borders south along ECOWAS transhumance tracks for perennial water & crop residue.",
+            "pressure": "Population growth & rain-fed sorghum expansion encroach on demarcated livestock corridors, sparking crop-damage disputes.",
+            "coords": [[1.4, 10.6], [1.0, 11.9], [0.6, 13.1], [0.2, 14.1], [-0.3, 15.1]],
+        },
+        {
+            "name": "Niger Azawagh (Cure Salée) – N. Nigeria",
+            "groups": "Wodaabe Fulani & Tuareg · Cattle, camels & smallstock",
+            "wet_north": "Jul–Sep (In-Gall / Azawagh Basin, 100–250 mm): Gather north for mineral-rich salt pastures (Cure Salée) fed by summer rains.",
+            "dry_south": "Nov–May (Kano–Sokoto & Middle Belt, Nigeria): Drive herds south to trade milk/livestock and graze harvested millet & cowpea fields.",
+            "pressure": "Deep boreholes concentrated sedentary herds in the north (overgrazing halos), while dry-season farmland expansion fuels farmer–herder conflict.",
+            "coords": [[8.0, 10.1], [8.1, 11.4], [7.8, 12.7], [7.4, 14.1], [7.0, 15.5], [6.7, 16.9]],
+        },
+        {
+            "name": "Chad Kanem / Batha – Lake Chad & Chari–Logone",
+            "groups": "Arab, Daza & Fulani herders · Cattle & camels",
+            "wet_north": "Jul–Sep (Kanem & Batha steppe, 150–350 mm): Move north away from muddy Chari–Logone plains to rain-fed desert-margin pastures.",
+            "dry_south": "Dec–May (Lake Chad shores & Chari–Logone floodplains): Retreat south to receding lake-bed grass and riverine waterholes.",
+            "pressure": "Long-term shrinkage of Lake Chad & erratic rains force earlier southward movement before farmers finish harvesting.",
+            "coords": [[15.9, 10.2], [15.4, 11.5], [15.0, 12.8], [15.5, 14.2], [16.4, 15.7]],
+        },
+        {
+            "name": "Sudan Kordofan – Bahr el Arab & White Nile",
+            "groups": "Baggara (cattle) & Kababish (camel) nomads",
+            "wet_north": "Jul–Sep (N. Kordofan & gizu margin, 100–300 mm): Follow monsoon rains north onto sandy qoz dunes free of biting flies.",
+            "dry_south": "Nov–May (Bahr el Arab & White Nile plains): Migrate hundreds of km south to permanent river floodplains during dry winter/spring.",
+            "pressure": "Mechanised rain-fed sorghum belts & conflict disrupt historic north–south stock routes (murahil).",
+            "coords": [[29.6, 10.2], [29.4, 11.6], [29.1, 13.0], [28.7, 14.5], [28.3, 16.2]],
+        },
+    ]
+    features = [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": c["name"],
+                "groups": c["groups"],
+                "wet_north": c["wet_north"],
+                "dry_south": c["dry_south"],
+                "pressure": c["pressure"],
+            },
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [[round(lon, 3), round(lat, 3)] for lon, lat in c["coords"]],
+            },
+        }
+        for c in corridors
+    ]
+    out_path = SAHEL_OUT / "sahel_herder_routes.geojson"
+    out_path.write_text(
+        json.dumps({"type": "FeatureCollection", "features": features}, separators=(",", ":"), ensure_ascii=False),
+        encoding="utf-8",
+    )
+    print(f"  wrote {out_path.relative_to(ROOT)} ({len(features)} features, {out_path.stat().st_size // 1024} KB)")
+
+
+if "--herders-only" in sys.argv:
+    build_sahel_herder_routes()
+    sys.exit(0)
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -43,14 +131,8 @@ from scipy.ndimage import gaussian_filter, map_coordinates
 from shapely.geometry import LineString, MultiLineString, Polygon, box, mapping, shape
 from shapely.ops import unary_union
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = pathlib.Path("/tmp/cp5_raw_cache")
 CACHE.mkdir(parents=True, exist_ok=True)
-
-SAHEL_OUT = ROOT / "maps" / "sahel" / "data"
-SOCAL_OUT = ROOT / "maps" / "southern-california" / "data"
-SAHEL_OUT.mkdir(parents=True, exist_ok=True)
-SOCAL_OUT.mkdir(parents=True, exist_ok=True)
 
 MAX_MERC = 20037508.342789244
 
@@ -615,6 +697,7 @@ def build_sahel(ne_files: dict[str, pathlib.Path]):
         for name, lat, lon, cat, summ in anchors
     ]
     write_geojson(SAHEL_OUT / "sahel_anchors.geojson", anchor_feats, ndigits=3)
+    build_sahel_herder_routes()
 
     # 5. Probe JSON grid (0.25 deg) + Real North-South Sahel Transect Profile
     step = 0.25

@@ -68,7 +68,7 @@
     zoomDelta: 0.5,
     minZoom: 3,
     maxZoom: 9,
-    maxBounds: L.latLngBounds(BOUNDS).pad(0.25),
+    maxBounds: L.latLngBounds(BOUNDS).pad(0.48),
   });
   const isWide = window.innerWidth > 900;
   map.fitBounds(BOUNDS, isWide ? { paddingTopLeft: [14, 10], paddingBottomRight: [245, 10] } : { padding: [10, 10] });
@@ -80,6 +80,7 @@
   map.createPane("countryPane").style.zIndex = 320;
   map.createPane("isoPane").style.zIndex = 360;
   map.createPane("hydroPane").style.zIndex = 410;
+  map.createPane("herderPane").style.zIndex = 435;
   map.createPane("guidePane").style.zIndex = 460;
   const refPane = map.createPane("refPane");
   refPane.style.zIndex = 485;
@@ -148,16 +149,18 @@
   const gCountries = L.layerGroup().addTo(map);
   const gIsohyets = L.layerGroup().addTo(map);
   const gRivers = L.layerGroup().addTo(map);
+  const gHerders = L.layerGroup().addTo(map);
   const gAnchors = L.layerGroup().addTo(map);
   const gLatGuide = L.layerGroup().addTo(map);
 
   // -------------------------------------------------------- Load Vector Layers
   async function loadAllLayers() {
-    const [countries, isohyets, rivers, lakes, anchors, probe] = await Promise.all([
+    const [countries, isohyets, rivers, lakes, herders, anchors, probe] = await Promise.all([
       fetch("data/sahel_countries.geojson").then((r) => r.json()),
       fetch("data/sahel_isohyets.geojson").then((r) => r.json()),
       fetch("data/sahel_rivers.geojson").then((r) => r.json()),
       fetch("data/sahel_lakes.geojson").then((r) => r.json()),
+      fetch("data/sahel_herder_routes.geojson").then((r) => r.json()),
       fetch("data/sahel_anchors.geojson").then((r) => r.json()),
       fetch("data/sahel_probe.json").then((r) => r.json()),
     ]);
@@ -269,7 +272,75 @@
       },
     }).addTo(gRivers);
 
-    // 4. HKDSE CP5 Case Anchors
+    // 4. Nomadic Herder Transhumance Corridors + Seasonal Arrows
+    function bearingDeg(p0, p1) {
+      const dx = (p1[0] - p0[0]) * Math.cos(((p0[1] + p1[1]) * Math.PI) / 360);
+      const dy = p1[1] - p0[1];
+      return Math.round((Math.atan2(dx, dy) * 180) / Math.PI);
+    }
+    function arrowMarker(pt, deg, color, tooltipText) {
+      return L.marker([pt[1], pt[0]], {
+        pane: "herderPane",
+        icon: L.divIcon({
+          className: "",
+          html: `<div style="transform:translate(-50%,-50%) rotate(${deg}deg);color:${color};font-size:13px;font-weight:900;line-height:1;text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff;">&#9650;</div>`,
+          iconSize: [0, 0],
+        }),
+      }).bindTooltip(tooltipText, { direction: "top", offset: [0, -6] });
+    }
+
+    L.geoJSON(herders, {
+      pane: "herderPane",
+      style: {
+        color: "#ffffff",
+        weight: 5.2,
+        opacity: 0.78,
+      },
+      interactive: false,
+    }).addTo(gHerders);
+
+    L.geoJSON(herders, {
+      pane: "herderPane",
+      style: {
+        color: "#9333ea",
+        weight: 3.0,
+        dashArray: "7 6",
+        opacity: 0.96,
+      },
+      onEachFeature: (ft, layer) => {
+        const p = ft.properties;
+        const popupHtml =
+          `<span class="pop-tag">Seasonal Transhumance Corridor</span>
+           <h3 class="pop-title">${esc(p.name)}</h3>
+           <div class="pop-kv">
+             <div><b>Pastoral Groups:</b> ${esc(p.groups)}</div>
+             <div><b style="color:#0f766e">&#9650; Wet Season (North):</b> ${esc(p.wet_north)}</div>
+             <div><b style="color:#9333ea">&#9660; Dry Season (South):</b> ${esc(p.dry_south)}</div>
+             <div><b>CP5 Pressure:</b> ${esc(p.pressure)}</div>
+           </div>`;
+        layer.bindTooltip(`${esc(p.name)} — Transhumance Route`, { sticky: true });
+        layer.bindPopup(popupHtml);
+
+        const coords = ft.geometry.coordinates;
+        if (coords && coords.length >= 2) {
+          const n = coords.length;
+          arrowMarker(
+            coords[n - 1],
+            bearingDeg(coords[n - 2], coords[n - 1]),
+            "#0f766e",
+            `${esc(p.name)}: Wet season (Jun–Sep) northward shift`
+          ).bindPopup(popupHtml).addTo(gHerders);
+          arrowMarker(
+            coords[0],
+            bearingDeg(coords[1], coords[0]),
+            "#9333ea",
+            `${esc(p.name)}: Dry season (Nov–May) southward retreat`
+          ).bindPopup(popupHtml).addTo(gHerders);
+        }
+      },
+    }).addTo(gHerders);
+
+    // 5. HKDSE CP5 Case Anchors
     L.geoJSON(anchors, {
       pointToLayer: (ft, latlng) => L.circleMarker(latlng, {
         radius: 7,
@@ -289,7 +360,7 @@
       },
     }).addTo(gAnchors);
 
-    // 5. Probe & N-S Profile
+    // 6. Probe & N-S Profile
     probeData = probe;
     renderTransectSvg(probe.profile);
   }
@@ -306,11 +377,12 @@
     toggle("ly-rivers", gRivers);
     toggle("ly-veg", vegOverlay);
     toggle("ly-crop", cropOverlay);
+    toggle("ly-herders", gHerders);
     toggle("ly-countries", gCountries);
     toggle("ly-anchors", gAnchors);
   }
 
-  ["ly-rain", "ly-iso", "ly-rivers", "ly-veg", "ly-crop", "ly-countries", "ly-anchors"].forEach((id) => {
+  ["ly-rain", "ly-iso", "ly-rivers", "ly-veg", "ly-crop", "ly-herders", "ly-countries", "ly-anchors"].forEach((id) => {
     document.getElementById(id).addEventListener("change", () => {
       syncLayersFromCheckboxes();
       document.querySelectorAll(".lens-btn").forEach((b) => b.classList.remove("active"));
@@ -330,20 +402,24 @@
   // Guided View Presets
   const LENS_CONFIG = {
     synthesis: {
-      rain: true, iso: true, rivers: true, veg: false, crop: true, countries: true, anchors: true,
-      caption: "Notice how rain-fed cropland clusters between the 300–800 mm isohyets, while irrigation follows exotic rivers (Niger, Senegal, Nile).",
+      rain: true, iso: true, rivers: true, veg: false, crop: true, herders: true, countries: true, anchors: true,
+      caption: "Notice how rain-fed cropland clusters between 300–800 mm, while herders migrate between northern wet-season pastures and southern rivers/stubble.",
     },
     rain: {
-      rain: true, iso: true, rivers: true, veg: false, crop: false, countries: true, anchors: false,
+      rain: true, iso: true, rivers: true, veg: false, crop: false, herders: false, countries: true, anchors: false,
       caption: "Sharp North–South monsoon gradient: <100 mm in the Sahara rises to >1,000 mm in the Sudanian/Guinean belt.",
     },
     veg: {
-      rain: false, iso: true, rivers: true, veg: true, crop: true, countries: false, anchors: true,
-      caption: "MODIS biomes transition from barren desert → sparse steppe → dry savanna → woody savanna; cropland expands where moisture allows.",
+      rain: false, iso: true, rivers: true, veg: true, crop: true, herders: true, countries: false, anchors: true,
+      caption: "MODIS biomes transition from barren desert → sparse steppe → dry savanna → woody savanna; herders bridge the steppe–cropland frontier.",
     },
     hydro: {
-      rain: true, iso: true, rivers: true, veg: false, crop: true, countries: true, anchors: true,
-      caption: "Exotic rivers fed outside the Sahel sustain Gezira (Sudan), Office du Niger (Mali), and Lake Chad recession farming.",
+      rain: true, iso: true, rivers: true, veg: false, crop: true, herders: true, countries: true, anchors: true,
+      caption: "Exotic rivers (Niger, Senegal, Chari–Logone, Nile) support both irrigation and dry-season pastoral watering.",
+    },
+    herders: {
+      rain: true, iso: true, rivers: true, veg: false, crop: true, herders: true, countries: true, anchors: true,
+      caption: "Seasonal transhumance: herds follow summer ITCZ rains north (▲ Jul–Sep, 150–350 mm pastures) and retreat south (▼ Nov–May) to rivers & harvested stubble.",
     },
   };
 
@@ -358,6 +434,7 @@
       document.getElementById("ly-rivers").checked = cfg.rivers;
       document.getElementById("ly-veg").checked = cfg.veg;
       document.getElementById("ly-crop").checked = cfg.crop;
+      document.getElementById("ly-herders").checked = cfg.herders;
       document.getElementById("ly-countries").checked = cfg.countries;
       document.getElementById("ly-anchors").checked = cfg.anchors;
       document.getElementById("lensCaption").textContent = cfg.caption;

@@ -37,6 +37,7 @@
       <button class="lens-btn" data-lens="rain" type="button">Rainfall &amp; Isohyets</button>
       <button class="lens-btn" data-lens="veg" type="button">Vegetation &amp; Cropland</button>
       <button class="lens-btn" data-lens="hydro" type="button">Exotic Rivers &amp; Case Anchors</button>
+      <button class="lens-btn" data-lens="herders" type="button">Nomadic Transhumance</button>
     </div>
     <div class="lens-caption" id="lensCaption">
       Notice how rain-fed cropland clusters between the 300–800 mm isohyets, while irrigation follows exotic rivers (Niger, Senegal, Nile).
@@ -78,6 +79,11 @@
               <input type="checkbox" id="ly-crop" checked />
               <span class="sw-box" style="background:#ea580c"></span>
               <span>Cropland &amp; Crop Mosaic</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-herders" checked />
+              <span class="sw-line" style="border-color:#9333ea;border-top-style:dashed"></span>
+              <span>Nomadic Herder Routes</span>
             </label>
 
             <div class="layer-group-title">Boundaries &amp; Cases</div>
@@ -170,6 +176,7 @@
             <li><span class="sw-box" style="background:#ea580c"></span> Intensive / pure cropland</li>
             <li><span class="sw-box" style="background:#f59e0b"></span> Cropland / natural mosaic</li>
             <li><span class="sw-line" style="border-color:#0284c7"></span> Exotic / perennial major rivers</li>
+            <li><span class="sw-line" style="border-color:#9333ea;border-top-style:dashed"></span> Transhumance corridor (<span style="color:#0f766e;font-weight:700">&#9650; Wet N</span> / <span style="color:#9333ea;font-weight:700">&#9660; Dry S</span>)</li>
           </ul>
         </div>
       </div>
@@ -179,7 +186,7 @@
       <div class="panel-head">
         <div>
           <h2>HKDSE CP5 Causal Takeaways — Why Farming Systems &amp; Famine Risk Follow This Map</h2>
-          <p>Click any amber case anchor pin on the map for local soil, water-balance, and management details</p>
+          <p>Click any amber case anchor pin or dashed violet herder corridor on the map for local details</p>
         </div>
       </div>
       <div class="causal-grid">
@@ -201,7 +208,7 @@
         </div>
       </div>
       <div class="provenance">
-        <strong>Data Provenance:</strong> WorldClim v2.1 Historical Annual Precipitation (BIO12, 5 arc-min, EPSG:3857 warped) · NASA MODIS MCD12Q1 IGBP Annual Land Cover (2022, NASA GIBS WMTS) · Natural Earth 1:10m Rivers &amp; Lakes and 1:50m Country Boundaries.
+        <strong>Data Provenance:</strong> WorldClim v2.1 Historical Annual Precipitation (BIO12, 5 arc-min, EPSG:3857 warped) · NASA MODIS MCD12Q1 IGBP Annual Land Cover (2022, NASA GIBS WMTS) · Natural Earth 1:10m Rivers &amp; Lakes and 1:50m Country Boundaries · Generalized seasonal transhumance corridors adapted from FAO / CIRAD / OECD Sahel &amp; West Africa Club regional axes (schematic for teaching).
       </div>
     </article>
   </section>
