@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W50
-*Auto-generated on 2026-12-11 10:11 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-12 20:23 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -61,19 +61,19 @@
 - **Summary:** Hong Kong Northern Metropolis investment targets housing and technology growth Beinsure
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 4. [CP4] Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong - The Standard (HK) (★★★☆☆)
+### 4. [CP4] Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global - People's Daily Online (★★★☆☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHdTRXelQtek9HOWRkbFBZYUx0d21WSDN3WXVXVFZrRkozTTVMWXhPc1loVmVERzIzLUdIWVd1UUdXYXZnTnBhNkJTNEhkOWxDVW5pdzhCOGd1Uk41M1Fqd3BsaEU?oc=5)
+- **Summary:** Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global People's Daily Online
+- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+
+### 5. [CP4] Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates - China Labour Bulletin (★★★☆☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjU0aVMwWjFyZ05BR3NUOEtETGhZVjUyRW4xR0F0OWxUX3MtVDZLM3FNYWQtRlFNTnNPTGUtQnhVb1A1clA0NklTQTdnMUJaMXQwNHJBeVlLbm5LbDdncEtEOXFzbl94VkFzT3drN195R1JDWkkyNnAyWGFweWtpcU5GSHZJelA0ZmlpcFg0c1E4XzJOeE4wQ3pjYnZxSzlZ?oc=5)
+- **Summary:** Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates China Labour Bulletin
+- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+
+### 6. [CP4] Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong - The Standard (HK) (★★★☆☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-08 · [Read Original](https://news.google.com/rss/articles/CBMizgFBVV95cUxNa2dobUNLbDNZVzJPMFFhQlVNOHNMYTNhNHVQWWp0QXNVWGpqUlBYakMyNDBvdTdaM2gzOHlGdW5tOUY3c2paZTFBbHczX2NqUzUyMkotRHBIZ1JfY0FzOFJoMDdKUEJSX0toR3BBTFVNTENlcm5tTnVDdER2Z3hOTjQtVEd2VzVybnRHdENGNmFoTWQzYzY1VHRzbFdxU19xeHNUOXlma2dNZ29scWVNdFBQeG96UkJQVDNFWE90OTBsTU9yZUdCc1BkQW8xUQ?oc=5)
 - **Summary:** Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong The Standard (HK)
-- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
-
-### 5. [CP4] 5 bidders pay HK$1.2b for sites at Northern Metropolis tech park - South China Morning Post (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-07 · [Read Original](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT0RRc1lqdldTemQ2TllzX3dYNng0dDF4ZkhONWZPZ0tNcjBaOHNkYWdKTDQ1a3IwQXVDYnhSdnZfLXJ4a25YY2NMdHVTNkRjc0RYOVdkajYzbHdwNlo2LU1seVVSajJud2JHOHhpdk1hWVNMYTJyMElSYzRVRmlTYnQ0S3k5dDE4TExpc0xSNGFlTTFDbFB5Y0NJdG1OT0xodFIxNkVtdlpMQWI0ZUFkMGwtLXRwamhjY2ZjMmx4aTliUGpVSG5RbzhNWF9BN3BtTlHSAdIBQVVfeXFMTkJvZXY3UXhWYTZoMmRTZ3pzajkyZkFsTV9SaVc0c2htNklrRElxTHE5TnBVMFkwSWdiaFFsNlpJN21OeTFwNlZKOEU3ZUZhbkF3bFlDQnNwaEM0ZDRRZGtsbUZleW4zQ1UxLVBxakhCT1VVQ1g3UlkyLTdqVnhMajNSU2VZTVhzUURHcEJ4cEk1QkRLZm1CN20xZTh4bmFmckFnZGdxLU9Ob0F3c05keGhpalZfeXdKYXQ0ZDFrZ0h1NFM3YVltblBhQlF6SFBpbTZn?oc=5)
-- **Summary:** 5 bidders pay HK$1.2b for sites at Northern Metropolis tech park South China Morning Post
-- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
-
-### 6. [CP4] Hong Kong’s ESF weighs campus bid in Northern Metropolis as site nears roll-out - South China Morning Post (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-04 · [Read Original](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDU3MjZkRHRWakdoaUUwRHdKWWV1WWZhTHI0WDhlZGFWa0twZFVQN0xHdGhLR2xmNVB0VTlxUTVQQTBhbWM0b2RXNEtLZmxWRXh6WklsdWl6dkM0dUtNemYzRjNhUGd5Q2xjYmkySEhZWUtsbFluTnBsZF9MOFVHNUdZN2lRUDhSQVJlN2VLRnhxUEVsSWx6bWh1SWZGV3ZObDJvaHQzN04tQTFwb0h3OG5fYjF6OTBZY1Uwd2xVbklYUHB5VUtuN1pUcmFERW0tZmZMQXRB0gHWAUFVX3lxTE5MMmR1SkptQlFsWVZ1c2liTWdfYmlTdUxsUzFvZkZmeEJvcHEzTENmc1Y0ZEJVZ01XdXVNbzdoaWNtV3pSVE4zMjlMY2hwb1lRRDdNcVdfOVhYN1pMOGdHdHl5czBvaFZaN05rb2xaQlBKc3NoNEczblZnQksxUGpZWjlKa2JCTVNsRTRLc0VCbUxzbGVWMzF0SzA0UkgwbzIxTjlnT2V5UGVWSDNqSG1EQ1B4NGV4NUUxV1IzRzh2Znh0VUh6YjNYVGN1U1l2RTVWZkxDSXc?oc=5)
-- **Summary:** Hong Kong’s ESF weighs campus bid in Northern Metropolis as site nears roll-out South China Morning Post
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
@@ -107,19 +107,19 @@
 - **Summary:** Texoma Semiconductor Tech Hub awarded nearly $24 million in federal funding KXII
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
-### 2. [CP3 · IT Industry] Richardson aims to establish “premier tech hub of Texas” in Innovation Quarter - Community Impact (★★★☆☆)
+### 2. [CP3 · IT Industry] Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony - Crypto Briefing (★★★☆☆)
+- **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkQwdFpVVl9pdkxHb0RyVDhtVExXc2JsTXVtUWZWZVdOVWJma0hwNUN4ZDVSS0dJeFFtLWZhWHA4OEE4YVc5OE1LZnFXZGJVR04ySGZLSndCR1dxQ2wtblpzMFVCMndGTjlXclRnMUVXbXN1R1Rndy1kcVZEaC1KZjdOZ3pJdw?oc=5)
+- **Summary:** Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony Crypto Briefing
+- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
+
+### 3. [CP3 · IT Industry] Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters - Autocar Professional (★★★☆☆)
+- **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0NncTV4UUNJcEswczZzX2dZY2RuNEJ1MFJMdzdtenpUa1Y3TU9pd0QwdmJrNjJUSUYxQVlIOVZfSFI5RjIxT1VQeHh1NTRselhzeEdIRjNQWWUzWFo2Y0FNWWZCeXBzUWFfdEVaa2pzMGc1WHZVRy1nYUp3MWtyaWdzX21lRGtEUzdUX2JWVi1OSHNfeGFISDh2Y0tiUGfSAacBQVVfeXFMTzVZbTIzRnhyeUtfdk1pNVM1SDZiLXo1QzRMYVRzdEVaWUg4U3hPNEFQaHg2SzM2dkRmelIwOEVkbGtNVEVod2RsUXh2QVJ4dG9lYkU4eV9ta2V1dmxBT2xRaDBGM0VyajdxTVlDMElPZERicllTVGVJam5ucUpsT284R1FBZl96WmRiQXBXWHJXSTJ2RE4xMXMxZ2tsMl9SY3BEcHJWYWM?oc=5)
+- **Summary:** Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters Autocar Professional
+- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
+
+### 4. [CP3 · IT Industry] Richardson aims to establish “premier tech hub of Texas” in Innovation Quarter - Community Impact (★★★☆☆)
 - **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-10 · [Read Original](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbS1weXVMSlBUaXdfRWpZSUd5Q3FhOGRVRy10QlVZZGowOURkMjNxbzRkZUdyYTdnOGc2X0gta0RsVFBPNUFMNTdPbGF3Y052T2ROYlUwZVo0RG5GRWlFTVo0S3NUMmlWTl9XdEt5STRLOEpDTVItUzFHN3ZIUENfc2ozSmRUQ216ZFdzWW9KSnpmUXBPTTdPenZtcmxGN3d6MzBBOGpGMmRQNm80VlJRU09wSnprUEVMVUlOT2w1RW15NkxwalE?oc=5)
 - **Summary:** Richardson aims to establish “premier tech hub of Texas” in Innovation Quarter Community Impact
-- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
-
-### 3. [CP3 · IT Industry] Why remote-first Deepgram set up a voice tech hub in San Francisco's 'AI Alley' - The Business Journals (★★★☆☆)
-- **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-11-25 · [Read Original](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWWNUdW5PeWN1QVVIUFBjVy11ME9zSVBZZHIxTy1wdGRqUVc5akVpbGJDek9FVjdHSUNTdGN4anZzTnhkUHNLdVZtdWhHR3J4ZDI3T2xTZk9RVTAzUFB5V3JaeERJdTJ2SFFDODdPSmdadjlkdnFiNV9RMldsX1Rxd2ZjY0ZEeXZmanczaEtVU1dMb2ZFZk9QcXJiVHJRa1E?oc=5)
-- **Summary:** Why remote-first Deepgram set up a voice tech hub in San Francisco's 'AI Alley' The Business Journals
-- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
-
-### 4. [CP3 · IT Industry] California DREAMS and Northwest AI Hub Unite to Form Expanded Microelectronics Commons Hub - USC Viterbi School of Engineering (★★★☆☆)
-- **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-11-24 · [Read Original](https://news.google.com/rss/articles/CBMizwFBVV95cUxONEpVU0VGcFBmbnRQWG84cUo5MkQ2a0h0OVhSXzhfU2JHTWNzeDJUT25sWXU0RlVCN1BaY095Um95ZUpMSzNGMC05Si05YTBFTTFwU0ZnNXo1VUJzUjJlaHdRd2xjekhpZUhYZ282QzZMMmdpc0l6M25ETG5KS053TGx6QkM4U3NQYnh5TFNwTVkwRHRSR2J5aG9WZXlkbHp4REFOOEkxSnkzREpILTVEMHVBZ3pkRVU2cXE3WC1wT0gydkpLVExVZ25uOVBzQ0k?oc=5)
-- **Summary:** California DREAMS and Northwest AI Hub Unite to Form Expanded Microelectronics Commons Hub USC Viterbi School of Engineering
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
 ### 2C. Global Hazards, Farming, Rainforests & Climate (CP1, CP5, CP6, CP7)

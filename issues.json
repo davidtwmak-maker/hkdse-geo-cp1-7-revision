@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-11 10:11 HKT",
+  "updatedAt": "2026-12-12 20:23 HKT",
   "aiEnabled": false,
   "totalCount": 70,
-  "newToday": 49,
+  "newToday": 54,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": true,
+      "ok": false,
       "matched": 0
     },
     {
@@ -84,6 +84,140 @@
     }
   ],
   "issues": [
+    {
+      "id": "2c082fdabd38",
+      "title": "Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkQwdFpVVl9pdkxHb0RyVDhtVExXc2JsTXVtUWZWZVdOVWJma0hwNUN4ZDVSS0dJeFFtLWZhWHA4OEE4YVc5OE1LZnFXZGJVR04ySGZLSndCR1dxQ2wtblpzMFVCMndGTjlXclRnMUVXbXN1R1Rndy1kcVZEaC1KZjdOZ3pJdw?oc=5",
+      "summary": "Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony Crypto Briefing",
+      "published": "2026-12-11",
+      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "it_industry",
+      "subtopicLabel": "IT Industry",
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "semiconductor",
+        "r&d hub"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-20",
+        "c-22",
+        "c-23",
+        "c-24",
+        "e-17",
+        "e-18",
+        "e-24"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "93e5dbaed6f5",
+      "title": "Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters - Autocar Professional",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0NncTV4UUNJcEswczZzX2dZY2RuNEJ1MFJMdzdtenpUa1Y3TU9pd0QwdmJrNjJUSUYxQVlIOVZfSFI5RjIxT1VQeHh1NTRselhzeEdIRjNQWWUzWFo2Y0FNWWZCeXBzUWFfdEVaa2pzMGc1WHZVRy1nYUp3MWtyaWdzX21lRGtEUzdUX2JWVi1OSHNfeGFISDh2Y0tiUGfSAacBQVVfeXFMTzVZbTIzRnhyeUtfdk1pNVM1SDZiLXo1QzRMYVRzdEVaWUg4U3hPNEFQaHg2SzM2dkRmelIwOEVkbGtNVEVod2RsUXh2QVJ4dG9lYkU4eV9ta2V1dmxBT2xRaDBGM0VyajdxTVlDMElPZERicllTVGVJam5ucUpsT284R1FBZl96WmRiQXBXWHJXSTJ2RE4xMXMxZ2tsMl9SY3BEcHJWYWM?oc=5",
+      "summary": "Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters Autocar Professional",
+      "published": "2026-12-11",
+      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "it_industry",
+      "subtopicLabel": "IT Industry",
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "semiconductor",
+        "r&d hub"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-20",
+        "c-22",
+        "c-23",
+        "c-24",
+        "e-17",
+        "e-18",
+        "e-24"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "5507b53c00b3",
+      "title": "Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global - People's Daily Online",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHdTRXelQtek9HOWRkbFBZYUx0d21WSDN3WXVXVFZrRkozTTVMWXhPc1loVmVERzIzLUdIWVd1UUdXYXZnTnBhNkJTNEhkOWxDVW5pdzhCOGd1Uk41M1Fqd3BsaEU?oc=5",
+      "summary": "Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global People's Daily Online",
+      "published": "2026-12-11",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "8800a2051126",
+      "title": "Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjU0aVMwWjFyZ05BR3NUOEtETGhZVjUyRW4xR0F0OWxUX3MtVDZLM3FNYWQtRlFNTnNPTGUtQnhVb1A1clA0NklTQTdnMUJaMXQwNHJBeVlLbm5LbDdncEtEOXFzbl94VkFzT3drN195R1JDWkkyNnAyWGFweWtpcU5GSHZJelA0ZmlpcFg0c1E4XzJOeE4wQ3pjYnZxSzlZ?oc=5",
+      "summary": "Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates China Labour Bulletin",
+      "published": "2026-12-11",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "8456d2b4bff7",
       "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
@@ -293,6 +427,99 @@
       "aiAngle": null
     },
     {
+      "id": "3095e168418a",
+      "title": "700,000-year-old poop reveals the Arctic’s lost world",
+      "url": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
+      "summary": "Scientists found DNA from woolly mammoths, ancient predators, and more than 200 groups of plants and other organisms … in the 700,000-year-old poop of a ground squirrel. Preserved in Canada’s permafrost, these fossilized droppings are revealing an Arctic ecosystem that disappeared hundreds of thousands of years ago. Th",
+      "published": "2026-12-11",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "permafrost"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "2ed1fc72cc66",
+      "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
+      "url": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
+      "summary": "Ursula Rakova has been to six U.N. climate summits. She skipped the seventh. As delegates flew to Antalya, Türkiye, in November for the 2026 U.N. climate conference, known as COP31, she stayed home in Bougainville, Papua New Guinea. A seat at the negotiating table would have been worth the trip, she said. Another round",
+      "published": "2026-12-11",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "cop31"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "36d54f39af4f",
+      "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+      "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+      "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. … The post ‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks? appeared first on Carbon Brief .",
+      "published": "2026-12-11",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "cop31"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "34973b6b9926",
       "title": "Richardson aims to establish “premier tech hub of Texas” in Innovation Quarter - Community Impact",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbS1weXVMSlBUaXdfRWpZSUd5Q3FhOGRVRy10QlVZZGowOURkMjNxbzRkZUdyYTdnOGc2X0gta0RsVFBPNUFMNTdPbGF3Y052T2ROYlUwZVo0RG5GRWlFTVo0S3NUMmlWTl9XdEt5STRLOEpDTVItUzFHN3ZIUENfc2ozSmRUQ216ZFdzWW9KSnpmUXBPTTdPenZtcmxGN3d6MzBBOGpGMmRQNm80VlJRU09wSnprUEVMVUlOT2w1RW15NkxwalE?oc=5",
@@ -385,42 +612,6 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "3bfa88be7717",
-      "title": "Malaysia touts palm oil-derived coolant that could help data centers cut water use",
-      "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
-      "summary": "KUALA LUMPUR — As concerns grow over the vast amounts of water consumed by Malaysia’s expanding data center industry, an unlikely solution could emerge from one of the country’s most important agricultural commodities: palm oil. Researchers at the Malaysian Palm Oil Board (MPOB), a government agency that promotes and d",
-      "published": "2026-12-10",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3",
-        "CP6"
-      ],
-      "subtopic": "it_industry",
-      "subtopicLabel": "IT Industry",
-      "score": 2,
-      "signals": [
-        "Cross-Topic (CP3 + CP6)"
-      ],
-      "keywords": [
-        "data center"
-      ],
-      "relatedCards": [
-        "c-19",
-        "c-20",
-        "c-22",
-        "c-23",
-        "c-24",
-        "e-17",
-        "e-18",
-        "e-24"
-      ],
-      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -549,6 +740,76 @@
         "e-23"
       ],
       "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "4d0e6ffd28bb",
+      "title": "San Jose tech hub is bought for $150 million-plus by Oakland investors - The Mercury News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1ZUaEdjclNhVjFfRkNmRGV3OER1OWpDMlktakxxNEh2cEE5NC1jZUxjakF1NnFlYi1XYnUyYUphTjB4Q1JrYW5RdUpVRFpMNGpjbW9RbE12NjJ6WmtxYlBCaXdHMnU4Yng2UWxGMlZlVnVCMlkwaVNqVFBIYW12Y3FXNzdIRldpMU56MjlONGd5aFpUUGxTWWFGTXdKYmdKcjdrOUNzaEFXODA?oc=5",
+      "summary": "San Jose tech hub is bought for $150 million-plus by Oakland investors The Mercury News",
+      "published": "2026-12-09",
+      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "it_industry",
+      "subtopicLabel": "IT Industry",
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "tech hub"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-20",
+        "c-22",
+        "c-23",
+        "c-24",
+        "e-17",
+        "e-18",
+        "e-24"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "474a558bd1d4",
+      "title": "AvePoint Establishes New $100 Million SGD International R&D Hub in Singapore - Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYjJTaHdCSGNYME9fTnFIUnRuTXFiaUNRN3F4SmpZRDJJRkxwdngybEJ0NGhRWVl5MWx1SU4ybmJwZDBMOXVOUFdHRFpDYVNkdXRxdHRnSWttX1pGWFV4OEMzM1dkcUlSeWpjR2NZc0JickhOVDNMV081QVhyWUpaMUJyQ3Q3ZUNua1NjRGV3dl9BQV9sSDNjaGNzY2VCYXVmQ1ZkTk1fNUlOZmlqT2FrZXNoLWxpdTBPb01yOGw2eTJSbUhZQmVvVVdwZ2xLS2tuWlI5LTFtZV8?oc=5",
+      "summary": "AvePoint Establishes New $100 Million SGD International R&D Hub in Singapore Singapore Economic Development Board (EDB)",
+      "published": "2026-12-09",
+      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "it_industry",
+      "subtopicLabel": "IT Industry",
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "r&d hub"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-20",
+        "c-22",
+        "c-23",
+        "c-24",
+        "e-17",
+        "e-18",
+        "e-24"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -987,35 +1248,6 @@
       "aiAngle": null
     },
     {
-      "id": "6154c7c1e8a3",
-      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
-      "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
-      "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate… The post Climate change has made powerful El Niño ‘6.5 times more likely’ appeared first on Carbon Brief .",
-      "published": "2026-12-01",
-      "source": "Carbon Brief — Climate Science & Policy",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "climate change"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "9c8792528ef8",
       "title": "Appointments to Urban Renewal Authority Board announced - www.info.gov.hk",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GYVplUHVzTU03RG1udkFXZmVTazF6X3VYdTZkTWhINFJJTEd0QWx2c0lLdDZnVzF6OTJMWUxDYzJVT0xpY3h2T3JaV0IzbEtfVEI5NC02WTF1cUYxZklHWkV6TGxTR1RISVpKQlBtZ3hKaW8?oc=5",
@@ -1266,70 +1498,6 @@
       "aiAngle": null
     },
     {
-      "id": "e3d5f31955c7",
-      "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-      "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-      "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by… The post ‘Sinking’ African megacities will expose seven million people to flooding by 2050 appeared first on Carbon Brief .",
-      "published": "2026-11-28",
-      "source": "Carbon Brief — Climate Science & Policy",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "rising seas"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "ec08de4eedda",
-      "title": "Modifications to Northern Metropolis Highway (San Tin Section) gazetted - www.info.gov.hk",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KbmJQRmY3WWJfQ1VPdFV0bWY3YzZSZlI3VnB2YkxISklaQ19kbVFyanhxZ1hKUGtoQ01HZFlqRlZVLUg4X0ZnZHdzSnlLVzB1ZEs4MmJQdS1ZVG5QOHlYOWFRMjdoc0Y3YS1TcFBvYXVJQQ?oc=5",
-      "summary": "Modifications to Northern Metropolis Highway (San Tin Section) gazetted www.info.gov.hk",
-      "published": "2026-11-27",
-      "source": "HKSAR Gov (info.gov.hk) Technical Archive",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "582cda430233",
       "title": "Pennsylvania Opens Regenerative Agriculture Center | Conservation and Renewable Energy News - Lancaster Farming",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcE5vcE5oRkdrU2dvUERQdnVmNzQ1ejRfZXVuMm9DaER3OEZyWkNaLUxsRGhvaGxublZHdXhaVVgydU5OTlQxSU5WVGNYY3NrOXYtbWtjOW1ZZXhGVGkwSVd3MmlGb3JqUnlXa1QyRDY0RmMyN2Ezc3dVWWcyWGpaOWlxOG9PRG5hSkctT1FwTU1LTlhQVWhEdkdzNnpuZ1A5UHAyV0FVMk1HQTZlNjBsMzB0bjllVGRBT2Z2VS1lRnZxWWZuY3J5dUU5S25BTjh4TXhoZFM5czNvbXljRXFKejdkdVBNOTBQQUVUd1hmVEk?oc=5",
@@ -1359,134 +1527,6 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "f2e1af4a938e",
-      "title": "Media reaction: Who is to blame for COP31 ‘failure’?",
-      "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
-      "summary": "COP31 came to a dramatic close last weekend when a coalition of nations rejected the proposed “Antalya pact”, citing its… The post Media reaction: Who is to blame for COP31 ‘failure’? appeared first on Carbon Brief .",
-      "published": "2026-11-26",
-      "source": "Carbon Brief — Climate Science & Policy",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "cop31"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "4211193b8f0b",
-      "title": "Why remote-first Deepgram set up a voice tech hub in San Francisco's 'AI Alley' - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWWNUdW5PeWN1QVVIUFBjVy11ME9zSVBZZHIxTy1wdGRqUVc5akVpbGJDek9FVjdHSUNTdGN4anZzTnhkUHNLdVZtdWhHR3J4ZDI3T2xTZk9RVTAzUFB5V3JaeERJdTJ2SFFDODdPSmdadjlkdnFiNV9RMldsX1Rxd2ZjY0ZEeXZmanczaEtVU1dMb2ZFZk9QcXJiVHJRa1E?oc=5",
-      "summary": "Why remote-first Deepgram set up a voice tech hub in San Francisco's 'AI Alley' The Business Journals",
-      "published": "2026-11-25",
-      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "it_industry",
-      "subtopicLabel": "IT Industry",
-      "score": 3,
-      "signals": [],
-      "keywords": [
-        "tech hub",
-        "ai alley"
-      ],
-      "relatedCards": [
-        "c-19",
-        "c-20",
-        "c-22",
-        "c-23",
-        "c-24",
-        "e-17",
-        "e-18",
-        "e-24"
-      ],
-      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "c56641e3cbd2",
-      "title": "Goldman Sachs Cuts Hong Kong Home Price Forecasts; Northern Metropolis Farmland Becomes Key Developer Leverage; Top Picks Henderson Land, Sun Hung Kai, Sino Land - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTejJOSUp3X1dNYlJqQ2NSbDlKa1YyOE1IbGJnTHhGMnZyUU5MeHNvZG10dGxmcGt6Sk15c3c2akJYS2JCWXVqMkdrYngtWENTMUdFZTNhc1ZpUW1QdXh6ckZnbkYxcjEyZ0l6YXl1QXFFUVZNYkE?oc=5",
-      "summary": "Goldman Sachs Cuts Hong Kong Home Price Forecasts; Northern Metropolis Farmland Becomes Key Developer Leverage; Top Picks Henderson Land, Sun Hung Kai, Sino Land BigGo Finance",
-      "published": "2026-11-25",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "54c91cc83941",
-      "title": "California DREAMS and Northwest AI Hub Unite to Form Expanded Microelectronics Commons Hub - USC Viterbi School of Engineering",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONEpVU0VGcFBmbnRQWG84cUo5MkQ2a0h0OVhSXzhfU2JHTWNzeDJUT25sWXU0RlVCN1BaY095Um95ZUpMSzNGMC05Si05YTBFTTFwU0ZnNXo1VUJzUjJlaHdRd2xjekhpZUhYZ282QzZMMmdpc0l6M25ETG5KS053TGx6QkM4U3NQYnh5TFNwTVkwRHRSR2J5aG9WZXlkbHp4REFOOEkxSnkzREpILTVEMHVBZ3pkRVU2cXE3WC1wT0gydkpLVExVZ25uOVBzQ0k?oc=5",
-      "summary": "California DREAMS and Northwest AI Hub Unite to Form Expanded Microelectronics Commons Hub USC Viterbi School of Engineering",
-      "published": "2026-11-24",
-      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "it_industry",
-      "subtopicLabel": "IT Industry",
-      "score": 3,
-      "signals": [],
-      "keywords": [
-        "microelectronics",
-        "ai hub"
-      ],
-      "relatedCards": [
-        "c-19",
-        "c-20",
-        "c-22",
-        "c-23",
-        "c-24",
-        "e-17",
-        "e-18",
-        "e-24"
-      ],
-      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1721,41 +1761,6 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "8339bb607b82",
-      "title": "Southwest and Southside Virginia’s advanced manufacturing tech hub to receive about $25 million in federal supplemental disaster funding meant for economic development - Cardinal News",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOS21DUDlEM3VyX1o3MG52SENVQjJUeV9DOVJ4anB4ZHhJUUtxakM0WVNsbE1hS1Q1RXJ6WnVKZGxtcEpUSjV6eGp3NHUzNmgtSTkzbWRBUktpRXJ2T1Q4a3g2WE1jLUlRQVNHaHFRNmdBSzhJcTNtTndwMjNLTDJrQ2FvWU1XaEI2U3dRUkI3VWpkUTVFM0swR1FESl9HYXVJeEpBbXNiOUtvNHlJTWUxbFcwVzd3VnhhUkJSVFhwdmpjQ0NsbnNMc2VrMHRsdzV3NE04S1p4UlBPaWJuekxTWmlaUTA2dko2ZlRxRWFCRnd6bGxTeFpfZ0pjdmtqSHh1VVZjYmYxc1ZKeXRzVTdtOEYwS0hWcGZBUS12MW5WWUVza2NTdjRmMjJ3?oc=5",
-      "summary": "Southwest and Southside Virginia’s advanced manufacturing tech hub to receive about $25 million in federal supplemental disaster funding meant for economic development Cardinal News",
-      "published": "2026-10-28",
-      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "it_industry",
-      "subtopicLabel": "IT Industry",
-      "score": 3,
-      "signals": [
-        "Quantitative Figures"
-      ],
-      "keywords": [
-        "tech hub"
-      ],
-      "relatedCards": [
-        "c-19",
-        "c-20",
-        "c-22",
-        "c-23",
-        "c-24",
-        "e-17",
-        "e-18",
-        "e-24"
-      ],
-      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
       "aiEnriched": false,
       "aiAngle": null
     },
