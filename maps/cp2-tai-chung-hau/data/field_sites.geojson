@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "A",
+        "name": "Site A — Upper/Middle Pool",
+        "short": "Site A",
+        "lat": 22.37363,
+        "lon": 114.2566,
+        "map_elev_m": 25.1,
+        "time_hkt": "11:07–11:33",
+        "course": "Western tributary · Upper/middle course (below weir & pumping station)",
+        "width_m": 4.67,
+        "depth_m": 0.3818,
+        "area_m2": 1.783006,
+        "velocity_ms": 0.134,
+        "discharge_m3s": 0.238923,
+        "temp_c": 20.0,
+        "turbidity": "1*",
+        "floating_matter": 3,
+        "phosphorous_mgl": 0.05,
+        "ammonia_nitrate_mgl": 0.005,
+        "ph": 9.18,
+        "do_pct": 159.7,
+        "salinity_ppt": 0,
+        "ec": 0.07,
+        "bedload_samples": "1–3",
+        "bedload_max_cm": 4.73,
+        "bedload_min_cm": 2.43,
+        "roundness": 3.67,
+        "photo": "../../notes/assets/cp2/photo-tai-chung-hau-site-a-steps.jpg",
+        "photo_alt": "../../notes/assets/cp2/photo-tai-chung-hau-site-a-channel.jpg",
+        "takeaway": "Woodland step-pool with large immobile boulders: high roughness slows flow (0.134 m/s), while cascading chutes supersaturate DO (159.7%).",
+        "dem_elev_m": 24.6,
+        "stream_chainage_m": 1293.2,
+        "dist_from_a_stream_m": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2566,
+          22.37363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B",
+        "name": "Site B — Shallow Riffle",
+        "short": "Site B",
+        "lat": 22.37298,
+        "lon": 114.25952,
+        "map_elev_m": 6.4,
+        "time_hkt": "12:08",
+        "course": "Western tributary · Pre-confluence (below Tai Chung Hau Rd bridge)",
+        "width_m": 2.6,
+        "depth_m": 0.10614,
+        "area_m2": 0.275964,
+        "velocity_ms": 0.291,
+        "discharge_m3s": 0.080306,
+        "temp_c": 20.6,
+        "turbidity": "1*",
+        "floating_matter": 2,
+        "phosphorous_mgl": 0.05,
+        "ammonia_nitrate_mgl": 0.005,
+        "ph": 8.84,
+        "do_pct": 94.1,
+        "salinity_ppt": 0,
+        "ec": 0.08,
+        "bedload_samples": "7–9",
+        "bedload_max_cm": 9.23,
+        "bedload_min_cm": 2.07,
+        "roundness": 4.17,
+        "photo": "../../notes/assets/cp2/photo-tai-chung-hau-site-b-riffle.jpg",
+        "photo_alt": null,
+        "takeaway": "Narrow, shallow cobble riffle (0.276 m² corrected area) funnels flow to the fastest velocity (0.291 m/s) with the highest pebble roundness (4.17).",
+        "dem_elev_m": 9.8,
+        "stream_chainage_m": 1623.6,
+        "dist_from_a_stream_m": 330.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.25952,
+          22.37298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C",
+        "name": "Site C — Lower Post-Confluence",
+        "short": "Site C",
+        "lat": 22.37286,
+        "lon": 114.2597,
+        "map_elev_m": 5.0,
+        "time_hkt": "12:19",
+        "course": "Main stem · Lower course (immediately below Pak Kong confluence, beside Sai Kung Hwy viaduct)",
+        "width_m": 4.9,
+        "depth_m": 0.496,
+        "area_m2": 2.4304,
+        "velocity_ms": 0.271,
+        "discharge_m3s": 0.658638,
+        "temp_c": 20.8,
+        "turbidity": "1*",
+        "floating_matter": 2,
+        "phosphorous_mgl": 0.05,
+        "ammonia_nitrate_mgl": 0.005,
+        "ph": 8.6,
+        "do_pct": 93.8,
+        "salinity_ppt": 0,
+        "ec": 0.08,
+        "bedload_samples": "4–6",
+        "bedload_max_cm": 7.73,
+        "bedload_min_cm": 4.87,
+        "roundness": 3.33,
+        "photo": "../../notes/assets/cp2/photo-tai-chung-hau-site-c-viaduct.jpg",
+        "photo_alt": null,
+        "takeaway": "Pak Kong tributary inflow multiplies discharge 8.2x (to 0.659 m³/s); smoother bed & deep cross-section sustain brisk flow (0.271 m/s).",
+        "dem_elev_m": 8.6,
+        "stream_chainage_m": 1647.4,
+        "dist_from_a_stream_m": 354.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2597,
+          22.37286
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CP2 Tai Chung Hau River Fieldwork GIS Map — Sites A–C (Sai Kung, HKDSE)</title>
+  <meta name="description" content="Interactive HKDSE CP2 river fieldwork GIS map for Tai Chung Hau, Sai Kung (12 Dec 2026): WGS84 Sites A–C, OpenStreetMap streams, AWS Terrarium DEM relief & 20 m contours, proportional discharge/velocity/bedload/water-quality lenses, and longitudinal river profile." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231d4ed8'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="../map-common.css" />
+  <style>
+    .layer-row input[type="radio"] {
+      accent-color: var(--accent);
+      width: 14px;
+      height: 14px;
+      margin: 0;
+      flex-shrink: 0;
+    }
+    .zoom-btn {
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 650;
+      cursor: pointer;
+      transition: all 0.13s ease;
+    }
+    .zoom-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .pop-photo {
+      width: 100%;
+      height: 126px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin: 6px 0 6px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .pop-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 8px;
+      margin-top: 6px;
+      padding: 6px 8px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 11.4px;
+    }
+    .pop-metrics span {
+      display: block;
+      font-size: 10px;
+      color: var(--ink-muted);
+    }
+    .pop-metrics strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .site-pin-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      color: #ffffff;
+      font-weight: 800;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 7px rgba(15, 23, 42, 0.55);
+      line-height: 1;
+    }
+    .site-label-pill {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1.5px solid #1d4ed8;
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 11px;
+      font-weight: 750;
+      color: #0f172a;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+      white-space: nowrap;
+    }
+    [data-theme="dark"] .site-label-pill {
+      background: rgba(15, 23, 42, 0.93);
+      color: #f1f5f9;
+      border-color: #60a5fa;
+    }
+    .coord-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 11.8px;
+    }
+    .coord-table th, .coord-table td {
+      text-align: left;
+      padding: 5px 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .coord-table th {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+    }
+    .coord-table code {
+      font-size: 11px;
+    }
+    .dist-summary {
+      margin-top: 10px;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      font-size: 11.8px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+    }
+  </style>
+  <script src="../map-gate.js"></script>
+</head>
+<body>
+  <header class="map-topbar">
+    <div class="map-topbar-inner">
+      <div class="topbar-left">
+        <a class="back-link" href="../../">&larr; Revision Hub</a>
+        <div class="map-title-block">
+          <h1>Tai Chung Hau River Fieldwork GIS Map <span class="cp5-pill" style="color:#1d4ed8;background:#dbeafe;border-color:rgba(29,78,216,.25)">CP2 · RIVER FIELDWORK</span></h1>
+          <p>Sai Kung (12 Dec 2026) · WGS84 Sites A–C · OpenStreetMap Streams · Terrarium DEM 20 m Contours · Confluence Analysis</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <nav class="switcher" aria-label="Switch GIS map">
+          <a class="active" href="./">CP2 River</a>
+          <a href="../sahel/">CP5 Sahel</a>
+          <a href="../southern-california/">CP5 S. Cal</a>
+          <a href="../cp7-impacts/">CP7 Global</a>
+          <a href="../cp7-hong-kong/">CP7 HK</a>
+        </nav>
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle Light / Dark Mode" aria-label="Toggle Light or Dark Mode"><span id="themeIcon" aria-hidden="true">&#9790;</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="lens-bar" aria-label="Thematic lenses and quick zoom controls">
+    <div class="lens-pills">
+      <span class="lens-label">Data Lens</span>
+      <button class="lens-btn active" data-lens="overview" type="button">Overview (Sites A–C)</button>
+      <button class="lens-btn" data-lens="discharge" type="button">Discharge (Q)</button>
+      <button class="lens-btn" data-lens="velocity" type="button">Velocity (v)</button>
+      <button class="lens-btn" data-lens="bedload" type="button">Bedload Size &amp; Roundness</button>
+      <button class="lens-btn" data-lens="water" type="button">Water Quality (DO &amp; Temp)</button>
+    </div>
+    <div class="lens-pills">
+      <span class="lens-label">Quick Zoom</span>
+      <button class="zoom-btn" data-zoom="all" type="button">All Sites</button>
+      <button class="zoom-btn" data-zoom="A" type="button">Site A</button>
+      <button class="zoom-btn" data-zoom="confluence" type="button">Zoom Confluence (B &amp; C)</button>
+      <button class="zoom-btn" data-zoom="D" type="button">Site D Mouth</button>
+    </div>
+  </section>
+
+  <main class="map-shell">
+    <div class="map-stage">
+      <div id="map" role="application" aria-label="Interactive Tai Chung Hau river fieldwork GIS map"></div>
+
+      <aside class="layer-panel" aria-label="Basemap and GIS layers">
+        <details id="layerDetails" open>
+          <summary>Basemaps &amp; GIS Layers</summary>
+          <div class="layer-list">
+            <div class="layer-group-title">Basemap</div>
+            <label class="layer-row">
+              <input type="radio" name="basemap" value="sat" checked />
+              <span>Satellite Imagery (Esri)</span>
+            </label>
+            <label class="layer-row">
+              <input type="radio" name="basemap" value="topo" />
+              <span>Topographic Map (Esri Topo)</span>
+            </label>
+            <label class="layer-row">
+              <input type="radio" name="basemap" value="osm" />
+              <span>OpenStreetMap Streets</span>
+            </label>
+            <label class="layer-row">
+              <input type="radio" name="basemap" value="canvas" />
+              <span>Clean GIS Canvas (Light/Dark)</span>
+            </label>
+
+            <div class="layer-group-title">Fieldwork &amp; Hydrology Layers</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-sites" checked />
+              <span class="sw-dot" style="background:#dc2626"></span>
+              <span>Field Sites (A, B, C)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-streams" checked />
+              <span class="sw-line" style="border-color:#38bdf8"></span>
+              <span>River Network (OSM Streams)</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-anchors" checked />
+              <span class="sw-dot" style="background:#facc15"></span>
+              <span>Confluence, Weir &amp; Site D</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-roads" checked />
+              <span class="sw-line" style="border-color:#f97316"></span>
+              <span>Roads &amp; Viaduct (OSM)</span>
+            </label>
+
+            <div class="layer-group-title">Topography (Terrarium z15 DEM)</div>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-contours" checked />
+              <span class="sw-line" style="border-color:#eab308"></span>
+              <span>20 m Elevation Contours</span>
+            </label>
+            <label class="layer-row">
+              <input type="checkbox" id="ly-relief" />
+              <span class="sw-box" style="background:linear-gradient(90deg,#a7f3d0,#fde68a,#fdba74)"></span>
+              <span>Shaded DEM Relief Overlay</span>
+            </label>
+
+            <div class="opacity-ctl">
+              <div class="opacity-ctl-head">
+                <label for="reliefOpacity">Relief Overlay Opacity</label>
+                <span id="opacityVal">48%</span>
+              </div>
+              <input id="reliefOpacity" type="range" min="15" max="90" value="48" />
+            </div>
+          </div>
+        </details>
+      </aside>
+
+      <div class="probe-box" id="probeBox" aria-live="polite">
+        <div class="probe-kicker">
+          <span>Cursor GIS Readout</span>
+          <span id="probeCoords">Move cursor over basin</span>
+        </div>
+        <div class="probe-grid">
+          <div class="probe-item">
+            <span>DEM Elevation</span>
+            <strong id="probeElev">—</strong>
+          </div>
+          <div class="probe-item">
+            <span>Local Slope</span>
+            <strong id="probeSlope">—</strong>
+          </div>
+          <div class="probe-item probe-full">
+            <span>Nearest Field Site</span>
+            <strong id="probeNearest">Hover map or click any marker</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="studio" aria-label="Longitudinal river profile, coordinate reference and HKDSE synthesis">
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2>Longitudinal River Profile (Western Tributary &rarr; Estuary)</h2>
+          <p>Terrarium z15 DEM elevation along OSM channel chainage — click any site node to fly the map there</p>
+        </div>
+      </div>
+      <div class="chart-wrap" id="profileChart"></div>
+      <div class="chart-readout" id="profileReadout">
+        Click <strong>Site A</strong>, <strong>Site B</strong>, <strong>Site C</strong>, or <strong>Site D</strong> on the profile above to zoom and inspect field data.
+      </div>
+    </article>
+
+    <article class="panel-card">
+      <div class="panel-head">
+        <div>
+          <h2>Symbology &amp; WGS84 Coordinates</h2>
+          <p>Exact GPS stations &amp; straight-line vs. stream distances</p>
+        </div>
+      </div>
+      <div class="legend-grid">
+        <div class="legend-col">
+          <h3>River Network</h3>
+          <ul class="legend-items">
+            <li><span class="sw-line" style="border-color:#38bdf8"></span> Western tributary (I Pik Shan)</li>
+            <li><span class="sw-line" style="border-color:#2dd4bf"></span> Northern Pak Kong tributary</li>
+            <li><span class="sw-line" style="border-color:#2563eb"></span> Lower post-confluence main stem</li>
+          </ul>
+        </div>
+        <div class="legend-col">
+          <h3>Markers &amp; Relief</h3>
+          <ul class="legend-items">
+            <li><span class="sw-dot" style="background:#dc2626"></span> Site A (25.1 m · step-pool)</li>
+            <li><span class="sw-dot" style="background:#0284c7"></span> Site B (6.4 m · pre-confluence)</li>
+            <li><span class="sw-dot" style="background:#1d4ed8"></span> Site C (~5.0 m · post-confluence)</li>
+          </ul>
+        </div>
+      </div>
+
+      <table class="coord-table">
+        <thead>
+          <tr><th>Site</th><th>WGS84 Lat / Lon</th><th>Map / DEM</th><th>Q (m³/s)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>A</strong></td><td><code>22.37363, 114.25660</code></td><td>25.1 / 24.6 m</td><td>0.239</td></tr>
+          <tr><td><strong>B</strong></td><td><code>22.37298, 114.25952</code></td><td>6.4 / 9.9 m</td><td>0.080</td></tr>
+          <tr><td><strong>C</strong></td><td><code>22.37286, 114.25970</code></td><td>~5.0 / 8.8 m</td><td>0.659</td></tr>
+          <tr><td><strong>D*</strong></td><td><code>22.36808, 114.25994</code></td><td>0 m (culvert)</td><td><em>Not sampled</em></td></tr>
+        </tbody>
+      </table>
+
+      <div class="dist-summary" id="distSummary">Loading exact stream distances...</div>
+    </article>
+
+    <article class="panel-card span-2">
+      <div class="panel-head">
+        <div>
+          <h2>HKDSE CP2 Spatial Synthesis — Why Sites A, B, and C Differ Over Just 354 m of Channel</h2>
+          <p>Switch Data Lenses above to compare Discharge (Q), Velocity (v), Bedload &amp; Water Quality spatially</p>
+        </div>
+      </div>
+      <div class="causal-grid">
+        <div class="causal-box">
+          <h3>1. Confluence Geometry (B &rarr; C = 22.8 m)</h3>
+          <p>Site B sits <strong>22.8 m</strong> northwest of Site C just above the Pak Kong tributary junction (<code>22.37285°N, 114.25969°E</code>). Crossing that confluence multiplies cross-sectional area <strong>8.8&times;</strong> (0.276 &rarr; 2.430 m²) and discharge <strong>8.2&times;</strong> (0.080 &rarr; 0.659 m³/s).</p>
+        </div>
+        <div class="causal-box">
+          <h3>2. Velocity Paradox &amp; Roughness</h3>
+          <p>Over 330 m of western stream drop from Site A (~25 m) to Site B (~6.4 m), mean velocity doubles (<code>0.134 &rarr; 0.291 m/s</code>) because Site A&rsquo;s boulder-choked step-pool creates high bed roughness (Manning&rsquo;s <em>n</em>), whereas Site B funnels through a shallow cobble riffle.</p>
+        </div>
+        <div class="causal-box">
+          <h3>3. Bedload Sampling Reality</h3>
+          <p>Sampled clasts appear smaller at Site A (<code>4.73 cm</code>) than at Site B (<code>9.23 cm</code>) because large immobile boulders could not be calipered. Lower roundness at Site C (<code>3.33</code> vs. <code>4.17</code> at B) reflects angular road/embankment debris or Pak Kong tributary input.</p>
+        </div>
+        <div class="causal-box">
+          <h3>4. Canopy, Turbulence &amp; Highway Corridor</h3>
+          <p>Shaded forest cascades at Site A keep temperature lowest (<code>20.0 °C</code>) and supersaturate DO (<code>159.7%</code>). Open sky and Sai Kung Highway proximity at Site C raise water temperature (<code>20.8 °C</code>) and slightly elevate conductivity (<code>0.07 &rarr; 0.08 EC</code>), still pure freshwater (<code>0 ppt</code>).</p>
+        </div>
+      </div>
+      <div class="provenance">
+        <strong>Data Provenance:</strong> Site WGS84 GPS coordinates &amp; field measurements collected 12 Dec 2026 (Site B area corrected to <code>2.60 m &times; 0.10614 m = 0.275964 m²</code>) · Stream &amp; road vectors from OpenStreetMap · 20 m contours, shaded relief &amp; elevation profile derived from AWS Terrarium z15 DEM · Basemaps from Esri World Imagery / World Topo / OSM.
+      </div>
+    </article>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

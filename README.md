@@ -39,6 +39,12 @@ Accessible via the **GIS Maps** tab (or `CP7 · Climate` filter) inside the Revi
 - **Hong Kong Local 5-Sphere Climate Impacts** (`maps/cp7-hong-kong/`): Local-scale Hong Kong GIS map integrating 8 HKO urban vs. rural monitoring stations, LandsD `<5 m` storm-surge lowlands & 267 DSD flood sites (`37` storm-surge vs. `230` flash-flood), CEDD/LandsD `200 m` landslide susceptibility surface & extreme-rain slope cases, Hoi Ha Wan & Mai Po ecology sites, adaptation / Climate Action Plan 2050 sites, **Student Discovery Mode** (5 missions), and the HKO urban vs. rural warming rate comparison chart (CP7 Drill #16).
 - Rebuilt reproducibly via `scripts/build_cp7_maps.py`.
 
+## CP2 Interactive River Fieldwork GIS Map (Tai Chung Hau, Sai Kung)
+Accessible via the **GIS Maps** tab (or `CP2 · Rivers & Coasts` filter), directly from the `CP2` River Fieldwork Study Note, or standalone at `maps/cp2-tai-chung-hau/`:
+- Plots exact **WGS84 GPS locations** for **Sites A–C** (plus unmeasured estuarine **Site D** and the **Pak Kong confluence**) over **Esri World Imagery**, **Esri World Topo**, **OpenStreetMap**, and **Light/Dark GIS Canvas** basemaps.
+- Integrates live **OpenStreetMap waterways & roads**, **AWS Terrarium z15 DEM** shaded relief and **20 m elevation contours**, thematic data lenses (Discharge, Velocity, Bedload Size & Roundness, Water Quality), a live cursor elevation/slope/distance readout, and a clickable **Longitudinal River Profile**.
+- Rebuilt reproducibly via `scripts/build_cp2_tai_chung_hau_map.py`.
+
 ## Access Control (Passcode Gate)
 - Revision data (`data.enc.json`) and the MC question bank (`mc/mc.enc.json`) are AES-256-GCM encrypted and unlocked client-side via Web Crypto (`gate.js` and `maps/map-gate.js`).
 - Once unlocked, a student's browser remains signed in permanently until they click **Sign Out** (or until you rotate the passcode, which rotates the shared cryptographic salt for both `data.enc.json` and `mc/mc.enc.json` and automatically prompts everyone for the new passcode without clearing their study progress).

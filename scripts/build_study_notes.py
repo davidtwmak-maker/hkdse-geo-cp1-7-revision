@@ -272,6 +272,7 @@ INLINE_EMBED_MAP = {
     "EP1 Fig1 - marble belt and statutory control zones (NW New Territories).png": ("map", "notes/assets/ep1/map-hk-marble-control-zones.png", "Northwest New Territories buried marble belt and statutory Scheduled Area foundation-control zones.", "HK CEDD / GEO Reference Map"),
     "EP1 Fig2 - metamorphism, dissolution and the foundation limit (section).png": ("diagram", "notes/assets/ep1/diagram-marble-dissolution-section.png", "Cross-section of contact metamorphism, karst dissolution cavities in buried marble, and piling constraints.", "EP1 Teaching Diagram"),
     "Site Map - Tai Chung Hau (Sites A-D).jpg": ("map", "notes/assets/cp2/map-tai-chung-hau-fieldwork.jpg", "Fieldwork location map of the Tai Chung Hau / Pak Kong river system (Sai Kung) marking Sites A, B, C, and D.", "HKDSE CP2 Field Trip, 12 Dec 2026"),
+    "GIS Map - Tai Chung Hau River Sites (WGS84).png": ("map", "notes/assets/cp2/map-tai-chung-hau-gis-sites.png", "GIS Site Map (WGS84) plotting Sites A–C & D with OpenStreetMap streams, 20 m DEM contours, and a zoomed z18 confluence inset for Sites B & C.", "Esri / OSM / AWS Terrarium DEM"),
     "Tai Chung Hau River Profile & Discharge Chart.svg": ("diagram", "notes/assets/cp2/svg-tai-chung-hau-fieldwork-profile.svg", "Scaled channel cross-sections and summary metrics across Sites A–C highlighting the post-confluence jump in discharge and channel capacity.", "HKDSE CP2 Fieldwork Synthesis, 12 Dec 2026"),
 }
 
@@ -557,6 +558,7 @@ NOTE_GALLERIES = {
 }
 
 GIS_MAP_LINKS = {
+    "cp2-river-fieldtrip-tai-chung-hau": ("cp2-tai-chung-hau", "Open Interactive Tai Chung Hau GIS Map", "Explore exact WGS84 Sites A–C on Esri satellite/topographic basemaps, AWS Terrarium 20 m DEM contours, OpenStreetMap streams, proportional discharge/velocity/bedload lenses & interactive river long profile."),
     "cp5-5-2-sahel": ("sahel", "Open Interactive Sahel GIS Map", "Explore WorldClim rainfall, isohyets (100–1,000 mm), exotic rivers, MODIS vegetation & 8 CP5 Sahel case anchors inside the hub's GIS Maps tab."),
     "cp5-5-3-socal": ("southern-california", "Open Interactive Southern California GIS Map", "Explore Terrarium relief (<0 m Imperial Trough), rain shadow, SWP/CVP/All-American aqueducts & W–E cross-sections inside the hub's GIS Maps tab."),
     "cp5-detailed": ("sahel", "Launch CP5 Interactive GIS Maps (Sahel & S. California)", "Compare Sahel rainfall/vegetation belts and Southern California water-transfer canals interactively."),

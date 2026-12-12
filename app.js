@@ -53,7 +53,7 @@
     scanMinScore: 0,    // 0 | 4
     scanAiOnly: false,
     scanSubtopic: "all", // all | river | coast | iron_steel | it_industry
-    activeMapId: "sahel", // sahel | southern-california
+    activeMapId: "cp2-tai-chung-hau", // cp2-tai-chung-hau | sahel | southern-california | cp7-impacts | cp7-hong-kong
     activeNoteMod: "CP1",
     activeNoteId: null,
     mcTopic: "ALL",     // ALL | CP1..CP7 | EP1 | MAP
@@ -72,6 +72,16 @@
   const timers = {}; // workout uid -> { remaining, running, intervalId }
 
   const GIS_MAPS = [
+    {
+      id: "cp2-tai-chung-hau",
+      cp: "CP2",
+      title: "Tai Chung Hau River Fieldwork GIS Map (Sai Kung)",
+      subtitle: "WGS84 Sites A–C plotted on Satellite/Topo basemaps, OpenStreetMap streams, AWS Terrarium 20 m DEM contours & confluence analysis",
+      url: "maps/cp2-tai-chung-hau/",
+      layers: ["Field Sites A–C (WGS84 GPS)", "OSM Western, Pak Kong & Main Stem Streams", "AWS Terrarium 20 m Contours & Relief", "Confluence, Weir & Site D Estuary", "OSM Roads & Sai Kung Hwy Viaduct", "Interactive Longitudinal River Profile"],
+      examFocus: "DBQ a–b: Confluence discharge jump (0.080 → 0.659 m³/s), boulder roughness velocity paradox (0.134 vs 0.291 m/s); Fieldwork: bedload sampling bias & time-lag evaluation.",
+      keywords: ["cp2", "tai chung hau", "pak kong", "sai kung", "river", "fieldwork", "field trip", "wgs84", "confluence", "discharge", "velocity", "bedload", "roundness", "dissolved oxygen", "water quality", "map", "gis"],
+    },
     {
       id: "sahel",
       cp: "CP5",
@@ -1242,13 +1252,13 @@
       stage.innerHTML = `
         <div class="section-bar">
           <div>
-            <h2>CP5 Interactive GIS Maps</h2>
-            <p class="section-desc">Layered interactive maps for Sahel and Southern California farming systems.</p>
+            <h2>CP2, CP5 &amp; CP7 Interactive GIS Maps</h2>
+            <p class="section-desc">Layered interactive GIS maps for Tai Chung Hau river fieldwork, Sahel, Southern California, and climate change impacts.</p>
           </div>
         </div>
         <div class="empty-state">
           <h3>No GIS maps match the current CP filter or search</h3>
-          <p>Switch the topic rail to <strong>All CP1–CP7</strong> or <strong>CP5 · Farming</strong>, or clear your search.</p>
+          <p>Switch the topic rail to <strong>All CP1–CP7</strong>, <strong>CP2 · Rivers &amp; Coasts</strong>, <strong>CP5 · Farming</strong>, or <strong>CP7 · Climate</strong>, or clear your search.</p>
         </div>
       `;
       return;
@@ -1284,8 +1294,8 @@
     stage.innerHTML = `
       <div class="section-bar">
         <div>
-          <h2>CP5 &amp; CP7 Interactive GIS Maps</h2>
-          <p class="section-desc">Toggle layers inside one unified map, read real coordinates under your cursor, trace 5-sphere cascades, and toggle Student Discovery Mode.</p>
+          <h2>CP2, CP5 &amp; CP7 Interactive GIS Maps</h2>
+          <p class="section-desc">Toggle layers inside one unified map, read real coordinates &amp; elevation under your cursor, and trace spatial patterns.</p>
         </div>
       </div>
 
@@ -1300,6 +1310,53 @@
         </div>
         <iframe id="gisMapFrame" class="map-iframe" src="${embedUrl}" title="${esc(active.title)}" loading="lazy"></iframe>
       </div>
+
+      ${active.cp === "CP2" ? `
+      <div class="matrix-card">
+        <div class="matrix-head">
+          <div>
+            <h3>CP2 Fieldwork Spatial Matrix &mdash; Tai Chung Hau, Sai Kung (12 Dec 2026)</h3>
+            <p>Connecting GPS location, channel cross-section, hydraulic roughness, bedload &amp; water quality across Sites A&ndash;C</p>
+          </div>
+        </div>
+        <div class="matrix-table-wrap">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Site &amp; WGS84 Coords</th>
+                <th>Channel (W &times; d &rarr; Area)</th>
+                <th>Velocity &amp; Discharge</th>
+                <th>Bedload (Max/Min &amp; R)</th>
+                <th>Water Quality &amp; Land Use</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Site A</strong> (~25.1 m)<br/><code>22.37363, 114.25660</code></td>
+                <td>4.67 m &times; 0.382 m &rarr; <strong>1.783 m&sup2;</strong></td>
+                <td>0.134 m/s &middot; <strong>0.239 m&sup3;/s</strong></td>
+                <td>4.73 / 2.43 cm &middot; R <strong>3.67</strong></td>
+                <td>20.0 &deg;C &middot; <strong>159.7% DO</strong> &middot; pH 9.18 &middot; Shaded boulder pool</td>
+              </tr>
+              <tr>
+                <td><strong>Site B</strong> (~6.4 m)<br/><code>22.37298, 114.25952</code></td>
+                <td>2.60 m &times; 0.106 m &rarr; <strong>0.276 m&sup2;</strong></td>
+                <td><strong>0.291 m/s</strong> &middot; 0.080 m&sup3;/s</td>
+                <td>9.23 / 2.07 cm &middot; R <strong>4.17</strong></td>
+                <td>20.6 &deg;C &middot; 94.1% DO &middot; pH 8.84 &middot; Pre-confluence shallow riffle</td>
+              </tr>
+              <tr>
+                <td><strong>Site C</strong> (~5.0 m)<br/><code>22.37286, 114.25970</code></td>
+                <td>4.90 m &times; 0.496 m &rarr; <strong>2.430 m&sup2;</strong></td>
+                <td>0.271 m/s &middot; <strong>0.659 m&sup3;/s</strong></td>
+                <td>7.73 / 4.87 cm &middot; R <strong>3.33</strong></td>
+                <td>20.8 &deg;C &middot; 93.8% DO &middot; pH 8.60 &middot; Post-confluence highway viaduct</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="matrix-tip"><strong>Fieldwork Link:</strong> Click <em>Zoom Confluence (B &amp; C)</em> in the map above to inspect the 22.8 m gap separating pre-confluence Site B from post-confluence Site C.</div>
+      </div>` : ""}
 
       ${active.cp === "CP7" ? `
       <div class="matrix-card">
@@ -1350,7 +1407,7 @@
         <div class="matrix-tip"><strong>DBQ Exam Link:</strong> Always chain <em>Atmospheric warming &rarr; Hydrological/Lithological/Biological impact &rarr; Human hazard or inequity</em>, then evaluate mitigation (CO<sub>2</sub> cuts) vs adaptation (sea walls, LPMitP, urban greening).</div>
       </div>` : ""}
 
-      <div class="matrix-card"${active.cp === "CP7" ? ' style="display:none"' : ""}>
+      <div class="matrix-card"${active.cp !== "CP5" ? ' style="display:none"' : ""}>
         <div class="matrix-header">
           <div>
             <h3>CP5 GIS Comparison &mdash; Sahel vs. Southern California Farming Systems</h3>
@@ -1696,8 +1753,9 @@
 
         reader.querySelectorAll("[data-open-map]").forEach((btn) => {
           btn.addEventListener("click", () => {
+            const targetMap = GIS_MAPS.find((m) => m.id === btn.dataset.openMap);
             state.activeMapId = btn.dataset.openMap;
-            state.cp = "CP5";
+            state.cp = targetMap ? targetMap.cp : "ALL";
             state.mode = "maps";
             $$(".mode-tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === "maps"));
             renderCpRail();

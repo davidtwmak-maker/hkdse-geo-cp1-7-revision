@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "confluence",
+        "name": "Pak Kong Tributary Confluence",
+        "kind": "Hydrological Junction",
+        "summary": "Exact OSM junction where the northern Pak Kong tributary (北港 / 狐狸頭坑) merges with the western tributary just 1.9 m upstream of Site C, driving the 8.2x discharge jump."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2596852,
+          22.3728503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "site_d",
+        "name": "Site D — Tai Chung Hau Estuary (Not Sampled)",
+        "kind": "Estuarine Outlet",
+        "summary": "Marked in red on the field map near Habitat (立德台) where the channel passes through a box culvert under Sai Kung Highway into Hebe Haven (~597.9 m downstream of Site C)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.25994,
+          22.36808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "weir",
+        "name": "Weir & Pumping Station (Upstream of Site A)",
+        "kind": "Water Abstraction Structure",
+        "summary": "Marked on the 1:5,000 base map upstream of Site A along the western tributary (~37–50 m contour band)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.255695,
+          22.374662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "pak_kong",
+        "name": "Pak Kong / Golf & Tennis Academy Catchment",
+        "kind": "Northern Tributary Source",
+        "summary": "Northern tributary drains south past Pak Kong (北港), Wu Lei Tau (狐狸頭) and the Hong Kong Golf & Tennis Academy before joining above Site C."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2577,
+          22.3765
+        ]
+      }
+    }
+  ]
+}

@@ -5,7 +5,7 @@ Student-facing revision notes remade from the `MakGeography/DSE Geography` Obsid
 ## Modules Included
 
 - **CP1 — Opportunities & Risks**: 13 notes, 34 visual figures (`notes/modules/cp1.json`)
-- **CP2 — River & Coastal Environments**: 10 notes, 31 visual figures (`notes/modules/cp2.json`)
+- **CP2 — River & Coastal Environments**: 10 notes, 32 visual figures (`notes/modules/cp2.json`)
 - **CP3 — Changing Industrial Location**: 8 notes, 21 visual figures (`notes/modules/cp3.json`)
 - **CP4 — Building a Sustainable City**: 7 notes, 12 visual figures (`notes/modules/cp4.json`)
 - **CP5 — Combating Famine**: 9 notes, 19 visual figures (`notes/modules/cp5.json`)
@@ -15,10 +15,11 @@ Student-facing revision notes remade from the `MakGeography/DSE Geography` Obsid
 - **MAPS_GIS — Map Reading & GIS**: 6 notes, 7 visual figures (`notes/modules/maps_gis.json`)
 - **FIELDWORK — Fieldwork & 2027 Framework**: 5 notes, 3 visual figures (`notes/modules/fieldwork.json`)
 
-**Total:** 118 study notes across 10 modules, illustrated with 180 diagrams, maps, and real-world photographs.
+**Total:** 118 study notes across 10 modules, illustrated with 181 diagrams, maps, and real-world photographs.
 
 ## Field Trip Assets (CP2 Tai Chung Hau, Sai Kung — 12 Dec 2026)
 
+- `notes/assets/cp2/map-tai-chung-hau-gis-sites.png` — Static WGS84 GIS site map over Esri World Imagery with OpenStreetMap streams, 20 m Terrarium DEM contours & z18 confluence inset
 - `notes/assets/cp2/map-tai-chung-hau-fieldwork.jpg` — Fieldwork location map marking Sites A–D along the Tai Chung Hau / Pak Kong river system
 - `notes/assets/cp2/svg-tai-chung-hau-fieldwork-profile.svg` — Scaled channel cross-sections and summary charts for discharge, bedload & water quality
 - `notes/assets/cp2/photo-tai-chung-hau-site-*.jpg` — Privacy-anonymised class field photographs from Sites A, B, and C (12 Dec 2026)
