@@ -3,9 +3,10 @@
  * AES-256-GCM + PBKDF2-SHA256 data packager for HKDSE Geography Revision Hub.
  *
  * Usage:
- *   node scripts/encrypt_data.mjs encrypt "<passcode>" [inputJsPath]
- *   node scripts/encrypt_data.mjs rotate  "<old_passcode>" "<new_passcode>"
- *   node scripts/encrypt_data.mjs verify  "<passcode>"
+ *   node scripts/encrypt_data.mjs encrypt    "<passcode>" [inputJsPath]
+ *   node scripts/encrypt_data.mjs encrypt-mc "<passcode>" [inputJsonPath]
+ *   node scripts/encrypt_data.mjs rotate     "<old_passcode>" "<new_passcode>"
+ *   node scripts/encrypt_data.mjs verify     "<passcode>"
  */
 
 import crypto from "node:crypto";
@@ -17,6 +18,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const DEFAULT_JS_PATH = path.join(ROOT, "data.js");
 const ENC_JSON_PATH = path.join(ROOT, "data.enc.json");
+const MC_ENC_JSON_PATH = path.join(ROOT, "mc", "mc.enc.json");
 const ITERATIONS = 210000;
 
 const norm = (pw) => String(pw || "").trim().toLowerCase();
@@ -29,10 +31,10 @@ function deriveKey(passcode, salt, iterations = ITERATIONS) {
   return crypto.pbkdf2Sync(Buffer.from(normalized, "utf8"), salt, iterations, 32, "sha256");
 }
 
-function encryptJson(jsonObj, passcode) {
-  const salt = crypto.randomBytes(16);
+function encryptJson(jsonObj, passcode, explicitSaltBuf = null, iterations = ITERATIONS) {
+  const salt = explicitSaltBuf || crypto.randomBytes(16);
   const iv = crypto.randomBytes(12);
-  const key = deriveKey(passcode, salt, ITERATIONS);
+  const key = deriveKey(passcode, salt, iterations);
   const cipher = crypto.createCipheriv("aes-256-gcm", key, iv);
   const plaintext = Buffer.from(JSON.stringify(jsonObj), "utf8");
   const encrypted = Buffer.concat([cipher.update(plaintext), cipher.final()]);
@@ -41,7 +43,7 @@ function encryptJson(jsonObj, passcode) {
     v: 1,
     alg: "AES-256-GCM",
     kdf: "PBKDF2-SHA256",
-    iterations: ITERATIONS,
+    iterations,
     salt: salt.toString("base64"),
     iv: iv.toString("base64"),
     data: Buffer.concat([encrypted, tag]).toString("base64"),
@@ -79,6 +81,15 @@ function validateGeoData(obj) {
   }
 }
 
+function validateMcData(obj) {
+  if (!obj || typeof obj !== "object") {
+    throw new Error("Parsed MC data is not an object.");
+  }
+  if (!Array.isArray(obj.questions) || obj.questions.length === 0) {
+    throw new Error("Invalid MC questions array.");
+  }
+}
+
 function parseDataJs(inputPath) {
   const raw = fs.readFileSync(inputPath, "utf8").trim();
   const stripped = raw.replace(/^window\.GEO_DATA\s*=\s*/, "").replace(/;\s*$/, "");
@@ -96,6 +107,11 @@ function summarize(obj) {
   );
 }
 
+function summarizeMc(obj) {
+  const official = obj.questions.filter((q) => q.official).length;
+  return `total=${obj.questions.length}, official=${official}, practice=${obj.questions.length - official}`;
+}
+
 const [, , cmd, arg1, arg2] = process.argv;
 
 try {
@@ -109,6 +125,25 @@ try {
     const payload = encryptJson(obj, arg1);
     fs.writeFileSync(ENC_JSON_PATH, JSON.stringify(payload) + "\n", "utf8");
     console.log(`Encrypted ${path.relative(ROOT, inputPath)} -> ${path.relative(ROOT, ENC_JSON_PATH)} (${summarize(obj)})`);
+  } else if (cmd === "encrypt-mc") {
+    if (!arg1 || !arg2) {
+      console.error("Usage: node scripts/encrypt_data.mjs encrypt-mc <passcode> <inputJsonPath>");
+      process.exit(1);
+    }
+    const dataPayload = JSON.parse(fs.readFileSync(ENC_JSON_PATH, "utf8"));
+    const dataObj = decryptPayload(dataPayload, arg1);
+    validateGeoData(dataObj);
+
+    const inputPath = path.resolve(arg2);
+    const mcObj = JSON.parse(fs.readFileSync(inputPath, "utf8"));
+    validateMcData(mcObj);
+
+    const sharedSalt = Buffer.from(dataPayload.salt, "base64");
+    const iterations = dataPayload.iterations || ITERATIONS;
+    const mcPayload = encryptJson(mcObj, arg1, sharedSalt, iterations);
+    fs.mkdirSync(path.dirname(MC_ENC_JSON_PATH), { recursive: true });
+    fs.writeFileSync(MC_ENC_JSON_PATH, JSON.stringify(mcPayload) + "\n", "utf8");
+    console.log(`Encrypted ${inputPath} -> ${path.relative(ROOT, MC_ENC_JSON_PATH)} (${summarizeMc(mcObj)}, shared salt OK)`);
   } else if (cmd === "rotate") {
     if (!arg1 || !arg2) {
       console.error("Usage: node scripts/encrypt_data.mjs rotate <oldPasscode> <newPasscode>");
@@ -117,9 +152,24 @@ try {
     const current = JSON.parse(fs.readFileSync(ENC_JSON_PATH, "utf8"));
     const obj = decryptPayload(current, arg1);
     validateGeoData(obj);
-    const nextPayload = encryptJson(obj, arg2);
+
+    let mcObj = null;
+    if (fs.existsSync(MC_ENC_JSON_PATH)) {
+      const currentMc = JSON.parse(fs.readFileSync(MC_ENC_JSON_PATH, "utf8"));
+      mcObj = decryptPayload(currentMc, arg1);
+      validateMcData(mcObj);
+    }
+
+    const newSalt = crypto.randomBytes(16);
+    const nextPayload = encryptJson(obj, arg2, newSalt, ITERATIONS);
     fs.writeFileSync(ENC_JSON_PATH, JSON.stringify(nextPayload) + "\n", "utf8");
     console.log(`Rotated passcode in ${path.relative(ROOT, ENC_JSON_PATH)} (${summarize(obj)})`);
+
+    if (mcObj) {
+      const nextMcPayload = encryptJson(mcObj, arg2, newSalt, ITERATIONS);
+      fs.writeFileSync(MC_ENC_JSON_PATH, JSON.stringify(nextMcPayload) + "\n", "utf8");
+      console.log(`Rotated passcode in ${path.relative(ROOT, MC_ENC_JSON_PATH)} (${summarizeMc(mcObj)})`);
+    }
   } else if (cmd === "verify") {
     if (!arg1) {
       console.error("Usage: node scripts/encrypt_data.mjs verify <passcode>");
@@ -129,8 +179,18 @@ try {
     const obj = decryptPayload(current, arg1);
     validateGeoData(obj);
     console.log(`Verified ${path.relative(ROOT, ENC_JSON_PATH)} OK (${summarize(obj)})`);
+
+    if (fs.existsSync(MC_ENC_JSON_PATH)) {
+      const currentMc = JSON.parse(fs.readFileSync(MC_ENC_JSON_PATH, "utf8"));
+      if (currentMc.salt !== current.salt) {
+        throw new Error("Salt mismatch between data.enc.json and mc/mc.enc.json!");
+      }
+      const mcObj = decryptPayload(currentMc, arg1);
+      validateMcData(mcObj);
+      console.log(`Verified ${path.relative(ROOT, MC_ENC_JSON_PATH)} OK (${summarizeMc(mcObj)}, salt matches)`);
+    }
   } else {
-    console.error("Unknown command. Use: encrypt | rotate | verify");
+    console.error("Unknown command. Use: encrypt | encrypt-mc | rotate | verify");
     process.exit(1);
   }
 } catch (err) {

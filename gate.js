@@ -3,6 +3,7 @@
 
   const AUTH_STORAGE_KEY = "nplc_hkdse_geo_auth_key_v1";
   const PROGRESS_STORAGE_KEY = "nplc_hkdse_geo_cp1_7_v1";
+  let activeRawKeyBytes = null;
 
   function b64ToBytes(b64) {
     const bin = atob(b64);
@@ -82,7 +83,18 @@
     }
   }
 
+  window.decryptGeoAsset = async function (url) {
+    if (!activeRawKeyBytes) {
+      throw new Error("Hub is locked.");
+    }
+    const resp = await fetch(url, { cache: "no-store" });
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    const payload = await resp.json();
+    return decryptWithRawKey(activeRawKeyBytes, payload);
+  };
+
   window.signOutGeoApp = function () {
+    activeRawKeyBytes = null;
     try {
       localStorage.removeItem(AUTH_STORAGE_KEY);
     } catch {}
@@ -136,7 +148,9 @@
       if (savedRaw) {
         const saved = JSON.parse(savedRaw);
         if (saved && saved.salt === payload.salt && saved.key) {
-          const data = await decryptWithRawKey(b64ToBytes(saved.key), payload);
+          const rawKeyBytes = b64ToBytes(saved.key);
+          const data = await decryptWithRawKey(rawKeyBytes, payload);
+          activeRawKeyBytes = rawKeyBytes;
           unlockApp(data);
           return;
         }
@@ -185,6 +199,7 @@
             JSON.stringify({ salt: payload.salt, key: bytesToB64(rawKeyBytes) })
           );
         } catch {}
+        activeRawKeyBytes = rawKeyBytes;
         input.value = "";
         unlockApp(data);
       } catch {
