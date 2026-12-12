@@ -5,6 +5,8 @@
   let initialized = false;
   const STORAGE_KEY = "nplc_hkdse_geo_cp1_7_v1";
 
+  const defaultMcProgress = { asked: 0, correct: 0, byTopic: {}, bySub: {}, wrongIds: [], seenIds: [] };
+
   const defaultProgress = {
     cards: {},       // uid -> "review" | "learning" | "mastered"
     compares: {},    // uid -> true (got it)
@@ -13,6 +15,7 @@
     upgrades: {},    // uid -> { text, done }
     workouts: {},    // uid -> { steps: [], checks: [] }
     notesRead: {},   // noteId -> true
+    mc: structuredClone(defaultMcProgress),
     theme: "light",
   };
 
@@ -20,7 +23,10 @@
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return structuredClone(defaultProgress);
-      return Object.assign(structuredClone(defaultProgress), JSON.parse(raw));
+      const parsed = JSON.parse(raw);
+      const merged = Object.assign(structuredClone(defaultProgress), parsed);
+      merged.mc = Object.assign(structuredClone(defaultMcProgress), parsed.mc || {});
+      return merged;
     } catch {
       return structuredClone(defaultProgress);
     }
@@ -36,7 +42,7 @@
 
   const state = {
     booklet: "all",     // "all" | "concepts" | "eval"
-    mode: "flashcards", // flashcards | matrices | compare | drills | traps | upgrades | workouts | scanner
+    mode: "flashcards", // flashcards | matrices | compare | drills | traps | upgrades | workouts | scanner | maps | notes | mc
     cp: "ALL",          // ALL | CP1..CP7
     search: "",
     fcStatus: "all",    // all | unseen | review | learning | mastered
@@ -50,11 +56,18 @@
     activeMapId: "sahel", // sahel | southern-california
     activeNoteMod: "CP1",
     activeNoteId: null,
+    mcTopic: "ALL",     // ALL | CP1..CP7 | EP1 | MAP
+    mcSource: "all",    // all | official | practice
+    mcCount: 10,        // 10 | 20 | 30
+    mcView: "round",    // round | report
+    mcLayout: "single", // single | list
+    mcRound: null,      // { questions: [], answers: {}, idx: 0, title: "", emptyReason?: string }
   };
 
   let scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: false, error: false };
   let notesIndex = { totalNotes: 0, totalFigures: 0, modules: [], loaded: false, error: false };
   const notesModuleCache = {}; // modCode -> { notes: [...] }
+  let mcBank = { loaded: false, loading: false, error: false, total: 1018, officialCount: 767, practiceCount: 251, questions: [] };
 
   const timers = {}; // workout uid -> { remaining, running, intervalId }
 
@@ -221,6 +234,36 @@
     return getFilteredNoteItems(null).length;
   }
 
+  function getFilteredMcPool(topicOverride = null) {
+    if (!mcBank.loaded || !Array.isArray(mcBank.questions)) return [];
+    const activeTopic = topicOverride !== null ? topicOverride : state.mcTopic;
+    const needle = (state.search || "").trim().toLowerCase();
+    return mcBank.questions.filter((q) => {
+      if (activeTopic && activeTopic !== "ALL") {
+        if (!Array.isArray(q.topics) || !q.topics.includes(activeTopic)) return false;
+      }
+      if (state.mcSource === "official" && !q.official) return false;
+      if (state.mcSource === "practice" && q.official) return false;
+      if (needle) {
+        const haystack = [
+          q.id,
+          q.year,
+          q.source,
+          q.subtopic,
+          q.question,
+          q.explanation,
+          ...(Array.isArray(q.topics) ? q.topics : []),
+          ...(Array.isArray(q.options) ? q.options : []),
+        ]
+          .filter((v) => v !== null && v !== undefined && v !== "")
+          .join(" ")
+          .toLowerCase();
+        if (!haystack.includes(needle)) return false;
+      }
+      return true;
+    });
+  }
+
   function updateTabCounts() {
     $("#cnt-flashcards").textContent = DATA.flashcards.filter((c) =>
       matchesFilter(c, [c.cp, c.tag, c.frontTitle, c.frontQ, c.name, ...c.sections.map((s) => s.text)])
@@ -237,6 +280,12 @@
     if (mpEl) mpEl.textContent = getFilteredMaps().length;
     const ntEl = $("#cnt-notes");
     if (ntEl) ntEl.textContent = getFilteredNoteCount();
+    const mcEl = $("#cnt-mc");
+    if (mcEl) {
+      mcEl.textContent = mcBank.loaded
+        ? getFilteredMcPool(state.mode === "mc" ? state.mcTopic : state.cp).length
+        : mcBank.total;
+    }
   }
 
   function updateMasteryRing() {
@@ -273,6 +322,11 @@
           if (modObj && modObj.notes.length) {
             state.activeNoteId = modObj.notes[0].id;
           }
+        }
+        if (state.mode === "mc") {
+          state.mcTopic = state.cp === "ALL" ? "ALL" : state.cp;
+          state.mcView = "round";
+          if (mcBank.loaded) startMcRound();
         }
         renderCpRail();
         render();
@@ -1659,6 +1713,680 @@
       });
   }
 
+  // ==================== VIEW: MC DRILLING QUESTION BANK ====================
+  const MC_TOPIC_DEFS = [
+    { code: "ALL", label: "All Topics", color: "#0369a1" },
+    { code: "CP1", label: "CP1 · Opportunities & Risks", color: "#0B5394" },
+    { code: "CP2", label: "CP2 · River & Coast", color: "#0284C7" },
+    { code: "CP3", label: "CP3 · Industry", color: "#7C3AED" },
+    { code: "CP4", label: "CP4 · Urban", color: "#D97706" },
+    { code: "CP5", label: "CP5 · Famine", color: "#15803D" },
+    { code: "CP6", label: "CP6 · Tropical Rainforest", color: "#0F766E" },
+    { code: "CP7", label: "CP7 · Climate Change", color: "#DC2626" },
+    { code: "EP1", label: "EP1 · Dynamic Earth", color: "#6D28D9" },
+    { code: "MAP", label: "MAP · Map Reading", color: "#059669" },
+  ];
+
+  function mcTopicMeta(code) {
+    return MC_TOPIC_DEFS.find((t) => t.code === code) || { code, label: code, color: "#1B365D" };
+  }
+
+  function mcMediaSrc(rel) {
+    if (!rel) return "";
+    if (rel.startsWith("mc/")) return rel;
+    if (rel.startsWith("question_images/")) return `mc/${rel}`;
+    return `mc/oqb-media/${rel}`;
+  }
+
+  function shuffleArr(arr) {
+    const out = arr.slice();
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  }
+
+  async function loadMcBank() {
+    if (mcBank.loaded || mcBank.loading) return;
+    if (typeof window.decryptGeoAsset !== "function") {
+      mcBank.error = true;
+      if (state.mode === "mc") render();
+      return;
+    }
+    mcBank.loading = true;
+    mcBank.error = false;
+    if (state.mode === "mc") render();
+    try {
+      const payload = await window.decryptGeoAsset("mc/mc.enc.json");
+      const qs = Array.isArray(payload.questions) ? payload.questions : [];
+      mcBank = {
+        loaded: true,
+        loading: false,
+        error: false,
+        total: payload.total || qs.length,
+        officialCount: payload.officialCount || qs.filter((q) => q.official).length,
+        practiceCount: payload.practiceCount || qs.filter((q) => !q.official).length,
+        questions: qs,
+      };
+      if (state.mode === "mc" && !state.mcRound) {
+        startMcRound();
+      }
+    } catch {
+      mcBank.loading = false;
+      mcBank.error = true;
+    }
+    updateTabCounts();
+    if (state.mode === "mc") render();
+  }
+
+  function startMcRound(topicOverride = null, subtopicFilter = null) {
+    if (topicOverride !== null) state.mcTopic = topicOverride;
+    state.mcView = "round";
+    if (!mcBank.loaded) return;
+
+    let pool = getFilteredMcPool(state.mcTopic);
+    if (subtopicFilter) {
+      pool = pool.filter((q) => q.subtopic === subtopicFilter);
+    }
+
+    if (!pool.length) {
+      state.mcRound = {
+        questions: [],
+        answers: {},
+        idx: 0,
+        title: subtopicFilter
+          ? `${state.mcTopic} · ${subtopicFilter}`
+          : mcTopicMeta(state.mcTopic).label,
+        poolSize: 0,
+        emptyReason: subtopicFilter
+          ? `No MC questions match sub-topic "${subtopicFilter}" with your current source/search filters.`
+          : "No MC questions match this topic, source filter, and search query.",
+      };
+      return;
+    }
+
+    const seenSet = new Set(progress.mc?.seenIds || []);
+    const unseen = shuffleArr(pool.filter((q) => !seenSet.has(q.id)));
+    const seen = shuffleArr(pool.filter((q) => seenSet.has(q.id)));
+    const picked = [...unseen, ...seen].slice(0, state.mcCount || 10);
+
+    state.mcRound = {
+      questions: picked,
+      answers: {},
+      idx: 0,
+      title: subtopicFilter
+        ? `${state.mcTopic === "ALL" ? "All Topics" : state.mcTopic} · ${subtopicFilter}`
+        : mcTopicMeta(state.mcTopic).label,
+      poolSize: pool.length,
+      emptyReason: "",
+    };
+  }
+
+  function startMcWeakRound() {
+    state.mcView = "round";
+    if (!mcBank.loaded) return;
+
+    const mcProg = progress.mc || {};
+    const wrongSet = new Set(mcProg.wrongIds || []);
+    const weakTopics = Object.entries(mcProg.byTopic || {})
+      .filter(([, st]) => (st.attempted || 0) > 0 && (st.correct || 0) < st.attempted)
+      .sort((a, b) => (a[1].correct / a[1].attempted) - (b[1].correct / b[1].attempted))
+      .slice(0, 3)
+      .map(([code]) => code);
+
+    const pool = getFilteredMcPool("ALL");
+    const wrongQs = shuffleArr(pool.filter((q) => wrongSet.has(q.id)));
+    const weakTopicQs = shuffleArr(
+      pool.filter((q) => !wrongSet.has(q.id) && Array.isArray(q.topics) && q.topics.some((t) => weakTopics.includes(t)))
+    );
+    const picked = [...wrongQs, ...weakTopicQs].slice(0, state.mcCount || 10);
+
+    if (!picked.length) {
+      state.mcRound = {
+        questions: [],
+        answers: {},
+        idx: 0,
+        title: "Weak Topics Drill",
+        poolSize: 0,
+        emptyReason: "No mistakes or weak topics recorded yet. Answer a round first to unlock targeted weak-topic drilling.",
+      };
+      return;
+    }
+
+    state.mcRound = {
+      questions: picked,
+      answers: {},
+      idx: 0,
+      title: "Weak Topics & Past Mistakes Drill",
+      poolSize: wrongQs.length + weakTopicQs.length,
+      emptyReason: "",
+    };
+  }
+
+  function answerMcQuestion(qIdx, pickedKey) {
+    const round = state.mcRound;
+    if (!round || !round.questions[qIdx] || round.answers[qIdx]) return;
+    const q = round.questions[qIdx];
+    const correct = pickedKey === q.answer;
+    round.answers[qIdx] = { picked: pickedKey, correct };
+
+    progress.mc = Object.assign(structuredClone(defaultMcProgress), progress.mc || {});
+    progress.mc.byTopic = progress.mc.byTopic || {};
+    progress.mc.bySub = progress.mc.bySub || {};
+    progress.mc.wrongIds = Array.isArray(progress.mc.wrongIds) ? progress.mc.wrongIds.slice() : [];
+    progress.mc.seenIds = Array.isArray(progress.mc.seenIds) ? progress.mc.seenIds.slice() : [];
+
+    progress.mc.asked = (progress.mc.asked || 0) + 1;
+    if (correct) progress.mc.correct = (progress.mc.correct || 0) + 1;
+    if (!progress.mc.seenIds.includes(q.id)) progress.mc.seenIds.push(q.id);
+
+    if (correct) {
+      progress.mc.wrongIds = progress.mc.wrongIds.filter((id) => id !== q.id);
+    } else if (!progress.mc.wrongIds.includes(q.id)) {
+      progress.mc.wrongIds.push(q.id);
+    }
+
+    const qTopics = Array.isArray(q.topics) && q.topics.length ? q.topics : ["ALL"];
+    qTopics.forEach((t) => {
+      const cur = progress.mc.byTopic[t] || { attempted: 0, correct: 0 };
+      cur.attempted += 1;
+      if (correct) cur.correct += 1;
+      progress.mc.byTopic[t] = cur;
+    });
+
+    if (q.subtopic) {
+      const curSub = progress.mc.bySub[q.subtopic] || { attempted: 0, correct: 0, topic: qTopics[0] };
+      curSub.attempted += 1;
+      if (correct) curSub.correct += 1;
+      curSub.topic = curSub.topic || qTopics[0];
+      progress.mc.bySub[q.subtopic] = curSub;
+    }
+
+    saveProgress();
+  }
+
+  function renderMcQuestionCard(q, qIdx, totalInRound) {
+    const round = state.mcRound;
+    const ans = round.answers[qIdx];
+    const answered = Boolean(ans);
+    const letters = ["A", "B", "C", "D"];
+    const topicBadges = (q.topics || [])
+      .map((t) => {
+        const tm = mcTopicMeta(t);
+        return `<span class="badge" style="background:${tm.color}18;color:${tm.color}">${esc(t)}</span>`;
+      })
+      .join("");
+    const sourceBadge = q.official
+      ? `<span class="badge mc-badge-official">HKEAA ${esc(q.year || "")}</span>`
+      : `<span class="badge mc-badge-practice">Practice MC</span>`;
+
+    const subLine = [q.subtopic, q.source].filter(Boolean).map(esc).join(" &middot; ");
+    const mapLinkHtml = q.map_extract
+      ? `<a class="btn mc-map-link" href="${esc(mcMediaSrc(q.map_extract))}" target="_blank" rel="noopener">Open Map Extract PDF &nearr;</a>`
+      : "";
+
+    const visualRel = q.stem_image || q.question_image;
+    const visualKind = Array.isArray(q.topics) && q.topics.includes("MAP") ? "Map" : "Diagram";
+    const visualHtml = visualRel
+      ? `
+        <figure class="mc-figure">
+          <img
+            src="${esc(mcMediaSrc(visualRel))}"
+            alt="Question ${esc(q.id)} visual stimulus"
+            loading="lazy"
+            class="mc-zoomable"
+            data-kind="${visualKind}"
+            data-caption="${esc(q.source || q.subtopic || q.id)}"
+            data-credit="${q.official ? "HKEAA Examination Archive" : "Practice Question Bank"}"
+          />
+          <figcaption>Click figure to zoom &middot; ${esc(q.source || q.id)}</figcaption>
+        </figure>
+      `
+      : "";
+
+    const optsHtml = letters
+      .map((key, i) => {
+        const optText = (Array.isArray(q.options) && q.options[i]) || key;
+        const optImgRel = Array.isArray(q.option_images) ? q.option_images[i] : null;
+        let stateClass = "";
+        if (answered) {
+          if (key === q.answer) stateClass = "correct";
+          else if (ans.picked === key) stateClass = "wrong";
+        }
+        const bodyHtml = optImgRel
+          ? `<span class="mc-opt-img-wrap">
+               <img class="mc-opt-img" src="${esc(mcMediaSrc(optImgRel))}" alt="Option ${key}" loading="lazy" />
+               <span class="mc-opt-fallback hidden">${esc(optText)}</span>
+             </span>`
+          : `<span class="mc-opt-text">${esc(optText)}</span>`;
+
+        return `
+          <button
+            class="mc-opt-btn ${stateClass}"
+            data-mc-qidx="${qIdx}"
+            data-mc-opt="${key}"
+            type="button"
+            ${answered ? "disabled" : ""}
+          >
+            <span class="mc-opt-key">${key}</span>
+            ${bodyHtml}
+          </button>
+        `;
+      })
+      .join("");
+
+    let feedbackHtml = "";
+    if (answered) {
+      let distHtml = "";
+      if (Array.isArray(q.option_percent) && q.option_percent.length === 4) {
+        distHtml = `
+          <div class="mc-dist-box">
+            <div class="mc-dist-title">HKEAA Candidate Option Distribution</div>
+            <div class="mc-dist-grid">
+              ${letters
+                .map((k, idx) => {
+                  const pctLabel = String(q.option_percent[idx] || "0%");
+                  const pctNum = Math.max(0, Math.min(100, parseFloat(pctLabel) || 0));
+                  const isAns = k === q.answer;
+                  return `
+                    <div class="mc-dist-item">
+                      <div><strong>${k}</strong>${isAns ? " ✓" : ""}: ${esc(pctLabel)}</div>
+                      <div class="mc-dist-bar"><div class="mc-dist-fill ${isAns ? "is-ans" : ""}" style="width:${pctNum}%"></div></div>
+                    </div>
+                  `;
+                })
+                .join("")}
+            </div>
+          </div>
+        `;
+      }
+      feedbackHtml = `
+        <div class="mc-feedback ${ans.correct ? "is-correct" : "is-wrong"}">
+          <div class="mc-feedback-head">
+            ${ans.correct ? `✓ Correct! Answer is ${esc(q.answer)}` : `✕ Incorrect — You picked ${esc(ans.picked)}; correct answer is ${esc(q.answer)}`}
+          </div>
+          ${q.caveat ? `<div class="mc-caveat">${esc(q.caveat)}</div>` : ""}
+          ${q.explanation ? `<div class="mc-explanation"><strong>Explanation:</strong> ${esc(q.explanation)}</div>` : ""}
+          ${distHtml}
+        </div>
+      `;
+    }
+
+    return `
+      <article class="mc-q-card">
+        <div class="mc-q-head">
+          <div class="mc-q-badges">${topicBadges}${sourceBadge}</div>
+          <span class="mc-q-num">Q${qIdx + 1} / ${totalInRound} &middot; ${esc(q.id)}</span>
+        </div>
+        ${subLine ? `<div class="mc-subtopic-tag">${subLine}</div>` : ""}
+        ${mapLinkHtml}
+        ${q.question ? `<div class="mc-stem-text">${esc(q.question)}</div>` : ""}
+        ${visualHtml}
+        <div class="mc-opts">${optsHtml}</div>
+        ${feedbackHtml}
+      </article>
+    `;
+  }
+
+  function renderMcReportBody() {
+    const mcProg = progress.mc || {};
+    const byTopic = mcProg.byTopic || {};
+    const bySub = mcProg.bySub || {};
+
+    const topicRows = MC_TOPIC_DEFS.filter((t) => t.code !== "ALL")
+      .map((t) => {
+        const st = byTopic[t.code] || { attempted: 0, correct: 0 };
+        const att = st.attempted || 0;
+        const cor = st.correct || 0;
+        const acc = att ? Math.round((cor / att) * 100) : null;
+        const barCls = acc === null ? "bar-low" : acc < 60 ? "bar-high" : acc < 80 ? "bar-mid" : "bar-low";
+        const widthPct = acc === null ? 0 : acc;
+        return `
+          <div class="mc-report-row">
+            <div class="mc-report-head">
+              <div><strong>${esc(t.label)}</strong> &middot; ${att ? `${cor}/${att} correct (${acc}%)` : "Not attempted yet"}</div>
+              <button class="btn mc-drill-topic-btn" data-drill-topic="${esc(t.code)}" type="button">Drill ${esc(t.code)}</button>
+            </div>
+            <div class="mc-report-bar"><div class="mc-report-fill ${barCls}" style="width:${widthPct}%"></div></div>
+          </div>
+        `;
+      })
+      .join("");
+
+    const subEntries = Object.entries(bySub)
+      .filter(([, st]) => (st.attempted || 0) > 0)
+      .map(([sub, st]) => ({
+        sub,
+        topic: st.topic || "ALL",
+        attempted: st.attempted || 0,
+        correct: st.correct || 0,
+        acc: Math.round(((st.correct || 0) / st.attempted) * 100),
+      }))
+      .sort((a, b) => a.acc - b.acc || (b.attempted - b.correct) - (a.attempted - a.correct))
+      .slice(0, 15);
+
+    const subHtml = subEntries.length
+      ? subEntries
+          .map((s) => {
+            const barCls = s.acc < 60 ? "bar-high" : s.acc < 80 ? "bar-mid" : "bar-low";
+            return `
+              <div class="mc-report-row">
+                <div class="mc-report-head">
+                  <div><strong>${esc(s.sub)}</strong> <span class="badge">${esc(s.topic)}</span> &middot; ${s.correct}/${s.attempted} (${s.acc}%)</div>
+                  <button class="btn mc-drill-sub-btn" data-drill-topic="${esc(s.topic)}" data-drill-sub="${esc(s.sub)}" type="button">Drill</button>
+                </div>
+                <div class="mc-report-bar"><div class="mc-report-fill ${barCls}" style="width:${s.acc}%"></div></div>
+              </div>
+            `;
+          })
+          .join("")
+      : `<p style="color:var(--ink-muted);margin:0">Answer questions in MC rounds to see sub-topic strengths and weak spots here.</p>`;
+
+    return `
+      <div class="mc-report-card">
+        <h3>Topic Mastery Breakdown</h3>
+        ${topicRows}
+      </div>
+      <div class="mc-report-card">
+        <h3>Sub-Topic Diagnostic (Weakest First)</h3>
+        ${subHtml}
+      </div>
+      <div class="controls-inline" style="justify-content:space-between">
+        <button id="mcResetStatsBtn" class="btn" type="button">Reset MC Stats</button>
+        <button id="mcBackFromReportBtn" class="btn btn-primary" type="button">Back to Round</button>
+      </div>
+    `;
+  }
+
+  function renderMc(stage) {
+    if (!mcBank.loaded) {
+      if (mcBank.error) {
+        stage.innerHTML = `
+          <div class="empty-state">
+            <h3>Could not decrypt MC Question Bank</h3>
+            <p>Check your connection and that <code>mc/mc.enc.json</code> is present, then retry.</p>
+            <button id="mcRetryLoadBtn" class="btn btn-primary" type="button" style="margin-top:10px">Retry Decrypt</button>
+          </div>
+        `;
+        $("#mcRetryLoadBtn")?.addEventListener("click", () => {
+          mcBank.error = false;
+          loadMcBank();
+        });
+        return;
+      }
+      stage.innerHTML = `<div class="empty-state"><h3>Decrypting 1,018-question MC Bank...</h3><p>Loading official HKEAA exam figures and topical practice questions.</p></div>`;
+      if (!mcBank.loading) loadMcBank();
+      return;
+    }
+
+    if (!state.mcRound) startMcRound();
+
+    const mcProg = progress.mc || {};
+    const asked = mcProg.asked || 0;
+    const correct = mcProg.correct || 0;
+    const accText = asked ? `${Math.round((correct / asked) * 100)}%` : "—";
+    const seenCount = (mcProg.seenIds || []).length;
+    const wrongCount = (mcProg.wrongIds || []).length;
+
+    const topicPillsHtml = MC_TOPIC_DEFS.map((t) => {
+      const cnt = getFilteredMcPool(t.code).length;
+      const isAct = state.mcView === "round" && state.mcTopic === t.code;
+      return `
+        <button class="mc-topic-pill ${isAct ? "active" : ""}" data-mc-topic="${esc(t.code)}" type="button">
+          <span>${esc(t.code === "ALL" ? "All Topics" : t.label)}</span>
+          <span class="mc-pill-count">${cnt}</span>
+        </button>
+      `;
+    }).join("");
+
+    let bodyHtml = "";
+    if (state.mcView === "report") {
+      bodyHtml = renderMcReportBody();
+    } else {
+      const round = state.mcRound;
+      if (!round || !round.questions.length) {
+        bodyHtml = `
+          <div class="empty-state">
+            <h3>No MC questions in this round</h3>
+            <p>${esc((round && round.emptyReason) || "Try another topic, source filter, or clear your search.")}</p>
+            <button id="mcClearFilterBtn" class="btn btn-primary" type="button" style="margin-top:10px">Show All Topics</button>
+          </div>
+        `;
+      } else {
+        const qs = round.questions;
+        const answeredCount = Object.keys(round.answers).length;
+        const roundCorrect = Object.values(round.answers).filter((a) => a.correct).length;
+        if (round.idx >= qs.length) round.idx = qs.length - 1;
+        if (round.idx < 0) round.idx = 0;
+
+        const bannerHtml = `
+          <div class="mc-round-banner">
+            <div><strong>${esc(round.title)}</strong> &middot; ${round.poolSize} matching in bank</div>
+            <div>Answered <strong>${answeredCount}/${qs.length}</strong> &middot; Round Score <strong>${roundCorrect}/${answeredCount || 0}</strong></div>
+          </div>
+        `;
+
+        let questionsHtml = "";
+        if (state.mcLayout === "single") {
+          const dotsHtml = qs
+            .map((_, i) => {
+              const a = round.answers[i];
+              const cls = [
+                "mc-q-dot",
+                i === round.idx ? "current" : "",
+                a ? (a.correct ? "dot-correct" : "dot-wrong") : "",
+              ]
+                .filter(Boolean)
+                .join(" ");
+              return `<button class="${cls}" data-mc-jump="${i}" type="button" aria-label="Question ${i + 1}">${i + 1}</button>`;
+            })
+            .join("");
+          questionsHtml = `
+            <div class="mc-pager">
+              <button id="mcPrevBtn" class="btn" type="button" ${round.idx === 0 ? "disabled" : ""}>&larr; Prev</button>
+              <div class="mc-q-dots">${dotsHtml}</div>
+              <button id="mcNextBtn" class="btn btn-primary" type="button" ${round.idx >= qs.length - 1 ? "disabled" : ""}>Next &rarr;</button>
+            </div>
+            ${renderMcQuestionCard(qs[round.idx], round.idx, qs.length)}
+          `;
+        } else {
+          questionsHtml = qs.map((q, i) => renderMcQuestionCard(q, i, qs.length)).join("");
+        }
+
+        const summaryHtml =
+          answeredCount === qs.length
+            ? `
+              <div class="mc-round-summary">
+                <div>
+                  <strong>Round Complete!</strong> You scored <strong>${roundCorrect} / ${qs.length}</strong> (${Math.round((roundCorrect / qs.length) * 100)}%).
+                </div>
+                <div class="controls-inline">
+                  <button id="mcSummaryNextBtn" class="btn btn-primary" type="button">Start Next Round</button>
+                  <button id="mcSummaryReportBtn" class="btn" type="button">View Mistake Report</button>
+                </div>
+              </div>
+            `
+            : "";
+
+        bodyHtml = bannerHtml + questionsHtml + summaryHtml;
+      }
+    }
+
+    stage.innerHTML = `
+      <div class="section-bar">
+        <div>
+          <h2>HKDSE MC Drilling Question Bank (${mcBank.total} Questions)</h2>
+          <p class="section-desc">${mcBank.officialCount} official HKEAA past-paper items (2005–2026) + ${mcBank.practiceCount} topical practice questions with zoomable figures &amp; map extract PDFs.</p>
+        </div>
+        <div class="controls-inline">
+          <select id="mcSourceSelect" class="select-pill" aria-label="Filter MC question source">
+            <option value="all" ${state.mcSource === "all" ? "selected" : ""}>All Sources (${mcBank.total})</option>
+            <option value="official" ${state.mcSource === "official" ? "selected" : ""}>HKEAA Official (${mcBank.officialCount})</option>
+            <option value="practice" ${state.mcSource === "practice" ? "selected" : ""}>Practice Bank (${mcBank.practiceCount})</option>
+          </select>
+          <select id="mcCountSelect" class="select-pill" aria-label="Questions per MC round">
+            <option value="10" ${Number(state.mcCount) === 10 ? "selected" : ""}>10 Qs / Round</option>
+            <option value="20" ${Number(state.mcCount) === 20 ? "selected" : ""}>20 Qs / Round</option>
+            <option value="30" ${Number(state.mcCount) === 30 ? "selected" : ""}>30 Qs / Round</option>
+          </select>
+          <button id="mcLayoutToggleBtn" class="btn" type="button">${state.mcLayout === "single" ? "Show All" : "1-by-1 Focus"}</button>
+          <button id="mcNewRoundBtn" class="btn btn-primary" type="button">New Round</button>
+          <button id="mcWeakDrillBtn" class="btn" type="button">Drill Weak Topics</button>
+          <button id="mcReportToggleBtn" class="btn ${state.mcView === "report" ? "btn-emerald" : ""}" type="button">${state.mcView === "report" ? "Back to Round" : "Mistake Report"}</button>
+        </div>
+      </div>
+      <div class="mc-topic-rail" role="tablist" aria-label="MC topics">${topicPillsHtml}</div>
+      <div class="mc-stats-row">
+        <div class="mc-stat-tile"><strong>${asked}</strong><span>Total Attempted</span></div>
+        <div class="mc-stat-tile"><strong>${accText}</strong><span>Overall Accuracy</span></div>
+        <div class="mc-stat-tile"><strong>${seenCount} / ${mcBank.total}</strong><span>Bank Coverage</span></div>
+        <div class="mc-stat-tile"><strong>${wrongCount}</strong><span>Active Mistakes</span></div>
+      </div>
+      ${bodyHtml}
+    `;
+
+    bindMcEvents(stage);
+  }
+
+  function bindMcEvents(stage) {
+    $("#mcSourceSelect")?.addEventListener("change", (e) => {
+      state.mcSource = e.target.value;
+      startMcRound();
+      updateTabCounts();
+      renderMc(stage);
+    });
+    $("#mcCountSelect")?.addEventListener("change", (e) => {
+      state.mcCount = parseInt(e.target.value, 10) || 10;
+      startMcRound();
+      renderMc(stage);
+    });
+    $("#mcLayoutToggleBtn")?.addEventListener("click", () => {
+      state.mcLayout = state.mcLayout === "single" ? "list" : "single";
+      renderMc(stage);
+    });
+    $("#mcNewRoundBtn")?.addEventListener("click", () => {
+      startMcRound();
+      renderMc(stage);
+    });
+    $("#mcWeakDrillBtn")?.addEventListener("click", () => {
+      startMcWeakRound();
+      renderMc(stage);
+    });
+    $("#mcReportToggleBtn")?.addEventListener("click", () => {
+      state.mcView = state.mcView === "report" ? "round" : "report";
+      if (state.mcView === "round" && !state.mcRound) startMcRound();
+      renderMc(stage);
+    });
+    $("#mcBackFromReportBtn")?.addEventListener("click", () => {
+      state.mcView = "round";
+      if (!state.mcRound) startMcRound();
+      renderMc(stage);
+    });
+    $("#mcSummaryNextBtn")?.addEventListener("click", () => {
+      startMcRound();
+      renderMc(stage);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    $("#mcSummaryReportBtn")?.addEventListener("click", () => {
+      state.mcView = "report";
+      renderMc(stage);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    $("#mcClearFilterBtn")?.addEventListener("click", () => {
+      state.mcTopic = "ALL";
+      state.mcSource = "all";
+      state.cp = "ALL";
+      renderCpRail();
+      startMcRound("ALL");
+      updateTabCounts();
+      renderMc(stage);
+    });
+    $("#mcResetStatsBtn")?.addEventListener("click", () => {
+      progress.mc = structuredClone(defaultMcProgress);
+      saveProgress();
+      renderMc(stage);
+    });
+
+    stage.querySelectorAll(".mc-topic-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextTopic = btn.dataset.mcTopic || "ALL";
+        state.mcTopic = nextTopic;
+        state.cp = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(nextTopic) ? nextTopic : "ALL";
+        renderCpRail();
+        startMcRound(nextTopic);
+        updateTabCounts();
+        renderMc(stage);
+      });
+    });
+
+    stage.querySelectorAll(".mc-q-dot").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (!state.mcRound) return;
+        state.mcRound.idx = parseInt(btn.dataset.mcJump, 10) || 0;
+        renderMc(stage);
+      });
+    });
+    $("#mcPrevBtn")?.addEventListener("click", () => {
+      if (!state.mcRound || state.mcRound.idx <= 0) return;
+      state.mcRound.idx -= 1;
+      renderMc(stage);
+    });
+    $("#mcNextBtn")?.addEventListener("click", () => {
+      if (!state.mcRound || state.mcRound.idx >= state.mcRound.questions.length - 1) return;
+      state.mcRound.idx += 1;
+      renderMc(stage);
+    });
+
+    stage.querySelectorAll(".mc-opt-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qIdx = parseInt(btn.dataset.mcQidx, 10);
+        const pickedKey = btn.dataset.mcOpt;
+        const prevY = window.scrollY;
+        answerMcQuestion(qIdx, pickedKey);
+        renderMc(stage);
+        if (state.mcLayout === "list") window.scrollTo(0, prevY);
+      });
+    });
+
+    stage.querySelectorAll(".mc-zoomable").forEach((img) => {
+      img.addEventListener("click", () => openLightbox(img));
+    });
+    stage.querySelectorAll(".mc-opt-img").forEach((img) => {
+      img.addEventListener("error", () => {
+        img.style.display = "none";
+        const fb = img.parentElement?.querySelector(".mc-opt-fallback");
+        if (fb) fb.classList.remove("hidden");
+      });
+    });
+
+    stage.querySelectorAll(".mc-drill-topic-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const t = btn.dataset.drillTopic || "ALL";
+        state.mcTopic = t;
+        state.cp = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(t) ? t : "ALL";
+        renderCpRail();
+        startMcRound(t);
+        updateTabCounts();
+        renderMc(stage);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+    stage.querySelectorAll(".mc-drill-sub-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const t = btn.dataset.drillTopic || "ALL";
+        const sub = btn.dataset.drillSub || null;
+        state.mcTopic = t;
+        state.cp = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(t) ? t : "ALL";
+        renderCpRail();
+        startMcRound(t, sub);
+        updateTabCounts();
+        renderMc(stage);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  }
+
   // ==================== MAIN RENDER ====================
   function render() {
     updateTabCounts();
@@ -1674,6 +2402,7 @@
     else if (state.mode === "scanner") renderScanner(stage);
     else if (state.mode === "maps") renderMaps(stage);
     else if (state.mode === "notes") renderNotes(stage);
+    else if (state.mode === "mc") renderMc(stage);
   }
 
   // ==================== INIT EVENTS ====================
@@ -1696,6 +2425,7 @@
     renderCpRail();
     loadIssues();
     loadNotesIndex();
+    loadMcBank();
 
     $("#closeLightboxModal")?.addEventListener("click", closeLightbox);
     $("#lightboxModal")?.addEventListener("click", (e) => {
@@ -1729,6 +2459,17 @@
         $$(".mode-tab").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         state.mode = btn.dataset.mode;
+        if (state.mode === "mc") {
+          const prevTopic = state.mcTopic;
+          if (!["EP1", "MAP"].includes(state.mcTopic) || state.cp !== "ALL") {
+            state.mcTopic = state.cp;
+          }
+          if (!mcBank.loaded && !mcBank.loading) {
+            loadMcBank();
+          } else if (mcBank.loaded && (!state.mcRound || state.mcTopic !== prevTopic)) {
+            startMcRound();
+          }
+        }
         render();
       });
     });
@@ -1740,6 +2481,7 @@
       clearBtn.classList.toggle("hidden", !state.search);
       state.fcIndex = 0;
       state.fcFlipped = false;
+      if (state.mode === "mc" && state.mcView === "round" && mcBank.loaded) startMcRound();
       render();
     });
     clearBtn.addEventListener("click", () => {
@@ -1747,6 +2489,7 @@
       state.search = "";
       clearBtn.classList.add("hidden");
       state.fcIndex = 0;
+      if (state.mode === "mc" && state.mcView === "round" && mcBank.loaded) startMcRound();
       render();
     });
 
@@ -1792,24 +2535,39 @@
       }
     });
 
-    // Keyboard shortcuts for Flashcards
+    // Keyboard shortcuts for Flashcards & MC Drilling
     document.addEventListener("keydown", (e) => {
-      if (state.mode !== "flashcards") return;
       if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
-      if (e.code === "Space") {
-        e.preventDefault();
-        state.fcFlipped = !state.fcFlipped;
-        $("#activeFlashcard")?.classList.toggle("flipped", state.fcFlipped);
-      } else if (e.code === "ArrowRight") {
-        $("#nextCardBtn")?.click();
-      } else if (e.code === "ArrowLeft") {
-        $("#prevCardBtn")?.click();
-      } else if (e.key === "1") {
-        document.querySelector('[data-rate="review"]')?.click();
-      } else if (e.key === "2") {
-        document.querySelector('[data-rate="learning"]')?.click();
-      } else if (e.key === "3") {
-        document.querySelector('[data-rate="mastered"]')?.click();
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const lb = $("#lightboxModal");
+      if (lb && !lb.classList.contains("hidden")) return;
+
+      if (state.mode === "flashcards") {
+        if (e.code === "Space") {
+          e.preventDefault();
+          state.fcFlipped = !state.fcFlipped;
+          $("#activeFlashcard")?.classList.toggle("flipped", state.fcFlipped);
+        } else if (e.code === "ArrowRight") {
+          $("#nextCardBtn")?.click();
+        } else if (e.code === "ArrowLeft") {
+          $("#prevCardBtn")?.click();
+        } else if (e.key === "1") {
+          document.querySelector('[data-rate="review"]')?.click();
+        } else if (e.key === "2") {
+          document.querySelector('[data-rate="learning"]')?.click();
+        } else if (e.key === "3") {
+          document.querySelector('[data-rate="mastered"]')?.click();
+        }
+      } else if (state.mode === "mc" && state.mcView === "round" && state.mcLayout === "single") {
+        if (e.code === "ArrowRight") {
+          $("#mcNextBtn")?.click();
+        } else if (e.code === "ArrowLeft") {
+          $("#mcPrevBtn")?.click();
+        } else if (["1", "2", "3", "4", "a", "b", "c", "d", "A", "B", "C", "D"].includes(e.key)) {
+          const mapKey = { "1": "A", "2": "B", "3": "C", "4": "D" }[e.key] || e.key.toUpperCase();
+          const btn = document.querySelector(`.mc-opt-btn[data-mc-opt="${mapKey}"]`);
+          if (btn && !btn.disabled) btn.click();
+        }
       }
     });
 

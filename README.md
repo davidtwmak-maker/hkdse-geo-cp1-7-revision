@@ -40,13 +40,13 @@ Accessible via the **GIS Maps** tab (or `CP7 · Climate` filter) inside the Revi
 - Rebuilt reproducibly via `scripts/build_cp7_maps.py`.
 
 ## Access Control (Passcode Gate)
-- Revision data is stored in AES-256-GCM encrypted form (`data.enc.json`) and unlocked client-side via Web Crypto (`gate.js` and `maps/map-gate.js`).
-- Once unlocked, a student's browser remains signed in permanently until they click **Sign Out** (or until you rotate the passcode, which changes the cryptographic salt and automatically prompts everyone for the new passcode without clearing their study progress).
+- Revision data (`data.enc.json`) and the MC question bank (`mc/mc.enc.json`) are AES-256-GCM encrypted and unlocked client-side via Web Crypto (`gate.js` and `maps/map-gate.js`).
+- Once unlocked, a student's browser remains signed in permanently until they click **Sign Out** (or until you rotate the passcode, which rotates the shared cryptographic salt for both `data.enc.json` and `mc/mc.enc.json` and automatically prompts everyone for the new passcode without clearing their study progress).
 - To change the class passcode:
   ```bash
   node scripts/encrypt_data.mjs rotate "<old_passcode>" "<new_passcode>"
   ```
-  Then commit and push the updated `data.enc.json`.
+  Then commit and push the updated `data.enc.json` and `mc/mc.enc.json`.
 
 ## Illustrated Study Notes (CP1–CP7, EP1, Map & GIS, Fieldwork)
 Accessible directly via the **Study Notes** tab inside the Revision Hub or browsed in Markdown at `notes/README.md`:
@@ -54,3 +54,9 @@ Accessible directly via the **Study Notes** tab inside the Revision Hub or brows
 - **Diagrams, Maps & Field Photographs:** Pairs curated syllabus diagrams and regional/local case maps with custom facts-only SVG diagrams (`scripts/generate_notes_svgs.py`) and verified CC-licensed / Public Domain photographs (`notes/assets/photo_credits.json`), all zoomable in an interactive lightbox.
 - **Interactive Cross-Links & Map Jumps:** Includes clickable cross-note links, read-progress tracking, print-friendly formatting, global search filtering, and one-click links from CP5 Sahel & Southern California notes straight into the interactive Leaflet GIS maps.
 - Rebuilt via `scripts/build_study_notes.py` into `notes/index.json` and `notes/modules/*.json`.
+
+## MC Drilling Question Bank (`1,018` Questions)
+Accessible directly via the **MC Drilling** tab inside the Revision Hub:
+- **Complete Migrated Bank:** **767 official HKEAA exam questions** (2005–2026 Paper 1, with original HKEAA diagrams, graphic options, candidate percentage breakdowns where available, and linked map extract PDFs for `MAP` items) plus **251 curriculum practice questions** with explanations.
+- **Topic & Source Filtering:** Filter by `CP1`–`CP7`, `EP1`, or `MAP`, switch between All / Official HKEAA / Practice, and drill in **1-by-1 Focus** mode or **Show All** list mode.
+- **Weak-Topic Targeting & Mistake Report:** Tracks attempted count, accuracy, and per-sub-topic error rates locally in `localStorage` so students can drill weak sub-topics or inspect their Mistake Report at any time.
