@@ -260,6 +260,8 @@
           q.year,
           q.source,
           q.subtopic,
+          q.subtopic_title,
+          q.stem,
           q.question,
           q.explanation,
           ...(Array.isArray(q.topics) ? q.topics : []),
@@ -1979,12 +1981,24 @@
       ? `<span class="badge mc-badge-official">HKEAA ${esc(q.year || "")}</span>`
       : `<span class="badge mc-badge-practice">Practice MC</span>`;
 
-    const subLine = [q.subtopic, q.source].filter(Boolean).map(esc).join(" &middot; ");
+    const subParts = [q.subtopic];
+    if (!q.official && q.subtopic_title && q.subtopic_title !== q.subtopic) {
+      subParts.push(q.subtopic_title);
+    }
+    subParts.push(q.source);
+    const subLine = subParts.filter(Boolean).map(esc).join(" &middot; ");
     const mapLinkHtml = q.map_extract
       ? `<a class="btn mc-map-link" href="${esc(mcMediaSrc(q.map_extract))}" target="_blank" rel="noopener">Open Map Extract PDF &nearr;</a>`
       : "";
 
     const visualRel = q.stem_image || q.question_image;
+    const stemText = (q.stem || q.question || "").trim();
+    const stemHtml = stemText
+      ? visualRel
+        ? `<div class="mc-stem-text mc-stem-fallback hidden">${esc(stemText)}</div>`
+        : `<div class="mc-stem-text">${esc(stemText)}</div>`
+      : "";
+
     const visualKind = Array.isArray(q.topics) && q.topics.includes("MAP") ? "Map" : "Diagram";
     const visualHtml = visualRel
       ? `
@@ -2079,7 +2093,7 @@
         </div>
         ${subLine ? `<div class="mc-subtopic-tag">${subLine}</div>` : ""}
         ${mapLinkHtml}
-        ${q.question ? `<div class="mc-stem-text">${esc(q.question)}</div>` : ""}
+        ${stemHtml}
         ${visualHtml}
         <div class="mc-opts">${optsHtml}</div>
         ${feedbackHtml}
@@ -2409,6 +2423,11 @@
 
     stage.querySelectorAll(".mc-zoomable").forEach((img) => {
       img.addEventListener("click", () => openLightbox(img));
+      img.addEventListener("error", () => {
+        img.closest(".mc-figure")?.classList.add("hidden");
+        const fb = img.closest(".mc-q-card")?.querySelector(".mc-stem-fallback");
+        if (fb) fb.classList.remove("hidden");
+      });
     });
     stage.querySelectorAll(".mc-opt-img").forEach((img) => {
       img.addEventListener("error", () => {
