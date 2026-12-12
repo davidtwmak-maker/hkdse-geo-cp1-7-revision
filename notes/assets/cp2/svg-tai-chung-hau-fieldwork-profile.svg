@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Tai Chung Hau River Fieldwork: Channel Cross-Sections, Discharge, Bedload and Water Quality">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect width="960" height="580" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#1d4ed8"/>
+
+  <!-- Header -->
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Tai Chung Hau River Fieldwork: Channel Profiles &amp; Longitudinal Trends</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">12 Dec 2026 (Sai Kung, HK) &#xB7; Scaled channel cross-sections (1 m W = 42 px, VE &#x2248; 3.2&#xD7;) &amp; summary metrics across Sites A&#x2013;C</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- ================= UPPER PANEL: SCALED CROSS-SECTIONS ================= -->
+  <!-- SITE A CARD (x=28..303, cx=165.5) -->
+  <rect x="28" y="80" width="275" height="220" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="165.5" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#1b365d">SITE A &#xB7; Upper/Middle Pool</text>
+  <text x="165.5" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">~25.1 m elev &#xB7; 11:07&#x2013;11:33 HKT</text>
+
+  <!-- Site A Channel: W=4.67m -> 196.1px (x=67.5..263.6), D=0.3818m -> 51.5px (y=150..201.5) -->
+  <path d="M 52 136 L 67.5 150 L 92 196 Q 165.5 210, 239 196 L 263.5 150 L 279 136" fill="none" stroke="#78350f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 67.5 150 L 92 196 Q 165.5 210, 239 196 L 263.5 150 Z" fill="#bfdbfe" opacity="0.85"/>
+  <line x1="67.5" y1="150" x2="263.5" y2="150" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Boulder hints in Site A -->
+  <ellipse cx="108" cy="195" rx="9" ry="5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+  <ellipse cx="164" cy="199" rx="11" ry="5.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+  <ellipse cx="222" cy="194" rx="8" ry="4.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+  <!-- Width / Depth callouts -->
+  <line x1="68" y1="138" x2="263" y2="138" stroke="#475569" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="165.5" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#1e293b">W = 4.67 m</text>
+  <line x1="165.5" y1="151" x2="165.5" y2="202" stroke="#1b365d" stroke-width="1.2" stroke-dasharray="2,2"/>
+  <text x="165.5" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#1e293b">Mean depth = 0.382 m (38.18 cm)</text>
+  <rect x="64" y="230" width="203" height="24" rx="5" fill="#dbeafe"/>
+  <text x="165.5" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Area = 1.783 m&#xB2; &#xB7; Q = 0.239 m&#xB3;/s</text>
+  <text x="165.5" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#334155">Step-pool &amp; moss-covered boulders</text>
+  <text x="165.5" y="288" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#64748b">High friction slows flow (v = 0.134 m/s)</text>
+
+  <!-- SITE B CARD (x=318..553, cx=435.5) -->
+  <rect x="318" y="80" width="235" height="220" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="435.5" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#1b365d">SITE B &#xB7; Shallow Riffle</text>
+  <text x="435.5" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">~6.4 m elev &#xB7; 12:08 HKT</text>
+
+  <!-- Site B Channel: W=2.60m -> 109.2px (x=381..490), D=0.10614m -> 14.3px (y=150..164.3) -->
+  <path d="M 366 136 L 381 150 L 393 163 Q 435.5 167, 478 163 L 490 150 L 505 136" fill="none" stroke="#78350f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 381 150 L 393 163 Q 435.5 167, 478 163 L 490 150 Z" fill="#bfdbfe" opacity="0.85"/>
+  <line x1="381" y1="150" x2="490" y2="150" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Cobbles in Site B -->
+  <circle cx="408" cy="162" r="3" fill="#94a3b8" stroke="#475569" stroke-width="0.8"/>
+  <circle cx="436" cy="163" r="3.5" fill="#94a3b8" stroke="#475569" stroke-width="0.8"/>
+  <circle cx="464" cy="162" r="3" fill="#94a3b8" stroke="#475569" stroke-width="0.8"/>
+  <line x1="381" y1="138" x2="490" y2="138" stroke="#475569" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="435.5" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#1e293b">W = 2.60 m</text>
+  <text x="435.5" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#1e293b">Mean depth = 0.106 m (10.61 cm)</text>
+  <rect x="334" y="230" width="203" height="24" rx="5" fill="#dbeafe"/>
+  <text x="435.5" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Area = 0.276 m&#xB2; &#xB7; Q = 0.080 m&#xB3;/s</text>
+  <text x="435.5" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#334155">Narrow cobble-bed riffle</text>
+  <text x="435.5" y="288" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#64748b">Fastest shallow flow (v = 0.291 m/s)</text>
+
+  <!-- CONFLUENCE CONNECTOR (x=555..640) -->
+  <rect x="559" y="138" width="76" height="58" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="597" y="155" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">+ Pak Kong</text>
+  <text x="597" y="169" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#1e40af">Tributary</text>
+  <text x="597" y="183" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#1e40af">Confluence</text>
+  <path d="M 597 104 L 597 134" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="553" y1="205" x2="637" y2="205" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+
+  <!-- SITE C CARD (x=642..932, cx=787) -->
+  <rect x="642" y="80" width="290" height="220" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="787" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#1b365d">SITE C &#xB7; Lower Channel</text>
+  <text x="787" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">Post-Confluence &#xB7; 12:19 HKT</text>
+
+  <!-- Site C Channel: W=4.90m -> 205.8px (x=684..890), D=0.496m -> 67.0px (y=150..217) -->
+  <path d="M 668 136 L 684 150 L 702 208 Q 787 224, 872 208 L 890 150 L 906 136" fill="none" stroke="#78350f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 684 150 L 702 208 Q 787 224, 872 208 L 890 150 Z" fill="#93c5fd" opacity="0.8"/>
+  <line x1="684" y1="150" x2="890" y2="150" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="684" y1="138" x2="890" y2="138" stroke="#475569" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="787" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#1e293b">W = 4.90 m</text>
+  <line x1="787" y1="151" x2="787" y2="216" stroke="#1b365d" stroke-width="1.2" stroke-dasharray="2,2"/>
+  <rect x="703" y="176" width="168" height="16" rx="3" fill="#eff6ff" opacity="0.9"/>
+  <text x="787" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#1b365d">Mean depth = 0.496 m (49.6 cm)</text>
+  <rect x="685" y="230" width="204" height="24" rx="5" fill="#dbeafe"/>
+  <text x="787" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Area = 2.430 m&#xB2; &#xB7; Q = 0.659 m&#xB3;/s</text>
+  <text x="787" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#334155">Wide &amp; deep below highway viaduct</text>
+  <text x="787" y="288" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#64748b">Smoother bed sustains v = 0.271 m/s</text>
+
+  <!-- ================= LOWER PANEL: 3 SUMMARY DATA CARDS ================= -->
+  <!-- CARD 1: DISCHARGE & VELOCITY (x=28, w=292, y=314, h=222) -->
+  <rect x="28" y="314" width="292" height="222" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="44" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#1b365d">1. Discharge (Q) &amp; Velocity (v)</text>
+  <text x="44" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">Bars = Q (m&#xB3;/s) &#xB7; Pill = mean v (m/s)</text>
+  <line x1="44" y1="361" x2="304" y2="361" stroke="#e2e8f0"/>
+
+  <!-- Site A row -->
+  <text x="44" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1e293b">Site A</text>
+  <rect x="92" y="372" width="136" height="16" rx="3" fill="#e2e8f0"/>
+  <rect x="92" y="372" width="49" height="16" rx="3" fill="#2563eb"/>
+  <text x="92" y="402" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#1d4ed8">0.239 m&#xB3;/s</text>
+  <rect x="234" y="371" width="70" height="18" rx="9" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="269" y="384" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#1e40af">0.134 m/s</text>
+
+  <!-- Site B row -->
+  <text x="44" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1e293b">Site B</text>
+  <rect x="92" y="420" width="136" height="16" rx="3" fill="#e2e8f0"/>
+  <rect x="92" y="420" width="17" height="16" rx="3" fill="#0284c7"/>
+  <text x="92" y="450" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#0369a1">0.080 m&#xB3;/s (shallow)</text>
+  <rect x="234" y="419" width="70" height="18" rx="9" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="269" y="432" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#047857">0.291 m/s</text>
+
+  <!-- Site C row -->
+  <text x="44" y="480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1e293b">Site C</text>
+  <rect x="92" y="468" width="136" height="16" rx="3" fill="#e2e8f0"/>
+  <rect x="92" y="468" width="136" height="16" rx="3" fill="#1d4ed8"/>
+  <text x="92" y="498" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#1d4ed8">0.659 m&#xB3;/s (+8.2&#xD7; B)</text>
+  <rect x="234" y="467" width="70" height="18" rx="9" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="269" y="480" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#1e40af">0.271 m/s</text>
+
+  <text x="44" y="523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#475569">Key: Pak Kong confluence &amp; smoother bed drive Q</text>
+
+  <!-- CARD 2: BEDLOAD SIZE & ROUNDNESS (x=334, w=292, y=314, h=222) -->
+  <rect x="334" y="314" width="292" height="222" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="350" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#1b365d">2. Bedload Size &amp; Roundness</text>
+  <text x="350" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">Mean max / min length (cm) &amp; Power&apos;s (1&#x2013;6)</text>
+  <line x1="350" y1="361" x2="610" y2="361" stroke="#e2e8f0"/>
+
+  <!-- Site A bedload (10cm = 85px -> 8.5px/cm) -->
+  <text x="350" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1e293b">Site A</text>
+  <text x="350" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">(1&#x2013;3)</text>
+  <rect x="394" y="372" width="40" height="10" rx="2" fill="#b45309"/>
+  <rect x="394" y="385" width="21" height="10" rx="2" fill="#fbbf24"/>
+  <text x="440" y="381" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#78350f">Max 4.73 cm</text>
+  <text x="440" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">Min 2.43 cm</text>
+  <rect x="546" y="373" width="64" height="20" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="578" y="387" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">R: 3.67</text>
+
+  <!-- Site B bedload -->
+  <text x="350" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1e293b">Site B</text>
+  <text x="350" y="446" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">(7&#x2013;9)</text>
+  <rect x="394" y="420" width="78" height="10" rx="2" fill="#b45309"/>
+  <rect x="394" y="433" width="18" height="10" rx="2" fill="#fbbf24"/>
+  <text x="478" y="429" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#78350f">Max 9.23 cm</text>
+  <text x="418" y="443" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">Min 2.07 cm</text>
+  <rect x="546" y="421" width="64" height="20" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="578" y="435" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">R: 4.17</text>
+
+  <!-- Site C bedload -->
+  <text x="350" y="480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1e293b">Site C</text>
+  <text x="350" y="494" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">(4&#x2013;6)</text>
+  <rect x="394" y="468" width="66" height="10" rx="2" fill="#b45309"/>
+  <rect x="394" y="481" width="41" height="10" rx="2" fill="#fbbf24"/>
+  <text x="466" y="477" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#78350f">Max 7.73 cm</text>
+  <text x="441" y="491" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748b">Min 4.87 cm</text>
+  <rect x="546" y="469" width="64" height="20" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="578" y="483" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">R: 3.33</text>
+
+  <text x="350" y="523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#475569">Note: Site A excludes immobile bedrock boulders</text>
+
+  <!-- CARD 3: WATER QUALITY GRADIENT (x=640, w=292, y=314, h=222) -->
+  <rect x="640" y="314" width="292" height="222" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="656" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#1b365d">3. Water Quality (Sites A &#x2192; B &#x2192; C)</text>
+  <text x="656" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">Physical &amp; chemical longitudinal gradient</text>
+  <line x1="656" y1="361" x2="916" y2="361" stroke="#e2e8f0"/>
+
+  <!-- Column headers -->
+  <text x="656" y="378" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#64748b">Metric</text>
+  <text x="772" y="378" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#1b365d">A</text>
+  <text x="832" y="378" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#1b365d">B</text>
+  <text x="892" y="378" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#1b365d">C</text>
+
+  <!-- Row 1: Temp -->
+  <rect x="654" y="386" width="264" height="26" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="662" y="403" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">Temp (&#xB0;C)</text>
+  <text x="772" y="403" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">20.0</text>
+  <text x="832" y="403" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#0284c7">20.6</text>
+  <text x="892" y="403" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#b45309">20.8</text>
+
+  <!-- Row 2: DO -->
+  <rect x="654" y="416" width="264" height="26" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="662" y="433" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">DO (%)</text>
+  <text x="772" y="433" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#15803d">159.7</text>
+  <text x="832" y="433" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">94.1</text>
+  <text x="892" y="433" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">93.8</text>
+
+  <!-- Row 3: pH -->
+  <rect x="654" y="446" width="264" height="26" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="662" y="463" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">pH value</text>
+  <text x="772" y="463" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">9.18</text>
+  <text x="832" y="463" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">8.84</text>
+  <text x="892" y="463" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">8.60</text>
+
+  <!-- Row 4: EC & Nutrients -->
+  <rect x="654" y="476" width="264" height="26" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="662" y="493" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">EC / Salt</text>
+  <text x="772" y="493" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#1e293b">0.07 / 0</text>
+  <text x="832" y="493" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#1e293b">0.08 / 0</text>
+  <text x="892" y="493" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#1e293b">0.08 / 0</text>
+
+  <text x="656" y="523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#475569">P = 0.05 mg/L &#xB7; NH&#x2083;/NO&#x2083;&#x207B; = 0.005 mg/L (all sites)</text>
+
+  <!-- Footer -->
+  <line x1="28" y1="549" x2="932" y2="549" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="567" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP2 Fieldwork (Tai Chung Hau, Sai Kung &#xB7; 12 Dec 2026). Site B area corrected to 2.60 m &#xD7; 0.106 m = 0.276 m&#xB2;.</text>
+</svg>

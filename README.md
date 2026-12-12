@@ -50,7 +50,7 @@ Accessible via the **GIS Maps** tab (or `CP7 · Climate` filter) inside the Revi
 
 ## Illustrated Study Notes (CP1–CP7, EP1, Map & GIS, Fieldwork)
 Accessible directly via the **Study Notes** tab inside the Revision Hub or browsed in Markdown at `notes/README.md`:
-- **Full Student Note Coverage:** Remade from the `DSE Geography` vault across **CP1–CP7**, **EP1 Dynamic Earth (Hong Kong)**, **Map & GIS (M1–M6)**, and **Fieldwork & 2027 Framework** (excluding all tests, mark schemes, and teacher-only keys).
+- **Full Student Note Coverage:** Remade from the `DSE Geography` vault across **CP1–CP7**, **EP1 Dynamic Earth (Hong Kong)**, **Map & GIS (M1–M6)**, and **Fieldwork & 2027 Framework** (excluding all tests, mark schemes, and teacher-only keys), including the **Tai Chung Hau, Sai Kung River Fieldwork Record (12 Dec 2026)** under `CP2`.
 - **Diagrams, Maps & Field Photographs:** Pairs curated syllabus diagrams and regional/local case maps with custom facts-only SVG diagrams (`scripts/generate_notes_svgs.py`) and verified CC-licensed / Public Domain photographs (`notes/assets/photo_credits.json`), all zoomable in an interactive lightbox.
 - **Interactive Cross-Links & Map Jumps:** Includes clickable cross-note links, read-progress tracking, print-friendly formatting, global search filtering, and one-click links from CP5 Sahel & Southern California notes straight into the interactive Leaflet GIS maps.
 - Rebuilt via `scripts/build_study_notes.py` into `notes/index.json` and `notes/modules/*.json`.

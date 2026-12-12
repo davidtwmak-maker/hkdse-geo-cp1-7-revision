@@ -54,6 +54,7 @@ MODULES = [
             ("cp2-2-5-coastal-management", "CP2/Concepts/2.5 Managing coastal environment.md", "2.5 Coastal Management & CEDD 4-Tier Strategy"),
             ("cp2-hk-coastal-cases", "CP2 HK Coastal Cases 2024-2026 (DBQ prep).md", "Hong Kong Coastal Cases (2024–2026)"),
             ("cp2-deep-bay-landsat", "Satellite data - Deep Bay 1993 vs 2026 (Landsat record).md", "Deep Bay Coastal Change: 1993 vs. 2026 Landsat Record"),
+            ("cp2-river-fieldtrip-tai-chung-hau", "CP2/River Field Trip Record - Tai Chung Hau (12 Dec 2026).md", "River Fieldwork Record: Tai Chung Hau, Sai Kung (Dec 2026)"),
         ],
     },
     {
@@ -270,6 +271,8 @@ INLINE_EMBED_MAP = {
     "Source - mangrove mudflat at breakwater (Underwaterbuffalo, CC BY-SA 4.0).jpg": ("photo", "notes/assets/cp2/photo-hk-mangrove-mudflat.jpg", "Intertidal mangrove mudflat behind coastal breakwater in Hong Kong.", "Underwaterbuffalo (CC BY-SA 4.0)"),
     "EP1 Fig1 - marble belt and statutory control zones (NW New Territories).png": ("map", "notes/assets/ep1/map-hk-marble-control-zones.png", "Northwest New Territories buried marble belt and statutory Scheduled Area foundation-control zones.", "HK CEDD / GEO Reference Map"),
     "EP1 Fig2 - metamorphism, dissolution and the foundation limit (section).png": ("diagram", "notes/assets/ep1/diagram-marble-dissolution-section.png", "Cross-section of contact metamorphism, karst dissolution cavities in buried marble, and piling constraints.", "EP1 Teaching Diagram"),
+    "Site Map - Tai Chung Hau (Sites A-D).jpg": ("map", "notes/assets/cp2/map-tai-chung-hau-fieldwork.jpg", "Fieldwork location map of the Tai Chung Hau / Pak Kong river system (Sai Kung) marking Sites A, B, C, and D.", "HKDSE CP2 Field Trip, 12 Dec 2026"),
+    "Tai Chung Hau River Profile & Discharge Chart.svg": ("diagram", "notes/assets/cp2/svg-tai-chung-hau-fieldwork-profile.svg", "Scaled channel cross-sections and summary metrics across Sites A–C highlighting the post-confluence jump in discharge and channel capacity.", "HKDSE CP2 Fieldwork Synthesis, 12 Dec 2026"),
 }
 
 
@@ -348,6 +351,12 @@ NOTE_GALLERIES = {
     "cp2-deep-bay-landsat": [
         fig("map", "notes/assets/cp2/map-deep-bay-study-area.png", "Deep Bay study area showing Shenzhen River, Mai Po Ramsar wetlands and urban fringes.", "CP2 Local Case Map"),
         fig("map", "notes/assets/cp2/map-deep-bay-landsat-1993-2026.png", "Landsat satellite pair (1993 vs. 2026) revealing rapid urbanisation and coastal reclamation around Deep Bay.", "USGS/NASA Landsat"),
+    ],
+    "cp2-river-fieldtrip-tai-chung-hau": [
+        fig("photo", "notes/assets/cp2/photo-tai-chung-hau-site-a-steps.jpg", "Site A cascading bedrock steps and moss-covered boulders in shaded woodland, explaining supersaturated dissolved oxygen (159.7%) and coolest water temperature (20.0 °C).", "CP2 Field Trip, 12 Dec 2026"),
+        fig("photo", "notes/assets/cp2/photo-tai-chung-hau-site-a-channel.jpg", "Site A pool-and-riffle channel with large immobile angular boulders creating high channel roughness and slowing mean velocity (0.134 m/s).", "CP2 Field Trip, 12 Dec 2026"),
+        fig("photo", "notes/assets/cp2/photo-tai-chung-hau-site-b-riffle.jpg", "Site B narrow (2.60 m), shallow (10.6 cm) cobble-and-pebble riffle beneath dense riparian canopy, sustaining brisk velocity (0.291 m/s) despite minimal discharge (0.080 m³/s).", "CP2 Field Trip, 12 Dec 2026"),
+        fig("photo", "notes/assets/cp2/photo-tai-chung-hau-site-c-viaduct.jpg", "Site C wide (4.90 m), deep (49.6 cm) post-confluence channel beside the concrete Sai Kung Highway viaduct, carrying peak discharge (0.659 m³/s).", "CP2 Field Trip, 12 Dec 2026"),
     ],
     "cp3-detailed": [
         fig("diagram", "notes/assets/cp3/svg-industrial-location-factors.svg", "Industrial location synthesis: heavy weight-losing steel, high-tech agglomeration and TNC multi-point production.", "CP3 Core Syllabus"),
