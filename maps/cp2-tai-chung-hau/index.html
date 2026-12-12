@@ -119,6 +119,146 @@
       line-height: 1.55;
       color: var(--ink-secondary);
     }
+    .stat-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .stat-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .stat-tab, .focus-pill {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.13s ease;
+    }
+    .stat-tab:hover, .focus-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .stat-tab.active {
+      background: #1d4ed8;
+      border-color: #1d4ed8;
+      color: #ffffff;
+    }
+    .focus-pill.active[data-focus="all"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+    .focus-pill.active[data-focus="A"] { background: #dc2626; border-color: #dc2626; color: #ffffff; }
+    .focus-pill.active[data-focus="B"] { background: #0284c7; border-color: #0284c7; color: #ffffff; }
+    .focus-pill.active[data-focus="C"] { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff; }
+    .stat-subctl {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+    .stat-toggle-group {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--surface-subtle);
+    }
+    .stat-toggle-btn {
+      padding: 4px 11px;
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 11.8px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .stat-toggle-btn.active {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+    .stat-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .stat-subcard {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      min-width: 0;
+    }
+    .stat-subcard h3 {
+      margin: 0 0 6px;
+      font-size: 13px;
+      font-weight: 750;
+      color: var(--ink);
+    }
+    .stat-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .stat-chip {
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      font-size: 11.8px;
+      color: var(--ink-secondary);
+    }
+    .stat-chip-warn {
+      border-color: #f59e0b;
+      background: rgba(245, 158, 11, 0.12);
+    }
+    .bradshaw-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.2px;
+    }
+    .bradshaw-table th, .bradshaw-table td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .bradshaw-table th {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      background: var(--surface-subtle);
+    }
+    .st-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+    .st-match { background: #dcfce7; color: #15803d; }
+    .st-step { background: #dbeafe; color: #1d4ed8; }
+    .st-anom { background: #fef3c7; color: #b45309; }
+    [data-theme="dark"] .st-match { background: #123326; color: #86efac; }
+    [data-theme="dark"] .st-step { background: #1e3a8a; color: #bfdbfe; }
+    [data-theme="dark"] .st-anom { background: #3b2810; color: #fcd34d; }
+    @media (max-width: 900px) {
+      .stat-grid-2 { grid-template-columns: 1fr; }
+    }
   </style>
   <script src="../map-gate.js"></script>
 </head>
@@ -257,7 +397,38 @@
     </div>
   </main>
 
-  <section class="studio" aria-label="Longitudinal river profile, coordinate reference and HKDSE synthesis">
+  <section class="studio" aria-label="Statistical comparison diagrams, longitudinal river profile and HKDSE synthesis">
+    <article class="panel-card span-2" id="statStudioCard">
+      <div class="panel-head">
+        <div>
+          <h2>Interactive Statistical Comparison Diagrams (Sites A vs. B vs. C)</h2>
+          <p>Compare channel geometry, discharge, individual bedload clasts (<em>n</em> = 9), water quality &amp; Bradshaw trends — synced directly with the GIS map above</p>
+        </div>
+        <div class="stat-tabs" role="group" aria-label="Highlight site across map and charts">
+          <button class="focus-pill active" data-focus="all" type="button">All Sites</button>
+          <button class="focus-pill" data-focus="A" type="button">Highlight Site A</button>
+          <button class="focus-pill" data-focus="B" type="button">Highlight Site B</button>
+          <button class="focus-pill" data-focus="C" type="button">Highlight Site C</button>
+        </div>
+      </div>
+
+      <div class="stat-toolbar">
+        <div class="stat-tabs" role="tablist" aria-label="Statistical comparison diagrams">
+          <button class="stat-tab active" data-stat-tab="hydro" role="tab" aria-selected="true" type="button">1. Cross-Section &amp; Discharge</button>
+          <button class="stat-tab" data-stat-tab="bedload" role="tab" aria-selected="false" type="button">2. Bedload (n=9 Clasts)</button>
+          <button class="stat-tab" data-stat-tab="water" role="tab" aria-selected="false" type="button">3. Water Quality</button>
+          <button class="stat-tab" data-stat-tab="radar" role="tab" aria-selected="false" type="button">4. 6-Axis Radar</button>
+          <button class="stat-tab" data-stat-tab="bradshaw" role="tab" aria-selected="false" type="button">5. Bradshaw Scorecard</button>
+        </div>
+      </div>
+
+      <div class="stat-subctl" id="statSubcontrols"></div>
+      <div id="statStage"></div>
+      <div class="chart-readout" id="statReadout">
+        Click any bar, clast point, cross-section, or radar vertex to compare metrics and fly the GIS map to that site.
+      </div>
+    </article>
+
     <article class="panel-card">
       <div class="panel-head">
         <div>
