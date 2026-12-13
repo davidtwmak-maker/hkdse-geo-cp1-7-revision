@@ -1,0 +1,1241 @@
+{
+  "total": 68,
+  "modules": [
+    "CP1",
+    "CP2",
+    "CP3",
+    "CP4",
+    "CP5",
+    "CP6",
+    "CP7",
+    "EP1",
+    "EP2"
+  ],
+  "cards": [
+    {
+      "id": "pid-ep1-honeycomb",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Weathering Process vs Form",
+      "src": "notes/assets/ep1/photo-hk-honeycomb-weathering.jpg",
+      "noteId": "ep1-4-1-weathering",
+      "prompt": "Name the physical weathering PROCESS shown on this coastal rock face AND the resulting FORM visible on the rock surface.",
+      "identify": "Process: Salt crystallisation (salt weathering) | Form: Honeycomb rock surface",
+      "visualClues": [
+        "Closely spaced shallow rounded pits/cavities clustered across exposed rock faces",
+        "Located in coastal splash zone exposed to saline sea spray and evaporation",
+        "Resistant thin walls separate weaker weathered grain pits"
+      ],
+      "processChain": "Sea spray enters pores & micro-cracks → intense coastal evaporation precipitates salt crystals → crystals grow and exert outward crystallisation pressure → mineral grains pry loose into a pitted honeycomb form.",
+      "examTrap": "HKEAA 2024 Trap: 'Honeycomb' is the FORM (appearance), NOT the PROCESS! When asked 'What is the physical weathering process?', write 'salt crystallisation' (physical), NOT 'honeycomb weathering' (and never use 'tafoni'). Exception: pits in marble clasts form by chemical solution!",
+      "hkExample": "Cheung Chau coastal granite (Fa Peng Rock, Human Head Rock, Rock of the Ringing Bell) & Lamma Island coast",
+      "credit": "LizGeo310 (talk) (CC BY 3.0)"
+    },
+    {
+      "id": "pid-ep1-pineapple-bun",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Physical Weathering (Thermal)",
+      "src": "notes/assets/ep1/hk-geol-proc-p06-1.jpg",
+      "noteId": "ep1-4-1-weathering",
+      "prompt": "Identify this famous Hong Kong rock feature, its dominant ROCK TYPE, and the physical weathering process producing its cracked outer crust.",
+      "identify": "Pineapple Bun Rock — Exfoliation (thermal expansion & contraction) in volcanic tuff",
+      "visualClues": [
+        "Network of polygonal cracks & concentric onion-skin peeling on the outer rock rind",
+        "Dark fine-grained volcanic boulder sitting in the intertidal zone"
+      ],
+      "processChain": "Intense daytime heating expands the poorly conducting outer layer → rapid cooling at night or by sudden summer rain/splash contracts it → repeated expansion/contraction stress cracks and peels thin outer shells (exfoliation).",
+      "examTrap": "Do NOT confuse with pressure release / sheeting (larger granite batholith scale at Po Toi) or block disintegration (angular slices along granite joints). Characteristically in TUFF, not granite!",
+      "hkExample": "Pineapple Bun Rock, Kiu Tsui Chau (Sharp Island), Sai Kung",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-sheeting-joints",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Physical Weathering (Unloading)",
+      "src": "notes/assets/ep1/hk-geol-proc-p05-1.jpg",
+      "noteId": "ep1-4-1-weathering",
+      "prompt": "Identify the jointing pattern running parallel to this granite rock surface and state the physical weathering process that formed it.",
+      "identify": "Sheeting joints formed by Pressure Release (unloading)",
+      "visualClues": [
+        "Sub-horizontal curved fractures running closely parallel to the exposed ground/rock surface",
+        "Massive coarse-grained pale granite outcrop above the waterline"
+      ],
+      "processChain": "Intrusive granite cools under high overburden pressure → prolonged denudation strips overlying rock → confining weight drops → granite expands upward radially and cracks parallel to the surface as sheeting joints.",
+      "examTrap": "Sheeting = large-scale pressure release (unloading) in GRANITE; Exfoliation = small-boulder thermal expansion/contraction in TUFF. Never swap the rock or process!",
+      "hkExample": "Po Toi Island & Cheung Chau exposed granite coasts",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-buddha-hand",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Physical Weathering (Joints)",
+      "src": "notes/assets/ep1/hk-geol-proc-p05-2.jpg",
+      "noteId": "ep1-5-1-granite",
+      "prompt": "Identify this coastal granite landmark and explain the main joint-controlled breakdown process shaping its 'finger' slabs.",
+      "identify": "Buddha's Hand Rock — Block disintegration along vertical & sheeting granite joints",
+      "visualClues": [
+        "Coarse granite outcrop split into tall parallel vertical block slices standing side by side",
+        "Sharp angular fractures controlled by perpendicular joint sets"
+      ],
+      "processChain": "Pressure release + well-developed vertical and horizontal jointing expose blocks to thermal stress, water/salt infiltration → rock splits cleanly along joint planes into angular blocks (block disintegration).",
+      "examTrap": "Do not call this 'folded sandstone' (like Devil's Fist at Bluff Head) — Buddha's Hand Rock is jointed granitic rock at Po Toi.",
+      "hkExample": "Buddha's Hand Rock (Fat Sau Ngam), Po Toi Island",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-bread-rock",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Physical Weathering (Joints)",
+      "src": "notes/assets/ep1/hk-geol-proc-p05-3.jpg",
+      "noteId": "ep1-4-1-weathering",
+      "prompt": "Identify this sliced boulder feature and explain how internal rock characteristics controlled its shape.",
+      "identify": "'Bread Rock' granitic boulder — Block disintegration along parallel joints",
+      "visualClues": [
+        "Single rounded granite boulder sliced vertically like loaves of bread",
+        "Smooth parallel internal fractures cutting right through the boulder"
+      ],
+      "processChain": "Well-jointed coarse granite underwent initial spheroidal rounding underground → later unloading, wetting/drying & thermal stresses widened parallel vertical joints → boulder broke cleanly into flat slices (block disintegration).",
+      "examTrap": "State BOTH the granite rock characteristic (well-jointed coarse intrusive rock) AND the process (block disintegration along parallel joints).",
+      "hkExample": "Bread Rock, Castle Peak, Tuen Mun",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-rhino-rock",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Chemical + Physical Granite",
+      "src": "notes/assets/ep1/hk-geol-proc-p07-1.jpg",
+      "noteId": "ep1-5-1-granite",
+      "prompt": "Identify the geological landform shown here and name TWO weathering processes acting on its shape and pitted underside.",
+      "identify": "Granite Tor (Rhino Rock) — Spheroidal hydrolysis + Coastal salt crystallisation",
+      "visualClues": [
+        "Isolated rounded perched granite outcrop overhanging a hillside/coast",
+        "Noticeable deep honeycomb cavities etched into the shaded flank"
+      ],
+      "processChain": "Stage 1: Rainwater infiltrates perpendicular granite joints underground; hydrolysis converts feldspar to soft kaolin clay fastest at 3-face corners → rounded corestone. Stage 2: Surface erosion strips regolith leaving an exposed tor. Stage 3: Coastal salt crystallisation etches honeycomb pits.",
+      "examTrap": "Never say a tor is 'deposited by glaciers or rivers' — it is an IN SITU bedrock corestone exposed after surrounding weathered grus washed away.",
+      "hkExample": "Rhino Rock (Stanley) & Amah Rock (Sha Tin)",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-amah-lion-tor",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Granite Landforms",
+      "src": "notes/assets/ep1/photo-hk-lion-rock-granite.jpg",
+      "noteId": "ep1-5-1-granite",
+      "prompt": "Identify this iconic Hong Kong granite landform perched above the hillside and outline its two-stage formation.",
+      "identify": "Granite Tor (Amah Rock / Mong Fu Shek) perched above Lion Rock Country Park",
+      "visualClues": [
+        "Distinctive towering rounded corestone block balanced atop a hillspur",
+        "Developed within pale coarse Mesozoic granite terrain"
+      ],
+      "processChain": "Subsurface chemical weathering (hydrolysis along rectangular joints, rounding corners faster than flat faces) creates hard unweathered corestones inside soft clay grus → subsequent subaerial erosion washes away loose regolith → corestones emerge as tors.",
+      "examTrap": "Always distinguish 'corestone' (boulder while buried/detached) from 'tor' (exposed bedrock outcrop standing above the surroundings after regolith removal).",
+      "hkExample": "Amah Rock (Sha Tin) & Lion Rock ridges",
+      "credit": "Mongdao (Public domain)"
+    },
+    {
+      "id": "pid-ep1-batholith",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Intrusive Igneous",
+      "src": "notes/assets/ep1/hk-geol-proc-p03-3.jpg",
+      "noteId": "ep1-2-1-rock-types",
+      "prompt": "Identify the large intrusive rock body exposed on this Hong Kong mountain and explain how it became visible at the surface.",
+      "identify": "Exposed Granite Batholith (Lion Rock)",
+      "visualClues": [
+        "Pale, craggy massive crystalline peak contrasting with greener lower slopes",
+        "Lacks volcanic layering or basaltic columns; coarse crystal texture on close inspection"
+      ],
+      "processChain": "Mesozoic magma rose into the crust and cooled slowly deep underground → large interlocking crystals (quartz, feldspar, mica) solidified as a huge batholith → tectonic uplift & prolonged denudation stripped the overlying rock roof to expose the granite.",
+      "examTrap": "Students often claim 'granite forms HK's highest peaks because it is harder'. Correction: volcanic tuff forms the highest peaks (Tai Mo Shan 957 m), while coarse jointed granite weathers more readily into lower hills (~80–450 m) except where resistant corestone crests remain.",
+      "hkExample": "Lion Rock, Kowloon Peninsula & Kowloon Peak granite margins",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-deep-weathering",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Chemical Weathering",
+      "src": "notes/assets/ep1/hk-geol-proc-p06-2.png",
+      "noteId": "ep1-4-1-weathering",
+      "prompt": "Identify the geological feature exposed in this cut slope and explain how Hong Kong's climate created it.",
+      "identify": "Deep Chemical Weathering Profile (Thick reddish saprolite/regolith over dark fresh bedrock)",
+      "visualClues": [
+        "Sharp colour contrast: thick orange-reddish loose soil/saprolite above dark solid rock below",
+        "Deep weathering front reaching tens of metres below the surface (see geologists for scale)"
+      ],
+      "processChain": "HK's hot, humid subtropical monsoon climate accelerates hydrolysis (feldspar → soft kaolin clay) and oxidation (iron minerals rust red-brown) deeply along rock joints over millions of years → thick weak mantle of weathered grus above fresh rock.",
+      "examTrap": "Deep weathering explains why cut slopes in Hong Kong easily lose shear strength during heavy rainstorms and fail by mass movement.",
+      "hkExample": "Deeply weathered granite & volcanic profiles across Kowloon, Tai Lam, and Mid-Levels",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-badlands",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Fluvial / Slope Erosion",
+      "src": "notes/assets/ep1/hk-geol-proc-p07-2.jpg",
+      "noteId": "ep1-4-2-erosion",
+      "prompt": "Identify the severe erosional landform on this Hong Kong hillside and sequence the erosion stages after vegetation is stripped.",
+      "identify": "Severe Gully Erosion & Badlands in deeply weathered granite",
+      "visualClues": [
+        "Dense branching network of deep bare V-shaped gullies (>30 cm to metres deep)",
+        "Pale eroded sandy granite grus exposed between patchy hillslope grass"
+      ],
+      "processChain": "Hillfire/human deforestation bares weathered granite soil → winter drought cracks crust → summer heavy rain causes rainsplash detachment → uniform sheetwash → concentrated rill erosion (<30 cm) → deep irreversible gullies (>30 cm) coalesce into badlands.",
+      "examTrap": "Naming 'Castle Peak badlands' alone only earns 1 example mark; you MUST give the full chain: bare slope → rainsplash → sheetwash → rill → gully → badlands on deeply weathered granite.",
+      "hkExample": "Castle Peak (Tsing Shan) & Tai Lam Chung weathered granite slopes",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-scar-scree",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Mass Movement",
+      "src": "notes/assets/ep1/hk-geol-proc-p08-2.jpg",
+      "noteId": "ep1-4-3-mass-movement",
+      "prompt": "Identify the two linked slope-failure features shown upslope vs. at the foot of these vegetated hills and explain the main trigger.",
+      "identify": "Landslide Scars (upslope bare tracks) and Scree / Debris Fans (downslope)",
+      "visualClues": [
+        "Elongate orange-brown stripped channels cutting straight down steep green slopes",
+        "Accumulated loose debris cones fanning out near valley floors/foot slopes"
+      ],
+      "processChain": "Intense rainstorms infiltrate deeply weathered rock → saturate pores → raise pore-water pressure (reducing friction/shear strength) & add slope weight (increasing shear stress) → Shear Stress > Shear Strength → rapid failure leaves upslope scar & downslope scree.",
+      "examTrap": "Always specify BOTH positions: SCAR marks the upper detachment zone, while SCREE/TALUS sits at the foot slope (with larger boulders rolling farthest).",
+      "hkExample": "Natural terrain landslides on Lantau & hillside fill/cut slopes across Hong Kong",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-soil-nails",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Slope Stabilisation (LPMitP)",
+      "src": "notes/assets/ep1/photo-hk-slope-soil-nails.jpg",
+      "noteId": "ep1-4-4-slope-management",
+      "prompt": "Identify the slope engineering measures visible here and classify whether each reduces shear stress or increases shear strength.",
+      "identify": "Surface stepped drainage channels + reinforced concrete grid / soil nailing + vegetated bio-engineering",
+      "visualClues": [
+        "Stepped concrete surface drainage U-channels running down & across the slope",
+        "Concrete slope protection panels/soil-nail grid paired with hydroseeding vegetation"
+      ],
+      "processChain": "Drainage channels intercept surface runoff before infiltration (limiting pore-water pressure rise and water weight → keeps shear stress low & preserves strength). Soil nails & concrete grids anchor loose regolith to deep bedrock (directly increasing shear strength).",
+      "examTrap": "Exam Evaluation: Never say soil nails alone solve everything—even hard engineering can be clogged if drainage is poorly maintained; explain how LPMitP combines hard, drainage, and soft vegetative measures and improves FoS = τf ÷ τ.",
+      "hkExample": "Ho Man Tin / CEDD GEO Landslip Prevention and Mitigation Programme (LPMitP) slopes",
+      "credit": "Jasper201434 (CC0)"
+    },
+    {
+      "id": "pid-ep1-hex-columns",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Volcanic Landforms",
+      "src": "notes/assets/ep1/hk-geol-proc-p04-3.jpg",
+      "noteId": "ep1-5-2-volcanic",
+      "prompt": "Identify these regular polygonal rock structures, state their exact rock type, and explain why they are ~6-sided.",
+      "identify": "Hexagonal Columnar Joints in acidic rhyolitic volcanic tuff (High Island)",
+      "visualClues": [
+        "Tightly packed vertical rock columns with distinct 5–6 sided cross-sections",
+        "Uniform fine-grained acidic volcanic rock surface meeting at ~120° angles"
+      ],
+      "processChain": "Caldera eruption ~140 Ma deposited thick hot volcanic ash (silicic/rhyolitic tuff) → as the ash sheet cooled slowly and evenly inside the caldera, thermal contraction pulled inward equally along 120° stress centres → hexagonal columnar joints formed perpendicular to the cooling surface.",
+      "examTrap": "HKDSE Key Distinction: Unlike Giant's Causeway (dark basaltic lava), Hong Kong's hexagonal columns are pale, silica-rich ACIDIC RHYOLITIC TUFF (globally rare!) — explaining why Sai Kung won UNESCO Global Geopark status.",
+      "hkExample": "High Island Reservoir East Dam (Man Yee Reservoir), Sai Kung UNESCO Global Geopark",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-po-pin-chau",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Volcanic & Coastal Erosion",
+      "src": "notes/assets/ep1/photo-hk-po-pin-chau-stack.jpg",
+      "noteId": "ep1-5-2-volcanic",
+      "prompt": "Identify this famous Sai Kung Geopark coastal feature and explain how internal rock structure + external wave erosion created it.",
+      "identify": "Po Pin Chau Sea Stack carved in hexagonal volcanic tuff columns",
+      "visualClues": [
+        "Tall isolated vertical rock pinnacle completely detached from the adjacent cliff headland",
+        "Parallel vertical hexagonal columnar joints visible down the entire cliff face"
+      ],
+      "processChain": "Cooling contraction formed vertical hexagonal joints in tuff → waves attacked lines of weakness/fault at headland base (hydraulic action + abrasion) → sea cave → sea arch → roof collapse → vertical joints collapsed cleanly to leave an isolated sea stack.",
+      "examTrap": "Integrate BOTH topics for full marks: cooling contraction created vertical joints (EP1 internal/volcanic), AND destructive wave erosion exploited those joints to isolate the stack (CP2 coastal process).",
+      "hkExample": "Po Pin Chau, High Island East Dam, Sai Kung Volcanic Rock Region",
+      "credit": "Minghong (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-ep1-tai-mo-shan",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Volcanic Landforms",
+      "src": "notes/assets/ep1/hk-geol-proc-p04-2.jpg",
+      "noteId": "ep1-5-2-volcanic",
+      "prompt": "Identify this Hong Kong upland landscape and explain why volcanic tuff builds HK's highest mountains rather than granite.",
+      "identify": "Tai Mo Shan (957 m) — Resistant Volcanic Tuff High-Altitude Upland",
+      "visualClues": [
+        "Highest upland ridge in Hong Kong crowned by radar station dome",
+        "Gentle convex high summit plateau resisting steep valley incision"
+      ],
+      "processChain": "Extrusive pyroclastic volcanic ash welded into dense, fine-grained, tightly packed tuff → lower permeability and slower chemical weathering than coarse jointed granite → differential erosion removes softer granite valleys around it while volcanic tuff stands highest.",
+      "examTrap": "Core Exam Correction: Granites do NOT make Hong Kong's tallest peaks! Tuff/rhyolite build Tai Mo Shan (957 m), Lantau Peak (934 m), and Sunset Peak (869 m).",
+      "hkExample": "Tai Mo Shan, Central New Territories",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-sharp-peak",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Volcanic Landforms",
+      "src": "notes/assets/ep1/hk-geol-proc-p04-1.jpg",
+      "noteId": "ep1-5-2-volcanic",
+      "prompt": "Identify this iconic pyramidal Sai Kung summit and name the rock & denudation processes shaping its sharp ridges.",
+      "identify": "Sharp Peak (Nam She Tsim) — Denuded extinct volcanic upland peak in tough tuff/rhyolite",
+      "visualClues": [
+        "Steep pyramidal conical peak with knife-edge hiking ridge converging at top",
+        "Flanked by Sai Kung coastal embayments"
+      ],
+      "processChain": "Extrusive volcanism built volcanic rocks → long-term subaerial stream erosion & mass wasting along radiating joints steepened flanks while compact volcanic rock resisted rapid lowering → sharp pyramidal peak remains.",
+      "examTrap": "Do not describe Sharp Peak as an 'active magma volcano'; Mesozoic volcanism ended ~140 Ma and denudation carved its current steep pyramidal relief.",
+      "hkExample": "Sharp Peak (468 m), Sai Kung East Country Park",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-mafic-dyke",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Intrusive Igneous / Differential",
+      "src": "notes/assets/ep1/hk-geol-proc-p03-1.jpg",
+      "noteId": "ep1-2-1-rock-types",
+      "prompt": "Identify the dark rock band cutting vertically through the pale coarse rock and explain what landform it creates after erosion.",
+      "identify": "Intrusive Mafic Dyke within Granite Host Rock → Headland / Ridge",
+      "visualClues": [
+        "Sharp straight-walled dark fine-grained intrusion cutting discordantly across pale coarse granite",
+        "Clear chilled contact margins between the younger dyke and older granite"
+      ],
+      "processChain": "Late-stage molten magma was injected vertically into a crack/fault inside pre-existing granite → solidified rapidly as a hard fine-grained mafic dyke → differential erosion removes surrounding jointed granite faster while the resistant dyke protrudes as a headland or ridge.",
+      "examTrap": "Always state WHY a dyke shapes coastlines: the dyke is finer-grained and MORE resistant than its surrounding coarse granite (creating headlands at Silvermine Bay & Tsing Yi), whereas granite retreats to bays.",
+      "hkExample": "Lantau (Silvermine Bay headland), Tsing Yi, & Cheung Chau coastal dykes",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-basalt-dyke",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Intrusive Igneous",
+      "src": "notes/assets/ep1/hk-geol-proc-p03-2.jpg",
+      "noteId": "ep1-2-1-rock-types",
+      "prompt": "Contrast the dark cross-cutting intrusion with the orange-striped surrounding rock layers shown in this Hong Kong cliff.",
+      "identify": "Basaltic Dyke intruding layered Volcanic Tuff host rock",
+      "visualClues": [
+        "Diagonal dark fine-grained basalt band cutting sharply across orange/grey layered strata",
+        "Discontinuity proves the dyke intruded AFTER the tuff layers were deposited"
+      ],
+      "processChain": "Volcanic tuff beds were laid down first → later crustal tension opened a fracture → basaltic magma injected along the crack (intrusive volcanism) and cooled into a dyke younger than its host tuff.",
+      "examTrap": "Use Cross-Cutting Relationships: a dyke is ALWAYS younger than the rock strata/granite it cuts across!",
+      "hkExample": "Hong Kong volcanic coastlines (Sai Kung / Clear Water Bay)",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-fault-valley",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Faulting & Landforms",
+      "src": "notes/assets/ep1/hk-geol-proc-p02-1.jpg",
+      "noteId": "ep1-3-3-faults",
+      "prompt": "Explain how tectonic faulting controlled the straight river channel and valley alignment seen here, and state ONE urban advantage & constraint.",
+      "identify": "Fault-Guided Linear Valley (Shing Mun Valley / NE–SW Fault Zone)",
+      "visualClues": [
+        "Straight, narrow river valley cutting cleanly between upland mountain ridges",
+        "Linear alignment matching Hong Kong's NE–SW major fault orientation"
+      ],
+      "processChain": "Tectonic stress fractured and displaced rock along a NE–SW fault zone → crushed, fractured rock inside the fault zone weathered and eroded much faster than solid granite on both sides → straight valley (Shing Mun River).",
+      "examTrap": "Double-Edged Urban Effect: Low flat fault valleys attract transport corridors, reservoirs & New Towns (Sha Tin), BUT deep crushed water-bearing fault rock increases tunnel inflow, foundation depth & landslip risk!",
+      "hkExample": "Shing Mun Valley / Sha Tin (NE–SW fault corridor) & Tolo Channel",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-fold-lcc",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Folding in Hong Kong",
+      "src": "notes/assets/ep1/hk-geol-proc-p01-1.jpg",
+      "noteId": "ep1-geol-features",
+      "prompt": "Identify the tectonic structure traced by the red dashed curves and name the horizontal internal force responsible.",
+      "identify": "Minor Fold in Sedimentary Rock (Lai Chi Chong) — Compressional Folding",
+      "visualClues": [
+        "Once-horizontal rock beds visibly bent into a tight curved U-shaped fold hinge (blue axial trace)",
+        "Distinct dark/pale rock beds bent continuously without clean shear offset"
+      ],
+      "processChain": "Sedimentary strata were deposited horizontally in water → lateral compressional forces associated with regional fault-zone compression (Lianhuashan Fault Zone) pushed beds from both sides → strata plastically buckled into folds.",
+      "examTrap": "Do NOT say 'tension' creates folds—folds require COMPRESSIONAL force; tension stretches rock into normal faults/rift valleys.",
+      "hkExample": "Lai Chi Chong, Tolo Channel (NE New Territories Sedimentary Region)",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-long-lok-shui",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Sedimentary & Differential Erosion",
+      "src": "notes/assets/ep1/hk-geol-proc-p09-2.jpg",
+      "noteId": "ep1-2-2-sedimentary",
+      "prompt": "Identify this geological feature at Tung Ping Chau and explain why one thin ridge juts diagonally down into the sea.",
+      "identify": "Long Lok Shui ('Dragon Falling into the Water') — Resistant Chert Interbed in Siltstone",
+      "visualClues": [
+        "Narrow, pale jagged spine sloping at ~20° across dark grey siltstone wave-cut beds",
+        "Hard band clearly stands ~1 m proud of weaker surrounding layers"
+      ],
+      "processChain": "Thin submarine silica-rich chert bed formed between softer calcareous siltstone strata → regional tilting inclined beds ~20° → marine wave erosion eroded softer siltstone rapidly while tough silica chert survived as a projecting ridge.",
+      "examTrap": "Name the exact rock contrast: tough SILICA-RICH CHERT interbed vs softer MUDSTONE/SILTSTONE (not a volcanic dyke!).",
+      "hkExample": "Long Lok Shui, Tung Ping Chau, Mirs Bay (HK UNESCO Global Geopark)",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-tpc-platform",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Sedimentary Coastal Landforms",
+      "src": "notes/assets/ep1/photo-hk-tung-ping-chau.jpg",
+      "noteId": "ep1-2-2-sedimentary",
+      "prompt": "Identify the rock category and two coastal/geological features shown along this Hong Kong shoreline.",
+      "identify": "Gently dipping thin-bedded Sedimentary Siltstone + Wave-cut Platform & Notched Cliff",
+      "visualClues": [
+        "Flat broad rocky shore bench backed by low layered cliff",
+        "Paper-thin stacked horizontal/gently tilted rock beds (stratification & bedding planes)"
+      ],
+      "processChain": "Fine mud and silt compacted into thin bedded Cenozoic sedimentary siltstone → tectonic tilting dipped beds gently seaward → hydraulic action and wave abrasion undercut cliff base (notch) → cliff retreated leaving a broad flat wave-cut platform.",
+      "examTrap": "Remember rock uniqueness: Tung Ping Chau is Hong Kong's youngest Cenozoic sedimentary island (~55–65 Ma) — horizontal/gently dipping strata contrast with the vertical older folded beds at Bluff Head.",
+      "hkExample": "Tung Ping Chau Marine Park & Geopark, Mirs Bay",
+      "credit": "Minghong (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pid-ep1-devils-fist",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Folding + Wave Erosion",
+      "src": "notes/assets/ep1/hk-geol-proc-p10-2.jpg",
+      "noteId": "ep1-2-2-sedimentary",
+      "prompt": "Identify this landmark, explain how horizontal sandstone layers became vertical 'fingers', and how the 'wrist' was cut.",
+      "identify": "Devil's Fist (Bluff Head) — Folded vertical Devonian sandstone + differential erosion + wave undercutting",
+      "visualClues": [
+        "Vertical rock pillars resembling 4 upturned 'fingers' over a narrowed base ('wrist')",
+        "Visible steeply dipping / ~90° vertical sedimentary sandstone bedding planes"
+      ],
+      "processChain": "1) Devonian river sands compacted into horizontal sandstone → 2) Compressional folding tilted beds near-vertical → 3) Subaerial weathering & erosion removed upper fold arch & etched softer bedding planes into separate 'fingers' → 4) Marine wave undercutting carved the thinner 'wrist'.",
+      "examTrap": "Must include ALL FOUR steps (sedimentation → folding → subaerial differential erosion along vertical bedding → wave undercutting at the base) for full Paper 2 marks.",
+      "hkExample": "Devil's Fist (Kwai Sau Ngam), Bluff Head / Wong Chuk Kok Tsui, NE New Territories",
+      "credit": "EP1 Field Photo Sheet"
+    },
+    {
+      "id": "pid-ep1-reclamation",
+      "module": "EP1",
+      "paper": "Paper 2",
+      "category": "Human Modification of Relief",
+      "src": "notes/assets/ep1/photo-hk-coastal-reclamation.jpg",
+      "noteId": "ep1-6-human-landscape",
+      "prompt": "Identify this human land-supply process in Hong Kong, state typical fill sources, and give ONE engineering + environmental constraint.",
+      "identify": "Coastal Land Reclamation along Victoria Harbour creating flat urban corridor land",
+      "visualClues": [
+        "Geometric straight artificial seawalls extending sharply out into harbour waters",
+        "Flat low reclaimed terrace backed immediately by steep forested mountain slopes"
+      ],
+      "processChain": "Mountainous HK (~75% hilly relief) lacks flat buildable lowland → cut-and-fill rock spoil from site formation, marine sand, and sorted inert C&D fill placed inside seawalls over dredged/drained marine mud → creates prime flat waterfront transport & CBD land.",
+      "examTrap": "Paper 2 Balance: Always state BOTH engineering challenges (slow marine mud consolidation/settlement, buried seawall stability, storm surge exposure) AND environmental/legislative limits (Victoria Harbour Protection Ordinance, Chinese White Dolphin habitat loss, marine silt plumes).",
+      "hkExample": "Central–Wan Chai Reclamation, West Kowloon Reclamation, Kai Tak & HKIA Third Runway",
+      "credit": "WiNG (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pid-cp1-stratovolcano",
+      "module": "CP1",
+      "paper": "Paper 1",
+      "category": "Tectonic Landforms",
+      "src": "notes/assets/cp1/photo-mount-fuji-stratovolcano.jpg",
+      "noteId": "cp1-3-1-convergent",
+      "prompt": "Identify this volcano type, deduce the magma viscosity/silica content, and state its typical plate boundary.",
+      "identify": "Composite Volcano (Stratovolcano) — High-silica viscous lava at Destructive (Convergent) Boundary",
+      "visualClues": [
+        "Tall symmetrical steep-sided conical mountain (~30° upper slopes) with summit crater",
+        "Layered structure formed by alternating violent ash (pyroclastic) & lava eruptions"
+      ],
+      "processChain": "Subducting oceanic slab melts in asthenosphere → thick, silica-rich felsic/andesitic magma traps gas → explosive pyroclastic eruptions followed by slow sticky lava flows build steep layered composite cone.",
+      "examTrap": "Contrast cleanly with shield volcanoes: stratovolcano = steep, explosive, viscous high-silica lava (destructive boundary); shield = broad/gentle, effusive, fluid basalt (constructive/hotspot).",
+      "hkExample": "Mount Fuji (Japan) / Mount St. Helens / Mount Mayon",
+      "credit": "NASA/Scott Kelly (Public domain)"
+    },
+    {
+      "id": "pid-cp1-shield-volcano",
+      "module": "CP1",
+      "paper": "Paper 1",
+      "category": "Volcanism & Hotspots",
+      "src": "notes/assets/cp1/photo-shield-volcano-hawaii.jpg",
+      "noteId": "cp1-3-4-hotspot",
+      "prompt": "Identify this volcanic landform profile and explain how magma chemistry creates its distinctive slope angle.",
+      "identify": "Shield Volcano (Mauna Loa, Hawaii) — Broad gentle convex profile from fluid low-silica basaltic lava",
+      "visualClues": [
+        "Extremely broad base rising at a very gentle slope angle (<10°)",
+        "Smooth unbroken shield profile without steep pyroclastic cone sides"
+      ],
+      "processChain": "Stationary mantle plume / divergent upwelling feeds hot, low-silica, low-viscosity basaltic magma → gases escape gently (effusive eruption) → fluid lava spreads fast for tens of km before solidifying → broad low-angle shield.",
+      "examTrap": "Remember Hawaii is NOT on a constructive plate margin — Mauna Loa/Kīlauea sit in the middle of the Pacific Plate above an intraplate HOTSPOT mantle plume.",
+      "hkExample": "Mauna Loa & Kīlauea (Hawaii) / Shield volcanoes in Iceland",
+      "credit": "Hawai‘i Volcanoes NPS (Public domain)"
+    },
+    {
+      "id": "pid-cp1-fold-mountains",
+      "module": "CP1",
+      "paper": "Paper 1",
+      "category": "Internal Processes (Folding)",
+      "src": "notes/assets/cp1/photo-fold-mountains-strata.jpg",
+      "noteId": "cp1-2-internal-forces",
+      "prompt": "Identify the tectonic deformation shown in these coastal cliffs and name the tectonic force + plate setting.",
+      "identify": "Folded Strata (Anticline & Syncline folds) formed by Compressional Force at Convergent Boundary",
+      "visualClues": [
+        "Visibly arched and buckled parallel rock layers bent into sharp zigzag curves",
+        "Continuous bent beds squeezed tightly horizontally"
+      ],
+      "processChain": "Two plates converge (C–C or O–C) → intense horizontal compressional force squeezes marine sedimentary beds → rock layers deform plastically into upfolds (anticlines) and downfolds (synclines) forming fold mountains.",
+      "examTrap": "Be careful: compressional folding creates young FOLD MOUNTAINS (Himalayas, Andes), whereas tensional faulting creates RIFT VALLEYS & BLOCK MOUNTAINS.",
+      "hkExample": "Alpine–Himalayan orogeny / Coastal compressional folds (Lulworth Crumple)",
+      "credit": "Myself (Adrian Pingstone). (Public domain)"
+    },
+    {
+      "id": "pid-cp1-rift-valley",
+      "module": "CP1",
+      "paper": "Paper 1",
+      "category": "Divergent Plate Boundaries",
+      "src": "notes/assets/cp1/photo-rift-valley-iceland.jpg",
+      "noteId": "cp1-3-2-divergent",
+      "prompt": "Identify this tectonic valley landform bounded by steep rock walls and state the crustal stress + fault type forming it.",
+      "identify": "Rift Valley (Divergent / Constructive Boundary) formed by Tensional Stress & Normal Faulting",
+      "visualClues": [
+        "Steep clean rock escarpments (normal fault scarps) flanking a sunken flat valley floor",
+        "Distinct linear fault cliff cutting straight across volcanic bedrock"
+      ],
+      "processChain": "Rising convection currents pull continental/oceanic plates apart → tensional force stretches lithosphere → parallel normal faults develop → central block (graben) subsides between uplifted flanks (horsts) to form a rift valley.",
+      "examTrap": "Check direction carefully: divergent = TENSION = NORMAL fault = rift valley/mid-ocean ridge; convergent = COMPRESSION = REVERSE fault = fold mountain/trench.",
+      "hkExample": "Þingvellir Rift Valley (Iceland, Mid-Atlantic Ridge) & East African Rift Valley",
+      "credit": "Olga Ernst (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-cp1-san-andreas",
+      "module": "CP1",
+      "paper": "Paper 1",
+      "category": "Transform Plate Boundaries",
+      "src": "notes/assets/cp1/photo-san-andreas-fault.jpg",
+      "noteId": "cp1-3-3-transform",
+      "prompt": "Identify this linear surface fault trace and state which two hazards occur (or do NOT occur) along this plate boundary.",
+      "identify": "Transform / Tear Fault at Conservative Plate Boundary (Shallow Earthquakes, NO Volcanism)",
+      "visualClues": [
+        "Long straight linear depression/scar slicing continuously across dry plains",
+        "Horizontally offset stream channels along the fault line without volcanic cones"
+      ],
+      "processChain": "Plates slide horizontally past one another → friction locks rock along fault → elastic strain energy accumulates until sudden slip ruptures horizontally → shallow severe earthquakes WITHOUT subduction or magma generation.",
+      "examTrap": "Classic MC/DBQ Trap: Transform boundaries generate severe SHALLOW EARTHQUAKES, NOT composite volcanoes or deep ocean trenches (crust is neither created nor destroyed).",
+      "hkExample": "San Andreas Fault (California, Pacific–North American boundary)",
+      "credit": "Ken Lund from Reno, Nevada, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "pid-cp1-seismic-engineering",
+      "module": "CP1",
+      "paper": "Paper 1",
+      "category": "Earthquake Mitigation",
+      "src": "notes/assets/cp1/photo-earthquake-base-isolation.jpg",
+      "noteId": "cp1-4-2-earthquakes",
+      "prompt": "Identify this high-tech structural device inside a skyscraper and explain how it reduces earthquake casualties.",
+      "identify": "Seismic Tuned Mass Damper (plus base isolation / steel cross-bracing earthquake engineering)",
+      "visualClues": [
+        "Giant suspended spherical steel weight hung on hydraulic cables inside upper floors",
+        "Engineered damping pistons connecting sphere to main building frame"
+      ],
+      "processChain": "During seismic S/surface waves, inertia makes the suspended sphere swing opposite to the tower's motion → hydraulic shock absorbers dissipate kinetic sway energy → cuts lateral acceleration, resonance, and structural collapse risk.",
+      "examTrap": "Paper 1 Evaluation: Earthquake-resistant buildings reduce collapse and deaths (mitigate vulnerability), NOT earthquake magnitude—and high cost limits retrofit in dense LDC slums.",
+      "hkExample": "Taipei 101 (Taiwan) / Base-isolated skyscrapers in Tokyo, Japan",
+      "credit": "Armand du Plessis (CC BY 3.0)"
+    },
+    {
+      "id": "pid-cp2-waterfall",
+      "module": "CP2",
+      "paper": "Paper 1",
+      "category": "Upper-Course Fluvial Landforms",
+      "src": "notes/assets/cp2/photo-river-v-shaped-valley-waterfall.jpg",
+      "noteId": "cp2-1-4-fluvial-landforms",
+      "prompt": "Identify the river course, valley shape, and landform visible here, and state the dominant erosional mechanism.",
+      "identify": "Upper-Course V-shaped Valley, Waterfall & Gorge — Vertical Erosion (Hydraulic action + Abrasion)",
+      "visualClues": [
+        "Steep V-shaped valley walls interlocking along a narrow rocky gorge",
+        "Vertical drop over resistant caprock into an agitated plunge pool below"
+      ],
+      "processChain": "Steep gradient drives turbulent flow → water cascades over hard caprock onto softer underlying rock → hydraulic action & abrasion undercut the base → plunge pool deepens → overhang collapses → waterfall retreats upstream carving a steep gorge.",
+      "examTrap": "Upper course = vertical erosion dominant (even though discharge is smaller than lower course, high slope energy focuses downcutting and boulder abrasion).",
+      "hkExample": "Bride's Pool / Upper Tai Chung Hau / High Force Gorge",
+      "credit": "Sandy Gerrard (CC BY-SA 2.0)"
+    },
+    {
+      "id": "pid-cp2-tai-chung-hau",
+      "module": "CP2",
+      "paper": "Paper 1",
+      "category": "HK River Fieldwork",
+      "src": "notes/assets/cp2/photo-tai-chung-hau-site-a-channel.jpg",
+      "noteId": "cp2-river-fieldtrip-tai-chung-hau",
+      "prompt": "Inspect this Hong Kong upper-course stream bed (Site A, Tai Chung Hau) and explain how its bed roughness affects velocity.",
+      "identify": "Upper-Course Boulder-Strewn Riffle Channel — High Wetted Perimeter Friction lowers Velocity despite Steep Gradient",
+      "visualClues": [
+        "Angular boulders and coarse cobbles filling a narrow shallow stream channel",
+        "Turbulent broken water flowing slowly around protruding rocks"
+      ],
+      "processChain": "Large angular boulders increase bed roughness & wetted-perimeter friction → turbulent energy loss slows upper-course velocity (0.134 m/s at Site A vs 0.291 m/s downstream at Site B) even though gradient is steepest!",
+      "examTrap": "Fieldwork Paradox: Do NOT automatically state 'upper course flows fastest because gradient is steepest'! Measured fieldwork proves downstream velocity rises where smoother channels + higher tributary discharge cut friction.",
+      "hkExample": "Tai Chung Hau River Site A, Sai Kung (F6 Geography Fieldwork Site)",
+      "credit": "F6 Fieldwork Photo"
+    },
+    {
+      "id": "pid-cp2-meander-oxbow",
+      "module": "CP2",
+      "paper": "Paper 1",
+      "category": "Lower-Course Fluvial Landforms",
+      "src": "notes/assets/cp2/photo-river-meander-oxbow.jpg",
+      "noteId": "cp2-1-4-fluvial-landforms",
+      "prompt": "Identify TWO fluvial landforms shown on this wide valley floor and contrast processes on outer vs. inner bends.",
+      "identify": "Meanders, Point Bars (Slip-off Slopes), Floodplain & Oxbow Lakes — Lateral Erosion + Deposition",
+      "visualClues": [
+        "Sinuous S-shaped river bends winding across a flat fertile floodplain",
+        "Crescent-shaped abandoned lake cutoffs (oxbow lakes) & sandy bright inner bars"
+      ],
+      "processChain": "Thalweg swings to outer concave bend (faster flow → hydraulic action & abrasion undercut steep river cliff/cut bank); slower inner convex bend drops sand/silt (point bar/slip-off slope). Narrow meander neck breaches during flood → abandoned channel seals by deposition → oxbow lake.",
+      "examTrap": "Always tie outer bend to MAXIMUM VELOCITY & LATERAL EROSION (concave bank) and inner bend to MINIMUM VELOCITY & DEPOSITION (convex slip-off slope).",
+      "hkExample": "Lower course Lam Tsuen / Kam Tin plain (prior to channelisation) & Arkansas/Mississippi floodplains",
+      "credit": "USDA/FSA (Public domain)"
+    },
+    {
+      "id": "pid-cp2-kaitak-river",
+      "module": "CP2",
+      "paper": "Paper 1",
+      "category": "HK River Management (Blue-Green)",
+      "src": "notes/assets/cp2/photo-kai-tak-river-hk.jpg",
+      "noteId": "cp2-1-5-river-management",
+      "prompt": "Identify this Hong Kong urban drainage scheme and contrast how it improves on traditional concrete nullahs.",
+      "identify": "Revitalised Blue-Green River Channel (Kai Tak River, DSD)",
+      "visualClues": [
+        "Trained concrete flood-conveyance channel softened with landscaped planter embankments",
+        "High-density urban residential estates lining the river corridor"
+      ],
+      "processChain": "Old narrow nullah caused flash floods & ecological blight → deepened box culvert + upstream flood-storage tank cut peak discharge (hard flood control) while ecological planters, aerated flow & riverside walkway restore biodiversity & urban amenity.",
+      "examTrap": "Paper 1 Evaluation: Still retains concrete flood walls to handle extreme typhoon runoff in dense Kowloon; soft ecological measures alone cannot convey peak urban storm discharge.",
+      "hkExample": "Kai Tak River (Wong Tai Sin / San Po Kong), Hong Kong DSD",
+      "credit": "Alexkom000 (CC BY 4.0)"
+    },
+    {
+      "id": "pid-cp2-notch-platform",
+      "module": "CP2",
+      "paper": "Paper 1",
+      "category": "Coastal Erosional Landforms",
+      "src": "notes/assets/cp2/photo-wave-cut-notch-platform.jpg",
+      "noteId": "cp2-2-5-coastal-management",
+      "prompt": "Identify the hollowed feature at the cliff base and the flat rocky shelf seaward of it, and outline cliff retreat.",
+      "identify": "Sea Cliff with Wave-Cut Notch & Wave-Cut Platform — Destructive Wave Erosion",
+      "visualClues": [
+        "Undercut recessed notch carved right at high-tide wave-attack level",
+        "Flat gently seaward-sloping rock bench exposed at low tide"
+      ],
+      "processChain": "Destructive waves focus hydraulic action & abrasion at the base between high & low tide → wave-cut notch deepens → overlying unsupported cliff rock collapses → cliff retreats landward leaving a widening bare bedrock wave-cut platform.",
+      "examTrap": "Don't confuse a WAVE-CUT PLATFORM (flat eroded bedrock shelf, CP2) with a BEACH (deposited loose sand/shingle, depositional landform).",
+      "hkExample": "Tung Ping Chau / Lung Ha Wan / Coastal headlands",
+      "credit": "No machine-readable author provided. World Imaging assumed (based on copyright claims). (Public domain)"
+    },
+    {
+      "id": "pid-cp2-arch-stack",
+      "module": "CP2",
+      "paper": "Paper 1",
+      "category": "Headland Erosion Sequence",
+      "src": "notes/assets/cp2/photo-durdle-door-arch.jpg",
+      "noteId": "cp2-2-5-coastal-management",
+      "prompt": "Identify the coastal erosion landform and sequence the crack → stack progression driven by wave refraction.",
+      "identify": "Sea Arch (headland erosion stage between sea cave and sea stack)",
+      "visualClues": [
+        "Natural rock bridge spanning an open arch punched right through a narrow headland",
+        "Refracted waves wrapping onto both flanks of the resistant limestone headland"
+      ],
+      "processChain": "Wave refraction concentrates wave orthogonals & energy on protruding headland → hydraulic action & abrasion widen joints into sea cave → penetrates headland to form sea arch → subaerial weathering + wave undercutting collapse arch roof → detached sea stack → eroded to stump.",
+      "examTrap": "State WAVE REFRACTION concentrating energy on headlands (erosion) while diverging energy inside bays (low energy → beach deposition).",
+      "hkExample": "Durdle Door (UK) / Tiu Chung Chau Sea Arch & Po Pin Chau Sea Stack (Hong Kong)",
+      "credit": "Wikimedia Commons"
+    },
+    {
+      "id": "pid-cp2-tombolo",
+      "module": "CP2",
+      "paper": "Paper 1",
+      "category": "Coastal Depositional Landforms",
+      "src": "notes/assets/cp2/photo-wu-chau-tombolo.jpg",
+      "noteId": "cp2-hk-coastal-cases",
+      "prompt": "Identify this Hong Kong coastal depositional landform linking the offshore islet to the mainland and explain how waves built it.",
+      "identify": "Tombolo (Wu Chau, Three Fathoms Cove) — Wave Refraction & Longshore Drift Deposition",
+      "visualClues": [
+        "Narrow submerged/intertidal sand-and-shingle bar linking an offshore island to shore",
+        "Calm sheltered water zone between the island and mainland behind it"
+      ],
+      "processChain": "Oblique waves drive sediment alongshore (longshore drift: angled swash, perpendicular backwash); wave refraction bends waves around the offshore island creating a sheltered wave-shadow energy drop where transported sand deposits continuously into a bar (tombolo).",
+      "examTrap": "Compare Tombolo vs Spit cleanly: SPIT = attached at one end with curved hook projecting into open water/estuary; TOMBOLO = completely connects an offshore island to the mainland!",
+      "hkExample": "Wu Chau (Three Fathoms Cove), Sharp Island (Kiu Tsui Chau), & Cheung Chau (HK compound tombolo)",
+      "credit": "Wikimedia Commons"
+    },
+    {
+      "id": "pid-cp2-dolosse-seawall",
+      "module": "CP2",
+      "paper": "Paper 1",
+      "category": "Hard Coastal Protection",
+      "src": "notes/assets/cp2/photo-hk-dolosse-seawall.jpg",
+      "noteId": "cp2-2-5-coastal-management",
+      "prompt": "Identify these interlocking concrete blocks along Hong Kong's coast, how they dissipate energy, and ONE limitation.",
+      "identify": "Concrete Dolos Armour Blocks (Wave-Dissipating Seawall / Breakwater) at High Island East Dam",
+      "visualClues": [
+        "Hundreds of interlocking H-shaped/anchor-shaped precast concrete armour units",
+        "Stacked loosely along an exposed typhoon-facing dam embankment"
+      ],
+      "processChain": "Rough porous gaps between interlocking dolosse break incoming storm waves cleanly into turbulent eddies inside voids rather than reflecting concentrated wave shock back at the dam wall → protects against typhoon erosion & overtopping.",
+      "examTrap": "Always give BOTH advantage & cost: breaks violent wave energy effectively without reflective toe-scour of vertical seawalls, BUT high capital/maintenance cost and visual/ecological alteration of natural coastline.",
+      "hkExample": "High Island Reservoir East Dam (Sai Kung, Hong Kong)",
+      "credit": "Underwaterbuffalo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-cp3-steelworks",
+      "module": "CP3",
+      "paper": "Paper 1",
+      "category": "Industrial Location (Iron & Steel)",
+      "src": "notes/assets/cp3/photo-steelworks-blast-furnace.jpg",
+      "noteId": "cp3-1-2-china",
+      "prompt": "Deduce the modern location orientation of this integrated iron & steel complex and give TWO reasons for the shift from coalfields.",
+      "identify": "Coastal / Tidewater-Oriented Integrated Steelworks (Break-of-bulk deepwater port)",
+      "visualClues": [
+        "Blast furnaces, chimneys & raw material stockyards directly adjacent to deep-water shipping berths",
+        "Flat coastal reclaimed industrial site enabling bulk ore carrier unloading"
+      ],
+      "processChain": "Coal-to-ore ratio fell drastically (blast furnace efficiency) + China/Japan import high-grade Australian/Brazilian iron ore → locating on coastal deepwater ports avoids expensive inland rail transshipment (break-of-bulk point) and accesses coastal markets.",
+      "examTrap": "Track all 4 phases cleanly for China steel (Interior resource coalfields → Market near cities → Coastal ports like Baoshan/Fangchenggang → Decarbonised EAF/Hydrogen DRI + Green Steel).",
+      "hkExample": "Baoshan (Shanghai), Fangchenggang (Guangxi), Shougang Caofeidian, Port Talbot",
+      "credit": "No machine-readable author provided. Sloman assumed (based on copyright claims). (Public domain)"
+    },
+    {
+      "id": "pid-cp3-silicon-valley",
+      "module": "CP3",
+      "paper": "Paper 1",
+      "category": "IT & High-Tech Location",
+      "src": "notes/assets/cp3/photo-silicon-valley-campus.jpg",
+      "noteId": "cp3-1-3-silicon-valley",
+      "prompt": "Identify the industrial cluster represented here and list THREE pull factors attracting high-tech IT firms to it.",
+      "identify": "High-Tech R&D Agglomeration Cluster (Silicon Valley / University-Anchored Park)",
+      "visualClues": [
+        "University towers surrounded by low-density green campus environment",
+        "Clean, quiet landscaped R&D setting completely free of smoky heavy industry"
+      ],
+      "processChain": "Tier-1 research university (Stanford) supplies top STEM graduates & spin-off R&D + dense venture capital ecosystem + high-amenity pleasant living environment + agglomeration economies (knowledge spillovers) anchor global IT headquarters.",
+      "examTrap": "Do NOT say Silicon Valley attracts firms because of 'cheap labour or cheap land'—it succeeds DESPITE sky-high land & wage costs because R&D talent & innovation cluster externalities outweigh costs!",
+      "hkExample": "Silicon Valley (California), Zhongguancun (Beijing), & Austin",
+      "credit": "King of Hearts (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pid-cp3-hk-science-park",
+      "module": "CP3",
+      "paper": "Paper 1",
+      "category": "HK Innovation & Industrial Restructuring",
+      "src": "notes/assets/cp3/photo-hk-science-park.jpg",
+      "noteId": "cp3-1-3-silicon-valley",
+      "prompt": "Identify this Hong Kong innovation hub and explain why governments deliberately plan waterfront science parks with modern amenities.",
+      "identify": "Hong Kong Science Park (Pak Shek Kok, Sha Tin) — Planned R&D / High-Tech Cluster",
+      "visualClues": [
+        "Iconic golden-egg auditorium & sleek glass R&D buildings along landscaped Tolo Harbour plaza",
+        "High-amenity Campus environment situated near CUHK & MTR East Rail corridor"
+      ],
+      "processChain": "Clean footloose AI/biotech R&D has negligible raw-material transport cost; location depends on skilled university graduates (CUHK nearby), government land/tax subsidies, high-speed telecom infrastructure, and pleasant waterfront living amenities.",
+      "examTrap": "Distinguish R&D HQ / Design Stage (Science Park, Hong Kong — high skill, high value-added) from Labour-intensive Assembly (Guangdong / ASEAN) in Multi-Point Production.",
+      "hkExample": "HK Science Park (Pak Shek Kok) & Cyberport",
+      "credit": "Llcermms (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pid-cp3-cleanroom",
+      "module": "CP3",
+      "paper": "Paper 1",
+      "category": "Multi-Point Production (IT)",
+      "src": "notes/assets/cp3/photo-semiconductor-cleanroom.jpg",
+      "noteId": "cp3-1-5-tncs",
+      "prompt": "Identify the production stage & industrial classification shown here, and explain why TNCs separate this stage geographically from final assembly.",
+      "identify": "Capital-, Tech- & Skill-Intensive Cleanroom Manufacturing (Multi-Point Production)",
+      "visualClues": [
+        "Engineers in full sterile bunny suits operating ultra-clean microfabrication hardware",
+        "Dust-free climate-controlled laboratory demanding massive capital investment"
+      ],
+      "processChain": "TNCs break IT production along spatial division of labour: R&D in Silicon Valley/HK → capital/skill-intensive wafer fabrication in Taiwan/Korea/US cleanrooms → labour-intensive assembly in lower-wage ASEAN/inland China → linked globally via air freight & container logistics.",
+      "examTrap": "Never call semiconductor wafer cleanrooms 'labour-intensive assembly'—they require billions in capital, stable clean water/power, and elite process engineers.",
+      "hkExample": "TSMC / Hsinchu Science Park / ASML-equipped cleanrooms",
+      "credit": "NASA's James Webb Space Telescope from Greenbelt, MD, USA (CC BY 2.0)"
+    },
+    {
+      "id": "pid-cp3-kwai-tsing",
+      "module": "CP3",
+      "paper": "Paper 1",
+      "category": "TNC Global Logistics",
+      "src": "notes/assets/cp3/photo-hk-kwai-tsing-port.jpg",
+      "noteId": "cp3-1-5-tncs",
+      "prompt": "Explain how containerised port logistics shown here enable TNCs to operate multi-point global production networks.",
+      "identify": "Container Terminal & Deepwater Logistics Hub (Victoria Harbour / Kwai Tsing, HK)",
+      "visualClues": [
+        "Extensive container berths with ship-to-shore gantry cranes and densely stacked ISO containers",
+        "Direct expressway connections linking deepwater port to inland Pearl River Delta factories"
+      ],
+      "processChain": "Standardised containerisation + automated cranes + rapid intermodal transport slash transshipment time and per-unit freight costs → factories can outsource specialised component stages across continents instead of clustering near markets or coal.",
+      "examTrap": "Link container shipping specifically to bulky/intermediate components and finished electronics distribution, whereas microchips/high-value time-critical components travel by AIR freight.",
+      "hkExample": "Kwai Tsing Container Terminals (HK) / Yantian / Port of Singapore",
+      "credit": "Wilfredo Rodríguez (Wilfredor) (CC0)"
+    },
+    {
+      "id": "pid-cp4-central-cbd",
+      "module": "CP4",
+      "paper": "Paper 1",
+      "category": "Urban Land Use (Bid-Rent)",
+      "src": "notes/assets/cp4/photo-hk-central-cbd.jpg",
+      "noteId": "cp4-4-2-urban-problems",
+      "prompt": "Identify this urban land-use zone and use the Bid-Rent Curve to explain its distinctive building height and layout.",
+      "identify": "Central Business District (Central, Hong Kong) — Peak Accessibility & Vertical Concentration",
+      "visualClues": [
+        "Cluster of ultra-tall glass commercial skyscrapers (IFC, Bank of China) concentrated on prime harbourfront",
+        "High plot ratio maximizing office floor space per square metre"
+      ],
+      "processChain": "CBD holds highest accessibility (converging MTR/ferries/highways) → intense competition bids up land rent → only high-order finance, HQ & retail outbid others and build skyscrapers vertically to spread land cost per sq ft.",
+      "examTrap": "Never explain CBD skyscrapers simply as 'lots of people live there'—CBD daytime population swells with commuters, whereas residential density drops right at the commercial core.",
+      "hkExample": "Central & Admiralty, Hong Kong Island",
+      "credit": "Ray in Manila (CC BY 2.0)"
+    },
+    {
+      "id": "pid-cp4-mong-kok",
+      "module": "CP4",
+      "paper": "Paper 1",
+      "category": "Inner-City Urban Problems",
+      "src": "notes/assets/cp4/photo-mong-kok-high-density.jpg",
+      "noteId": "cp4-4-2-urban-problems",
+      "prompt": "Identify THREE urban problems visible in this street-level photo and state the underlying land-use pattern.",
+      "identify": "High-Density Mixed Commercial–Residential Zone (Mong Kok) — Congestion, Air/Noise Pollution & Crowding",
+      "visualClues": [
+        "Dense old mid-rise blocks with neon shopfronts on ground floors and apartments squeezed directly above",
+        "Crowded narrow street canyon choked with red minibuses, taxis, delivery vans, and pedestrians"
+      ],
+      "processChain": "Old inner-city unplanned mixed land use lacks buffer zones → incompatible commercial/traffic uses sit right beneath tight living quarters → traffic congestion, street-canyon air & noise pollution, heat trapping & poor open space.",
+      "examTrap": "Evaluate Urban Renewal carefully: wholesale redevelopment solves decay & congestion, BUT gentrification raises rents and breaks working-class community networks compared with gentle rehabilitation.",
+      "hkExample": "Mong Kok / Sham Shui Po / Yau Ma Tei, Kowloon",
+      "credit": "David Kernan (CC BY 4.0)"
+    },
+    {
+      "id": "pid-cp4-old-tenements",
+      "module": "CP4",
+      "paper": "Paper 1",
+      "category": "Urban Decay & Renewal",
+      "src": "notes/assets/cp4/photo-hk-old-tenements-decay.jpg",
+      "noteId": "cp4-4-2-urban-problems",
+      "prompt": "Identify the urban problem shown in these ageing buildings and compare TWO URA urban renewal strategies to tackle it.",
+      "identify": "Inner-City Urban Decay in Ageing Tenement Blocks (Tong Lau) — Rehabilitation vs. Redevelopment",
+      "visualClues": [
+        "Old low-rise concrete/brick tenements with stained facades, makeshift cages/signs & external pipes",
+        "Ground-floor small workshops/shops crammed beneath ageing residential flats"
+      ],
+      "processChain": "Ageing postwar buildings outlive structural/fire maintenance cycles while low-income residents cannot afford repairs → poor sanitation, subdivided flats, fire hazards & structural spalling.",
+      "examTrap": "Contrast URA 4Rs: Redevelopment clears obsolete blocks for high-density modern housing (high cost/displacement) vs. Rehabilitation preserves affordable fabric & social ties when structure remains sound.",
+      "hkExample": "Ma Tau Kok / To Kwa Wan / Sham Shui Po inner-city renewal districts",
+      "credit": "FOO LIM FSHEN (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-cp4-shatin",
+      "module": "CP4",
+      "paper": "Paper 1",
+      "category": "Urban Decentralisation (New Towns)",
+      "src": "notes/assets/cp4/photo-shatin-new-town-hk.jpg",
+      "noteId": "cp4-4-4-hk-cases",
+      "prompt": "Identify the urban planning strategy illustrated here and evaluate its success vs. ONE remaining limitation in Hong Kong.",
+      "identify": "Planned New Town Decentralisation (Sha Tin New Town along Shing Mun River)",
+      "visualClues": [
+        "Orderly high-rise public & private housing estates planned with wide river corridor & green buffers",
+        "Clear spatial separation of housing zones from transport/commercial spines"
+      ],
+      "processChain": "Government reclaimed shallow cove & straightened Shing Mun River to build self-contained New Town linked by MTR East Rail → relieved Kowloon overcrowding & improved housing space/greenery.",
+      "examTrap": "Classic Paper 1 Evaluation: Self-containment partially failed—many New Town residents still commute daily into Kowloon/HK Island CBD for white-collar jobs, causing peak-hour East Rail / tunnel congestion & jobs–housing mismatch.",
+      "hkExample": "Sha Tin, Tuen Mun, & Tseung Kwan O New Towns, Hong Kong",
+      "credit": "User Alanmak on en.wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pid-cp4-fringe-conflict",
+      "module": "CP4",
+      "paper": "Paper 1",
+      "category": "Urban–Rural Fringe Conflict",
+      "src": "notes/assets/cp4/photo-hk-brownfield-fringe.jpg",
+      "noteId": "cp4-4-2-urban-problems",
+      "prompt": "Identify the land-use conflict shown along this urban margin and name TWO socio-environmental impacts.",
+      "identify": "Urban–Rural Fringe Encroachment & Land-Use Conflict (Tin Shui Wai towers / construction vs. Wetlands)",
+      "visualClues": [
+        "High-rise New Town residential towers & active construction cranes directly abutting wetland fishponds",
+        "Sharp spatial clash between intensive urban sprawl, bare cleared land, and sensitive ecology"
+      ],
+      "processChain": "Urban land shortage pushes New Towns, roads, and construction/brownfield expansion outward into cheaper New Territories rural fringe → fragments wetlands/farmland, causes stormwater runoff, visual blight, and rises land prices driving out farming.",
+      "examTrap": "In Tin Shui Wai / Northern Metropolis, evaluate how statutory wetland buffer zones (Hong Kong Wetland Park / Mai Po) & brownfield multi-storey consolidation reconcile housing supply with conservation.",
+      "hkExample": "Tin Shui Wai / Hung Shui Kiu / Northwest New Territories urban–rural fringe",
+      "credit": "Wpcpey (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-cp5-harvester",
+      "module": "CP5",
+      "paper": "Paper 1",
+      "category": "Farming Inputs & Commercial System",
+      "src": "notes/assets/cp5/harvester.jpg",
+      "noteId": "cp5-5-1-systems",
+      "prompt": "Classify the farming type shown here (capital vs labour; commercial vs subsistence; extensive vs intensive) and explain how technology overcomes labour scarcity.",
+      "identify": "Capital-Intensive, Extensive Commercial Arable Farming (Mechanised Combine Harvesting)",
+      "visualClues": [
+        "Giant combine harvester operating over broad flat uniform grain fields",
+        "Single operator harvesting huge crop acreage with minimal manual farmhands"
+      ],
+      "processChain": "Sparse population & high rural wages make manual harvesting unviable → heavy capital investment in GPS/mechanised harvesters substitutes for scarce labour → huge output per worker over expansive flat fields.",
+      "examTrap": "Watch Intensive vs Extensive: Southern California / prairies often have LOW labour/capital per HECTARE (extensive) OR high capital per hectare on specialty orchards, whereas combine grain cultivation relies on high capital per WORKER over vast acreage.",
+      "hkExample": "US Great Plains wheat belt / Central Valley mechanised grain farms",
+      "credit": "CP5 Teaching Photo"
+    },
+    {
+      "id": "pid-cp5-aqueduct",
+      "module": "CP5",
+      "paper": "Paper 1",
+      "category": "Overcoming Arid Farming Constraints",
+      "src": "notes/assets/cp5/aqueduct.jpg",
+      "noteId": "cp5-5-3-socal",
+      "prompt": "Identify this physical infrastructure in California, explain why concrete lining is used, and state ONE downstream socio-environmental risk.",
+      "identify": "Concrete-Lined Long-Distance Irrigation Aqueduct (Southern California)",
+      "visualClues": [
+        "Wide open trapezoidal concrete canal stretching straight across arid desert basin floor",
+        "Smooth concrete walls cutting seepage along sandy porous desert soil"
+      ],
+      "processChain": "Semi-arid Southern California lies in Sierra Nevada/Peninsular rain shadow (P < Ep) → state/federal aqueducts import snowmelt from northern wet mountains & Colorado River; concrete lining cuts seepage loss by >50%.",
+      "examTrap": "Evaluation Trap: Open concrete canals STILL lose huge volumes to evaporation in hot desert air, disrupt river/delta ecosystems downstream, and over-irrigation of poorly drained basins causes secondary salinisation!",
+      "hkExample": "California Aqueduct / All-American Canal, Imperial & San Joaquin Valleys",
+      "credit": "CP5 Teaching Photo"
+    },
+    {
+      "id": "pid-cp5-furrow",
+      "module": "CP5",
+      "paper": "Paper 1",
+      "category": "Irrigation Problems (Salinisation)",
+      "src": "notes/assets/cp5/furrow.jpg",
+      "noteId": "cp5-5-3-socal",
+      "prompt": "Identify this surface irrigation method and explain why overusing it in arid basins triggers soil salinisation.",
+      "identify": "Open Furrow Surface Irrigation — High Evaporation Risk & Secondary Salinisation",
+      "visualClues": [
+        "Uncovered shallow water-filled channels flooding continuously between raised crop ridges",
+        "Large exposed water surface open to strong dry sunlight and wind"
+      ],
+      "processChain": "Excessive flood/furrow water percolates downward → raises the saline water table toward root zone → intense desert evapotranspiration (Ep > P) pulls groundwater upward by capillary action → water evaporates leaving toxic salt crust on topsoil.",
+      "examTrap": "Contrast Furrow (flooding open trenches, huge evaporation/leaching waste) with Drip Irrigation (micro-tubes at roots: high water efficiency, minimal evaporation & lower salinisation risk).",
+      "hkExample": "Imperial Valley / San Joaquin Valley traditional furrow fields, California",
+      "credit": "CP5 Teaching Photo"
+    },
+    {
+      "id": "pid-cp5-drip",
+      "module": "CP5",
+      "paper": "Paper 1",
+      "category": "Precision Water Management",
+      "src": "notes/assets/cp5/photo-drip-irrigation-field.jpg",
+      "noteId": "cp5-5-3-socal",
+      "prompt": "Identify this agricultural water-saving technology and give TWO environmental benefits over flood/sprinkler irrigation.",
+      "identify": "Precision Drip (Trickle) Irrigation System",
+      "visualClues": [
+        "Black perforated micro-irrigation tubes laid precisely along crop plant rows",
+        "Damp soil concentrated strictly around roots while inter-row earth stays dry"
+      ],
+      "processChain": "Water delivers slowly drop-by-drop right into root zones → slashes surface evaporation, avoids waterlogging, stops water table rise, cuts secondary salinisation & lowers agricultural runoff pollution.",
+      "examTrap": "Always add ONE limitation in evaluation: high installation/filter maintenance cost and pipe clogging from mineral salts make it difficult for poor subsistence Sahel smallholders without subsidies.",
+      "hkExample": "California specialty farms & Israel / Xinjiang precision dryland farms",
+      "credit": "SuSanA Secretariat (CC BY 2.0)"
+    },
+    {
+      "id": "pid-cp5-salinity",
+      "module": "CP5",
+      "paper": "Paper 1",
+      "category": "Land Degradation in Irrigated Drylands",
+      "src": "notes/assets/cp5/salinity.jpg",
+      "noteId": "cp5-common-mistakes",
+      "prompt": "Identify the white surface crust degrading this farmland and outline the physical mechanism connecting P, Ep, and water table.",
+      "identify": "Soil Salinisation (White Salt Crust from Capillary Rise when P < Ep)",
+      "visualClues": [
+        "Patchy powdery white salt crust coating dry bare cracked topsoil beside stunted crops",
+        "Barren lifeless patches where osmotic stress killed vegetation"
+      ],
+      "processChain": "Over-irrigation raises water table → under hot arid conditions (Potential Evapotranspiration Ep >> Precipitation P), evaporation pulls dissolved mineral salts upward through soil capillaries → salts accumulate in root zone/surface → toxic osmotic dehydration kills crops.",
+      "examTrap": "Key Fix Distinction: Drip irrigation PREVENTS salinisation, whereas already salinised fields require sub-surface tile drainage + controlled freshwater flushing (leaching) + salt-tolerant crops.",
+      "hkExample": "San Joaquin Valley & Salton Sea / Murray–Darling Basin irrigated lowlands",
+      "credit": "CP5 Teaching Photo"
+    },
+    {
+      "id": "pid-cp5-stone-bunds",
+      "module": "CP5",
+      "paper": "Paper 1",
+      "category": "Sahel Appropriate Technology",
+      "src": "notes/assets/cp5/photo-sahel-contour-stone-bunds.jpg",
+      "noteId": "cp5-5-2-sahel",
+      "prompt": "Identify this low-cost farming conservation method used across the Sahel and explain why it outperforms capital-intensive dams/aqueducts for local villagers.",
+      "identify": "Contour Stone Bunds (Semi-Arid Soil & Water Conservation / Appropriate Technology)",
+      "visualClues": [
+        "Low rows of hand-stacked local field stones arranged along elevation contours",
+        "Manual tools and community labour building simple permeable barriers on dry soil"
+      ],
+      "processChain": "Rare intense Sahel storm rain washes thin bare soil away → stone lines laid along contours slow overland sheetwash velocity → water infiltrates into soil instead of flooding off → silt/manure trapped behind stones boosts crop yield.",
+      "examTrap": "Always anchor 'Appropriate Technology': uses free local stones & community labour (affordable, maintainable, zero debt/external fuel), fitting Sahel LDC socio-economic conditions far better than expensive imported machinery.",
+      "hkExample": "Burkina Faso, Mali, and Niger (Sahel region)",
+      "credit": "Anthony Labouriaux (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-cp6-rainforest-canopy",
+      "module": "CP6",
+      "paper": "Paper 1",
+      "category": "Tropical Rainforest Climate",
+      "src": "notes/assets/cp6/photo-tropical-rainforest-canopy.jpg",
+      "noteId": "cp6-6-1-characteristics",
+      "prompt": "Identify this biome and convective weather pattern shown above it, and explain what drives daily afternoon rainfall.",
+      "identify": "Tropical Rainforest Canopy & Convectional Cumulus Clouds (Hot-Wet Equatorial Climate)",
+      "visualClues": [
+        "Continuous unbroken dark green broadleaf evergreen forest carpet stretching to horizon",
+        "Billowing afternoon cumulus clouds building directly out of canopy moisture"
+      ],
+      "processChain": "Overhead equatorial sun heats forest daily (~27°C year-round, high solar angle) → massive evapotranspiration from dense trees pumps humidity skyward → rapid convectional uplift → adiabatic cooling → afternoon thunderstorms (>2,000 mm/yr).",
+      "examTrap": "Rainforest generates up to ~50% of its own rainfall via canopy transpiration—clearing forest destroys this moisture recycling and triggers local drought!",
+      "hkExample": "Amazon Basin / Congo Basin / Borneo–Sumatra Rainforest",
+      "credit": "NASA image courtesy Jeff Schmaltz, MODIS Rapid Response at NASA GSFC. (Public domain)"
+    },
+    {
+      "id": "pid-cp6-buttress-roots",
+      "module": "CP6",
+      "paper": "Paper 1",
+      "category": "Rainforest Adaptations",
+      "src": "notes/assets/cp6/photo-rainforest-buttress-roots.jpg",
+      "noteId": "cp6-6-2-structure",
+      "prompt": "Identify this prominent trunk structure and explain TWO climatic/soil factors that made such adaptation essential.",
+      "identify": "Broad Plank Buttress Roots supporting tall emergent/canopy rainforest trees",
+      "visualClues": [
+        "Wide triangular fin-like woody flanges spreading out from lower trunk into shallow ground",
+        "Smooth thin bark & dense upper shade overhead"
+      ],
+      "processChain": "Hot wet conditions decompose litter & recycle nutrients almost instantly in the TOP ~10 cm of soil while heavy rain leaches lower layers → tree roots stay shallow near top nutrients → wide plank buttress roots anchor 40–50 m tall top-heavy emergent trunks against windthrow.",
+      "examTrap": "Never claim buttress roots 'reach deep down to tap deep water/nutrients'—that is the exact opposite of reality (deep oxisol subsoils are nutrient-poor; surface roots maximize surface nutrient absorption & mechanical stability).",
+      "hkExample": "Amazon / Kakamega / Danum Valley tropical rainforests",
+      "credit": "Josep M. Gracia (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-cp6-lianas",
+      "module": "CP6",
+      "paper": "Paper 1",
+      "category": "Rainforest Vertical Stratification",
+      "src": "notes/assets/cp6/photo-rainforest-epiphytes-lianas.jpg",
+      "noteId": "cp6-6-2-structure",
+      "prompt": "Identify these woody climbing plants and explain the ecological competition driving their growth pattern.",
+      "identify": "Woody Lianas (Climbing Vines) competing for Canopy Sunlight in Stratified Rainforest",
+      "visualClues": [
+        "Thick twisted cable-like woody vines coiling upward along massive host tree trunks",
+        "Dark shaded understorey beneath dense multi-layered upper canopy"
+      ],
+      "processChain": "Dense canopy (layers A & B) intercepts >95% of sunlight → deep shade starves floor plants → lianas root in soil nutrients on floor but climb up existing tall trunks rapidly without wasting energy growing massive thick trunks of their own.",
+      "examTrap": "Distinguish LIANAS (rooted in soil, climb host trunks for light) vs EPIPHYTES (ferns/orchids rooted directly on high branches, absorbing rain/air moisture cleanly without soil roots) vs PARASITES.",
+      "hkExample": "Tropical rainforests across Amazon, Borneo & West Africa",
+      "credit": "Nyanatusita (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pid-cp6-slash-burn",
+      "module": "CP6",
+      "paper": "Paper 1",
+      "category": "Deforestation & Nutrient Cycle",
+      "src": "notes/assets/cp6/photo-slash-and-burn-clearing.jpg",
+      "noteId": "cp6-6-5-causes",
+      "prompt": "Identify this deforestation practice and use the Gersmehl Nutrient Cycle to explain why soil fertility collapses within 2–3 years.",
+      "identify": "Slash-and-Burn Forest Clearing (Shifting Cultivation / Pasture & Plantation Clearing)",
+      "visualClues": [
+        "Chaotic strewn felled tree trunks & blackened charred stumps across bare cleared soil",
+        "Intact rainforest wall standing abruptly behind the burned clearing"
+      ],
+      "processChain": "70–80% of rainforest nutrients sit inside LIVING BIOMASS (not soil!) → felling & burning converts biomass into temporary soluble wood ash → crops thrive briefly → intense equatorial rainfall rapidly leaches soluble ash nutrients downward and erodes bare soil → soil turns sterile (closed → open leaky cycle).",
+      "examTrap": "Connect directly to Gersmehl Circles: clearing shrinks BIOMASS circle, surges LITTER→SOIL transfer once via ash, then opens huge LEACHING/RUNOFF loss arrow out of the tiny SOIL circle!",
+      "hkExample": "Amazon Frontier (Brazil/Colombia) & Kalimantan / Sarawak clearances",
+      "credit": "Matt Zimmerman (CC BY 2.0)"
+    },
+    {
+      "id": "pid-cp7-glacier-retreat",
+      "module": "CP7",
+      "paper": "Paper 1",
+      "category": "Climate Change Evidence",
+      "src": "notes/assets/cp7/photo-glacier-retreat-melt.jpg",
+      "noteId": "cp7-7-3-evidence",
+      "prompt": "Identify the global warming evidence documented here and explain how losing mountain land ice amplifies global sea-level rise.",
+      "identify": "Mountain Glacier Retreat (Direct Cryospheric Evidence of Global Warming)",
+      "visualClues": [
+        "Receding glacier terminus far back up-valley above bare moraine gravel",
+        "Dated historical ice-margin marker posts showing progressive multi-decade retreat"
+      ],
+      "processChain": "Rising global temperatures increase net ablation (melting) over winter snow accumulation → land glaciers shrink and discharge meltwater to rivers & oceans → ADDS NEW WATER VOLUME to oceans (alongside ocean thermal expansion) + dark bare rock absorbs more SW heat (positive albedo feedback).",
+      "examTrap": "Exam Distinction: Melting SEA ICE does NOT raise sea level (already floating by Archimedes' principle—it accelerates albedo warming), whereas melting LAND ICE (glaciers, Greenland, Antarctica) DOES raise sea level!",
+      "hkExample": "Athabasca Glacier (Canada) & Tibetan/Himalayan glaciers",
+      "credit": "Sébastien Launay (CC BY 2.0)"
+    },
+    {
+      "id": "pid-cp7-coral-bleaching",
+      "module": "CP7",
+      "paper": "Paper 1",
+      "category": "Marine Ecological Impact",
+      "src": "notes/assets/cp7/photo-coral-bleaching.jpg",
+      "noteId": "cp7-7-9-physical",
+      "prompt": "Identify this marine impact of climate change and state TWO greenhouse-gas-driven ocean stressors hurting coral reefs.",
+      "identify": "Coral Bleaching triggered by Ocean Warming (Marine Heatwaves) + Ocean Acidification",
+      "visualClues": [
+        "Stark bone-white calcium carbonate coral skeletons devoid of vibrant pigment",
+        "Affected reef colonies spanning wide shallow tropical waters"
+      ],
+      "processChain": "Warming oceans raise SST above coral thermal tolerance (~+1–2°C anomaly) → corals expel symbiotic zooxanthellae algae providing food & colour → turn stark white and starve; meanwhile absorbed oceanic CO2 lowers pH (ocean acidification), weakening CaCO3 skeleton growth.",
+      "examTrap": "Distinguish ocean acidification (dissolved CO2 forming carbonic acid) from thermal bleaching (warming SST expelling symbiotic algae)—both harm coral reefs via distinct mechanisms.",
+      "hkExample": "Great Barrier Reef (Australia) & Hong Kong Hoi Ha Wan / Tung Ping Chau shallow corals",
+      "credit": "Ananda Ellis/NOAA (Public domain)"
+    },
+    {
+      "id": "pid-cp7-tai-o-surge",
+      "module": "CP7",
+      "paper": "Paper 1",
+      "category": "HK Local Climate Impacts",
+      "src": "notes/assets/cp7/photo-hk-tai-o-coastal-flooding.jpg",
+      "noteId": "cp7-7-22-hk-trends",
+      "prompt": "Explain why this Hong Kong coastal settlement suffers severe compound flooding and name ONE soft/adaptive measure used here.",
+      "identify": "Tai O Low-Lying Coastal Village — Compound Vulnerability to Sea-Level Rise & Typhoon Storm Surge",
+      "visualClues": [
+        "Traditional timber/metal stilt houses built directly above a narrow low-lying tidal creek",
+        "House floors hovering barely ~1–2 m above normal high-tide water level"
+      ],
+      "processChain": "Long-term sea-level rise raises baseline tide height → intense Super Typhoons (Hato 2017, Mangkhut 2018) drive low-pressure uplift + onshore gale storm surge straight up Tai O creek + simultaneous heavy mountain rain runoff → severe flood inundation.",
+      "examTrap": "Adaptation vs Mitigation: Building retractable flood barriers, raising stilts, and operating HKO storm-surge early warning/evacuation at Tai O are ADAPTATION (living with impacts), whereas cutting CO2 is MITIGATION.",
+      "hkExample": "Tai O, Lantau Island (also Lei Yue Mun & Cheung Chau low-lying coast)",
+      "credit": "chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-cp7-green-roof",
+      "module": "CP7",
+      "paper": "Paper 1",
+      "category": "UHI & Climate Adaptation",
+      "src": "notes/assets/cp7/photo-green-roof-adaptation.jpg",
+      "noteId": "cp7-7-12-uhi",
+      "prompt": "Identify this urban adaptation strategy and explain BOTH its Urban Heat Island (UHI) cooling benefit and stormwater flood benefit.",
+      "identify": "Extensive Urban Living Green Roof (Blue-Green Adaptation / Sponge City Design)",
+      "visualClues": [
+        "Continuous vegetated soil-mat layer covering a sweeping city-centre building rooftop",
+        "Skylights & native hardy plants thriving over urban building structures"
+      ],
+      "processChain": "1) UHI cooling: soil & plants raise albedo vs dark bitumen roofs + shade concrete + consume solar heat via latent evapotranspiration (lowering rooftop & canyon air temperature); 2) Flood mitigation: porous soil & roots intercept intense storm rainfall and delay peak discharge into drains.",
+      "examTrap": "Evaluate scalability in Hong Kong: effective on new commercial/public buildings (WKCD / Science Park), BUT structural load limits, waterproofing costs, and tiny roof-to-wall ratios in HK's 40-storey residential towers restrict city-wide cooling alone.",
+      "hkExample": "California Academy of Sciences / West Kowloon Cultural District / HK Public Housing Green Roofs",
+      "credit": "User:SarahStierch (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-ep2-stevenson-screen",
+      "module": "EP2",
+      "paper": "Paper 2",
+      "category": "Weather Measurement",
+      "src": "notes/assets/ep2/photo-stevenson-screen-station.jpg",
+      "noteId": "ep2-1-insolation-budget",
+      "prompt": "Identify this meteorological instrument housing and explain THREE design features ensuring accurate air-temperature measurement.",
+      "identify": "White Louvred Stevenson Screen measuring Shade Air Temperature ~1.2 m above grass",
+      "visualClues": [
+        "Elevated white wooden/plastic box raised on legs over grass",
+        "Double-slatted slanted louvred sides allowing airflow while blocking direct sun"
+      ],
+      "processChain": "1) White high-albedo paint reflects incoming shortwave solar radiation; 2) Slatted louvres allow free ambient air ventilation without direct rays striking thermometers; 3) Mounted ~1.2 m above short grass (avoiding hot concrete conduction) to capture true ambient air temp.",
+      "examTrap": "Do NOT place a Stevenson screen on bare concrete pavement or roof asphalt—high ground heat emission skews true surface air temperature artificially upward!",
+      "hkExample": "Hong Kong Observatory (HKO HQ, Tsim Sha Tsui) & Ta Kwu Ling rural weather station",
+      "credit": "Project SCREEN, Center for Climate Change, Universitat Rovira i Virgili, Spain. (CC BY 3.0)"
+    },
+    {
+      "id": "pid-ep2-cumulonimbus",
+      "module": "EP2",
+      "paper": "Paper 2",
+      "category": "Precipitation Mechanics",
+      "src": "notes/assets/ep2/photo-cumulonimbus-anvil.jpg",
+      "noteId": "ep2-3-condensation-rainfall",
+      "prompt": "Identify this cloud genus & distinctive top shape, and outline the adiabatic temperature change driving torrential convectional rain.",
+      "identify": "Cumulonimbus Cloud with Flat Anvil Top (Convectional Rainfall / Unstable Air)",
+      "visualClues": [
+        "Towering vertical cloud mass spreading out cleanly into a flat anvil shelf at top",
+        "Dark flat rain-laden base hovering near the Lifting Condensation Level"
+      ],
+      "processChain": "Intense summer insolation warms surface air → air becomes warmer/less dense than surroundings (unstable) → rises violently & expands → cools adiabatically at DALR (10°C/km) to dew point (condensation) → latent heat release fuels SALR ascent until reaching tropopause lid (spreading into anvil).",
+      "examTrap": "Never write 'rising air cools because it gets closer to cold space or cold air mixes in'—EXPLAIN ADIABATIC COOLING (lower pressure aloft causes expanding air parcel to cool internally)!",
+      "hkExample": "Summer afternoon heat-convection thunderstorms over Inland Pearl River Delta & Hong Kong",
+      "credit": "Famartin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pid-ep2-typhoon-satellite",
+      "module": "EP2",
+      "paper": "Paper 2",
+      "category": "Tropical Cyclones (Typhoons)",
+      "src": "notes/assets/ep2/photo-typhoon-mangkhut-satellite.jpg",
+      "noteId": "ep2-8-tropical-cyclones",
+      "prompt": "Identify features A (clear central pinhole), B (dense surrounding ring), and C (curved arms) from this satellite image, and state the wind rotation hemisphere.",
+      "identify": "Northern Hemisphere Mature Tropical Cyclone (Super Typhoon Mangkhut) — Calm Eye (A), Dense Eyewall (B), Anticlockwise Spiral Rainbands (C)",
+      "visualClues": [
+        "Circular cloudless central pinhole (Eye) surrounded by unbroken thick bright ring (Eyewall)",
+        "Distinct anticlockwise inflowing spiral cloud arms proving Coriolis deflection to the right (N. Hemisphere)"
+      ],
+      "processChain": "Warm ocean (>26.5°C to >50 m) feeds moist latent heat convergence ≥5° away from Equator (Coriolis force) → violent uplift in eyewall releases vast latent heat deepening central low pressure → air sinks slightly inside Eye (warm, calm, cloudless) while steepest PGF creates gale winds in eyewall.",
+      "examTrap": "Paper 2 Key Traps: 1) Wind is CALM INSIDE THE EYE (steepest PGF & max winds occur in the EYEWALL, NOT eye!); 2) Typhoons do NOT form right at 0° Equator because Coriolis force is ZERO; 3) Typhoons weaken rapidly upon LANDFALL (latent heat moisture cut-off + surface friction).",
+      "hkExample": "Super Typhoon Mangkhut (Sept 2018) & Typhoon Saola (Sept 2023) approaching Hong Kong",
+      "credit": "AHI image captured by the Japan Meteorological Agency’s Himawari-8 satellite (Public domain)"
+    },
+    {
+      "id": "pid-ep2-drought-cracked",
+      "module": "EP2",
+      "paper": "Paper 2",
+      "category": "North China Droughts",
+      "src": "notes/assets/ep2/photo-drought-cracked-earth.jpg",
+      "noteId": "ep2-9-china-droughts",
+      "prompt": "Identify this hydro-climatic hazard symptom and explain TWO physical + TWO human causes behind severe droughts in North China.",
+      "identify": "Severe Soil Moisture Deficit / Desiccation Cracking during Prolonged Meteorological & Agricultural Drought",
+      "visualClues": [
+        "Deep geometric mud polygons shrinking and splitting across dry bare soil/reservoir floor",
+        "Complete absence of surface moisture or healthy green ground cover"
+      ],
+      "processChain": "Physical: Delayed/weak Summer Monsoon (Onshore SE winds stall southward) + high spring/summer evaporation (Ep > P) + variable rainfall / El Niño. Human: Dense population & water-intensive wheat/industry over-extract rivers & aquifers + inefficient flood irrigation.",
+      "examTrap": "Paper 2 Evaluation of SNWD (South–North Water Transfer): Relieves acute urban/industrial deficit in Beijing–Tianjin, BUT suffers huge evaporative losses, ecological river disruption & fails unless paired with demand-side water pricing & drip saving!",
+      "hkExample": "North China Plain (Huang–Huai–Hai Basin: Beijing, Tianjin, Hebei, Shandong)",
+      "credit": "Andrew Cattoir (Lake Mead National Recreation Area) (Public domain)"
+    },
+    {
+      "id": "pid-ep2-sandstorm-wall",
+      "module": "EP2",
+      "paper": "Paper 2",
+      "category": "North China Sandstorms",
+      "src": "notes/assets/ep2/photo-sandstorm-dust-wall.jpg",
+      "noteId": "ep2-10-china-sandstorms",
+      "prompt": "Identify this spring meteorological hazard and explain why March–May is peak season in Northern China.",
+      "identify": "Advancing Sandstorm / Dust Wall mobilized over dry bare arid ground",
+      "visualClues": [
+        "Towering turbulent wall of yellow-brown mineral dust rolling forward across the horizon",
+        "Sharp dark front boundary heralding gusty wind arrival & plunging visibility"
+      ],
+      "processChain": "Why Spring (Mar–May)? 1) Dry frozen winter soils thaw into loose bare powdery dust BEFORE summer monsoon rain arrives & BEFORE plants leaf out; 2) Intense spring heating triggers unstable vertical convection; 3) Steep pressure gradient ahead of strong dry cold fronts lifts dust upward and blasts SE across China.",
+      "examTrap": "Key Exam Distinction: Sandstorms do NOT happen most in winter (ground stays frozen/snow-bound & calmer high centre) or summer (moist soils & full grass hold grains down); SPRING combines thawed dry loose dust + zero rain + strong cold-front winds!",
+      "hkExample": "Gobi Desert / Hexi Corridor → Beijing–Tianjin–Hebei (Northern China)",
+      "credit": "John Jurik (Junebug172 at en.wikipedia) (Public domain)"
+    },
+    {
+      "id": "pid-ep2-shelterbelt",
+      "module": "EP2",
+      "paper": "Paper 2",
+      "category": "Sandstorm & Desertification Control",
+      "src": "notes/assets/ep2/photo-straw-checkerboard-shelterbelt.jpg",
+      "noteId": "ep2-10-china-sandstorms",
+      "prompt": "Identify this vegetative mitigation strategy and state ONE strength + ONE serious ecological limitation in arid Northern China.",
+      "identify": "Multi-Row Shelterbelt Windbreak Trees curbing Surface Wind Erosion & Dust Lifting",
+      "visualClues": [
+        "Parallel geometric belts of planted trees slicing at right angles across open farmland",
+        "Protected calm micro-climate crop plots buffered between green tree rows"
+      ],
+      "processChain": "Dense perpendicular tree crowns lift boundary-layer wind upward and increase aerodynamic roughness → cut near-surface wind velocity below threshold entrainment speed → stop soil deflation & sand creep.",
+      "examTrap": "Paper 2 Evaluation (Three-North Shelterbelt): High effectiveness where groundwater supports hardy native shrubs, BUT planting thirsty fast-growing exotic monocultures in <250 mm dry steppes over-extracts scarce groundwater, leading to 'aged dying forests' and worse desertification!",
+      "hkExample": "Three-North Shelterbelt Forest Program & Horqin / Mu Us Sandy Lands, China",
+      "credit": "Wikimedia Commons contributor (Public domain)"
+    }
+  ]
+}

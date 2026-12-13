@@ -15,6 +15,7 @@
     upgrades: {},    // uid -> { text, done }
     workouts: {},    // uid -> { steps: [], checks: [] }
     notesRead: {},   // noteId -> true
+    photoId: {},     // id -> true
     mc: structuredClone(defaultMcProgress),
     theme: "light",
   };
@@ -42,7 +43,7 @@
 
   const state = {
     booklet: "all",     // "all" | "concepts" | "eval"
-    mode: "flashcards", // flashcards | matrices | compare | drills | traps | upgrades | workouts | scanner | maps | notes | mc
+    mode: "flashcards", // flashcards | photoid | matrices | compare | drills | traps | upgrades | workouts | scanner | maps | notes | mc
     lastSkillMode: "matrices",
     cp: "ALL",          // ALL | CP1..CP7
     search: "",
@@ -57,6 +58,11 @@
     activeMapId: "cp2-tai-chung-hau", // cp2-tai-chung-hau | sahel | southern-california | cp7-impacts | cp7-hong-kong
     activeNoteMod: "CP1",
     activeNoteId: null,
+    photoIdMod: "ALL",  // ALL | CP1..CP7 | EP1 | EP2
+    photoIdView: "grid", // grid | quiz
+    photoIdStatus: "all", // all | unmastered | mastered
+    photoIdRevealed: {}, // id -> true
+    photoIdQuiz: null,  // { items, idx, selected, revealed, score, totalAnswered, choicesMap }
     mcTopic: "ALL",     // ALL | CP1..CP7 | EP1 | MAP
     mcSource: "all",    // all | official | practice
     mcCount: 10,        // 10 | 20 | 30
@@ -68,6 +74,7 @@
   let scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: false, error: false };
   let notesIndex = { totalNotes: 0, totalFigures: 0, modules: [], loaded: false, error: false };
   const notesModuleCache = {}; // modCode -> { notes: [...] }
+  let photoIdBank = { loaded: false, error: false, items: [] };
   let mcBank = { loaded: false, loading: false, error: false, total: 1018, officialCount: 767, practiceCount: 251, questions: [] };
 
   const timers = {}; // workout uid -> { remaining, running, intervalId }
@@ -277,7 +284,59 @@
     });
   }
 
+  async function loadPhotoIdBank() {
+    try {
+      const resp = await fetch("notes/photo-id.json", { cache: "no-store" });
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      const data = await resp.json();
+      photoIdBank = {
+        loaded: true,
+        error: false,
+        items: Array.isArray(data.cards) ? data.cards : [],
+      };
+    } catch {
+      photoIdBank = { loaded: true, error: true, items: [] };
+    }
+    updateTabCounts();
+    if (state.mode === "photoid") render();
+  }
+
+  function getFilteredPhotoIds(modOverride = null, ignoreStatus = false) {
+    if (!photoIdBank.loaded || !photoIdBank.items.length) return [];
+    const activeMod = modOverride !== null
+      ? modOverride
+      : (state.photoIdMod !== "ALL" ? state.photoIdMod : (state.cp !== "ALL" ? state.cp : "ALL"));
+    const q = (state.search || "").trim().toLowerCase();
+    return photoIdBank.items.filter((item) => {
+      if (activeMod && activeMod !== "ALL" && item.module !== activeMod) return false;
+      if (!ignoreStatus) {
+        const done = Boolean(progress.photoId?.[item.id]);
+        if (state.photoIdStatus === "mastered" && !done) return false;
+        if (state.photoIdStatus === "unmastered" && done) return false;
+      }
+      if (q) {
+        const hay = [
+          item.module,
+          item.paper,
+          item.category,
+          item.prompt,
+          item.identify,
+          ...(item.visualClues || []),
+          item.processChain,
+          item.examTrap,
+          item.hkExample,
+        ]
+          .filter(Boolean)
+          .join(" ")
+          .toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
   const SKILLS_MODES = [
+    { id: "photoid", label: "Photo Identification", countFn: () => (photoIdBank.loaded ? getFilteredPhotoIds().length : 68) },
     { id: "matrices", label: "Matrices", countFn: () => getFilteredMatrices().length },
     { id: "compare", label: "Compare Pairs", countFn: () => getFilteredCompares().length },
     { id: "drills", label: "Case Drills", countFn: () => getFilteredDrills().length },
@@ -350,6 +409,10 @@
           if (modObj && modObj.notes.length) {
             state.activeNoteId = modObj.notes[0].id;
           }
+        }
+        if (state.mode === "photoid") {
+          state.photoIdMod = state.cp;
+          state.photoIdQuiz = null;
         }
         if (state.mode === "mc") {
           state.mcTopic = state.cp === "ALL" ? "ALL" : state.cp;
@@ -2525,6 +2588,322 @@
     });
   }
 
+  // ==================== VIEW: PHOTO IDENTIFICATION ====================
+  function photoModColor(mod) {
+    if (mod === "EP1") return "#9A3412";
+    if (mod === "EP2") return "#0284C7";
+    return cpMeta(mod).color;
+  }
+
+  function shuffleCopy(arr) {
+    const out = [...arr];
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  }
+
+  function buildPhotoQuizSession(items) {
+    const shuffled = shuffleCopy(items);
+    const choicesMap = {};
+    for (const c of shuffled) {
+      const seenOpts = new Set([c.identify]);
+      const distractors = [];
+      const addFromPool = (pool) => {
+        for (const cand of shuffleCopy(pool)) {
+          if (distractors.length >= 3) break;
+          if (!cand || !cand.identify || seenOpts.has(cand.identify)) continue;
+          seenOpts.add(cand.identify);
+          distractors.push(cand.identify);
+        }
+      };
+      addFromPool(photoIdBank.items.filter((x) => x.module === c.module && x.id !== c.id));
+      addFromPool(photoIdBank.items.filter((x) => x.paper === c.paper && x.module !== c.module));
+      addFromPool(photoIdBank.items);
+      choicesMap[c.id] = shuffleCopy([c.identify, ...distractors]);
+    }
+    return {
+      items: shuffled,
+      idx: 0,
+      selected: null,
+      revealed: false,
+      score: 0,
+      totalAnswered: 0,
+      choicesMap,
+      filterKey: `${state.photoIdMod}|${state.cp}|${state.photoIdStatus}|${state.search}|${items.length}`,
+    };
+  }
+
+  function openNoteFromPhotoId(noteId, fallbackMod) {
+    if (!noteId) return;
+    const targetMod = findNoteModuleById(noteId) || fallbackMod;
+    if (targetMod) state.activeNoteMod = targetMod;
+    state.activeNoteId = noteId;
+    state.mode = "notes";
+    state.cp = ["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(targetMod) ? targetMod : "ALL";
+    window.history.replaceState(null, "", `#notes/${noteId}`);
+    renderCpRail();
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function renderPhotoAnswerPanel(item) {
+    const cluesHtml = (item.visualClues || []).map((cl) => `<li>${esc(cl)}</li>`).join("");
+    return `
+      <div class="pid-answer-box">
+        <div class="pid-identify">Identify: ${esc(item.identify)}</div>
+        ${cluesHtml ? `<div><strong>What to Spot (Visual Clues):</strong><ul class="pid-clues">${cluesHtml}</ul></div>` : ""}
+        <div><strong>Mechanism / Process Chain:</strong> ${esc(item.processChain)}</div>
+        <div class="pid-trap"><strong>Exam Trap:</strong> ${esc(item.examTrap)}</div>
+        <div class="pid-anchor"><strong>HK / Syllabus Anchor:</strong> ${esc(item.hkExample)}</div>
+        <div class="fig-credit">Source: ${esc(item.credit || "Teaching Photo")}</div>
+      </div>
+    `;
+  }
+
+  function renderPhotoId(stage) {
+    if (!photoIdBank.loaded) {
+      stage.innerHTML = `<div class="empty-state"><h3>Loading Photo Identification question bank...</h3></div>`;
+      return;
+    }
+    if (photoIdBank.error || !photoIdBank.items.length) {
+      stage.innerHTML = `<div class="empty-state"><h3>Could not load Photo Identification bank</h3><p>Check that <code>notes/photo-id.json</code> is present.</p></div>`;
+      return;
+    }
+
+    const activeMod = state.photoIdMod !== "ALL" ? state.photoIdMod : (state.cp !== "ALL" ? state.cp : "ALL");
+    const itemsInMod = getFilteredPhotoIds(activeMod, true);
+    const masteredInMod = itemsInMod.filter((x) => Boolean(progress.photoId?.[x.id])).length;
+    const items = getFilteredPhotoIds(activeMod, false);
+
+    const modList = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7", "EP1", "EP2"];
+    const modPillsHtml = modList
+      .map((m) => {
+        const cnt = getFilteredPhotoIds(m, true).length;
+        const label = m === "ALL" ? "All Topics" : m === "EP1" ? "EP1 Dynamic Earth" : m === "EP2" ? "EP2 Weather" : m;
+        const isAct = activeMod === m;
+        return `
+          <button class="pid-mod-pill ${isAct ? "active" : ""}" data-pid-mod="${esc(m)}" type="button">
+            <span>${esc(label)}</span>
+            <span class="pid-mod-cnt">${cnt}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    let bodyHtml = "";
+    if (!items.length) {
+      bodyHtml = `<div class="empty-state"><h3>No matching photo identification cards</h3><p>Adjust your module filter, mastery status filter, or search keywords.</p></div>`;
+    } else if (state.photoIdView === "quiz") {
+      const fKey = `${state.photoIdMod}|${state.cp}|${state.photoIdStatus}|${state.search}|${items.length}`;
+      if (!state.photoIdQuiz || state.photoIdQuiz.filterKey !== fKey) {
+        state.photoIdQuiz = buildPhotoQuizSession(items);
+      }
+      const qz = state.photoIdQuiz;
+      const item = qz.items[qz.idx] || qz.items[0];
+      const mColor = photoModColor(item.module);
+      const isRevealed = Boolean(qz.revealed);
+      const isMast = Boolean(progress.photoId?.[item.id]);
+      const opts = qz.choicesMap[item.id] || [item.identify];
+      const safeAlt = isRevealed ? item.identify : "HKDSE Geography Photo Identification";
+      const safeCap = isRevealed ? item.identify : "Photo Identification — Inspect closely before revealing the mark scheme";
+      const safeCred = isRevealed ? (item.credit || "") : "";
+
+      const choicesHtml = opts
+        .map((opt) => {
+          let cls = "pid-choice-btn";
+          if (isRevealed) {
+            if (opt === item.identify) cls += " correct";
+            else if (opt === qz.selected) cls += " wrong";
+          }
+          return `<button class="${cls}" data-pid-opt="${esc(opt)}" type="button" ${isRevealed ? "disabled" : ""}>${esc(opt)}</button>`;
+        })
+        .join("");
+
+      bodyHtml = `
+        <div class="pid-quiz-card">
+          <div class="pid-quiz-top">
+            <div class="pid-meta">
+              <span class="badge" style="background:${mColor}18;color:${mColor}">${esc(item.module)}</span>
+              <span class="badge badge-concepts">${esc(item.paper)}</span>
+              <span class="pid-cat">${esc(item.category)}</span>
+            </div>
+            <span class="pid-cat">Photo ${qz.idx + 1} / ${qz.items.length} &middot; Score ${qz.score} / ${qz.totalAnswered}</span>
+          </div>
+          <div class="pid-img-wrap pid-quiz-img-wrap">
+            <img src="${esc(item.src)}" alt="${esc(safeAlt)}" class="note-zoom-img" data-caption="${esc(safeCap)}" data-credit="${esc(safeCred)}" data-kind="Photo" />
+            <span class="pid-zoom-chip">Click to zoom</span>
+          </div>
+          <p class="pid-prompt">${esc(item.prompt)}</p>
+          <div class="pid-choices">${choicesHtml}</div>
+          ${isRevealed ? renderPhotoAnswerPanel(item) : ""}
+          <div class="pid-actions">
+            ${!isRevealed ? `<button id="pidQuizSelfCheckBtn" class="btn" type="button">Skip MC &amp; Self-Check</button>` : ""}
+            <button class="btn ${isMast ? "btn-emerald" : ""} pid-master-btn" data-pid-id="${esc(item.id)}" type="button">${isMast ? "Mastered ✓" : "Mark Mastered"}</button>
+            <button class="btn pid-open-note-btn" data-pid-note="${esc(item.noteId)}" data-pid-mod="${esc(item.module)}" type="button">Open Study Note &rarr;</button>
+            <div style="margin-left:auto;display:flex;gap:8px">
+              <button id="pidQuizRestartBtn" class="btn" type="button">Restart Shuffle</button>
+              <button id="pidQuizNextBtn" class="btn btn-primary" type="button">Next Photo &rarr;</button>
+            </div>
+          </div>
+        </div>
+      `;
+    } else {
+      const cardsHtml = items
+        .map((item) => {
+          const mColor = photoModColor(item.module);
+          const isRevealed = Boolean(state.photoIdRevealed[item.id]);
+          const isMast = Boolean(progress.photoId?.[item.id]);
+          const safeAlt = isRevealed ? item.identify : "HKDSE Geography Photo Identification";
+          const safeCap = isRevealed ? item.identify : "Photo Identification — Inspect closely before revealing the mark scheme";
+          const safeCred = isRevealed ? (item.credit || "") : "";
+          return `
+            <article class="pid-card ${isMast ? "is-mastered" : ""}">
+              <div class="pid-img-wrap">
+                <img src="${esc(item.src)}" alt="${esc(safeAlt)}" loading="lazy" class="note-zoom-img" data-caption="${esc(safeCap)}" data-credit="${esc(safeCred)}" data-kind="Photo" />
+                <span class="pid-zoom-chip">Click to zoom</span>
+              </div>
+              <div class="pid-meta">
+                <span class="badge" style="background:${mColor}18;color:${mColor}">${esc(item.module)}</span>
+                <span class="badge badge-concepts">${esc(item.paper)}</span>
+                <span class="pid-cat">${esc(item.category)}</span>
+              </div>
+              <p class="pid-prompt">${esc(item.prompt)}</p>
+              ${isRevealed ? renderPhotoAnswerPanel(item) : ""}
+              <div class="pid-actions">
+                <button class="btn btn-primary pid-reveal-btn" data-pid-rev="${esc(item.id)}" type="button">${isRevealed ? "Hide Mark Scheme" : "Reveal Mark Scheme"}</button>
+                <button class="btn ${isMast ? "btn-emerald" : ""} pid-master-btn" data-pid-id="${esc(item.id)}" type="button">${isMast ? "Mastered ✓" : "Mark Mastered"}</button>
+                <button class="btn pid-open-note-btn" data-pid-note="${esc(item.noteId)}" data-pid-mod="${esc(item.module)}" type="button">Open Study Note &rarr;</button>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+      bodyHtml = `<div class="pid-grid">${cardsHtml}</div>`;
+    }
+
+    stage.innerHTML = `
+      <div class="section-bar">
+        <div>
+          <h2>HKDSE Photo Identification (${masteredInMod}/${itemsInMod.length} mastered)</h2>
+          <p class="section-desc">Practise Paper 1 (CP1–CP7) &amp; Paper 2 (EP1–EP2) &ldquo;identify from photograph&rdquo; questions with visual clues, mechanism chains, and exam traps.</p>
+        </div>
+        <div class="controls-inline">
+          <button id="pidViewGridBtn" class="btn ${state.photoIdView === "grid" ? "btn-primary" : ""}" type="button">Study Grid</button>
+          <button id="pidViewQuizBtn" class="btn ${state.photoIdView === "quiz" ? "btn-primary" : ""}" type="button">Blind Quiz Drill</button>
+          <select id="pidStatusSel" class="select-ctrl" aria-label="Filter by mastery status">
+            <option value="all" ${state.photoIdStatus === "all" ? "selected" : ""}>All Status</option>
+            <option value="unmastered" ${state.photoIdStatus === "unmastered" ? "selected" : ""}>Unmastered</option>
+            <option value="mastered" ${state.photoIdStatus === "mastered" ? "selected" : ""}>Mastered</option>
+          </select>
+          ${state.photoIdView === "grid" ? `<button id="pidRevealAllBtn" class="btn" type="button">Reveal All</button><button id="pidHideAllBtn" class="btn" type="button">Hide All</button>` : ""}
+        </div>
+      </div>
+      <div class="pid-mod-pills" role="group" aria-label="Filter Photo Identification by module">${modPillsHtml}</div>
+      ${bodyHtml}
+    `;
+
+    stage.querySelectorAll(".pid-mod-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const mod = btn.dataset.pidMod;
+        state.photoIdMod = mod;
+        state.cp = ["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(mod) ? mod : "ALL";
+        state.photoIdQuiz = null;
+        renderCpRail();
+        render();
+      });
+    });
+
+    $("#pidViewGridBtn")?.addEventListener("click", () => {
+      state.photoIdView = "grid";
+      render();
+    });
+    $("#pidViewQuizBtn")?.addEventListener("click", () => {
+      state.photoIdView = "quiz";
+      state.photoIdQuiz = null;
+      render();
+    });
+    $("#pidStatusSel")?.addEventListener("change", (e) => {
+      state.photoIdStatus = e.target.value;
+      state.photoIdQuiz = null;
+      render();
+    });
+    $("#pidRevealAllBtn")?.addEventListener("click", () => {
+      items.forEach((it) => { state.photoIdRevealed[it.id] = true; });
+      render();
+    });
+    $("#pidHideAllBtn")?.addEventListener("click", () => {
+      items.forEach((it) => { delete state.photoIdRevealed[it.id]; });
+      render();
+    });
+
+    stage.querySelectorAll(".pid-reveal-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.pidRev;
+        if (state.photoIdRevealed[id]) delete state.photoIdRevealed[id];
+        else state.photoIdRevealed[id] = true;
+        render();
+      });
+    });
+
+    stage.querySelectorAll(".pid-master-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.pidId;
+        progress.photoId = progress.photoId || {};
+        if (progress.photoId[id]) delete progress.photoId[id];
+        else progress.photoId[id] = true;
+        saveProgress();
+        render();
+      });
+    });
+
+    stage.querySelectorAll(".pid-open-note-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        openNoteFromPhotoId(btn.dataset.pidNote, btn.dataset.pidMod);
+      });
+    });
+
+    stage.querySelectorAll(".note-zoom-img").forEach((img) => {
+      img.addEventListener("click", () => openLightbox(img));
+    });
+
+    stage.querySelectorAll(".pid-choice-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qz = state.photoIdQuiz;
+        if (!qz || qz.revealed) return;
+        const item = qz.items[qz.idx];
+        const chosen = btn.dataset.pidOpt;
+        qz.selected = chosen;
+        qz.revealed = true;
+        qz.totalAnswered += 1;
+        if (chosen === item.identify) qz.score += 1;
+        render();
+      });
+    });
+
+    $("#pidQuizSelfCheckBtn")?.addEventListener("click", () => {
+      if (!state.photoIdQuiz) return;
+      state.photoIdQuiz.revealed = true;
+      render();
+    });
+
+    $("#pidQuizNextBtn")?.addEventListener("click", () => {
+      const qz = state.photoIdQuiz;
+      if (!qz) return;
+      qz.idx = (qz.idx + 1) % qz.items.length;
+      qz.selected = null;
+      qz.revealed = false;
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    $("#pidQuizRestartBtn")?.addEventListener("click", () => {
+      state.photoIdQuiz = buildPhotoQuizSession(items);
+      render();
+    });
+  }
+
   // ==================== VIEW: EXAM SKILLS (GROUPED) ====================
   function renderSkillsView(stage) {
     const subId = isSkillsMode(state.mode) ? state.mode : (state.lastSkillMode || "matrices");
@@ -2559,7 +2938,8 @@
     });
 
     const body = $("#skillsStageBody");
-    if (subId === "matrices") renderMatrices(body);
+    if (subId === "photoid") renderPhotoId(body);
+    else if (subId === "matrices") renderMatrices(body);
     else if (subId === "compare") renderCompare(body);
     else if (subId === "drills") renderDrills(body);
     else if (subId === "traps") renderTraps(body);
@@ -2601,6 +2981,7 @@
     renderCpRail();
     loadIssues();
     loadNotesIndex();
+    loadPhotoIdBank();
     loadMcBank();
 
     $("#closeLightboxModal")?.addEventListener("click", closeLightbox);
@@ -2670,6 +3051,7 @@
       clearBtn.classList.toggle("hidden", !state.search);
       state.fcIndex = 0;
       state.fcFlipped = false;
+      state.photoIdQuiz = null;
       if (state.mode === "mc" && state.mcView === "round" && mcBank.loaded) startMcRound();
       render();
     });
@@ -2678,6 +3060,7 @@
       state.search = "";
       clearBtn.classList.add("hidden");
       state.fcIndex = 0;
+      state.photoIdQuiz = null;
       if (state.mode === "mc" && state.mcView === "round" && mcBank.loaded) startMcRound();
       render();
     });

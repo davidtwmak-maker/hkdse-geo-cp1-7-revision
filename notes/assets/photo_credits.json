@@ -190,5 +190,229 @@
     "license": "CC0",
     "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Polytechnic_University_Ho_Man_Tin_Slope_Campus_Expansion_Project_on_April_2024.jpg",
     "commons_title": "File:Hong Kong Polytechnic University Ho Man Tin Slope Campus Expansion Project on April 2024.jpg"
+  },
+  "cp1/photo-earthquake-base-isolation.jpg": {
+    "path": "notes/assets/cp1/photo-earthquake-base-isolation.jpg",
+    "caption": "Seismic engineering mitigation inside tall buildings (tuned mass damper / cross-bracing / base isolators) absorbing earthquake energy.",
+    "author": "Armand du Plessis",
+    "license": "CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_101_Tuned_Mass_Damper_2010.jpg",
+    "commons_title": "File:Taipei 101 Tuned Mass Damper 2010.jpg"
+  },
+  "cp1/photo-fold-mountains-strata.jpg": {
+    "path": "notes/assets/cp1/photo-fold-mountains-strata.jpg",
+    "caption": "Folded sedimentary rock strata showing anticlines and synclines bent by compressional tectonic forces.",
+    "author": "Myself (Adrian Pingstone).",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:E_end_of_Stair_Hole,_Lulworth,_England_arp.jpg",
+    "commons_title": "File:E end of Stair Hole, Lulworth, England arp.jpg"
+  },
+  "cp1/photo-rift-valley-iceland.jpg": {
+    "path": "notes/assets/cp1/photo-rift-valley-iceland.jpg",
+    "caption": "Divergent plate boundary rift valley (Þingvellir, Iceland) bordered by steep stepped normal-fault walls.",
+    "author": "Olga Ernst",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Almannagj%C3%A1,_%C3%9Eingvellir_National_Park.jpg",
+    "commons_title": "File:Almannagjá, Þingvellir National Park.jpg"
+  },
+  "cp1/photo-shield-volcano-hawaii.jpg": {
+    "path": "notes/assets/cp1/photo-shield-volcano-hawaii.jpg",
+    "caption": "Shield volcano with very broad, gently sloping convex profile formed by fluid, low-viscosity basaltic lava flows.",
+    "author": "Hawai‘i Volcanoes NPS",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HAVO_20210216_Lenticular_cloud_over_Mauna_Loa_and_snow_J_Wei_(50977379538).jpg",
+    "commons_title": "File:HAVO 20210216 Lenticular cloud over Mauna Loa and snow J Wei (50977379538).jpg"
+  },
+  "cp2/photo-hk-dolosse-seawall.jpg": {
+    "path": "notes/assets/cp2/photo-hk-dolosse-seawall.jpg",
+    "caption": "Concrete dolos wave-armour seawall at High Island Reservoir East Dam, Hong Kong, dissipating destructive typhoon wave energy.",
+    "author": "Underwaterbuffalo",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:High_Island_Reservoir_East_Dam_19.jpg",
+    "commons_title": "File:High Island Reservoir East Dam 19.jpg"
+  },
+  "cp2/photo-river-meander-oxbow.jpg": {
+    "path": "notes/assets/cp2/photo-river-meander-oxbow.jpg",
+    "caption": "Lower-course river meander, slip-off slope (point bar), outer cut bank, and oxbow lake formed by lateral erosion and deposition.",
+    "author": "USDA/FSA",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:RedRiverMeandersArkansas1.jpg",
+    "commons_title": "File:RedRiverMeandersArkansas1.jpg"
+  },
+  "cp2/photo-river-v-shaped-valley-waterfall.jpg": {
+    "path": "notes/assets/cp2/photo-river-v-shaped-valley-waterfall.jpg",
+    "caption": "Upper-course V-shaped valley and waterfall retreating upstream via vertical hydraulic action, abrasion, and plunge-pool undercutting.",
+    "author": "Sandy Gerrard",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:High_Force_Waterfall_(geograph_7027112).jpg",
+    "commons_title": "File:High Force Waterfall (geograph 7027112).jpg"
+  },
+  "cp2/photo-wave-cut-notch-platform.jpg": {
+    "path": "notes/assets/cp2/photo-wave-cut-notch-platform.jpg",
+    "caption": "Coastal sea cliff undercut by a wave-cut notch above a flat wave-cut platform retreating through hydraulic action and abrasion.",
+    "author": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LaPointeDuChay.JPG",
+    "commons_title": "File:LaPointeDuChay.JPG"
+  },
+  "cp3/photo-hk-science-park.jpg": {
+    "path": "notes/assets/cp3/photo-hk-science-park.jpg",
+    "caption": "Hong Kong Science Park (Pak Shek Kok, Sha Tin) — landscaped R&D hub for footloose AI, robotics, and microelectronics clusters.",
+    "author": "Llcermms",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HK_Pak_Shek_Kok_Science_Park_Charles_K_Kao_Auditorium_name_sign_Nov-2012.jpg",
+    "commons_title": "File:HK Pak Shek Kok Science Park Charles K Kao Auditorium name sign Nov-2012.jpg"
+  },
+  "cp3/photo-semiconductor-cleanroom.jpg": {
+    "path": "notes/assets/cp3/photo-semiconductor-cleanroom.jpg",
+    "caption": "Capital- and skill-intensive cleanroom manufacturing requiring ultra-controlled dust-free environments and specialist engineers.",
+    "author": "NASA's James Webb Space Telescope from Greenbelt, MD, USA",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JWST_NASA_Social_-_Cleanroom_wave_(14486426331).jpg",
+    "commons_title": "File:JWST NASA Social - Cleanroom wave (14486426331).jpg"
+  },
+  "cp4/photo-hk-brownfield-fringe.jpg": {
+    "path": "notes/assets/cp4/photo-hk-brownfield-fringe.jpg",
+    "caption": "Urban–rural fringe land-use conflict in Tin Shui Wai, Hong Kong: high-rise estates and construction sites encroaching on wetland fishponds near Deep Bay.",
+    "author": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Wetland_Park_Overview_2017.jpg",
+    "commons_title": "File:Hong Kong Wetland Park Overview 2017.jpg"
+  },
+  "cp4/photo-hk-central-cbd.jpg": {
+    "path": "notes/assets/cp4/photo-hk-central-cbd.jpg",
+    "caption": "Central Business District (Central, Hong Kong) with dense high-rise Grade-A commercial towers driven by peak bid-rent.",
+    "author": "Ray in Manila",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Central_District,_Hong_Kong_(31591957784).jpg",
+    "commons_title": "File:Central District, Hong Kong (31591957784).jpg"
+  },
+  "cp4/photo-hk-old-tenements-decay.jpg": {
+    "path": "notes/assets/cp4/photo-hk-old-tenements-decay.jpg",
+    "caption": "Ageing inner-city Hong Kong tenement blocks (tong lau) showing urban decay, narrow streets, and poor residential amenity.",
+    "author": "FOO LIM FSHEN",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HK_Kln_City_%E9%A6%AC%E9%A0%AD%E8%A7%92%E9%81%93_Ma_Tau_Kok_Road_%E5%8C%97%E5%B8%9D%E8%A1%97_Pak_Tai_Street_shop_old_tang_lau_November_2019_SS2.jpg",
+    "commons_title": "File:HK Kln City 馬頭角道 Ma Tau Kok Road 北帝街 Pak Tai Street shop old tang lau November 2019 SS2.jpg"
+  },
+  "cp5/photo-sahel-contour-stone-bunds.jpg": {
+    "path": "notes/assets/cp5/photo-sahel-contour-stone-bunds.jpg",
+    "caption": "Contour stone bunds across semi-arid farmland slowing surface runoff, trapping fertile topsoil, and increasing rainwater infiltration.",
+    "author": "Anthony Labouriaux",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lutte_contre_l%27%C3%A9rosion_des_sols.jpg",
+    "commons_title": "File:Lutte contre l'érosion des sols.jpg"
+  },
+  "cp6/photo-rainforest-epiphytes-lianas.jpg": {
+    "path": "notes/assets/cp6/photo-rainforest-epiphytes-lianas.jpg",
+    "caption": "Thick woody lianas climbing tall tropical rainforest trunks toward upper canopy sunlight.",
+    "author": "Nyanatusita",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lianas_Udawattakele.jpg",
+    "commons_title": "File:Lianas Udawattakele.jpg"
+  },
+  "cp6/photo-slash-and-burn-clearing.jpg": {
+    "path": "notes/assets/cp6/photo-slash-and-burn-clearing.jpg",
+    "caption": "Slash-and-burn rainforest clearing with charred tree stumps exposing tropical soils to leaching and erosion.",
+    "author": "Matt Zimmerman",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_slash_and_burn_agriculture_Colombia_South_America.jpg",
+    "commons_title": "File:Amazon slash and burn agriculture Colombia South America.jpg"
+  },
+  "cp7/photo-coal-power-plant-emissions.jpg": {
+    "path": "notes/assets/cp7/photo-coal-power-plant-emissions.jpg",
+    "caption": "Fossil-fuel thermal power station emitting greenhouse gases (CO2) that intensify radiative forcing and global warming.",
+    "author": "Rehman Abubakr",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lamma_Power_Station_-_October_2019.jpg",
+    "commons_title": "File:Lamma Power Station - October 2019.jpg"
+  },
+  "cp7/photo-green-roof-adaptation.jpg": {
+    "path": "notes/assets/cp7/photo-green-roof-adaptation.jpg",
+    "caption": "Extensive green roof system cooling urban air by evapotranspiration, boosting insulation, and retaining storm rainfall to cut flood peaks.",
+    "author": "User:SarahStierch",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CAS_Living_Roof_-_Sarah_Stierch_1.jpg",
+    "commons_title": "File:CAS Living Roof - Sarah Stierch 1.jpg"
+  },
+  "cp7/photo-hk-tai-o-coastal-flooding.jpg": {
+    "path": "notes/assets/cp7/photo-hk-tai-o-coastal-flooding.jpg",
+    "caption": "Low-lying stilt houses in Tai O, Hong Kong — highly vulnerable to climate-driven sea-level rise and typhoon storm surges.",
+    "author": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1_tai_o_hong_kong_2013.jpg",
+    "commons_title": "File:1 tai o hong kong 2013.jpg"
+  },
+  "ep1/photo-hk-coastal-reclamation.jpg": {
+    "path": "notes/assets/ep1/photo-hk-coastal-reclamation.jpg",
+    "caption": "Coastal land reclamation along Victoria Harbour (Hong Kong) creating flat urban land bounded by vertical seawalls.",
+    "author": "WiNG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Central_and_Wan_Chai_Reclamation_Overview_201007.jpg",
+    "commons_title": "File:Central and Wan Chai Reclamation Overview 201007.jpg"
+  },
+  "ep1/photo-hk-honeycomb-weathering.jpg": {
+    "path": "notes/assets/ep1/photo-hk-honeycomb-weathering.jpg",
+    "caption": "Honeycombed rock surface (tafoni pits) formed by salt crystallisation from evaporating sea spray on exposed coastal rock.",
+    "author": "LizGeo310 (talk)",
+    "license": "CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Honeycomb_weathering_Larrabee_State_Park,_WA.JPG",
+    "commons_title": "File:Honeycomb weathering Larrabee State Park, WA.JPG"
+  },
+  "ep1/photo-hk-po-pin-chau-stack.jpg": {
+    "path": "notes/assets/ep1/photo-hk-po-pin-chau-stack.jpg",
+    "caption": "Po Pin Chau volcanic sea stack & hexagonal columns in Sai Kung, Hong Kong, separated from the headland by wave erosion.",
+    "author": "Minghong",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Po_Pin_Chau_1.jpg",
+    "commons_title": "File:Po Pin Chau 1.jpg"
+  },
+  "ep2/photo-cumulonimbus-anvil.jpg": {
+    "path": "notes/assets/ep2/photo-cumulonimbus-anvil.jpg",
+    "caption": "Towering cumulonimbus thunderhead with flat tropopause anvil top produced by intense surface heating and convectional uplift.",
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2016-07-19_14_22_46_Thunderstorm_cirrus_anvil_with_mammatus_hanging_down_above_U.S._Route_211_eastbound_and_U.S._Route_340_northbound_(Lee_Highway)_at_General_Drive_just_west_of_Luray_in_Page_County,_Virginia.jpg",
+    "commons_title": "File:2016-07-19 14 22 46 Thunderstorm cirrus anvil with mammatus hanging down above U.S. Route 211 eastbound and U.S. Route 340 northbound (Lee Highway) at General Drive just west of Luray in Page County, Virginia.jpg"
+  },
+  "ep2/photo-drought-cracked-earth.jpg": {
+    "path": "notes/assets/ep2/photo-drought-cracked-earth.jpg",
+    "caption": "Severe soil moisture deficit and desiccation cracks caused by prolonged rainfall deficiency and high potential evapotranspiration.",
+    "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dry_Cracked_Mud_(4957b8b2-f52c-43b0-acc2-ead42cf6f03b).jpg",
+    "commons_title": "File:Dry Cracked Mud (4957b8b2-f52c-43b0-acc2-ead42cf6f03b).jpg"
+  },
+  "ep2/photo-sandstorm-dust-wall.jpg": {
+    "path": "notes/assets/ep2/photo-sandstorm-dust-wall.jpg",
+    "caption": "Massive advancing sandstorm / haboob dust wall driven ahead of strong gusts across dry, bare, poorly vegetated ground.",
+    "author": "John Jurik (Junebug172 at en.wikipedia)",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Haboob,_Ahwatukee.jpg",
+    "commons_title": "File:Haboob, Ahwatukee.jpg"
+  },
+  "ep2/photo-stevenson-screen-station.jpg": {
+    "path": "notes/assets/ep2/photo-stevenson-screen-station.jpg",
+    "caption": "White louvred Stevenson screen housing shade thermometers and hygrometers ~1.2 m above grass while shielding against direct solar radiation.",
+    "author": "Project SCREEN, Center for Climate Change, Universitat Rovira i Virgili, Spain.",
+    "license": "CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_for_Climate_Change_(C3)_Terragona,_weather_screen_intercomparison_study.JPG",
+    "commons_title": "File:Centre for Climate Change (C3) Terragona, weather screen intercomparison study.JPG"
+  },
+  "ep2/photo-straw-checkerboard-shelterbelt.jpg": {
+    "path": "notes/assets/ep2/photo-straw-checkerboard-shelterbelt.jpg",
+    "caption": "Linear shelterbelt tree windbreak rows planted across farmland to slow wind speed, trap soil, and curb dust storms.",
+    "author": "Wikimedia Commons contributor",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FieldWindbreaks.JPG",
+    "commons_title": "File:FieldWindbreaks.JPG"
+  },
+  "ep2/photo-typhoon-mangkhut-satellite.jpg": {
+    "path": "notes/assets/ep2/photo-typhoon-mangkhut-satellite.jpg",
+    "caption": "Satellite view of Super Typhoon Mangkhut (Sept 2018) approaching Hong Kong showing well-defined eye, dense eyewall, and spiral rainbands.",
+    "author": "AHI image captured by the Japan Meteorological Agency’s Himawari-8 satellite",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mangkhut_2018-09-14_0750Z.jpg",
+    "commons_title": "File:Mangkhut 2018-09-14 0750Z.jpg"
   }
 }
