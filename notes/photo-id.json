@@ -71,17 +71,17 @@
       "id": "pid-ep1-buddha-hand",
       "module": "EP1",
       "paper": "Paper 2",
-      "category": "Physical Weathering (Joints)",
+      "category": "Physical Weathering (Unloading)",
       "src": "notes/assets/ep1/hk-geol-proc-p05-2.jpg",
-      "noteId": "ep1-5-1-granite",
-      "prompt": "Identify this coastal granite landmark and explain the main joint-controlled breakdown process shaping its 'finger' slabs.",
-      "identify": "Buddha's Hand Rock — Block disintegration along vertical & sheeting granite joints",
+      "noteId": "ep1-4-1-weathering",
+      "prompt": "Identify this famous Po Toi Island granite landmark and name the physical weathering process that peeled it into thick surface-parallel slabs.",
+      "identify": "Buddha's Hand Rock — Sheeting by pressure release (unloading) in granite",
       "visualClues": [
-        "Coarse granite outcrop split into tall parallel vertical block slices standing side by side",
-        "Sharp angular fractures controlled by perpendicular joint sets"
+        "Coarse-grained coastal granite peeled into thick curved slabs parallel to the hillslope surface",
+        "Closely spaced unloading fractures (sheeting joints) separating parallel granite sheets"
       ],
-      "processChain": "Pressure release + well-developed vertical and horizontal jointing expose blocks to thermal stress, water/salt infiltration → rock splits cleanly along joint planes into angular blocks (block disintegration).",
-      "examTrap": "Do not call this 'folded sandstone' (like Devil's Fist at Bluff Head) — Buddha's Hand Rock is jointed granitic rock at Po Toi.",
+      "processChain": "Overlying rock is stripped by prolonged denudation → confining pressure drops (unloading) → underlying intrusive granite expands outward perpendicular to the slope → rock fractures parallel to the surface (sheeting joints) forming thick peeling slabs (sheeting).",
+      "examTrap": "Po Toi Island (including Buddha's Hand Rock) is the classic HK example of SHEETING by pressure release in granite — do NOT confuse it with block disintegration (Bread Rock, Castle Peak), thermal exfoliation in tuff (Pineapple Bun Rock, Sharp Island), or folded Devonian sandstone (Devil's Fist, Bluff Head).",
       "hkExample": "Buddha's Hand Rock (Fat Sau Ngam), Po Toi Island",
       "credit": "EP1 Field Photo Sheet"
     },
