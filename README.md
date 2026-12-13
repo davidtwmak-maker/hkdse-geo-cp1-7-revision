@@ -1,23 +1,24 @@
-# F6 HKDSE Geography — CP1–CP7 Interactive Revision Hub
+# F6 HKDSE Geography — CP1–CP7 & EP1–EP2 Interactive Revision Hub
 
-Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** F6 HKDSE Geography students, combining both Compulsory Part 1–7 booklets:
+Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** F6 HKDSE Geography students, combining **Paper 1 (CP1–CP7)** printed booklets with **Paper 2 Electives (EP1 Dynamic Earth & EP2 Weather & Climate)**:
 
 - **Booklet 1: Core Concepts & Processes (DBQ Parts a–b Foundation)**
 - **Booklet 2: Evaluation of Measures (DBQ Part c & Essays)**
 
 ## Live Features
-- **112 Interactive 3D-Flip Flashcards** (56 Core Concepts + 56 Evaluation of Measures) with self-rating mastery tracking (`localStorage`) & keyboard shortcuts (`Space`, `←`, `→`, `1`/`2`/`3`)
-- **14 Master Reference Matrices** (CP1–CP7 Concepts & Evaluation) responsive on phones, iPads & laptops
-- **48 Compare & Distinguish Flip Cards** (digital Fold-and-Test sheets)
-- **32 Data, Diagram & Scenario Drills** with built-in scratchpads & instant model answers
-- **28 Spot-the-Exam-Trap Surgery Drills**
-- **12 Weak-to-Top-Band Answer Upgrade Labs**
-- **8 Timed Exam Workouts** (7-min DBQ a–b & 8-min DBQ c / Essay) with live countdown timers & self-marking checklists
-- **Global Search, CP1–CP7 Filter Rail & Light/Dark Reading Mode**
+- **144 Interactive 3D-Flip Flashcards** (16 per topic across CP1–7, EP1 & EP2: 72 Core Concepts + 72 Evaluation of Measures) with self-rating mastery tracking (`localStorage`) & keyboard shortcuts (`Space`, `←`, `→`, `1`/`2`/`3`)
+- **68 HKDSE Photo Identification Cards** (`CP1–CP7`, `EP1`, `EP2`) in Study Grid & Blind Quiz Drill modes with visual clues, exam traps & lightbox zoom
+- **18 Master Reference Matrices** (CP1–CP7, EP1 & EP2 Concepts & Evaluation) responsive on phones, iPads & laptops
+- **64 Compare & Distinguish Flip Cards** (digital Fold-and-Test sheets across CP1–CP7 & EP1–EP2)
+- **44 Data, Diagram & Scenario Drills** with built-in scratchpads & instant model answers
+- **40 Spot-the-Exam-Trap Surgery Drills**
+- **20 Weak-to-Top-Band Answer Upgrade Labs**
+- **12 Timed Exam Workouts** (7-min DBQ a–b & 8-min DBQ c / Essay) with live countdown timers & self-marking checklists
+- **132 Illustrated Study Notes & 330 Visuals**, **5 Interactive Leaflet GIS Maps**, **70-Case Daily Issue Scanner**, **1,018-Question MC Drilling Bank**, Global Search, 9-Topic Filter Rail & Light/Dark Reading Mode
 
 ## Live Site & Video Guide
 - **Interactive Revision Hub:** https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/
-- **Student Video Guide (2m 18s 1080p MP4):** Click **▶ Study Guide** inside the website header, or stream directly at https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/media/study-guide.mp4
+- **Student Video Guide (3m 10s 1080p MP4):** Click **▶ Study Guide** inside the website header, or stream directly at https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/media/study-guide.mp4
 
 ## Automated Daily HKDSE Issue Scanner
 - Runs automatically every morning at **07:30 HKT** via GitHub Actions (`.github/workflows/daily-issue-scanner.yml`) and can also be triggered manually under **Actions → Daily HKDSE Geography Issue Scanner → Run workflow**.
@@ -54,9 +55,9 @@ Accessible via the **GIS Maps** tab (or `CP2 · Rivers & Coasts` filter), direct
   ```
   Then commit and push the updated `data.enc.json` and `mc/mc.enc.json`.
 
-## Illustrated Study Notes (CP1–CP7, EP1, Map & GIS, Fieldwork)
+## Illustrated Study Notes (CP1–CP7, EP1, EP2, Map & GIS, Fieldwork)
 Accessible directly via the **Study Notes** tab inside the Revision Hub or browsed in Markdown at `notes/README.md`:
-- **Full Student Note Coverage:** Remade from the `DSE Geography` vault across **CP1–CP7**, **EP1 Dynamic Earth (Hong Kong)**, **Map & GIS (M1–M6)**, and **Fieldwork & 2027 Framework** (excluding all tests, mark schemes, and teacher-only keys), including the **Tai Chung Hau, Sai Kung River Fieldwork Record (12 Dec 2026)** under `CP2`.
+- **Full Student Note Coverage:** Remade from the `DSE Geography` vault across **CP1–CP7**, **EP1 Dynamic Earth (Hong Kong)**, **EP2 Weather & Climate**, **Map & GIS (M1–M6)**, and **Fieldwork & 2027 Framework** (excluding all tests, mark schemes, and teacher-only keys), including the **Tai Chung Hau, Sai Kung River Fieldwork Record (12 Dec 2026)** under `CP2`.
 - **Diagrams, Maps & Field Photographs:** Pairs curated syllabus diagrams and regional/local case maps with custom facts-only SVG diagrams (`scripts/generate_notes_svgs.py`) and verified CC-licensed / Public Domain photographs (`notes/assets/photo_credits.json`), all zoomable in an interactive lightbox.
 - **Interactive Cross-Links & Map Jumps:** Includes clickable cross-note links, read-progress tracking, print-friendly formatting, global search filtering, and one-click links from CP5 Sahel & Southern California notes straight into the interactive Leaflet GIS maps.
 - Rebuilt via `scripts/build_study_notes.py` into `notes/index.json` and `notes/modules/*.json`.
