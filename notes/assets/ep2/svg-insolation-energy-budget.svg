@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="Insolation Geometry, Heat Budget &amp; Global Energy Balance">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#15803d"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b45309"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/></marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#b45309"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Insolation Geometry, Heat Budget &amp; Global Energy Balance</text>
+  <text x="28" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Why tropical latitudes have a net radiation surplus while polar regions rely on winds &amp; ocean currents</text>
+  <line x1="28" y1="64" x2="932" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="28" y="78" width="420" height="392" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="46" y="104" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#b45309">A. Why Tropics Are Hotter: Sun Angle &amp; Path Length</text>
+  <path d="M 303 142 A 128 128 0 0 0 303 360" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <path d="M 274 128 A 156 156 0 0 0 274 374" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,4"/>
+  <rect x="48" y="240" width="194" height="22" fill="#fde047" opacity="0.72"/>
+  <line x1="48" y1="251" x2="240" y2="251" stroke="#b45309" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+  <polygon points="48,152 288,152 267,174 48,174" fill="#fde047" opacity="0.65"/>
+  <line x1="48" y1="163" x2="275" y2="163" stroke="#b45309" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+  <text x="316" y="152" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1b365d">High Lat (Oblique)</text>
+  <text x="316" y="168" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#1e293b">Wide area spread</text>
+  <text x="316" y="183" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#b91c1c">Thick air path</text>
+  <text x="316" y="198" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#0369a1">High snow albedo</text>
+  <text x="316" y="244" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b45309">Equator (~90 deg)</text>
+  <text x="316" y="260" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#1e293b">Small focused area</text>
+  <text x="316" y="275" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#15803d">Short air path</text>
+  <text x="82" y="128" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#0284c7">Top of Atmosphere (TOA)</text>
+  <text x="48" y="314" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#64748b">Solar rays travel almost parallel</text>
+  <rect x="46" y="386" width="384" height="70" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="58" y="408" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" font-weight="700" fill="#92400e">Exam Trap: NOT because poles are farther from Sun (~0.004% diff)!</text>
+  <text x="58" y="426" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">Also factor in DURATION OF DAYLIGHT (polar 24h vs tilt seasons)</text>
+  <text x="58" y="444" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">&amp; CLOUD COVER (reflects incoming SW by day; traps LW at night)</text>
+  <rect x="466" y="78" width="466" height="392" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="484" y="104" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#0369a1">B. Atmospheric Heat Budget &amp; Latitudinal Transfer</text>
+  <rect x="484" y="120" width="206" height="152" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="587" y="141" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b45309">Incoming Shortwave (100%)</text>
+  <text x="494" y="162" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* Reflected (Albedo): ~30%</text>
+  <text x="504" y="178" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">(clouds, air scatter, snow/ice)</text>
+  <text x="494" y="198" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* Absorbed by air/O3/clouds: ~23%</text>
+  <text x="494" y="218" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#15803d">* Penetrates to ground: ~47%</text>
+  <text x="494" y="238" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">-&gt; Heats surface, drives evap</text>
+  <text x="494" y="256" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">   &amp; warms lowest air by conduction</text>
+  <rect x="706" y="120" width="208" height="152" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="810" y="141" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Terrestrial LW &amp; Transfer</text>
+  <text x="716" y="162" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* Surface emits Longwave (LW)</text>
+  <text x="716" y="180" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* GHGs (CO2/H2O/CH4) absorb LW</text>
+  <text x="716" y="198" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">* COUNTER-RADIATION returns</text>
+  <text x="726" y="214" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#1e293b">heat down -&gt; Greenhouse Effect</text>
+  <text x="716" y="234" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* Sensible heat: Convection +</text>
+  <text x="716" y="252" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">  Conduction; Latent heat (evap)</text>
+  <rect x="484" y="286" width="430" height="168" rx="8" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="699" y="308" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#0369a1">Latitudinal Radiation Balance (Annual Mean)</text>
+  <path d="M 598 390 C 625 322, 773 322, 800 390 Z" fill="#fee2e2" opacity="0.55"/>
+  <line x1="510" y1="390" x2="888" y2="390" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 516 408 Q 574 404, 598 390" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+  <path d="M 800 390 Q 824 404, 882 408" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+  <path d="M 598 390 C 625 322, 773 322, 800 390" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <line x1="598" y1="336" x2="598" y2="412" stroke="#64748b" stroke-dasharray="4,3"/>
+  <line x1="800" y1="336" x2="800" y2="412" stroke="#64748b" stroke-dasharray="4,3"/>
+  <text x="699" y="369" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">NET SURPLUS</text>
+  <text x="699" y="383" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" fill="#b91c1c">(&lt;38 deg)</text>
+  <text x="552" y="424" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">38N DEFICIT</text>
+  <text x="846" y="424" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">38S DEFICIT</text>
+  <line x1="642" y1="328" x2="562" y2="328" stroke="#15803d" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="756" y1="328" x2="836" y2="328" stroke="#15803d" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="699" y="444" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" font-weight="700" fill="#15803d">Balanced by Atmospheric Winds (~80%) &amp; Ocean Currents (~20%)</text>
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">HKDSE Geography EP2 Unit 1.1: Insolation &amp; Radiation Budget</text>
+</svg>

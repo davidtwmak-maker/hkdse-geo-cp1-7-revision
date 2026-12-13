@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="Tropical Cyclone Structure, Latent-Heat Feedback &amp; Landfall Decay">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#15803d"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b45309"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/></marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0284c7"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Tropical Cyclone Structure, Latent-Heat Feedback &amp; Landfall Decay</text>
+  <text x="28" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Eye vs eyewall mechanics, &gt;=26.5°C sea fuel, &gt;5° latitude Coriolis rule, and rapid weakening over land</text>
+  <line x1="28" y1="64" x2="932" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="28" y="78" width="600" height="392" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="46" y="102" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1b365d">A. Cross-Section of a Mature Tropical Cyclone (Typhoon)</text>
+  <rect x="44" y="348" width="568" height="34" fill="#0284c7" opacity="0.85" rx="4"/>
+  <text x="328" y="369" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">WARM TROPICAL OCEAN &gt;= 26.5 C  (Latent Heat &amp; Moisture Fuel)</text>
+  <line x1="70" y1="138" x2="586" y2="138" stroke="#64748b" stroke-dasharray="4,3"/>
+  <text x="580" y="132" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="600" fill="#475569">Upper Outflow</text>
+  <polygon points="82,250 148,180 185,180 165,305 110,305" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="190,312 214,142 292,142 288,312" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+  <polygon points="368,312 364,142 442,142 466,312" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+  <polygon points="471,180 508,180 574,250 546,305 491,305" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <line x1="328" y1="152" x2="328" y2="305" stroke="#d97706" stroke-width="2.5" marker-end="url(#arr-amber)"/>
+  <rect x="293" y="210" width="70" height="50" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+  <text x="328" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#b45309">EYE</text>
+  <text x="328" y="224" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#92400e">Calm,</text>
+  <text x="328" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#92400e">Cloudless,</text>
+  <text x="328" y="252" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#92400e">Lowest P</text>
+  <line x1="277" y1="336" x2="277" y2="165" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr-red)"/>
+  <line x1="379" y1="336" x2="379" y2="165" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr-red)"/>
+  <rect x="208" y="186" width="62" height="34" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1"/>
+  <text x="239" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#991b1b">EYEWALL</text>
+  <text x="239" y="214" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="600" fill="#991b1b">Max Wind</text>
+  <rect x="386" y="186" width="62" height="34" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1"/>
+  <text x="417" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#991b1b">EYEWALL</text>
+  <text x="417" y="214" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="600" fill="#991b1b">Heavy Rain</text>
+  <text x="128" y="235" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#334155">Spiral</text>
+  <text x="128" y="249" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#334155">Rainband</text>
+  <text x="528" y="235" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#334155">Spiral</text>
+  <text x="528" y="249" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#334155">Rainband</text>
+  <line x1="252" y1="312" x2="246" y2="344" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="3,2"/>
+  <line x1="404" y1="312" x2="398" y2="344" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="3,2"/>
+  <rect x="44" y="394" width="568" height="62" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="58" y="415" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#92400e">Positive Feedback Engine: Warm Sea (&gt;=26.5 C) -&gt; Intense Evaporation -&gt; Air Rises &amp; Condenses</text>
+  <text x="58" y="434" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">-&gt; Releases huge LATENT HEAT -&gt; Warms air -&gt; Lower central pressure -&gt; Faster inflow &amp; more uplift!</text>
+  <rect x="644" y="78" width="288" height="392" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="660" y="102" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1b365d">B. Formation &amp; Landfall Rules</text>
+  <rect x="660" y="118" width="256" height="122" rx="8" fill="#ecfdf5" stroke="#86efac" stroke-width="1.2"/>
+  <text x="672" y="138" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#166534">3 Essential Formation Conditions:</text>
+  <text x="672" y="158" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">1. Warm ocean &gt;= 26.5 C (deep layer)</text>
+  <text x="672" y="176" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">2. Latitude &gt; 5 deg N/S (Coriolis needed!)</text>
+  <text x="672" y="194" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">3. Moist unstable air + low wind shear</text>
+  <text x="672" y="214" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">TRAP: NO typhoons on Equator (0-5 deg)</text>
+  <text x="672" y="229" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#b91c1c">because Coriolis force = ZERO at 0 deg!</text>
+  <rect x="660" y="252" width="256" height="104" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="672" y="272" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">Why It Weakens Rapidly Over Land:</text>
+  <text x="672" y="292" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">1. Cut off from warm sea moisture -&gt;</text>
+  <text x="682" y="308" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">no evaporation / latent heat fuel</text>
+  <text x="672" y="328" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">2. Higher land surface FRICTION slows</text>
+  <text x="682" y="344" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">swirling winds -&gt; vortex fills up</text>
+  <rect x="660" y="368" width="256" height="86" rx="8" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.2"/>
+  <text x="672" y="388" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">HK Typhoon Hazards:</text>
+  <text x="672" y="406" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Storm surge (low P + onshore gale)</text>
+  <text x="672" y="424" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Gale wind damage &amp; coastal flooding</text>
+  <text x="672" y="442" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Black rain &amp; landslides (Mangkhut 18)</text>
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">HKDSE Geography EP2 Unit 3.1: Tropical Cyclones (Typhoons)</text>
+</svg>

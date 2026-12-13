@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="Global Climatic Zones, Biomes &amp; Latitudinal-Maritime Controls">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#15803d"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b45309"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/></marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0f766e"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Global Climatic Zones, Biomes &amp; Latitudinal-Maritime Controls</text>
+  <text x="28" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Schematic pattern across latitude (heat), distance from sea (continentality), winds, currents, and relief</text>
+  <line x1="28" y1="64" x2="932" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="28" y="78" width="904" height="392" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="46" y="102" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1b365d">Latitude x Continentality Distribution of Major Global Climatic Zones &amp; Biomes</text>
+  <rect x="46" y="114" width="116" height="28" rx="6" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="104" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">Latitude</text>
+  <rect x="170" y="114" width="240" height="28" rx="6" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="290" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">West Margin / Maritime</text>
+  <rect x="418" y="114" width="248" height="28" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="542" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#92400e">Continental Interior</text>
+  <rect x="674" y="114" width="240" height="28" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.2"/>
+  <text x="794" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#166534">East Coast / Monsoon</text>
+  <rect x="46" y="148" width="116" height="48" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="104" y="169" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1e40af">65 - 90 deg</text>
+  <text x="104" y="186" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Polar High</text>
+  <rect x="170" y="148" width="744" height="48" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="542" y="169" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">POLAR / TUNDRA CLIMATE (&lt;10 C warmest month, PERMAFROST, Tundra moss/lichen -&gt; Polar Desert ice)</text>
+  <text x="542" y="186" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">Extreme low sun angle + long path + high ice albedo; sinking Polar High air holds very little moisture (&lt;250 mm).</text>
+  <rect x="46" y="202" width="116" height="46" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="104" y="222" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#334155">50 - 65 deg</text>
+  <text x="104" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Subpolar</text>
+  <rect x="170" y="202" width="240" height="46" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.2"/>
+  <text x="290" y="222" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#0369a1">Cool Maritime (mild winter)</text>
+  <text x="290" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">SW Westerlies + warm current</text>
+  <rect x="418" y="202" width="496" height="46" rx="6" fill="#ecfeff" stroke="#06b6d4" stroke-width="1.2"/>
+  <text x="666" y="222" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" font-weight="700" fill="#0e7490">COLD CONTINENTAL CLIMATE -&gt; CONIFEROUS FOREST (Taiga)</text>
+  <text x="666" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Long severe winters (&lt;-15 C), brief warm summers; evergreen needle leaves resist frost.</text>
+  <rect x="46" y="254" width="116" height="48" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="104" y="275" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#166534">35 - 50 deg</text>
+  <text x="104" y="291" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Mid-Lat</text>
+  <rect x="170" y="254" width="240" height="48" rx="6" fill="#dcfce7" stroke="#4ade80" stroke-width="1.2"/>
+  <text x="290" y="274" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#166534">Temperate Maritime / Deciduous</text>
+  <text x="290" y="290" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Small range, rain all year (UK)</text>
+  <rect x="418" y="254" width="248" height="48" rx="6" fill="#fef9c3" stroke="#eab308" stroke-width="1.2"/>
+  <text x="542" y="274" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#854d0e">Semi-Arid Steppe / Grassland</text>
+  <text x="542" y="290" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Huge range, 250-500 mm (Urumqi)</text>
+  <rect x="674" y="254" width="240" height="48" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.2"/>
+  <text x="794" y="274" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#15803d">Temperate Monsoon Forest</text>
+  <text x="794" y="290" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Cold dry win, wet sum (Qingdao)</text>
+  <rect x="46" y="308" width="116" height="48" rx="6" fill="#fff7ed" stroke="#fdba74" stroke-width="1.2"/>
+  <text x="104" y="329" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#9a3412">20 - 35 deg</text>
+  <text x="104" y="345" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">30 deg High</text>
+  <rect x="170" y="308" width="240" height="48" rx="6" fill="#ffedd5" stroke="#fb923c" stroke-width="1.2"/>
+  <text x="290" y="328" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#9a3412">MEDITERRANEAN (Woodland)</text>
+  <text x="290" y="344" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Hot dry summer; wet winter (SoCal)</text>
+  <rect x="418" y="308" width="248" height="48" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <text x="542" y="328" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#92400e">ARID DESERT (&lt;250 mm/yr)</text>
+  <text x="542" y="344" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">30 deg High + cold current + shadow</text>
+  <rect x="674" y="308" width="240" height="48" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="794" y="328" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#166534">SUBTROPICAL MONSOON (HK)</text>
+  <text x="794" y="344" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">Hot wet summer (~80%), mild dry win</text>
+  <rect x="46" y="362" width="116" height="48" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="104" y="383" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">0 - 20 deg</text>
+  <text x="104" y="399" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">ITCZ Zone</text>
+  <rect x="170" y="362" width="744" height="48" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
+  <text x="542" y="383" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.2" font-weight="700" fill="#14532d">0-10 deg EQUATORIAL / TROPICAL RAINFOREST (&gt;2000 mm, ~27 C, small range &lt;3 C)  -&gt;  10-20 deg SAVANNA (Dry Season)</text>
+  <text x="542" y="399" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.2" font-weight="400" fill="#475569">ITCZ convection brings year-round rain at Equator; shifting pressure belts create distinct wet/dry seasons in Savanna.</text>
+  <rect x="46" y="418" width="868" height="40" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="62" y="442" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">HIGHLAND / MOUNTAIN CLIMATE (Altitude -6.5 C/km): vertical vegetation belts regardless of latitude (e.g. Tibetan Plateau, Andes).</text>
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">HKDSE Geography EP2 Unit 1.4: Global Climatic Zones &amp; Precipitation Controls</text>
+</svg>
