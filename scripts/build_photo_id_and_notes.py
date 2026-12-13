@@ -78,7 +78,7 @@ def restore_ep1_geol_features(note: dict, credits: dict) -> dict:
         ("!Po Toi Island / Cheung Chau — sheeting joints", "photo", "notes/assets/ep1/hk-geol-proc-p05-1.jpg",
          "Po Toi / Cheung Chau granite coast: surface-parallel sheeting joints formed by pressure release (unloading) after erosion.", "EP1 Field Photo Sheet"),
         ("!Buddha Hand Rock, Po Toi Island", "photo", "notes/assets/ep1/hk-geol-proc-p05-2.jpg",
-         "Buddha's Hand Rock (Po Toi Island): block disintegration splitting jointed coastal granite into vertical rock slabs.", "EP1 Field Photo Sheet"),
+         "Buddha's Hand Rock (Po Toi Island): sheeting by pressure release (unloading) forming curved surface-parallel granite slabs.", "EP1 Field Photo Sheet"),
         ("!Bread Rock of a granitic boulder, Castle Peak", "photo", "notes/assets/ep1/hk-geol-proc-p05-3.jpg",
          "'Bread Rock' granitic boulder (Castle Peak): angular block disintegration along parallel sets of granite joints.", "EP1 Field Photo Sheet"),
         ("!Sharp Island — Pineapple Bun Rock", "photo", "notes/assets/ep1/hk-geol-proc-p06-1.jpg",
@@ -189,6 +189,16 @@ def restore_ep1_geol_features(note: dict, credits: dict) -> dict:
             )
             h = h.replace(anchor, anchor + bonus, 1)
 
+    # Idempotent text/caption synchronization for already-restored HTML
+    h = h.replace(
+        "Buddha&#x27;s Hand Rock (Po Toi Island): block disintegration splitting jointed coastal granite into vertical rock slabs.",
+        "Buddha&#x27;s Hand Rock (Po Toi Island): sheeting by pressure release (unloading) forming curved surface-parallel granite slabs.",
+    )
+    h = h.replace(
+        "<p><em>Continued block disintegration along those sheeting joints.</em></p>",
+        "<p><em>Sheeting by pressure release (unloading): removal of overlying rock lets the granite expand and split into thick, curved surface-parallel slabs along sheeting joints.</em></p>",
+    )
+
     # Guard: ensure zero stripped <p>! placeholders remain
     leftover = re.findall(r"<p>[^<]*![A-Z][^<]*</p>", h)
     assert not leftover, f"Leftover placeholders in ep1-geol-features: {leftover}"
@@ -228,7 +238,7 @@ def enrich_galleries(credits: dict) -> dict[str, dict[str, list[dict]]]:
             ],
             "ep1-4-1-weathering": [
                 {"kind": "photo", "src": "notes/assets/ep1/hk-geol-proc-p05-1.jpg", "caption": "Sheeting joints parallel to the surface from pressure release in coastal granite (Po Toi / Cheung Chau).", "credit": "EP1 Field Photo Sheet"},
-                {"kind": "photo", "src": "notes/assets/ep1/hk-geol-proc-p05-2.jpg", "caption": "Buddha's Hand Rock (Po Toi Island): block disintegration splitting jointed granite.", "credit": "EP1 Field Photo Sheet"},
+                {"kind": "photo", "src": "notes/assets/ep1/hk-geol-proc-p05-2.jpg", "caption": "Buddha's Hand Rock (Po Toi Island): sheeting by pressure release in coastal granite.", "credit": "EP1 Field Photo Sheet"},
                 {"kind": "photo", "src": "notes/assets/ep1/hk-geol-proc-p05-3.jpg", "caption": "'Bread Rock' granite boulder (Castle Peak) sliced by block disintegration along parallel joints.", "credit": "EP1 Field Photo Sheet"},
                 {"kind": "photo", "src": "notes/assets/ep1/hk-geol-proc-p06-1.jpg", "caption": "Pineapple Bun Rock (Sharp Island): thermal expansion/contraction exfoliation in volcanic tuff.", "credit": "EP1 Field Photo Sheet"},
                 {"kind": "photo", "src": "notes/assets/ep1/hk-geol-proc-p06-2.png", "caption": "Deep chemical weathering profile: reddish oxidized saprolite/regolith above unweathered dark bedrock.", "credit": "EP1 Field Photo Sheet"},
@@ -493,16 +503,16 @@ def build_photo_id_cards(credits: dict) -> list[dict]:
             "Po Toi Island & Cheung Chau exposed granite coasts", "EP1 Field Photo Sheet",
         ),
         card(
-            "pid-ep1-buddha-hand", "EP1", "Paper 2", "Physical Weathering (Joints)",
-            "notes/assets/ep1/hk-geol-proc-p05-2.jpg", "ep1-5-1-granite",
-            "Identify this coastal granite landmark and explain the main joint-controlled breakdown process shaping its 'finger' slabs.",
-            "Buddha's Hand Rock — Block disintegration along vertical & sheeting granite joints",
+            "pid-ep1-buddha-hand", "EP1", "Paper 2", "Physical Weathering (Unloading)",
+            "notes/assets/ep1/hk-geol-proc-p05-2.jpg", "ep1-4-1-weathering",
+            "Identify this famous Po Toi Island granite landmark and name the physical weathering process that peeled it into thick surface-parallel slabs.",
+            "Buddha's Hand Rock — Sheeting by pressure release (unloading) in granite",
             [
-                "Coarse granite outcrop split into tall parallel vertical block slices standing side by side",
-                "Sharp angular fractures controlled by perpendicular joint sets",
+                "Coarse-grained coastal granite peeled into thick curved slabs parallel to the hillslope surface",
+                "Closely spaced unloading fractures (sheeting joints) separating parallel granite sheets",
             ],
-            "Pressure release + well-developed vertical and horizontal jointing expose blocks to thermal stress, water/salt infiltration → rock splits cleanly along joint planes into angular blocks (block disintegration).",
-            "Do not call this 'folded sandstone' (like Devil's Fist at Bluff Head) — Buddha's Hand Rock is jointed granitic rock at Po Toi.",
+            "Overlying rock is stripped by prolonged denudation → confining pressure drops (unloading) → underlying intrusive granite expands outward perpendicular to the slope → rock fractures parallel to the surface (sheeting joints) forming thick peeling slabs (sheeting).",
+            "Po Toi Island (including Buddha's Hand Rock) is the classic HK example of SHEETING by pressure release in granite — do NOT confuse it with block disintegration (Bread Rock, Castle Peak), thermal exfoliation in tuff (Pineapple Bun Rock, Sharp Island), or folded Devonian sandstone (Devil's Fist, Bluff Head).",
             "Buddha's Hand Rock (Fat Sau Ngam), Po Toi Island", "EP1 Field Photo Sheet",
         ),
         card(
@@ -1383,12 +1393,15 @@ def main() -> None:
             adds = mod_enrich.get(n["id"], [])
             if adds:
                 gal = n.setdefault("gallery", [])
-                seen = {g["src"] for g in gal}
+                by_src = {g["src"]: g for g in gal}
                 for item in adds:
-                    if item["src"] not in seen:
-                        assert (ROOT / item["src"]).is_file(), f"Missing image asset: {item['src']}"
+                    assert (ROOT / item["src"]).is_file(), f"Missing image asset: {item['src']}"
+                    if item["src"] in by_src:
+                        by_src[item["src"]]["caption"] = item["caption"]
+                        by_src[item["src"]]["credit"] = item["credit"]
+                    else:
                         gal.append(item)
-                        seen.add(item["src"])
+                        by_src[item["src"]] = item
 
         # 3. Recompute accurate singular counts from gallery + inline figures
         for n in notes_list:
