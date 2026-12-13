@@ -284,8 +284,9 @@ html, body {
 
 .booklet-switch {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
-  overflow-x: auto;
+  overflow-x: visible;
   scrollbar-width: none;
 }
 .booklet-switch::-webkit-scrollbar { display: none; }
@@ -315,8 +316,9 @@ html, body {
 
 .mode-nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
-  overflow-x: auto;
+  overflow-x: visible;
   scrollbar-width: none;
 }
 .mode-nav::-webkit-scrollbar { display: none; }
@@ -367,9 +369,10 @@ html, body {
   margin: 0 auto;
   padding: 7px 20px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  overflow-x: auto;
+  overflow-x: visible;
   scrollbar-width: none;
 }
 .cp-rail-inner::-webkit-scrollbar { display: none; }
@@ -1516,6 +1519,11 @@ kbd {
 }
 
 @media (max-width: 768px) {
+  .booklet-switch, .mode-nav, .cp-rail-inner {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
   .maps-grid { grid-template-columns: 1fr; }
   .map-iframe { height: 70vh; min-height: 460px; }
   .ai-lens-grid { grid-template-columns: 1fr; }
@@ -2560,4 +2568,62 @@ kbd {
   .mc-stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mc-dist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mc-q-card { padding: 15px 14px; }
+}
+
+/* ==================== EXAM SKILLS SUB-NAVIGATION ==================== */
+.mode-tab-skills .tab-count {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+[data-theme="dark"] .mode-tab-skills .tab-count {
+  background: #2e1f5e;
+  color: #c4b5fd;
+}
+
+.skills-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.skills-subtab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.skills-subtab:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--surface-tint);
+}
+
+.skills-subtab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .skills-subtab.active {
+  color: #0b1424;
+}
+
+.skills-subcount {
+  font-size: 11px;
+  opacity: 0.85;
 }

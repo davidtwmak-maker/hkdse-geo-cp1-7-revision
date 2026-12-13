@@ -43,6 +43,7 @@
   const state = {
     booklet: "all",     // "all" | "concepts" | "eval"
     mode: "flashcards", // flashcards | matrices | compare | drills | traps | upgrades | workouts | scanner | maps | notes | mc
+    lastSkillMode: "matrices",
     cp: "ALL",          // ALL | CP1..CP7
     search: "",
     fcStatus: "all",    // all | unseen | review | learning | mastered
@@ -276,16 +277,31 @@
     });
   }
 
+  const SKILLS_MODES = [
+    { id: "matrices", label: "Matrices", countFn: () => getFilteredMatrices().length },
+    { id: "compare", label: "Compare Pairs", countFn: () => getFilteredCompares().length },
+    { id: "drills", label: "Case Drills", countFn: () => getFilteredDrills().length },
+    { id: "traps", label: "Spot-the-Trap", countFn: () => getFilteredTraps().length },
+    { id: "upgrades", label: "Answer Upgrades", countFn: () => getFilteredUpgrades().length },
+    { id: "workouts", label: "Timed Workouts", countFn: () => getFilteredWorkouts().length },
+  ];
+
+  function isSkillsMode(mode) {
+    return SKILLS_MODES.some((s) => s.id === mode);
+  }
+
+  function syncActiveModeTab() {
+    const activeTab = isSkillsMode(state.mode) ? "skills" : state.mode;
+    $$(".mode-tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === activeTab));
+  }
+
   function updateTabCounts() {
     $("#cnt-flashcards").textContent = DATA.flashcards.filter((c) =>
       matchesFilter(c, [c.cp, c.tag, c.frontTitle, c.frontQ, c.name, ...c.sections.map((s) => s.text)])
     ).length;
-    $("#cnt-matrices").textContent = getFilteredMatrices().length;
-    $("#cnt-compare").textContent = getFilteredCompares().length;
-    $("#cnt-drills").textContent = getFilteredDrills().length;
-    $("#cnt-traps").textContent = getFilteredTraps().length;
-    $("#cnt-upgrades").textContent = getFilteredUpgrades().length;
-    $("#cnt-workouts").textContent = getFilteredWorkouts().length;
+    const skillsTotal = SKILLS_MODES.reduce((sum, s) => sum + s.countFn(), 0);
+    const skEl = $("#cnt-skills");
+    if (skEl) skEl.textContent = skillsTotal;
     const scEl = $("#cnt-scanner");
     if (scEl) scEl.textContent = getFilteredIssues().length;
     const mpEl = $("#cnt-maps");
@@ -1239,7 +1255,7 @@
         state.mode = "flashcards";
         state.fcIndex = 0;
         state.fcFlipped = false;
-        $$(".mode-tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === "flashcards"));
+        syncActiveModeTab();
         renderCpRail();
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1516,7 +1532,52 @@
       }
     }
     state.mode = "notes";
-    $$(".mode-tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === "notes"));
+    syncActiveModeTab();
+  }
+
+  function handleRouteHash() {
+    const raw = (window.location.hash || "").replace(/^#/, "").trim();
+    if (!raw) return;
+    const parts = raw.split("/").filter(Boolean);
+    const root = (parts[0] || "").toLowerCase();
+
+    if (root === "notes") {
+      handleNotesHash();
+      return;
+    }
+
+    if (root === "mc") {
+      state.mode = "mc";
+      state.mcView = "round";
+      const validTopics = MC_TOPIC_DEFS.map((t) => t.code);
+      const reqTopic = parts[1] ? parts[1].toUpperCase() : null;
+      if (reqTopic && validTopics.includes(reqTopic)) {
+        state.mcTopic = reqTopic;
+        state.cp = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(reqTopic) ? reqTopic : "ALL";
+        renderCpRail();
+      }
+      syncActiveModeTab();
+      if (mcBank.loaded) {
+        startMcRound();
+      } else if (!mcBank.loading) {
+        loadMcBank();
+      }
+      return;
+    }
+
+    if (root === "skills") {
+      const sub = (parts[1] || "").toLowerCase();
+      const target = isSkillsMode(sub) ? sub : (state.lastSkillMode || "matrices");
+      state.mode = target;
+      state.lastSkillMode = target;
+      syncActiveModeTab();
+      return;
+    }
+
+    if (["maps", "scanner", "flashcards"].includes(root)) {
+      state.mode = root;
+      syncActiveModeTab();
+    }
   }
 
   function openLightbox(imgEl) {
@@ -1759,7 +1820,7 @@
             state.activeMapId = btn.dataset.openMap;
             state.cp = targetMap ? targetMap.cp : "ALL";
             state.mode = "maps";
-            $$(".mode-tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === "maps"));
+            syncActiveModeTab();
             renderCpRail();
             render();
             window.scrollTo({ top: 0, behavior: "smooth" });
@@ -2464,18 +2525,56 @@
     });
   }
 
+  // ==================== VIEW: EXAM SKILLS (GROUPED) ====================
+  function renderSkillsView(stage) {
+    const subId = isSkillsMode(state.mode) ? state.mode : (state.lastSkillMode || "matrices");
+    state.mode = subId;
+    state.lastSkillMode = subId;
+
+    const pillsHtml = SKILLS_MODES.map((s) => {
+      const isAct = s.id === subId;
+      const cnt = s.countFn();
+      return `
+        <button class="skills-subtab ${isAct ? "active" : ""}" data-skill-mode="${esc(s.id)}" type="button">
+          <span>${esc(s.label)}</span>
+          <span class="skills-subcount">${cnt}</span>
+        </button>
+      `;
+    }).join("");
+
+    stage.innerHTML = `
+      <div class="skills-subnav" role="tablist" aria-label="Exam Skills modes">${pillsHtml}</div>
+      <div id="skillsStageBody"></div>
+    `;
+
+    stage.querySelectorAll(".skills-subtab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextId = btn.dataset.skillMode;
+        if (!isSkillsMode(nextId)) return;
+        state.mode = nextId;
+        state.lastSkillMode = nextId;
+        window.history.replaceState(null, "", `#skills/${nextId}`);
+        render();
+      });
+    });
+
+    const body = $("#skillsStageBody");
+    if (subId === "matrices") renderMatrices(body);
+    else if (subId === "compare") renderCompare(body);
+    else if (subId === "drills") renderDrills(body);
+    else if (subId === "traps") renderTraps(body);
+    else if (subId === "upgrades") renderUpgrades(body);
+    else if (subId === "workouts") renderWorkouts(body);
+  }
+
   // ==================== MAIN RENDER ====================
   function render() {
+    syncActiveModeTab();
     updateTabCounts();
     updateMasteryRing();
     const stage = $("#mainStage");
     if (state.mode === "flashcards") renderFlashcards(stage);
-    else if (state.mode === "matrices") renderMatrices(stage);
-    else if (state.mode === "compare") renderCompare(stage);
-    else if (state.mode === "drills") renderDrills(stage);
-    else if (state.mode === "traps") renderTraps(stage);
-    else if (state.mode === "upgrades") renderUpgrades(stage);
-    else if (state.mode === "workouts") renderWorkouts(stage);
+    else if (isSkillsMode(state.mode)) renderSkillsView(stage);
     else if (state.mode === "scanner") renderScanner(stage);
     else if (state.mode === "maps") renderMaps(stage);
     else if (state.mode === "notes") renderNotes(stage);
@@ -2512,7 +2611,7 @@
       if (e.key === "Escape") closeLightbox();
     });
     window.addEventListener("hashchange", () => {
-      handleNotesHash();
+      handleRouteHash();
       render();
     });
 
@@ -2533,9 +2632,13 @@
 
     $$(".mode-tab").forEach((btn) => {
       btn.addEventListener("click", () => {
-        $$(".mode-tab").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        state.mode = btn.dataset.mode;
+        const picked = btn.dataset.mode;
+        if (picked === "skills") {
+          state.mode = state.lastSkillMode || "matrices";
+        } else {
+          state.mode = picked;
+        }
+        syncActiveModeTab();
         if (state.mode === "mc") {
           const prevTopic = state.mcTopic;
           if (!["EP1", "MAP"].includes(state.mcTopic) || state.cp !== "ALL") {
@@ -2547,6 +2650,15 @@
             startMcRound();
           }
         }
+        const nextHash =
+          state.mode === "mc"
+            ? (state.mcTopic && state.mcTopic !== "ALL" ? `#mc/${state.mcTopic}` : "#mc")
+            : state.mode === "notes"
+              ? (state.activeNoteId ? `#notes/${state.activeNoteId}` : "#notes")
+              : isSkillsMode(state.mode)
+                ? `#skills/${state.mode}`
+                : `#${state.mode}`;
+        window.history.replaceState(null, "", nextHash);
         render();
       });
     });
@@ -2648,6 +2760,21 @@
       }
     });
 
+    $$(".booklet-switch, .mode-nav, .cp-rail-inner").forEach((el) => {
+      el.addEventListener(
+        "wheel",
+        (e) => {
+          if (el.scrollWidth <= el.clientWidth) return;
+          if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+            el.scrollLeft += e.deltaY;
+            e.preventDefault();
+          }
+        },
+        { passive: false }
+      );
+    });
+
+    handleRouteHash();
     render();
   }
 
