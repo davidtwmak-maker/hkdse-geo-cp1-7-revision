@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>F6 HKDSE Geography — CP1–CP7 Interactive Revision Hub</title>
-  <meta name="description" content="Interactive HKDSE Geography CP1–CP7 online revision hub for Po Leung Kuk Ngan Po Ling College: 112 flashcards, 14 reference matrices, 48 compare pairs, 32 case drills, 28 exam traps, 12 answer upgrades & 8 timed exam workouts." />
+  <title>F6 HKDSE Geography — CP1–7 &amp; EP1–2 Interactive Revision Hub</title>
+  <meta name="description" content="Interactive HKDSE Geography CP1–CP7 & EP1–EP2 online revision hub for Po Leung Kuk Ngan Po Ling College: 144 flashcards, 18 reference matrices, 64 compare pairs, 44 case drills, 40 exam traps, 20 answer upgrades, 12 timed workouts, 68 photo identification cards & 132 illustrated study notes." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231b365d'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3EG%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=20261212c" />
+  <link rel="stylesheet" href="styles.css?v=20261213a" />
 </head>
 <body>
   <!-- Passcode Access Gate -->
   <div id="authGate" class="auth-gate">
     <div class="auth-card">
       <div class="auth-brand">
-        <div class="brand-mark" aria-hidden="true">CP1–7</div>
+        <div class="brand-mark" aria-hidden="true">DSE</div>
         <div>
           <h1>HKDSE Geography Revision Hub</h1>
-          <p class="brand-sub">Po Leung Kuk Ngan Po Ling College &middot; F6 Compulsory Parts 1–7</p>
+          <p class="brand-sub">Po Leung Kuk Ngan Po Ling College &middot; F6 Paper 1 (CP1–7) &amp; Paper 2 (EP1–2)</p>
         </div>
       </div>
 
@@ -45,10 +45,10 @@
     <header class="masthead">
       <div class="masthead-inner">
         <div class="brand">
-          <div class="brand-mark" aria-hidden="true">CP1–7</div>
+          <div class="brand-mark" aria-hidden="true">DSE</div>
           <div>
             <h1>HKDSE Geography Revision Hub</h1>
-            <p class="brand-sub">Po Leung Kuk Ngan Po Ling College &middot; F6 Compulsory Parts 1–7</p>
+            <p class="brand-sub">Po Leung Kuk Ngan Po Ling College &middot; F6 Paper 1 (CP1–7) &amp; Paper 2 (EP1–2)</p>
           </div>
         </div>
 
@@ -58,7 +58,7 @@
               <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/>
               <path d="M13.6 13.6L17.5 17.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
             </svg>
-            <input id="globalSearch" type="search" placeholder="Search concepts, measures, cases (e.g. mafic, salinisation, sponge city)..." aria-label="Search revision content" />
+            <input id="globalSearch" type="search" placeholder="Search concepts, measures, cases (e.g. sheeting, typhoon, salinisation)..." aria-label="Search revision content" />
             <button id="clearSearch" class="clear-btn hidden" type="button" aria-label="Clear search">&times;</button>
           </div>
 
@@ -97,19 +97,19 @@
           </div>
 
           <nav class="mode-nav" aria-label="Study mode">
-            <button class="mode-tab active" data-mode="flashcards">Flashcards <span class="tab-count" id="cnt-flashcards">112</span></button>
+            <button class="mode-tab active" data-mode="flashcards">Flashcards <span class="tab-count" id="cnt-flashcards">144</span></button>
             <button class="mode-tab mode-tab-mc" data-mode="mc">MC Drilling <span class="tab-count" id="cnt-mc">1018</span></button>
             <button class="mode-tab mode-tab-notes" data-mode="notes">Study Notes <span class="tab-count" id="cnt-notes">0</span></button>
             <button class="mode-tab mode-tab-maps" data-mode="maps">GIS Maps <span class="tab-count" id="cnt-maps">5</span></button>
             <button class="mode-tab mode-tab-scanner" data-mode="scanner">Issue Scanner <span class="tab-count" id="cnt-scanner">0</span></button>
-            <button class="mode-tab mode-tab-skills" data-mode="skills">Exam Skills <span class="tab-count" id="cnt-skills">142</span></button>
+            <button class="mode-tab mode-tab-skills" data-mode="skills">Exam Skills <span class="tab-count" id="cnt-skills">266</span></button>
           </nav>
         </div>
       </div>
 
-      <!-- CP1–CP7 Filter Rail -->
+      <!-- CP1–7 & EP1–2 Filter Rail -->
       <div class="cp-rail">
-        <div class="cp-rail-inner" id="cpFilterBar" role="group" aria-label="Filter by topic CP1 to CP7"></div>
+        <div class="cp-rail-inner" id="cpFilterBar" role="group" aria-label="Filter by topic CP1 to CP7 and EP1 to EP2"></div>
       </div>
     </header>
 
@@ -121,7 +121,7 @@
     <!-- Footer -->
     <footer class="site-footer">
       <div class="footer-inner">
-        <span>F6 HKDSE Geography &middot; CP1–CP7 Core Concepts &amp; Evaluation of Measures</span>
+        <span>F6 HKDSE Geography &middot; CP1–7 &amp; EP1–2 Core Concepts &amp; Evaluation of Measures</span>
         <span>Progress saves automatically in your browser &middot; Keyboard: <kbd>Space</kbd> Flip &middot; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> Prev/Next</span>
       </div>
     </footer>
@@ -131,7 +131,7 @@
   <div id="progressModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="progressModalTitle">
     <div class="modal-card">
       <div class="modal-header">
-        <h2 id="progressModalTitle">Your CP1–CP7 Revision Progress</h2>
+        <h2 id="progressModalTitle">Your CP1–7 &amp; EP1–2 Revision Progress</h2>
         <button id="closeProgressModal" class="icon-btn" type="button" aria-label="Close">&times;</button>
       </div>
       <div id="progressModalBody" class="modal-body"></div>
@@ -181,7 +181,7 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261212c"></script>
+  <script src="app.js?v=20261213a"></script>
   <script src="gate.js"></script>
 </body>
 </html>
