@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W50
-*Auto-generated on 2026-12-12 20:23 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-13 18:06 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
