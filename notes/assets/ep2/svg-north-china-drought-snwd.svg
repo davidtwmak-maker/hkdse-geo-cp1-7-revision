@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="North China Drought &amp; South–North Water Diversion Evaluation">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#15803d"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b45309"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/></marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0369a1"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">North China Drought &amp; South–North Water Diversion Evaluation</text>
+  <text x="28" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Physical monsoon variability × human demand, the 3 Yangtze–Huang He routes, and supply vs demand strategy</text>
+  <line x1="28" y1="64" x2="932" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="28" y="78" width="535" height="392" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="46" y="102" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1b365d">A. South-North Water Diversion (3 Routes Addressing N China Deficit)</text>
+  <rect x="46" y="114" width="498" height="116" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="62" y="134" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#92400e">NORTH CHINA PLAIN (Huang He Basin) — ACUTE WATER DEFICIT</text>
+  <text x="62" y="152" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* ~45% of China's farmland &amp; Beijing/Tianjin megacities share &lt;20% water</text>
+  <text x="62" y="169" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Variable/late monsoon rain + high spring evaporation during wheat growth</text>
+  <text x="62" y="186" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#b91c1c">* Human overuse, river pollution &amp; falling groundwater tables -&gt; subsidence</text>
+  <circle cx="320" cy="210" r="5" fill="#b91c1c"/>
+  <text x="330" y="214" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Beijing / Tianjin (Destination)</text>
+  <rect x="46" y="326" width="498" height="128" rx="8" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.2"/>
+  <text x="62" y="348" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#166534">CHANG JIANG (YANGTZE BASIN) — WATER SURPLUS SOURCE</text>
+  <text x="62" y="368" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Long summer monsoon (~1,000+ mm/yr) supplies massive river discharge</text>
+  <text x="62" y="386" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Danjiangkou Reservoir (Han River tributary) feeds Middle Route gravity flow</text>
+  <text x="62" y="404" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* East Route pumps from lower Yangtze (Jiangsu) along Grand Canal northwards</text>
+  <text x="62" y="422" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#475569">* West Route (planned): Upper Yangtze rivers -&gt; Upper Huang He (alpine plateau)</text>
+  <line x1="128" y1="326" x2="128" y2="300" stroke="#6d28d9" stroke-width="2.8" stroke-dasharray="5,3" marker-end="url(#arr-purple)"/>
+  <line x1="289" y1="326" x2="289" y2="300" stroke="#0284c7" stroke-width="3.0" marker-end="url(#arr-blue)"/>
+  <line x1="455" y1="326" x2="455" y2="300" stroke="#0f766e" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <line x1="128" y1="254" x2="152" y2="232" stroke="#6d28d9" stroke-width="2.8" stroke-dasharray="5,3" marker-end="url(#arr-purple)"/>
+  <line x1="289" y1="254" x2="306" y2="232" stroke="#0284c7" stroke-width="3.0" marker-end="url(#arr-blue)"/>
+  <line x1="455" y1="254" x2="348" y2="232" stroke="#0f766e" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <rect x="52" y="254" width="152" height="44" rx="6" fill="#ffffff" stroke="#6d28d9" stroke-width="1.2"/>
+  <text x="128" y="273" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#6d28d9">WEST ROUTE (Planned)</text>
+  <text x="128" y="289" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" fill="#475569">High plateau, eco/quake risk</text>
+  <rect x="212" y="254" width="154" height="44" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="289" y="273" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">MIDDLE ROUTE (2014)</text>
+  <text x="289" y="289" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" fill="#475569">Gravity flow -&gt; Beijing</text>
+  <rect x="374" y="254" width="162" height="44" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="455" y="273" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">EAST ROUTE (2013)</text>
+  <text x="455" y="289" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" fill="#475569">Grand Canal (pumped, polluted)</text>
+  <rect x="580" y="78" width="352" height="392" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="596" y="102" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#b91c1c">B. Paper 2 Evaluation: Supply vs Demand</text>
+  <rect x="596" y="118" width="320" height="94" rx="8" fill="#ecfdf5" stroke="#86efac" stroke-width="1.2"/>
+  <text x="610" y="138" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#166534">Effectiveness (Strengths):</text>
+  <text x="610" y="156" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">+ Relieves urban/farm shortage (&gt;100M people)</text>
+  <text x="610" y="174" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">+ Curbs North China groundwater pumping &amp;</text>
+  <text x="620" y="189" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">slows land subsidence in Beijing/Tianjin</text>
+  <text x="610" y="204" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">+ Boosts river ecology along canals</text>
+  <rect x="596" y="222" width="320" height="114" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="610" y="242" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">Limitations &amp; Determining Factors:</text>
+  <text x="610" y="260" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">- Huge cost (&gt;500B RMB) &amp; resettled &gt;300,000</text>
+  <text x="610" y="278" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">- High canal evaporation &amp; East-route pollution</text>
+  <text x="610" y="296" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">- Reduces Yangtze dry-season downstream flow</text>
+  <text x="610" y="314" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#b91c1c">- Factor: Doesn't curb wasteful demand on</text>
+  <text x="620" y="329" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#991b1b">its own without conservation &amp; cleanup!</text>
+  <rect x="596" y="346" width="320" height="110" rx="8" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="610" y="366" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">Essential Complementary Demand Measures:</text>
+  <text x="610" y="384" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Precise drip irrigation (cuts farm waste)</text>
+  <text x="610" y="402" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Tiered water pricing &amp; strict quota rules</text>
+  <text x="610" y="420" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Industrial recycling + wastewater treatment</text>
+  <text x="610" y="438" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Drought-tolerant crops (vs water-heavy rice)</text>
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">HKDSE Geography EP2 Unit 3.2: North China Droughts &amp; Water Resource Management</text>
+</svg>

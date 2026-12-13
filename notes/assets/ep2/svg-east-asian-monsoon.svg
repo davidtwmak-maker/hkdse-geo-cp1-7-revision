@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="East Asian Monsoon Reversal &amp; Hong Kong's Four Seasons">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#15803d"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b45309"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/></marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#16a34a"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">East Asian Monsoon Reversal &amp; Hong Kong's Four Seasons</text>
+  <text x="28" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Differential land-sea heating + NH Coriolis deflection reversing winds from winter NE to summer SE/SW</text>
+  <line x1="28" y1="64" x2="932" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="28" y="78" width="438" height="392" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="46" y="104" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1e40af">A. JANUARY: East Asian Winter Monsoon (Nov - Feb)</text>
+  <rect x="95" y="126" width="285" height="76" rx="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="237" y="154" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#1e3a8a">SIBERIAN THERMAL HIGH (&gt;1040 hPa)</text>
+  <text x="237" y="174" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e40af">Land has LOW specific heat capacity -&gt; cools fast!</text>
+  <text x="237" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">Dense cold dry sinking air</text>
+  <path d="M 225 204 Q 248 256, 200 295" fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arr-blue)"/>
+  <path d="M 310 198 Q 345 245, 315 288" fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arr-blue)"/>
+  <text x="354" y="240" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">Coriolis turns</text>
+  <text x="354" y="255" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">RIGHT in NH!</text>
+  <rect x="295" y="294" width="150" height="44" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="370" y="314" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#0369a1">Warmer Pacific LOW</text>
+  <text x="370" y="330" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">(sea retains heat)</text>
+  <circle cx="195" cy="306" r="6" fill="#b91c1c"/>
+  <text x="145" y="310" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Hong Kong</text>
+  <rect x="46" y="352" width="402" height="102" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="60" y="374" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1e40af">Offshore NE / NW Monsoon Effects on HK:</text>
+  <text x="60" y="394" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* Blows land -&gt; sea (cold, dry continental polar air)</text>
+  <text x="60" y="412" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* HK Winter (Dec-Feb): cool (~16 C), sunny, low RH</text>
+  <text x="60" y="430" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* Spring (Mar-Apr): cold NE air meets warm maritime air</text>
+  <text x="68" y="445" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" fill="#0369a1">-&gt; coastal advection fog, drizzle &amp; frontal rain!</text>
+  <rect x="494" y="78" width="438" height="392" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="512" y="104" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#166534">B. JULY: East Asian Summer Monsoon (May - Sep)</text>
+  <rect x="560" y="126" width="285" height="76" rx="22" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="702" y="154" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#991b1b">ASIAN INTERIOR THERMAL LOW (~998 hPa)</text>
+  <text x="702" y="174" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#b91c1c">Land heats intensely -&gt; warm air rises &amp; expands!</text>
+  <text x="702" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">Plus ITCZ shifts North toward S China</text>
+  <path d="M 790 296 Q 765 250, 720 206" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#arr-green)"/>
+  <path d="M 600 302 Q 625 255, 656 206" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#arr-green)"/>
+  <text x="786" y="248" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#15803d">SE Monsoon</text>
+  <text x="518" y="252" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#15803d">SW Monsoon</text>
+  <rect x="755" y="294" width="156" height="44" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <text x="833" y="314" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#166534">Cooler Pacific HIGH</text>
+  <text x="833" y="330" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="400" fill="#475569">(~1024 hPa onshore)</text>
+  <circle cx="640" cy="296" r="6" fill="#b91c1c"/>
+  <text x="640" y="318" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Hong Kong</text>
+  <rect x="512" y="352" width="402" height="102" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="526" y="374" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#166534">Onshore SE / SW Monsoon Effects on HK:</text>
+  <text x="526" y="394" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* Blows warm tropical sea -&gt; land (humid, unstable)</text>
+  <text x="526" y="412" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">* HK Summer (May-Sep): hot (28-29 C), ~80% of 2,400 mm</text>
+  <text x="526" y="430" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">  rain (monsoon + troughs + convection + typhoons)</text>
+  <text x="526" y="446" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" fill="#15803d">* Autumn (Oct-Nov): summer retreats -&gt; crisp, bright skies</text>
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">HKDSE Geography EP2 Unit 2.1: Monsoon System &amp; HK Seasonal Climate</text>
+</svg>

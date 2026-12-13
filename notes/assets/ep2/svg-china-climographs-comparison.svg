@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="China Climate Gradients: Hong Kong vs. Qingdao vs. Urumqi">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#15803d"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b45309"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/></marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0369a1"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">China Climate Gradients: Hong Kong vs. Qingdao vs. Urumqi</text>
+  <text x="28" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Scaled monthly temperature &amp; rainfall climographs governed by Latitude, Continentality, Monsoon &amp; Relief</text>
+  <line x1="28" y1="64" x2="932" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="28" y="78" width="286" height="268" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="171" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#0369a1">Hong Kong (S Coast)</text>
+  <text x="171" y="115" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.2" font-weight="600" fill="#475569">22 deg N  |  Subtropical Monsoon</text>
+  <rect x="62" y="124" width="216" height="168" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="62" y1="230.9" x2="278" y2="230.9" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="58" y="295.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">-20</text>
+  <text x="58" y="233.9090909090909" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">0</text>
+  <text x="58" y="172.8181818181818" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">20</text>
+  <text x="58" y="127.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">35</text>
+  <text x="282" y="295.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">0</text>
+  <text x="282" y="220.33333333333331" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">200</text>
+  <text x="282" y="145.66666666666666" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">400</text>
+  <text x="40" y="134" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#b91c1c">C</text>
+  <text x="282" y="134" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#0284c7">mm</text>
+  <rect x="66" y="279.7" width="10" height="12.3" fill="#38bdf8" opacity="0.82"/>
+  <text x="71" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="84" y="274.1" width="10" height="17.9" fill="#38bdf8" opacity="0.82"/>
+  <text x="89" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">F</text>
+  <rect x="102" y="261.4" width="10" height="30.6" fill="#38bdf8" opacity="0.82"/>
+  <text x="107" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">M</text>
+  <rect x="120" y="227.8" width="10" height="64.2" fill="#38bdf8" opacity="0.82"/>
+  <text x="125" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">A</text>
+  <rect x="138" y="178.1" width="10" height="113.9" fill="#38bdf8" opacity="0.82"/>
+  <text x="143" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">M</text>
+  <rect x="156" y="121.8" width="10" height="170.2" fill="#38bdf8" opacity="0.82"/>
+  <text x="161" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="174" y="151.6" width="10" height="140.4" fill="#38bdf8" opacity="0.82"/>
+  <text x="179" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="192" y="130.7" width="10" height="161.3" fill="#38bdf8" opacity="0.82"/>
+  <text x="197" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">A</text>
+  <rect x="210" y="169.9" width="10" height="122.1" fill="#38bdf8" opacity="0.82"/>
+  <text x="215" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">S</text>
+  <rect x="228" y="254.3" width="10" height="37.7" fill="#38bdf8" opacity="0.82"/>
+  <text x="233" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">O</text>
+  <rect x="246" y="277.8" width="10" height="14.2" fill="#38bdf8" opacity="0.82"/>
+  <text x="251" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">N</text>
+  <rect x="264" y="281.9" width="10" height="10.1" fill="#38bdf8" opacity="0.82"/>
+  <text x="269" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">D</text>
+  <polyline points="71,182.0 89,179.0 107,172.9 125,163.7 143,151.5 161,145.4 179,142.3 197,142.3 215,145.4 233,154.5 251,163.7 269,175.9" fill="none" stroke="#dc2626" stroke-width="2.3"/>
+  <circle cx="71" cy="182.0" r="2.5" fill="#dc2626"/>
+  <circle cx="89" cy="179.0" r="2.5" fill="#dc2626"/>
+  <circle cx="107" cy="172.9" r="2.5" fill="#dc2626"/>
+  <circle cx="125" cy="163.7" r="2.5" fill="#dc2626"/>
+  <circle cx="143" cy="151.5" r="2.5" fill="#dc2626"/>
+  <circle cx="161" cy="145.4" r="2.5" fill="#dc2626"/>
+  <circle cx="179" cy="142.3" r="2.5" fill="#dc2626"/>
+  <circle cx="197" cy="142.3" r="2.5" fill="#dc2626"/>
+  <circle cx="215" cy="145.4" r="2.5" fill="#dc2626"/>
+  <circle cx="233" cy="154.5" r="2.5" fill="#dc2626"/>
+  <circle cx="251" cy="163.7" r="2.5" fill="#dc2626"/>
+  <circle cx="269" cy="175.9" r="2.5" fill="#dc2626"/>
+  <text x="171" y="322" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#1e293b">Mean Range: 13 C | Rain: ~2397 mm</text>
+  <rect x="337" y="78" width="286" height="268" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="480" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#15803d">Qingdao (E Coast)</text>
+  <text x="480" y="115" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.2" font-weight="600" fill="#475569">36 deg N  |  Temperate Monsoon</text>
+  <rect x="371" y="124" width="216" height="168" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="371" y1="230.9" x2="587" y2="230.9" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="367" y="295.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">-20</text>
+  <text x="367" y="233.9090909090909" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">0</text>
+  <text x="367" y="172.8181818181818" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">20</text>
+  <text x="367" y="127.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">35</text>
+  <text x="591" y="295.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">0</text>
+  <text x="591" y="220.33333333333331" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">200</text>
+  <text x="591" y="145.66666666666666" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">400</text>
+  <text x="349" y="134" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#b91c1c">C</text>
+  <text x="591" y="134" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#0284c7">mm</text>
+  <rect x="375" y="287.9" width="10" height="4.1" fill="#38bdf8" opacity="0.82"/>
+  <text x="380" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="393" y="287.5" width="10" height="4.5" fill="#38bdf8" opacity="0.82"/>
+  <text x="398" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">F</text>
+  <rect x="411" y="283.8" width="10" height="8.2" fill="#38bdf8" opacity="0.82"/>
+  <text x="416" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">M</text>
+  <rect x="429" y="279.3" width="10" height="12.7" fill="#38bdf8" opacity="0.82"/>
+  <text x="434" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">A</text>
+  <rect x="447" y="273.7" width="10" height="18.3" fill="#38bdf8" opacity="0.82"/>
+  <text x="452" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">M</text>
+  <rect x="465" y="262.9" width="10" height="29.1" fill="#38bdf8" opacity="0.82"/>
+  <text x="470" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="483" y="236.7" width="10" height="55.3" fill="#38bdf8" opacity="0.82"/>
+  <text x="488" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="501" y="235.6" width="10" height="56.4" fill="#38bdf8" opacity="0.82"/>
+  <text x="506" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">A</text>
+  <rect x="519" y="262.1" width="10" height="29.9" fill="#38bdf8" opacity="0.82"/>
+  <text x="524" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">S</text>
+  <rect x="537" y="277.4" width="10" height="14.6" fill="#38bdf8" opacity="0.82"/>
+  <text x="542" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">O</text>
+  <rect x="555" y="283.0" width="10" height="9.0" fill="#38bdf8" opacity="0.82"/>
+  <text x="560" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">N</text>
+  <rect x="573" y="287.5" width="10" height="4.5" fill="#38bdf8" opacity="0.82"/>
+  <text x="578" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">D</text>
+  <polyline points="380,230.9 398,227.9 416,212.6 434,197.3 452,182.0 470,166.8 488,154.5 506,151.5 524,163.7 542,182.0 560,203.4 578,224.8" fill="none" stroke="#dc2626" stroke-width="2.3"/>
+  <circle cx="380" cy="230.9" r="2.5" fill="#dc2626"/>
+  <circle cx="398" cy="227.9" r="2.5" fill="#dc2626"/>
+  <circle cx="416" cy="212.6" r="2.5" fill="#dc2626"/>
+  <circle cx="434" cy="197.3" r="2.5" fill="#dc2626"/>
+  <circle cx="452" cy="182.0" r="2.5" fill="#dc2626"/>
+  <circle cx="470" cy="166.8" r="2.5" fill="#dc2626"/>
+  <circle cx="488" cy="154.5" r="2.5" fill="#dc2626"/>
+  <circle cx="506" cy="151.5" r="2.5" fill="#dc2626"/>
+  <circle cx="524" cy="163.7" r="2.5" fill="#dc2626"/>
+  <circle cx="542" cy="182.0" r="2.5" fill="#dc2626"/>
+  <circle cx="560" cy="203.4" r="2.5" fill="#dc2626"/>
+  <circle cx="578" cy="224.8" r="2.5" fill="#dc2626"/>
+  <text x="480" y="322" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#1e293b">Mean Range: 26 C | Rain: ~660 mm</text>
+  <rect x="646" y="78" width="286" height="268" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="789" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#b45309">Urumqi (NW Inland)</text>
+  <text x="789" y="115" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.2" font-weight="600" fill="#475569">44 deg N  |  Temperate Continental/Arid</text>
+  <rect x="680" y="124" width="216" height="168" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="680" y1="230.9" x2="896" y2="230.9" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="676" y="295.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">-20</text>
+  <text x="676" y="233.9090909090909" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">0</text>
+  <text x="676" y="172.8181818181818" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">20</text>
+  <text x="676" y="127.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#b91c1c">35</text>
+  <text x="900" y="295.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">0</text>
+  <text x="900" y="220.33333333333331" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">200</text>
+  <text x="900" y="145.66666666666666" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#0284c7">400</text>
+  <text x="658" y="134" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#b91c1c">C</text>
+  <text x="900" y="134" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#0284c7">mm</text>
+  <rect x="684" y="288.3" width="10" height="3.7" fill="#38bdf8" opacity="0.82"/>
+  <text x="689" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="702" y="288.3" width="10" height="3.7" fill="#38bdf8" opacity="0.82"/>
+  <text x="707" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">F</text>
+  <rect x="720" y="285.3" width="10" height="6.7" fill="#38bdf8" opacity="0.82"/>
+  <text x="725" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">M</text>
+  <rect x="738" y="280.8" width="10" height="11.2" fill="#38bdf8" opacity="0.82"/>
+  <text x="743" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">A</text>
+  <rect x="756" y="279.3" width="10" height="12.7" fill="#38bdf8" opacity="0.82"/>
+  <text x="761" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">M</text>
+  <rect x="774" y="278.6" width="10" height="13.4" fill="#38bdf8" opacity="0.82"/>
+  <text x="779" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="792" y="281.9" width="10" height="10.1" fill="#38bdf8" opacity="0.82"/>
+  <text x="797" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">J</text>
+  <rect x="810" y="283.4" width="10" height="8.6" fill="#38bdf8" opacity="0.82"/>
+  <text x="815" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">A</text>
+  <rect x="828" y="283.0" width="10" height="9.0" fill="#38bdf8" opacity="0.82"/>
+  <text x="833" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">S</text>
+  <rect x="846" y="283.0" width="10" height="9.0" fill="#38bdf8" opacity="0.82"/>
+  <text x="851" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">O</text>
+  <rect x="864" y="285.7" width="10" height="6.3" fill="#38bdf8" opacity="0.82"/>
+  <text x="869" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">N</text>
+  <rect x="882" y="287.5" width="10" height="4.5" fill="#38bdf8" opacity="0.82"/>
+  <text x="887" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="600" fill="#475569">D</text>
+  <polyline points="689,270.6 707,261.5 725,234.0 743,200.4 761,179.0 779,163.7 797,157.6 815,160.7 833,179.0 851,206.5 869,237.0 887,261.5" fill="none" stroke="#dc2626" stroke-width="2.3"/>
+  <circle cx="689" cy="270.6" r="2.5" fill="#dc2626"/>
+  <circle cx="707" cy="261.5" r="2.5" fill="#dc2626"/>
+  <circle cx="725" cy="234.0" r="2.5" fill="#dc2626"/>
+  <circle cx="743" cy="200.4" r="2.5" fill="#dc2626"/>
+  <circle cx="761" cy="179.0" r="2.5" fill="#dc2626"/>
+  <circle cx="779" cy="163.7" r="2.5" fill="#dc2626"/>
+  <circle cx="797" cy="157.6" r="2.5" fill="#dc2626"/>
+  <circle cx="815" cy="160.7" r="2.5" fill="#dc2626"/>
+  <circle cx="833" cy="179.0" r="2.5" fill="#dc2626"/>
+  <circle cx="851" cy="206.5" r="2.5" fill="#dc2626"/>
+  <circle cx="869" cy="237.0" r="2.5" fill="#dc2626"/>
+  <circle cx="887" cy="261.5" r="2.5" fill="#dc2626"/>
+  <text x="789" y="322" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#1e293b">Mean Range: 37 C | Rain: ~265 mm</text>
+  <rect x="28" y="358" width="904" height="112" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="46" y="380" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#1b365d">4 Essay Factors Explaining HK -&gt; Qingdao -&gt; Urumqi Climographs:</text>
+  <text x="46" y="401" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">1. LATITUDE (S -&gt; N winter drop): HK 16 C -&gt; Qingdao 0 C -&gt; Urumqi -13 C (lower sun angle + shorter daylight + near Siberian High).</text>
+  <text x="46" y="419" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">2. DISTANCE FROM SEA (Continentality): Land heats &amp; cools fast -&gt; Urumqi has HOT summer (24 C) + FREEZING winter (-13 C) = 37 C range &amp; &lt;300 mm!</text>
+  <text x="46" y="437" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#1e293b">3. MONSOON (SE -&gt; NW rain drop): Moist summer monsoon drops 2,400 mm in HK &amp; 660 mm in Qingdao, losing moisture long before inland Urumqi.</text>
+  <text x="46" y="455" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#0369a1">4. RELIEF BARRIERS: High Tibetan Plateau, Tianshan &amp; Qinling block moist summer winds (NW rain shadow) and shelter S China from icy winter air.</text>
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">HKDSE Geography EP2 Unit 2.2: Regional Climate Variations Across China</text>
+</svg>

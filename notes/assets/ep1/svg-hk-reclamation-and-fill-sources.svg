@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="Hong Kong Reclamation Landscapes &amp; Fill Source Trade-Offs">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#15803d"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b45309"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/></marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#9a3412"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Hong Kong Reclamation Landscapes &amp; Fill Source Trade-Offs</text>
+  <text x="28" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Modifying coastlines, islands, and river valleys while balancing local rock, marine, and public fill</text>
+  <line x1="28" y1="64" x2="932" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="28" y="78" width="904" height="185" rx="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.2"/>
+  <text x="46" y="102" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#1b365d">A. How Inland Rock Extraction &amp; Coastal Reclamation Modify Hong Kong's Physical Landscape</text>
+  <polygon points="48,236 48,125 148,125 168,162 200,162 225,205 275,205 320,236" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <rect x="320" y="214" width="380" height="22" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+  <rect x="700" y="218" width="210" height="32" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="320" y="236" width="380" height="14" fill="#78716c"/>
+  <rect x="688" y="206" width="16" height="44" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="232" y="178" width="22" height="27" rx="2" fill="#64748b" stroke="#334155" stroke-width="1.2"/>
+  <rect x="365" y="180" width="26" height="34" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="405" y="170" width="32" height="44" rx="2" fill="#334155" stroke="#0f172a" stroke-width="1.2"/>
+  <rect x="450" y="186" width="44" height="28" rx="2" fill="#64748b" stroke="#334155" stroke-width="1.2"/>
+  <line x1="220" y1="146" x2="355" y2="198" stroke="#b45309" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+  <text x="100" y="146" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#92400e">Rock Quarry Cut</text>
+  <text x="100" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#78350f">(e.g. Anderson Rd)</text>
+  <text x="250" y="138" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b45309">Local Rock Fill</text>
+  <text x="505" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">Reclaimed Urban / Transport Deck</text>
+  <text x="505" y="229" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Compacted Rock + Public + Marine Fill</text>
+  <text x="696" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1e293b">Seawall</text>
+  <text x="805" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#0369a1">Victoria Harbour / Bay</text>
+  <text x="768" y="126" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">4 Reclaimed Settings in HK:</text>
+  <text x="768" y="144" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#1e293b">1. Narrow coasts (Wan Chai/Hung Hom)</text>
+  <text x="768" y="160" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#1e293b">2. Bays (Junk Bay -&gt; Tseung Kwan O)</text>
+  <text x="768" y="176" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#1e293b">3. Islands (Chek Lap Kok/Cheung Chau)</text>
+  <text x="768" y="192" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#1e293b">4. River/floodplain (Shing Mun/Yuen Long)</text>
+  <rect x="28" y="276" width="290" height="192" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="44" y="300" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#92400e">1. Local Rock Fill (Crushed Granite)</text>
+  <text x="44" y="322" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#166534">+ Low transport cost (close to city)</text>
+  <text x="44" y="340" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#166534">+ Abundant weathered HK granite</text>
+  <text x="44" y="358" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#166534">+ Creates flat site (Anderson Rd)</text>
+  <text x="44" y="376" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#166534">+ Less marine mud turbidity &amp; pollutants</text>
+  <text x="44" y="398" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- Quarrying steepens cuts -&gt; Shear Stress</text>
+  <text x="44" y="416" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- Deforestation &amp; habitat loss (quarry)</text>
+  <text x="44" y="434" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" fill="#475569">Rule: Site at low eco-value (Chi Ma Wan)</text>
+  <text x="44" y="452" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">Reclaim impact: Loss of natural shoreline</text>
+  <rect x="335" y="276" width="290" height="192" rx="10" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="351" y="300" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">2. Marine Fill (Seabed Sand Dredging)</text>
+  <text x="351" y="322" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#166534">+ High bearing strength &amp; clean drainage</text>
+  <text x="351" y="340" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#166534">+ Direct barge delivery to coast sites</text>
+  <text x="351" y="362" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- Dredging destroys seabed habitats</text>
+  <text x="351" y="380" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- Plumes &amp; high water turbidity</text>
+  <text x="351" y="398" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- Clogs fish gills, coral &amp; white dolphins</text>
+  <text x="351" y="416" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- High cost &amp; import restrictions outside HK</text>
+  <text x="351" y="442" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">Note: Also pair debate on coastal dumping,</text>
+  <text x="351" y="456" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">overfishing &amp; sewage vs reclamation</text>
+  <rect x="642" y="276" width="290" height="192" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.2"/>
+  <text x="658" y="300" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700" fill="#15803d">3. Public Fill (Sorted C&amp;D Waste)</text>
+  <text x="658" y="322" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#166534">+ Reuses urban demolition rubble</text>
+  <text x="658" y="340" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#166534">+ Saves landfill space &amp; quarrying cuts</text>
+  <text x="658" y="362" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- Requires sorting out wood/rebar/toxins</text>
+  <text x="658" y="380" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- Heavy-metal / contamination risks</text>
+  <text x="658" y="398" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">- Supply too unstable &amp; small for mega</text>
+  <text x="658" y="414" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="400" fill="#b91c1c">  future HK reclamation projects</text>
+  <rect x="658" y="428" width="258" height="30" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.2"/>
+  <text x="787" y="447" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#166534">Optimal Strategy: Rock + Public + Marine Mix</text>
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: Hong Kong Planning, CEDD Reclamation &amp; EP1 Essay Synthesis</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" width="960" height="515" role="img" aria-label="North China Spring Sandstorms &amp; Ecological Restoration Evaluation">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#15803d"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#b45309"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6d28d9"/></marker>
+  </defs>
+  <rect width="960" height="515" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#d97706"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">North China Spring Sandstorms &amp; Ecological Restoration Evaluation</text>
+  <text x="28" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Why sandstorms peak in March–May, how vegetation loss fuels dust, and shelterbelt limits in arid zones</text>
+  <line x1="28" y1="64" x2="932" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="28" y="78" width="438" height="392" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="46" y="102" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#92400e">A. Spring Sandstorm Chain (Peak: March - May)</text>
+  <rect x="46" y="116" width="402" height="118" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="60" y="136" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#b45309">1. Physical Drivers (Desert + Thaw + Winds):</text>
+  <text x="60" y="155" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Loose sand sources: Gobi &amp; Taklamakan deserts</text>
+  <text x="60" y="173" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Spring snow/frozen-soil thaw -&gt; dry bare loose silt</text>
+  <text x="60" y="191" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Steep PGF &amp; cold fronts bring fierce NW winds</text>
+  <text x="60" y="209" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Daytime heating creates thermal convection uplift</text>
+  <rect x="46" y="244" width="402" height="86" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="60" y="264" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">2. Human Catalysts (-&gt; Loss of Vegetation Cover):</text>
+  <text x="60" y="283" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#b91c1c">* Over-cultivation + Overgrazing + Over-cutting</text>
+  <text x="68" y="299" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#1e293b">-&gt; strips protective roots/canopy -&gt; poor soil cohesion</text>
+  <text x="60" y="317" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Groundwater depletion dries oases &amp; grasslands</text>
+  <rect x="46" y="340" width="402" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="60" y="360" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#1b365d">3. Negative Impacts (Beijing, N China &amp; Korea):</text>
+  <text x="60" y="379" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Sharp visibility drop -&gt; flight/road transport chaos</text>
+  <text x="60" y="397" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Respiratory &amp; cardiovascular diseases (PM10 dust)</text>
+  <text x="60" y="415" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Buries farmland; strips topsoil nutrients &amp; humus</text>
+  <text x="60" y="433" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#b91c1c">* Reflects sunlight -&gt; reduces crop PHOTOSYNTHESIS!</text>
+  <rect x="488" y="78" width="444" height="392" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="506" y="102" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="13.5" font-weight="700" fill="#166534">B. Shelterbelt, Grain-for-Green &amp; Evaluation</text>
+  <rect x="506" y="116" width="408" height="106" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="520" y="136" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#15803d">How Shelterbelts &amp; Grain-for-Green Work:</text>
+  <text x="520" y="155" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Three-North Shelterbelt ('Green Great Wall'): rows of</text>
+  <text x="530" y="171" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">trees raise surface roughness -&gt; slow wind velocity</text>
+  <text x="520" y="189" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Roots bind loose sand -&gt; cut erosion &amp; dust lift</text>
+  <text x="520" y="207" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Returning steep farmland to woodland/grassland</text>
+  <rect x="506" y="232" width="408" height="114" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="520" y="252" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">Key Limitations (Red-Pen Exam Scoring Factors):</text>
+  <text x="520" y="271" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#b91c1c">- DRY CLIMATE (&lt;200 mm): thirsty poplar trees die or</text>
+  <text x="530" y="287" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#991b1b">pump scarce soil moisture -&gt; worsens desert stress!</text>
+  <text x="520" y="305" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">- Low land carrying capacity + decades to mature</text>
+  <text x="520" y="323" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">- High financial cost + weak legislation enforcement</text>
+  <text x="520" y="339" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" fill="#475569">- Rural population/poverty pressures if uncompensated</text>
+  <rect x="506" y="356" width="408" height="98" rx="8" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="520" y="376" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">Sustainable Best-Practice Package (Other Measures):</text>
+  <text x="520" y="395" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Native drought-tolerant SHRUBS &amp; grass (not dense trees)</text>
+  <text x="520" y="413" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Grazing bans/rotation + ecological subsidies for herders</text>
+  <text x="520" y="431" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="400" fill="#1e293b">* Eco-tourism &amp; solar/wind power (cuts fuelwood cutting)</text>
+  <text x="520" y="447" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.8" font-weight="700" fill="#15803d">* Drip water saving + satellite early-warning forecasts</text>
+  <line x1="28" y1="483" x2="932" y2="483" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">HKDSE Geography EP2 Unit 3.3: North China Sandstorms &amp; Three-North Shelterbelt</text>
+</svg>

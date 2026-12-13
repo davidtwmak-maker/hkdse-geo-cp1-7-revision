@@ -11,11 +11,12 @@ Student-facing revision notes remade from the `MakGeography/DSE Geography` Obsid
 - **CP5 — Combating Famine**: 9 notes, 19 visual figures (`notes/modules/cp5.json`)
 - **CP6 — Disappearing Green Canopy**: 21 notes, 18 visual figures (`notes/modules/cp6.json`)
 - **CP7 — Climate Change**: 25 notes, 16 visual figures (`notes/modules/cp7.json`)
-- **EP1 — Dynamic Earth (HK)**: 14 notes, 19 visual figures (`notes/modules/ep1.json`)
+- **EP1 — Dynamic Earth (HK)**: 16 notes, 22 visual figures (`notes/modules/ep1.json`)
+- **EP2 — Weather & Climate**: 12 notes, 11 visual figures (`notes/modules/ep2.json`)
 - **MAPS_GIS — Map Reading & GIS**: 6 notes, 7 visual figures (`notes/modules/maps_gis.json`)
 - **FIELDWORK — Fieldwork & 2027 Framework**: 5 notes, 3 visual figures (`notes/modules/fieldwork.json`)
 
-**Total:** 118 study notes across 10 modules, illustrated with 181 diagrams, maps, and real-world photographs.
+**Total:** 132 study notes across 11 modules, illustrated with 195 diagrams, maps, and real-world photographs.
 
 ## Field Trip Assets (CP2 Tai Chung Hau, Sai Kung — 12 Dec 2026)
 
