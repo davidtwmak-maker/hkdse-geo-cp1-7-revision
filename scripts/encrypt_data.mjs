@@ -73,8 +73,8 @@ function validateGeoData(obj) {
   if (!obj || typeof obj !== "object") {
     throw new Error("Parsed data is not an object.");
   }
-  if (!obj.meta || !Array.isArray(obj.meta.cps) || obj.meta.cps.length !== 7) {
-    throw new Error("Invalid meta.cps (expected 7 Compulsory Parts).");
+  if (!obj.meta || !Array.isArray(obj.meta.cps) || obj.meta.cps.length < 7) {
+    throw new Error("Invalid meta.cps (expected at least 7 syllabus parts).");
   }
   if (!Array.isArray(obj.flashcards) || obj.flashcards.length === 0) {
     throw new Error("Invalid flashcards array.");

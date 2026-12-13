@@ -148,6 +148,10 @@
     return DATA.meta.cps.find((c) => c.code === code) || { code, name: code, short: code, color: "#1B365D" };
   }
 
+  function isRailCode(code) {
+    return (DATA?.meta?.cps || []).some((c) => c.code === code);
+  }
+
   function matchesFilter(item, textFields) {
     if (state.booklet !== "all" && item.booklet && item.booklet !== state.booklet) return false;
     if (state.cp !== "ALL" && item.cp && item.cp !== state.cp && item.cp !== "ALL") return false;
@@ -369,8 +373,11 @@
     if (ntEl) ntEl.textContent = getFilteredNoteCount();
     const mcEl = $("#cnt-mc");
     if (mcEl) {
+      const mcFilterTopic = state.mode === "mc"
+        ? state.mcTopic
+        : (MC_TOPIC_DEFS.some((t) => t.code === state.cp) ? state.cp : "ALL");
       mcEl.textContent = mcBank.loaded
-        ? getFilteredMcPool(state.mode === "mc" ? state.mcTopic : state.cp).length
+        ? getFilteredMcPool(mcFilterTopic).length
         : mcBank.total;
     }
   }
@@ -388,13 +395,13 @@
   function renderCpRail() {
     const bar = $("#cpFilterBar");
     const chips = [
-      `<button class="cp-chip ${state.cp === "ALL" ? "active" : ""}" data-cp="ALL">All CP1–CP7</button>`,
-      ...DATA.meta.cps.map(
-        (c) =>
-          `<button class="cp-chip ${state.cp === c.code ? "active" : ""}" data-cp="${c.code}">
+      `<button class="cp-chip ${state.cp === "ALL" ? "active" : ""}" data-cp="ALL">All Topics</button>`,
+      ...DATA.meta.cps.map((c) => {
+        const sep = c.code === "EP1" ? `<span class="cp-rail-sep" aria-hidden="true"></span>` : "";
+        return `${sep}<button class="cp-chip ${state.cp === c.code ? "active" : ""}" data-cp="${c.code}">
             <span class="cp-dot" style="background:${c.color}"></span>${c.code} &middot; ${esc(c.short)}
-          </button>`
-      ),
+          </button>`;
+      }),
     ];
     bar.innerHTML = chips.join("");
     bar.querySelectorAll(".cp-chip").forEach((btn) => {
@@ -415,7 +422,7 @@
           state.photoIdQuiz = null;
         }
         if (state.mode === "mc") {
-          state.mcTopic = state.cp === "ALL" ? "ALL" : state.cp;
+          state.mcTopic = MC_TOPIC_DEFS.some((t) => t.code === state.cp) ? state.cp : "ALL";
           state.mcView = "round";
           if (mcBank.loaded) startMcRound();
         }
@@ -598,8 +605,8 @@
     let html = `
       <div class="section-bar">
         <div>
-          <h2>CP1–CP7 Master Reference Matrices</h2>
-          <p class="section-desc">Complete one-page process chains, exam traps, merits, limitations &amp; case studies from Booklets 1 &amp; 2.</p>
+          <h2>CP1–CP7 &amp; EP1–EP2 Master Reference Matrices</h2>
+          <p class="section-desc">Complete one-page process chains, exam traps, merits, limitations &amp; case studies from Paper 1 &amp; Paper 2 (Booklets 1 &amp; 2 + Electives).</p>
         </div>
       </div>
     `;
@@ -1086,7 +1093,7 @@
       .map((cp) => {
         const cpCards = DATA.flashcards.filter((c) => c.cp === cp.code);
         const cpMastered = cpCards.filter((c) => progress.cards[c.uid] === "mastered").length;
-        const pct = Math.round((cpMastered / cpCards.length) * 100);
+        const pct = cpCards.length ? Math.round((cpMastered / cpCards.length) * 100) : 0;
         return `
           <div class="cp-stat-item">
             <div class="cp-stat-head">
@@ -1105,7 +1112,7 @@
         <div class="stat-tile"><strong style="color:var(--crimson)">${review}</strong><span>Needs Review</span></div>
         <div class="stat-tile"><strong style="color:var(--accent)">${drillsDone}/${drillsTotal}</strong><span>Drills Completed</span></div>
       </div>
-      <h3 style="margin:0 0 10px;font-size:14px;color:var(--ink-secondary)">Flashcard Mastery by Topic (Booklet 1 + Booklet 2)</h3>
+      <h3 style="margin:0 0 10px;font-size:14px;color:var(--ink-secondary)">Flashcard Mastery by Topic (CP1–CP7 + EP1–EP2)</h3>
       ${cpBars}
       <p style="margin:14px 0 0;font-size:12.5px;color:var(--ink-muted)">Getting There: ${learning} cards. Filter Flashcards by "Needs Review" before tests to focus on weak spots.</p>
     `;
@@ -1217,7 +1224,7 @@
     if (!items.length) {
       const emptyMsg = state.cp === "CP2" && state.scanRegion === "global"
         ? "CP2 only tracks Hong Kong local river &amp; coastal cases. Switch the source filter to &ldquo;All Sources&rdquo; or &ldquo;HK Local &amp; Technical&rdquo;."
-        : "Try switching to &ldquo;All Sources&rdquo;, &ldquo;All CP1–CP7&rdquo;, or lowering the star threshold.";
+        : "Try switching to &ldquo;All Sources&rdquo;, &ldquo;All Topics&rdquo;, or lowering the star threshold.";
       stage.innerHTML = html + `<div class="empty-state"><h3>No scouted issues match this filter</h3><p>${emptyMsg}</p></div>`;
       bindScannerControls();
       return;
@@ -1339,7 +1346,7 @@
         </div>
         <div class="empty-state">
           <h3>No GIS maps match the current CP filter or search</h3>
-          <p>Switch the topic rail to <strong>All CP1–CP7</strong>, <strong>CP2 · Rivers &amp; Coasts</strong>, <strong>CP5 · Farming</strong>, or <strong>CP7 · Climate</strong>, or clear your search.</p>
+          <p>Switch the topic rail to <strong>All Topics</strong>, <strong>CP2 · Rivers &amp; Coasts</strong>, <strong>CP5 · Farming</strong>, or <strong>CP7 · Climate</strong>, or clear your search.</p>
         </div>
       `;
       return;
@@ -1588,7 +1595,7 @@
       if (foundMod) {
         state.activeNoteMod = foundMod;
         state.activeNoteId = targetId;
-        if (["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(foundMod)) {
+        if (isRailCode(foundMod)) {
           state.cp = foundMod;
           renderCpRail();
         }
@@ -1616,7 +1623,7 @@
       const reqTopic = parts[1] ? parts[1].toUpperCase() : null;
       if (reqTopic && validTopics.includes(reqTopic)) {
         state.mcTopic = reqTopic;
-        state.cp = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(reqTopic) ? reqTopic : "ALL";
+        state.cp = (reqTopic === "ALL" || isRailCode(reqTopic)) ? reqTopic : "ALL";
         renderCpRail();
       }
       syncActiveModeTab();
@@ -1752,7 +1759,7 @@
       btn.addEventListener("click", () => {
         const nextMod = btn.dataset.noteMod;
         state.activeNoteMod = nextMod;
-        if (["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(nextMod)) {
+        if (isRailCode(nextMod)) {
           state.cp = nextMod;
           renderCpRail();
         }
@@ -2508,7 +2515,7 @@
       btn.addEventListener("click", () => {
         const nextTopic = btn.dataset.mcTopic || "ALL";
         state.mcTopic = nextTopic;
-        state.cp = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(nextTopic) ? nextTopic : "ALL";
+        state.cp = (nextTopic === "ALL" || isRailCode(nextTopic)) ? nextTopic : "ALL";
         renderCpRail();
         startMcRound(nextTopic);
         updateTabCounts();
@@ -2565,7 +2572,7 @@
       btn.addEventListener("click", () => {
         const t = btn.dataset.drillTopic || "ALL";
         state.mcTopic = t;
-        state.cp = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(t) ? t : "ALL";
+        state.cp = (t === "ALL" || isRailCode(t)) ? t : "ALL";
         renderCpRail();
         startMcRound(t);
         updateTabCounts();
@@ -2578,7 +2585,7 @@
         const t = btn.dataset.drillTopic || "ALL";
         const sub = btn.dataset.drillSub || null;
         state.mcTopic = t;
-        state.cp = ["ALL", "CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(t) ? t : "ALL";
+        state.cp = (t === "ALL" || isRailCode(t)) ? t : "ALL";
         renderCpRail();
         startMcRound(t, sub);
         updateTabCounts();
@@ -2641,7 +2648,7 @@
     if (targetMod) state.activeNoteMod = targetMod;
     state.activeNoteId = noteId;
     state.mode = "notes";
-    state.cp = ["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(targetMod) ? targetMod : "ALL";
+    state.cp = isRailCode(targetMod) ? targetMod : "ALL";
     window.history.replaceState(null, "", `#notes/${noteId}`);
     renderCpRail();
     render();
@@ -2808,7 +2815,7 @@
       btn.addEventListener("click", () => {
         const mod = btn.dataset.pidMod;
         state.photoIdMod = mod;
-        state.cp = ["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"].includes(mod) ? mod : "ALL";
+        state.cp = isRailCode(mod) ? mod : "ALL";
         state.photoIdQuiz = null;
         renderCpRail();
         render();
@@ -3020,10 +3027,23 @@
           state.mode = picked;
         }
         syncActiveModeTab();
+        if (state.mode === "notes" && state.cp !== "ALL") {
+          const modObj = (notesIndex.modules || []).find((m) => m.code === state.cp);
+          if (modObj && state.activeNoteMod !== state.cp) {
+            state.activeNoteMod = state.cp;
+            if (modObj.notes && modObj.notes.length) {
+              state.activeNoteId = modObj.notes[0].id;
+            }
+          }
+        }
+        if (state.mode === "photoid") {
+          state.photoIdMod = state.cp;
+          state.photoIdQuiz = null;
+        }
         if (state.mode === "mc") {
           const prevTopic = state.mcTopic;
           if (!["EP1", "MAP"].includes(state.mcTopic) || state.cp !== "ALL") {
-            state.mcTopic = state.cp;
+            state.mcTopic = MC_TOPIC_DEFS.some((t) => t.code === state.cp) ? state.cp : "ALL";
           }
           if (!mcBank.loaded && !mcBank.loading) {
             loadMcBank();
