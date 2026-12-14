@@ -1,5 +1,5 @@
-# HKDSE Geography Issue Scout Digest — 2026-W50
-*Auto-generated on 2026-12-13 18:06 HKT by the CP1–CP7 Daily Issue Scanner.*
+# HKDSE Geography Issue Scout Digest — 2026-W51
+*Auto-generated on 2026-12-14 18:54 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -61,19 +61,19 @@
 - **Summary:** Hong Kong Northern Metropolis investment targets housing and technology growth Beinsure
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 4. [CP4] Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global - People's Daily Online (★★★☆☆)
+### 4. [CP4] Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed - Hong Kong Free Press HKFP (★★★★☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-11-02 · [Read Original](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQempCNHY2T0VfWUR1NjNtWHpHLU5USlF0STY2YzAxTlgteUwxbjBDaWFYS3BUMEhJSFZNcUwwRmV5aU45eDNjS0ljR3JzbXJPbWF1QUlXalJHWEpTVDFXTFBROXVFS1lzVWRZbGd0cXZqeGxhbFNtdUtOZUdPRTRvaDI5dEthcFEzU19oNFp3c0pZaEdGUGN4Tlo0VC1xNWlUMC1NSHhtRjVHQk1YaGQ3OFVkUWJlbl9XeDJMX1B4WWhWYmczaGhqTjk3M19ic1Foa01mZVFrTQ?oc=5)
+- **Summary:** Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed Hong Kong Free Press HKFP
+- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+
+### 5. [CP4] Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global - People's Daily Online (★★★☆☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHdTRXelQtek9HOWRkbFBZYUx0d21WSDN3WXVXVFZrRkozTTVMWXhPc1loVmVERzIzLUdIWVd1UUdXYXZnTnBhNkJTNEhkOWxDVW5pdzhCOGd1Uk41M1Fqd3BsaEU?oc=5)
 - **Summary:** Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global People's Daily Online
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 5. [CP4] Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates - China Labour Bulletin (★★★☆☆)
+### 6. [CP4] Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates - China Labour Bulletin (★★★☆☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjU0aVMwWjFyZ05BR3NUOEtETGhZVjUyRW4xR0F0OWxUX3MtVDZLM3FNYWQtRlFNTnNPTGUtQnhVb1A1clA0NklTQTdnMUJaMXQwNHJBeVlLbm5LbDdncEtEOXFzbl94VkFzT3drN195R1JDWkkyNnAyWGFweWtpcU5GSHZJelA0ZmlpcFg0c1E4XzJOeE4wQ3pjYnZxSzlZ?oc=5)
 - **Summary:** Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates China Labour Bulletin
-- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
-
-### 6. [CP4] Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong - The Standard (HK) (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-08 · [Read Original](https://news.google.com/rss/articles/CBMizgFBVV95cUxNa2dobUNLbDNZVzJPMFFhQlVNOHNMYTNhNHVQWWp0QXNVWGpqUlBYakMyNDBvdTdaM2gzOHlGdW5tOUY3c2paZTFBbHczX2NqUzUyMkotRHBIZ1JfY0FzOFJoMDdKUEJSX0toR3BBTFVNTENlcm5tTnVDdER2Z3hOTjQtVEd2VzVybnRHdENGNmFoTWQzYzY1VHRzbFdxU19xeHNUOXlma2dNZ29scWVNdFBQeG96UkJQVDNFWE90OTBsTU9yZUdCc1BkQW8xUQ?oc=5)
-- **Summary:** Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong The Standard (HK)
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
@@ -124,52 +124,52 @@
 
 ### 2C. Global Hazards, Farming, Rainforests & Climate (CP1, CP5, CP6, CP7)
 
-### 1. [CP1] Mayon (Philippines) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity (★★★★☆)
+### 1. [CP7] What COP31 did (and didn’t) deliver for young Bangladesh climate advocates (★★★★☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-14 · [Read Original](https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/)
+- **Summary:** For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country sits at the frontlines of climate change. And it’s the youth of Bangladesh who are in the center of this rising tide. With nearly a fourth of the country’s population aged
+- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
+
+### 2. [CP1] Mayon (Philippines) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity (★★★★☆)
 - **Source & Date:** Smithsonian GVP Volcanoes · 2026-12-02 · [Read Original](https://volcano.si.edu/reports_weekly.cfm)
 - **Summary:** The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 24 November-2 December. The seismic network recorded 3-15 daily volcanic earthquakes and 2-19 daily rockfalls. Sulfur dioxide emissions averaged 1,766-2,652 tonnes per day. Emissions rose as high as 450 
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
 
-### 2. [CP7] China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post (★★★★☆)
+### 3. [CP7] China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post (★★★★☆)
 - **Source & Date:** Hong Kong Observatory & Climate Policy · 2026-10-11 · [Read Original](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1g4dzQzSm5lSDdsaGptcEZTcVZBOGVnQkxtOHVVdEhsMERKMHhtNzlHZ1A0ZkZfNHRoMmlpVUQ2YVFIX1N4aFVoRWZ5cUVDSkVxem5sTEpCa1phaThEMzJoR0dsT2tydDl0OGtHRE53MF84VUFseFN6eW1RNWRJU1FUUkZLczNFU09wSWhrcFh5Wm04RE9oR1F0VXp5aTZ1MWJuRnlSZS1NeDE0b253VXVoNWpwNHZ1b1VYUFF2U2h1VDlt0gHEAUFVX3lxTFAtVWxGeDZhY2JULTduUVRsNDBrYXh5b05zMTZjMVB1b2tsYVlSNGk1akItTzBqZTRBcWRlam1Bckc4eEtjaGhpZENPWEp0QW84eGtxOVAyNWI5M182dkR3MWlBSDc4YXhmT05rdEJOZFhjNWJfSDlmb3FPWUJuQVh3Zk9wVVhCMUR5T0pVNE0xM0p1VE9NQ2Q4OE1raWZ3UU1Kc0FBZ2ZyN0xUWHRBdndaVG0yd1daNmxaT2ZDeU5JUk5yUGw?oc=5)
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 3. [CP5] OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture - FoodBev Media (★★★☆☆)
+### 4. [CP6] America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-14 · [Read Original](https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/)
+- **Summary:** JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indo
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 5. [CP5] OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture - FoodBev Media (★★★☆☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-12-10 · [Read Original](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ2xySWlvOEQ3OE5LTDVHTG1uVlFsXzUxWmRESnl6TUc1V0VqMHl0bldteEM0Tmw1QUN2RHlnOHB3dVNyZ01HVDQtLWRFUkswa2pNVjRpTjRSNFhNd1hWZ3hWSVIycWNZNjZqbWc2MXVFak40U2NTM3VyYVpZc0lLWi1EMHRmcE93TzVEaTFjZkQ0N0lkZlEyeF9USUtORGFPR0k3Q2F4UHo3Rl92cWxJ?oc=5)
 - **Summary:** OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture FoodBev Media
 - **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
 
-### 4. [CP6] Ghana could earn millions from verified reductions in deforestation (★★★☆☆)
+### 6. [CP6] Ghana could earn millions from verified reductions in deforestation (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-10 · [Read Original](https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/)
 - **Summary:** After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an international scheme. The finance will flow through the LEAF Coalition, a partnership of governments and private companies that can now buy carbon credits recently issued to Ghana to
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 5. [CP5] Mars, Danone USA Partner on $2.8M Regenerative Agriculture Program for Dairy Farmers - Food Engineering Magazine (★★★☆☆)
+### 7. [CP5] Mars, Danone USA Partner on $2.8M Regenerative Agriculture Program for Dairy Farmers - Food Engineering Magazine (★★★☆☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-12-09 · [Read Original](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRzBjcGI5UmRPVzhmV2J4d2VscExUNVRTZlJMa3NWUTc0VkVlRDctX1dEaF9oVnJrR18taC11a0dtek1BNHBEeHh4aUNfaUhoc2tmaUM4akRNY0dqYnhrWlIxNk9Wa2V1LU1aLUMyb3F1SVJybjNCQm1LX0VBM19EZGF1RlVST1BvdFlPVnp0cXM3V3lxUWk4Z2xsbjVWM1hyWEZGd2JiZlRlWjdMeVU5Tks3LV83R25aUG5wY3FEVExWOGRhNU9GcFpNMnE?oc=5)
 - **Summary:** Mars, Danone USA Partner on $2.8M Regenerative Agriculture Program for Dairy Farmers Food Engineering Magazine
 - **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
 
-### 6. [CP7] Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 (★★★☆☆)
+### 8. [CP7] Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 (★★★☆☆)
 - **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-08 · [Read Original](https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100)
 - **Summary:** More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be… The post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 appeared first on Carbon Brief .
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 7. [CP5] USDA Raises Regenerative Agriculture Pilot to $1 Billion for 2027 - Oklahoma Farm Report (★★★☆☆)
+### 9. [CP5] USDA Raises Regenerative Agriculture Pilot to $1 Billion for 2027 - Oklahoma Farm Report (★★★☆☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-12-06 · [Read Original](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WUDZOakNKdlZ5d1dFeXNPbnR4c185YWxWcTZtaVU0OGRPUms4UF95cnFsM1E2Sl9aVzZkdmxLZEg3VXV6OE1PYWNBOHZTbWFsd19PZEtQaERVN1RjSllr?oc=5)
 - **Summary:** USDA Raises Regenerative Agriculture Pilot to $1 Billion for 2027 Oklahoma Farm Report
 - **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
 
-### 8. [CP1] M5.2 Earthquake — 33 km WSW of Nanwalek, Alaska (★★★☆☆)
+### 10. [CP1] M5.2 Earthquake — 33 km WSW of Nanwalek, Alaska (★★★☆☆)
 - **Source & Date:** USGS Significant Earthquakes · 2026-12-02 · [Read Original](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh)
 - **Summary:** USGS Significant Event: Magnitude 5.2 earthquake near 33 km WSW of Nanwalek, Alaska. Focus depth: 69.7 km (shallow). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.
-- **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
-
-### 9. [CP1] M6.8 Earthquake — 3 km S of Nueva Palestina, Mexico (★★★☆☆)
-- **Source & Date:** USGS Significant Earthquakes · 2026-11-30 · [Read Original](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4)
-- **Summary:** USGS Significant Event: Magnitude 6.8 earthquake near 3 km S of Nueva Palestina, Mexico. Focus depth: 127.0 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.
-- **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
-
-### 10. [CP1] M7.4 Earthquake — 295 km ESE of Attu Station, Alaska (★★★☆☆)
-- **Source & Date:** USGS Significant Earthquakes · 2026-11-30 · [Read Original](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5)
-- **Summary:** USGS Significant Event: Magnitude 7.4 earthquake near 295 km ESE of Attu Station, Alaska. Focus depth: 10.0 km (shallow). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
