@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-14 18:54 HKT",
+  "updatedAt": "2026-12-16 00:54 HKT",
   "aiEnabled": false,
-  "totalCount": 71,
-  "newToday": 52,
+  "totalCount": 73,
+  "newToday": 53,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": true,
+      "ok": false,
       "matched": 0
     },
     {
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
       "region": "hk_gov",
       "ok": true,
-      "matched": 9
+      "matched": 10
     },
     {
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
@@ -26,7 +26,7 @@
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 6
+      "matched": 5
     },
     {
       "name": "HK PlanD / URA / DEVB — Urban & Sustainability",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 8
+      "matched": 6
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,165 @@
     }
   ],
   "issues": [
+    {
+      "id": "ddcdc48ddb95",
+      "title": "Seminar explores building I&T ecosystem in Northern Metropolis - chinadailyhk",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iS3h4QmVwNGZJaHhFcWtrbWltenpMTmEwVWk1elFqa29FbWltYVROUHFHS3IzUmxXSDVPR0RIVDA4MmtrR1ZZZ29lREVMTldJVDFGM0dZY1Q?oc=5",
+      "summary": "Seminar explores building I&T ecosystem in Northern Metropolis chinadailyhk",
+      "published": "2026-12-15",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "a7854851d8d0",
+      "title": "Hong Kong Gold Exchange plans Tsuen Wan vault in early 2027, eyes Northern Metropolis gold park - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMXhPb1JUSVIxaGowVldnSk1xeXhaZTEtdDRrbVR6eWRwV0dVZVdCWlh6dVR4aG5PWWxnVlplRmZvaHh5TFNnSjJUM1RHekRfdVJnTXd5OWlaZ255LXQteTF4Wk92TmkzVkc0NVVRSHJFTExsXzFfbmdnQ3BMcVc5TFZkYTUtVE9VYUpsVFV1OXNSSmowOUJjRWdHUTlvc2RBT2ZUNHdTcnlGdktzVkt5WGQ3Y2xUWVEtY0l3M0VIXzU1Z3FrYzhxNDhRVnlKR09saVQya0JnbEIwQU0tZnNyMjB3?oc=5",
+      "summary": "Hong Kong Gold Exchange plans Tsuen Wan vault in early 2027, eyes Northern Metropolis gold park The Standard (HK)",
+      "published": "2026-12-15",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "f45349244d9b",
+      "title": "Chief Raoni Metuktire spent his life defending the Amazon",
+      "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/",
+      "summary": "Raoni Metuktire, one of the world’s most recognizable Indigenous leaders, has died. Raoni spent a lifetime defending the Kayapó’s territories and became a global symbol of efforts to save the Amazon. Raoni was born in the 1930s in Kayapó territory in what is now Mato Grosso. The Kayapó, who also call themselves Mẽbêngô",
+      "published": "2026-12-15",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "559ea55df97d",
+      "title": "Rio’s ‘pink Amazon’: Fishermen and a biologist team up to document a hidden reef",
+      "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
+      "summary": "Biologist Ricardo Gomes knows the waters off Rio de Janeiro like few others, having documented marine life along the city’s coast for 33 years. In April, he went diving to photograph a group of shortnose guitarfish near the Cagarras Islands, an archipelago easily visible from Ipanema Beach and located just a few kilome",
+      "published": "2026-12-15",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "96f7a46f96c9",
+      "title": "Indonesia must provide more information before moving Javan rhinos (commentary)",
+      "url": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary/",
+      "summary": "Indonesia’s proposal to create a second habitat for the critically endangered Javan rhinoceros deserves serious consideration. It should also invite serious scrutiny. At COP31 in Antalya, presidential special envoy Hashim Djojohadikusumo raised the prospect of moving some Javan rhinos (Rhinoceros sondaicus) from Ujung ",
+      "published": "2026-12-15",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "cop31"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "74efac773a11",
       "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
@@ -115,6 +274,72 @@
         "e-55"
       ],
       "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "ff3ed18b3950",
+      "title": "Public urged to report flooding - info.gov.hk",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOaVZ3NHJaX1daQ19fUHBuaC1JU1hPNXppb2pnNl80REg0Z01PTWI1bDZBV2FjZTEzMVJyQ2JsMTdFZHl6bE92MUxueHAySmxxQldJeEhndGFuMlllSGVjcFhBaUtOaVFhRmN4OXhZaGpOd28?oc=5",
+      "summary": "Public urged to report flooding info.gov.hk",
+      "published": "2026-12-14",
+      "source": "HKSAR Gov (info.gov.hk) Technical Archive",
+      "region": "hk_gov",
+      "cp": "CP2",
+      "cps": [
+        "CP2"
+      ],
+      "subtopic": "river",
+      "subtopicLabel": "River (HK Local)",
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "flooding"
+      ],
+      "relatedCards": [
+        "c-9",
+        "c-10",
+        "c-12",
+        "e-10",
+        "e-11",
+        "e-12"
+      ],
+      "examHook": "Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "f5a35a144a00",
+      "title": "HKSTP, CEDD step up tech application for Northern Metropolis - chinadailyhk",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92YVczZ28ta3lhMkc4UDNTdzIxOF9xUGc0YVMtSGFwcUNBWVBQOWg3ZnhoWVlTcGZ1V1A4am1zSDhMb0YybmFHWHhEQW9DclpydWw0cXp0VVljQQ?oc=5",
+      "summary": "HKSTP, CEDD step up tech application for Northern Metropolis chinadailyhk",
+      "published": "2026-12-14",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -744,39 +969,6 @@
       "aiAngle": null
     },
     {
-      "id": "3a194bbf6ed2",
-      "title": "Public urged to report flooding - www.info.gov.hk",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53M2txUURpem5BUUtHcThWZFhmNzg2aUNoQjVlSkxzTzY3NnlXN3RSekQtWXJmbFZUSkQ0SEdERlJGX2hvNWJrQV9ya0dYUXFtVGJEVXdxSHRNZVpVMVZNQ1hGRVlWazVlQml0dzExRzVQdw?oc=5",
-      "summary": "Public urged to report flooding www.info.gov.hk",
-      "published": "2026-12-09",
-      "source": "HKSAR Gov (info.gov.hk) Technical Archive",
-      "region": "hk_gov",
-      "cp": "CP2",
-      "cps": [
-        "CP2"
-      ],
-      "subtopic": "river",
-      "subtopicLabel": "River (HK Local)",
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "flooding"
-      ],
-      "relatedCards": [
-        "c-9",
-        "c-10",
-        "c-12",
-        "e-10",
-        "e-11",
-        "e-12"
-      ],
-      "examHook": "Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "d6afe473ff1f",
       "title": "Baowu and MOL sign agreement to transport Simandou iron ore to China - SteelRadar",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTZOQ0xfdEVVcVdkaGIwZ1hDaDhZaWxGTUlIbWhhTmxDa3FjaGxYNFFHM1ExdlVvekhqYUN4dkdmYnRwNXVfcUZYb1pqZmNtY1c0V3BQdnV4cmI4YjlEbEh4U0EyOTh3enZwdFJhMWk3WTl1MXR6SkFWazMxUXB2LUtVT2dpTTRkMnlRV1BCZk9peHo5emhkOHJiTElzd29a?oc=5",
@@ -1006,35 +1198,6 @@
       "aiAngle": null
     },
     {
-      "id": "5970c9593338",
-      "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
-      "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called… The post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Carbon Brief .",
-      "published": "2026-12-08",
-      "source": "Carbon Brief — Climate Science & Policy",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "climate change"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "7ad9a38025fa",
       "title": "5 bidders pay HK$1.2b for sites at Northern Metropolis tech park - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT0RRc1lqdldTemQ2TllzX3dYNng0dDF4ZkhONWZPZ0tNcjBaOHNkYWdKTDQ1a3IwQXVDYnhSdnZfLXJ4a25YY2NMdHVTNkRjc0RYOVdkajYzbHdwNlo2LU1seVVSajJud2JHOHhpdk1hWVNMYTJyMElSYzRVRmlTYnQ0S3k5dDE4TExpc0xSNGFlTTFDbFB5Y0NJdG1OT0xodFIxNkVtdlpMQWI0ZUFkMGwtLXRwamhjY2ZjMmx4aTliUGpVSG5RbzhNWF9BN3BtTlHSAdIBQVVfeXFMTkJvZXY3UXhWYTZoMmRTZ3pzajkyZkFsTV9SaVc0c2htNklrRElxTHE5TnBVMFkwSWdiaFFsNlpJN21OeTFwNlZKOEU3ZUZhbkF3bFlDQnNwaEM0ZDRRZGtsbUZleW4zQ1UxLVBxakhCT1VVQ1g3UlkyLTdqVnhMajNSU2VZTVhzUURHcEJ4cEk1QkRLZm1CN20xZTh4bmFmckFnZGdxLU9Ob0F3c05keGhpalZfeXdKYXQ0ZDFrZ0h1NFM3YVltblBhQlF6SFBpbTZn?oc=5",
@@ -1101,37 +1264,6 @@
       "title": "Hong Kong’s ESF weighs campus bid in Northern Metropolis as site nears roll-out - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDU3MjZkRHRWakdoaUUwRHdKWWV1WWZhTHI0WDhlZGFWa0twZFVQN0xHdGhLR2xmNVB0VTlxUTVQQTBhbWM0b2RXNEtLZmxWRXh6WklsdWl6dkM0dUtNemYzRjNhUGd5Q2xjYmkySEhZWUtsbFluTnBsZF9MOFVHNUdZN2lRUDhSQVJlN2VLRnhxUEVsSWx6bWh1SWZGV3ZObDJvaHQzN04tQTFwb0h3OG5fYjF6OTBZY1Uwd2xVbklYUHB5VUtuN1pUcmFERW0tZmZMQXRB0gHWAUFVX3lxTE5MMmR1SkptQlFsWVZ1c2liTWdfYmlTdUxsUzFvZkZmeEJvcHEzTENmc1Y0ZEJVZ01XdXVNbzdoaWNtV3pSVE4zMjlMY2hwb1lRRDdNcVdfOVhYN1pMOGdHdHl5czBvaFZaN05rb2xaQlBKc3NoNEczblZnQksxUGpZWjlKa2JCTVNsRTRLc0VCbUxzbGVWMzF0SzA0UkgwbzIxTjlnT2V5UGVWSDNqSG1EQ1B4NGV4NUUxV1IzRzh2Znh0VUh6YjNYVGN1U1l2RTVWZkxDSXc?oc=5",
       "summary": "Hong Kong’s ESF weighs campus bid in Northern Metropolis as site nears roll-out South China Morning Post",
-      "published": "2026-12-04",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "6e90d9306459",
-      "title": "Hong Kong’s CLP pledges enough power to fuel AI hub, Northern Metropolis - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORVo3cndnRWYyQmNJbE8yR0h5ODctcFhMYktHOThJdWx5TXUwUi1BVnJSRXh5dFVJZ09aR1JkM3dEM0JzWWI5c2ZQZE9ENFFGQm5UMzdfaVI3bzZwNW84UVZ3T2dnYlVBYmhZNEE0U0RJZGh4bU5zek9pM2otOVZ3YVVGMTByR1hmMHF4RG9sMHk0a3hRT2F2WC1zQkRaT3RQQXotLWc1cEVTRnpTVVNjdktoWDR0d3EyUWlPWnVNWGRwc3NoTlBTQjZEWDZ2U3hwX1VVNDdUNEU0alJqYkRtdjFXZjVRZ9IB5gFBVV95cUxOczl4eFJIbUdFbERuSjRfMnhpc3JveWtXWUU5SHpsZVh0Z09objhZWnFBd084cU9jQUk2a3ZPN1JCRndQUGVxOTQ4V2JQRnB0a2VjUGpPYnp2OGhocmJKY1NSeV82SkU2aFp4M29pUjFDd1ZYcEw5cjRVWE9VQVM3T2JLTjFCdWxXWHdxQ0dRTXRFdTJXTUdQTU9uNkdNbG9yZk4tVTRzSlo1Sy1ZSTUzNlRSRTRJZnhrcHY0NHhlOGdCcXNoNlc2Qm1JLTd0SmY5a3EtMWZULUhBbHRSTkdEdUFxYktkUQ?oc=5",
-      "summary": "Hong Kong’s CLP pledges enough power to fuel AI hub, Northern Metropolis South China Morning Post",
       "published": "2026-12-04",
       "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
       "region": "hk_gov",
@@ -1252,39 +1384,6 @@
       "aiAngle": null
     },
     {
-      "id": "e22a89a7e7eb",
-      "title": "LCQ12: Progress of land resumption and compensation in Northern Metropolis - www.info.gov.hk",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wVWtoX0JsZkJtVVp0X0szaDBYbHpQdFRsZG9xaS1vTzFabTN1WTl0MlJqTkFrWGpHakNaeHQ2U01pd2daODFrM1BCUHlaWHlsdzFpY1dvNGVyZE1FYXZpQlExc2ZIaXVmbEsycGdjenloY1U?oc=5",
-      "summary": "LCQ12: Progress of land resumption and compensation in Northern Metropolis www.info.gov.hk",
-      "published": "2026-12-02",
-      "source": "HKSAR Gov (info.gov.hk) Technical Archive",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "9c8792528ef8",
       "title": "Appointments to Urban Renewal Authority Board announced - www.info.gov.hk",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GYVplUHVzTU03RG1udkFXZmVTazF6X3VYdTZkTWhINFJJTEd0QWx2c0lLdDZnVzF6OTJMWUxDYzJVT0xpY3h2T3JaV0IzbEtfVEI5NC02WTF1cUYxZklHWkV6TGxTR1RISVpKQlBtZ3hKaW8?oc=5",
@@ -1375,39 +1474,6 @@
         "e-4"
       ],
       "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "1334e410ba45",
-      "title": "InvestHK leads chambers of commerce and trade commissioners on Northern Metropolis visit to foster global investment collaboration (with photos) - www.info.gov.hk",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ROV9jTEc2NE5vcXdLSDVaTTFGSzduN3dMNTNGR2NUbTJPdF91d3Z5Y0h1TzlPQ2c3SXUxWm1JNmJmMVlGbXdlTXpjZHh6MmRXekloYTJZX01OeC11X25CU3p4S2FORko3VVAxelpQdVV3UQ?oc=5",
-      "summary": "InvestHK leads chambers of commerce and trade commissioners on Northern Metropolis visit to foster global investment collaboration (with photos) www.info.gov.hk",
-      "published": "2026-11-30",
-      "source": "HKSAR Gov (info.gov.hk) Technical Archive",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
       "aiEnriched": false,
       "aiAngle": null
     },

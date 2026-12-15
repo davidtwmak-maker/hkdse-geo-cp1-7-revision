@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W51
-*Auto-generated on 2026-12-14 18:54 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-16 00:54 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -66,14 +66,14 @@
 - **Summary:** Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed Hong Kong Free Press HKFP
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 5. [CP4] Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global - People's Daily Online (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHdTRXelQtek9HOWRkbFBZYUx0d21WSDN3WXVXVFZrRkozTTVMWXhPc1loVmVERzIzLUdIWVd1UUdXYXZnTnBhNkJTNEhkOWxDVW5pdzhCOGd1Uk41M1Fqd3BsaEU?oc=5)
-- **Summary:** Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global People's Daily Online
+### 5. [CP4] Seminar explores building I&T ecosystem in Northern Metropolis - chinadailyhk (★★★☆☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-15 · [Read Original](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iS3h4QmVwNGZJaHhFcWtrbWltenpMTmEwVWk1elFqa29FbWltYVROUHFHS3IzUmxXSDVPR0RIVDA4MmtrR1ZZZ29lREVMTldJVDFGM0dZY1Q?oc=5)
+- **Summary:** Seminar explores building I&T ecosystem in Northern Metropolis chinadailyhk
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 6. [CP4] Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates - China Labour Bulletin (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjU0aVMwWjFyZ05BR3NUOEtETGhZVjUyRW4xR0F0OWxUX3MtVDZLM3FNYWQtRlFNTnNPTGUtQnhVb1A1clA0NklTQTdnMUJaMXQwNHJBeVlLbm5LbDdncEtEOXFzbl94VkFzT3drN195R1JDWkkyNnAyWGFweWtpcU5GSHZJelA0ZmlpcFg0c1E4XzJOeE4wQ3pjYnZxSzlZ?oc=5)
-- **Summary:** Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates China Labour Bulletin
+### 6. [CP4] Hong Kong Gold Exchange plans Tsuen Wan vault in early 2027, eyes Northern Metropolis gold park - The Standard (HK) (★★★☆☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-15 · [Read Original](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMXhPb1JUSVIxaGowVldnSk1xeXhaZTEtdDRrbVR6eWRwV0dVZVdCWlh6dVR4aG5PWWxnVlplRmZvaHh5TFNnSjJUM1RHekRfdVJnTXd5OWlaZ255LXQteTF4Wk92TmkzVkc0NVVRSHJFTExsXzFfbmdnQ3BMcVc5TFZkYTUtVE9VYUpsVFV1OXNSSmowOUJjRWdHUTlvc2RBT2ZUNHdTcnlGdktzVkt5WGQ3Y2xUWVEtY0l3M0VIXzU1Z3FrYzhxNDhRVnlKR09saVQya0JnbEIwQU0tZnNyMjB3?oc=5)
+- **Summary:** Hong Kong Gold Exchange plans Tsuen Wan vault in early 2027, eyes Northern Metropolis gold park The Standard (HK)
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
