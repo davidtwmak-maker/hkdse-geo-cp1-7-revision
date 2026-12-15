@@ -414,5 +414,21 @@
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:Mangkhut_2018-09-14_0750Z.jpg",
     "commons_title": "File:Mangkhut 2018-09-14 0750Z.jpg"
+  },
+  "cp7/photo-hk-wall-effect-buildings.jpg": {
+    "path": "notes/assets/cp7/photo-hk-wall-effect-buildings.jpg",
+    "caption": "Screen-like high-rise residential wall in Tsuen Wan, Hong Kong (Vision City) illustrating the 'wall effect' obstructing harbour sea breezes into inner districts.",
+    "author": "WiNG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HK_Vision_City_Phase_1_view1.jpg",
+    "commons_title": "File:HK Vision City Phase 1 view1.jpg"
+  },
+  "cp7/photo-hk-zcb-urban-cooling.jpg": {
+    "path": "notes/assets/cp7/photo-hk-zcb-urban-cooling.jpg",
+    "caption": "CIC-Zero Carbon Park (Kowloon Bay, Hong Kong) integrating passive cross-ventilation design, native woodland and open landscaped parkland inside a dense urban core.",
+    "author": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CIC_Zero_Carbon_Building_Overview_201708.jpg",
+    "commons_title": "File:CIC Zero Carbon Building Overview 201708.jpg"
   }
 }
