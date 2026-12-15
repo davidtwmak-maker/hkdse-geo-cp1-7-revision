@@ -10,13 +10,13 @@ Student-facing revision notes remade from the `MakGeography/DSE Geography` Obsid
 - **CP4 — Building a Sustainable City**: 7 notes, 16 visual figures (`notes/modules/cp4.json`)
 - **CP5 — Combating Famine**: 9 notes, 21 visual figures (`notes/modules/cp5.json`)
 - **CP6 — Disappearing Green Canopy**: 21 notes, 21 visual figures (`notes/modules/cp6.json`)
-- **CP7 — Climate Change**: 25 notes, 21 visual figures (`notes/modules/cp7.json`)
+- **CP7 — Climate Change**: 25 notes, 26 visual figures (`notes/modules/cp7.json`)
 - **EP1 — Dynamic Earth (HK)**: 16 notes, 121 visual figures (`notes/modules/ep1.json`)
 - **EP2 — Weather & Climate**: 12 notes, 17 visual figures (`notes/modules/ep2.json`)
 - **MAPS_GIS — Map Reading & GIS**: 6 notes, 7 visual figures (`notes/modules/maps_gis.json`)
 - **FIELDWORK — Fieldwork & 2027 Framework**: 5 notes, 3 visual figures (`notes/modules/fieldwork.json`)
 
-**Total:** 132 study notes across 11 modules, illustrated with 330 diagrams, maps, and real-world photographs.
+**Total:** 132 study notes across 11 modules, illustrated with 335 diagrams, maps, and real-world photographs.
 
 ## Field Trip Assets (CP2 Tai Chung Hau, Sai Kung — 12 Dec 2026)
 
@@ -66,6 +66,8 @@ Student-facing revision notes remade from the `MakGeography/DSE Geography` Obsid
 | `notes/assets/cp7/photo-glacier-retreat-melt.jpg` | [File:Athabasca Glacier retreat markers.jpg](https://commons.wikimedia.org/wiki/File:Athabasca_Glacier_retreat_markers.jpg) — Sébastien Launay | CC BY 2.0 |
 | `notes/assets/cp7/photo-green-roof-adaptation.jpg` | [File:CAS Living Roof - Sarah Stierch 1.jpg](https://commons.wikimedia.org/wiki/File:CAS_Living_Roof_-_Sarah_Stierch_1.jpg) — User:SarahStierch | CC BY-SA 4.0 |
 | `notes/assets/cp7/photo-hk-tai-o-coastal-flooding.jpg` | [File:1 tai o hong kong 2013.jpg](https://commons.wikimedia.org/wiki/File:1_tai_o_hong_kong_2013.jpg) — chensiyuan | CC BY-SA 4.0 |
+| `notes/assets/cp7/photo-hk-wall-effect-buildings.jpg` | [File:HK Vision City Phase 1 view1.jpg](https://commons.wikimedia.org/wiki/File:HK_Vision_City_Phase_1_view1.jpg) — WiNG | CC BY-SA 3.0 |
+| `notes/assets/cp7/photo-hk-zcb-urban-cooling.jpg` | [File:CIC Zero Carbon Building Overview 201708.jpg](https://commons.wikimedia.org/wiki/File:CIC_Zero_Carbon_Building_Overview_201708.jpg) — Wpcpey | CC BY-SA 4.0 |
 | `notes/assets/cp7/photo-solar-wind-renewables.jpg` | [File:Sunset over Hilbre Island – Solar Beacon and Wind Farm.jpg](https://commons.wikimedia.org/wiki/File:Sunset_over_Hilbre_Island_%E2%80%93_Solar_Beacon_and_Wind_Farm.jpg) — TXGemGem | CC BY-SA 4.0 |
 | `notes/assets/ep1/photo-hk-coastal-reclamation.jpg` | [File:Central and Wan Chai Reclamation Overview 201007.jpg](https://commons.wikimedia.org/wiki/File:Central_and_Wan_Chai_Reclamation_Overview_201007.jpg) — WiNG | CC BY-SA 3.0 |
 | `notes/assets/ep1/photo-hk-hexagonal-columns.jpg` | [File:Hexagonal volcanic tuffs at East Dam of High Island Reservoir 1.jpg](https://commons.wikimedia.org/wiki/File:Hexagonal_volcanic_tuffs_at_East_Dam_of_High_Island_Reservoir_1.jpg) — Minghong | CC BY-SA 4.0 |

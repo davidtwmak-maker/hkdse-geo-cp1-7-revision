@@ -14,7 +14,7 @@ Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** 
 - **40 Spot-the-Exam-Trap Surgery Drills**
 - **20 Weak-to-Top-Band Answer Upgrade Labs**
 - **12 Timed Exam Workouts** (7-min DBQ a–b & 8-min DBQ c / Essay) with live countdown timers & self-marking checklists
-- **132 Illustrated Study Notes & 330 Visuals**, **5 Interactive Leaflet GIS Maps**, **70-Case Daily Issue Scanner**, **1,018-Question MC Drilling Bank**, Global Search, 9-Topic Filter Rail & Light/Dark Reading Mode
+- **132 Illustrated Study Notes & 335 Visuals**, **5 Interactive Leaflet GIS Maps**, **70-Case Daily Issue Scanner**, **1,018-Question MC Drilling Bank**, Global Search, 9-Topic Filter Rail & Light/Dark Reading Mode
 
 ## Live Site & Video Guide
 - **Interactive Revision Hub:** https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/

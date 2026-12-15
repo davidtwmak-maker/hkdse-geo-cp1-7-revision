@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Hong Kong Urban Heat Island (UHI) Mitigation &amp; Adaptation Measures">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1b365d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#0f766e"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="18" font-weight="700" fill="#1b365d">Hong Kong Urban Heat Island (UHI) Mitigation &amp; Adaptation Measures</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" fill="#64748b">Three-scale strategy linking each urban-planning, blue-green, building, and health measure to the UHI cause it targets</text>
+  <line x1="28" y1="66" x2="932" y2="66" stroke="#cbd5e1" stroke-width="1"/>
+  
+    <!-- TOP CROSS-SECTION SCHEMATIC: CLIMATE-RESILIENT HK TRANSECT -->
+    <rect x="28" y="76" width="904" height="184" rx="10" fill="#f0f9ff" stroke="#cbd5e1" stroke-width="1.2"/>
+    <text x="44" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12" font-weight="700" fill="#1b365d">Integrated Waterfront-to-Inland Urban Cooling Design (Hong Kong Kai Tak &amp; West Kowloon Model)</text>
+
+    <!-- Sea breeze flow across stepped profile + AVA breezeway -->
+    <path d="M 52 178 Q 140 160, 250 144 Q 360 132, 488 128" fill="none" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+    <rect x="112" y="106" width="188" height="30" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="206" y="119" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#1d4ed8">Sea Breeze Enters Unblocked</text>
+    <text x="206" y="131" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.2" fill="#1e293b">Stepped Heights + AVA Breezeway</text>
+
+    <!-- Waterfront promenade & Stepped buildings -->
+    <rect x="126" y="206" width="796" height="10" fill="#cbd5e1"/>
+    <!-- Low waterfront pavilion -->
+    <rect x="138" y="182" width="44" height="24" fill="#94a3b8" stroke="#475569"/>
+    <text x="160" y="197" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="700" fill="#ffffff">Low</text>
+    <!-- Mid-rise stepped tower -->
+    <rect x="196" y="156" width="50" height="50" fill="#64748b" stroke="#334155"/>
+    <text x="221" y="183" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="700" fill="#ffffff">Medium</text>
+
+    <!-- Urban Park + Woodland + Revitalised River -->
+    <rect x="266" y="198" width="128" height="8" fill="#4ade80"/>
+    <circle cx="288" cy="186" r="14" fill="#16a34a"/>
+    <circle cx="312" cy="182" r="16" fill="#15803d"/>
+    <circle cx="338" cy="187" r="13" fill="#22c55e"/>
+    <text x="314" y="154" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#15803d">Urban Park &amp; Trees</text>
+    <line x1="366" y1="188" x2="366" y2="152" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+    <text x="378" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="700" fill="#0f766e">LE ↑</text>
+
+    <!-- Revitalised River Channel -->
+    <polygon points="396,206 408,220 456,220 468,206" fill="#38bdf8" stroke="#0284c7"/>
+    <text x="432" y="184" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">Revitalised</text>
+    <text x="432" y="196" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">River (Blue)</text>
+
+    <!-- Stepped Tower with Street Setback, Green Roof & Vertical Greening -->
+    <rect x="494" y="130" width="66" height="76" fill="#475569" stroke="#1e293b"/>
+    <rect x="494" y="124" width="66" height="7" rx="2" fill="#16a34a"/>
+    <rect x="494" y="140" width="8" height="58" fill="#22c55e"/>
+    <text x="530" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#15803d">Green Roof + Wall</text>
+    <text x="530" y="166" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="700" fill="#ffffff">Setback</text>
+
+    <!-- Building Separation Wind Gap -->
+    <line x1="598" y1="196" x2="598" y2="148" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+    <text x="598" y="126" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="700" fill="#1d4ed8">Building</text>
+    <text x="598" y="137" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" font-weight="700" fill="#1d4ed8">Gap</text>
+
+    <!-- Tall Inland Tower with Cool Reflective High-Albedo Roof -->
+    <rect x="636" y="116" width="80" height="90" fill="#334155" stroke="#1e293b"/>
+    <rect x="636" y="112" width="80" height="6" rx="2" fill="#e0f2fe" stroke="#0284c7"/>
+    <line x1="696" y1="110" x2="722" y2="88" stroke="#b45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+    <text x="742" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#b45309">Cool High-Albedo Roof (SW ↑)</text>
+    <text x="676" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.2" font-weight="700" fill="#ffffff">BEAM Plus</text>
+    <text x="676" y="177" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" fill="#cbd5e1">Passive Design</text>
+
+    <!-- EV / Permeable Street & Health Alert Shelter Right -->
+    <rect x="744" y="174" width="162" height="32" rx="6" fill="#ffffff" stroke="#0f766e"/>
+    <text x="825" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9.5" font-weight="700" fill="#0f766e">EV Transit + HKO Heat Alerts</text>
+    <text x="825" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="9" fill="#1e293b">Cool Shelters &amp; Labour Rests</text>
+
+    <!-- Victoria Harbour left & Underground District Cooling System Pipe -->
+    <rect x="34" y="206" width="92" height="46" rx="4" fill="#7dd3fc"/>
+    <line x1="34" y1="206" x2="126" y2="206" stroke="#0284c7" stroke-width="2"/>
+    <text x="80" y="224" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0c4a6e">Harbour</text>
+    <rect x="126" y="220" width="796" height="32" rx="6" fill="#e2e8f0"/>
+    <path d="M 88 232 L 88 238 L 676 238 L 676 206" fill="none" stroke="#0284c7" stroke-width="4"/>
+    <rect x="212" y="226" width="460" height="20" rx="5" fill="#ffffff" stroke="#0284c7"/>
+    <text x="442" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" font-weight="700" fill="#0369a1">Underground Seawater-Cooled District Cooling System (DCS): Cuts Street A/C Waste Heat</text>
+
+    <!-- THREE-SCALE EVALUATION CARDS -->
+    <!-- Card 1: City-Scale Urban Form -->
+    <rect x="28" y="272" width="292" height="244" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="28" y="272" width="292" height="40" rx="10" fill="#dbeafe"/>
+    <rect x="28" y="298" width="292" height="14" fill="#dbeafe"/>
+    <text x="42" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">1. City-Scale Urban Form</text>
+    <text x="42" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1b365d">Targets: Canyon Trapping &amp; Wall Effect</text>
+
+    <text x="42" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• Air Ventilation Assessment (AVA)</text>
+    <text x="50" y="345" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Mandatory for major sites (Kai Tak, WKCD)</text>
+    <text x="42" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• Stepped Heights &amp; Breezeways</text>
+    <text x="50" y="380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Low coastal blocks guide sea breeze inland</text>
+    <text x="42" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• SBDG Setbacks &amp; Building Gaps</text>
+    <text x="50" y="415" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Avoids long screen towers; widens streets</text>
+
+    <rect x="40" y="432" width="268" height="72" rx="7" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="50" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">Limitations in Hong Kong:</text>
+    <text x="50" y="465" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">Slowest &amp; costliest; hard to retrofit dense old</text>
+    <text x="50" y="479" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">districts (Mong Kok); lowers flat/floor yield</text>
+    <text x="50" y="493" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">per scarce urban site.</text>
+
+    <!-- Card 2: Blue-Green & Surface Albedo -->
+    <rect x="334" y="272" width="292" height="244" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="334" y="272" width="292" height="40" rx="10" fill="#dcfce7"/>
+    <rect x="334" y="298" width="292" height="14" fill="#dcfce7"/>
+    <text x="348" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#15803d">2. Blue-Green &amp; High Albedo</text>
+    <text x="348" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1b365d">Targets: Low ET, Solar Gain &amp; Heat Mass</text>
+
+    <text x="348" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• Linked Parks &amp; Street Greening</text>
+    <text x="356" y="345" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">WKCD Art Park, CIC-Zero Carbon Park, GMPs</text>
+    <text x="348" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• Green Roofs, Walls &amp; Blue Rivers</text>
+    <text x="356" y="380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Evapotranspiration + shade (Kai Tak River)</text>
+    <text x="348" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• Cool Roofs &amp; Permeable Paving</text>
+    <text x="356" y="415" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Reflects SW; cuts surface storage cheaply</text>
+
+    <rect x="346" y="432" width="268" height="72" rx="7" fill="#f0fdf4" stroke="#86efac"/>
+    <text x="356" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#15803d">Limitations in Hong Kong:</text>
+    <text x="356" y="465" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">Severe land competition; small isolated parks</text>
+    <text x="356" y="479" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">face the "green island effect"; old tong lau roof-</text>
+    <text x="356" y="493" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">load limits; humid summer air reduces ET rate.</text>
+
+    <!-- Card 3: Energy & Health Adaptation -->
+    <rect x="640" y="272" width="292" height="244" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="640" y="272" width="292" height="40" rx="10" fill="#ccfbf1"/>
+    <rect x="640" y="298" width="292" height="14" fill="#ccfbf1"/>
+    <text x="654" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">3. Waste Heat &amp; Health Systems</text>
+    <text x="654" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1b365d">Targets: Anthropogenic Heat &amp; Mortality</text>
+
+    <text x="654" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• District Cooling Systems (DCS)</text>
+    <text x="662" y="345" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Kai Tak DCS (~35% less power; zero street heat)</text>
+    <text x="654" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• BEAM Plus &amp; Clean Transport</text>
+    <text x="662" y="380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">Shading, low-emissivity glass, MTR &amp; EV buses</text>
+    <text x="654" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" font-weight="700" fill="#1e293b">• Heat Alerts &amp; Cool Shelters</text>
+    <text x="662" y="415" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" fill="#1e293b">HKO Hot Night warnings &amp; Labour heat rules</text>
+
+    <rect x="652" y="432" width="268" height="72" rx="7" fill="#f0fdfa" stroke="#5eead4"/>
+    <text x="662" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">Limitations in Hong Kong:</text>
+    <text x="662" y="465" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">DCS needs costly underground pipes (suits new</text>
+    <text x="662" y="479" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">areas like Kai Tak / NDAs); warnings cut deaths</text>
+    <text x="662" y="493" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="10" fill="#1e293b">but leave the physical UHI unmitigated.</text>
+    
+  <line x1="28" y1="528" x2="932" y2="528" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="547" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif" font-size="11" fill="#64748b">Source: HKDSE Geography CP4/CP7 · Planning Department (AVA/SBDG) · EMSD (Kai Tak DCS) · Hong Kong Observatory</text>
+</svg>
