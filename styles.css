@@ -1524,6 +1524,14 @@ kbd {
   display: block;
   background: var(--bg);
 }
+.breakdown-iframe {
+  width: 100%;
+  height: min(860px, calc(100vh - 190px));
+  min-height: 680px;
+  border: 0;
+  display: block;
+  background: var(--bg);
+}
 
 @media (max-width: 768px) {
   .booklet-switch, .mode-nav, .cp-rail-inner {
@@ -1533,6 +1541,7 @@ kbd {
   }
   .maps-grid { grid-template-columns: 1fr; }
   .map-iframe { height: 70vh; min-height: 460px; }
+  .breakdown-iframe { height: 78vh; min-height: 540px; }
   .ai-lens-grid { grid-template-columns: 1fr; }
   .masthead-inner { padding: 10px 14px; }
   .toolbar-inner, .cp-rail-inner { padding-left: 14px; padding-right: 14px; }
