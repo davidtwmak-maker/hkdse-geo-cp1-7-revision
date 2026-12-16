@@ -43,7 +43,7 @@
 
   const state = {
     booklet: "all",     // "all" | "concepts" | "eval"
-    mode: "flashcards", // flashcards | photoid | matrices | compare | drills | traps | upgrades | workouts | scanner | maps | notes | mc
+    mode: "flashcards", // flashcards | photoid | matrices | compare | drills | traps | upgrades | workouts | scanner | maps | notes | mc | dbq
     lastSkillMode: "matrices",
     cp: "ALL",          // ALL | CP1..CP7
     search: "",
@@ -69,6 +69,15 @@
     mcView: "round",    // round | report
     mcLayout: "single", // single | list
     mcRound: null,      // { questions: [], answers: {}, idx: 0, title: "", emptyReason?: string }
+    dbqView: "gallery", // gallery | stimuli | handling
+    dbqMod: "ALL",      // ALL | CP1..CP7 | EP1 | EP2
+    dbqYear: "ALL",     // ALL | 2012PP..2026
+    dbqModality: "ALL", // ALL | time_series | scenario | table | map | photo | diagram
+    dbqCategory: "ALL", // ALL | cat1..cat6
+    dbqSort: "asc",     // asc | desc
+    dbqShowNotes: false,
+    dbqOpenNotes: {},   // paperId -> true
+    dbqOpenTraps: {},   // `${paperId}::${part}` -> true
   };
 
   let scannerData = { updatedAt: "", aiEnabled: false, issues: [], loaded: false, error: false };
@@ -76,6 +85,7 @@
   const notesModuleCache = {}; // modCode -> { notes: [...] }
   let photoIdBank = { loaded: false, error: false, items: [] };
   let mcBank = { loaded: false, loading: false, error: false, total: 1018, officialCount: 767, practiceCount: 251, questions: [] };
+  let dbqLab = { loaded: false, error: false, data: null };
 
   const timers = {}; // workout uid -> { remaining, running, intervalId }
 
@@ -380,6 +390,10 @@
         ? getFilteredMcPool(mcFilterTopic).length
         : mcBank.total;
     }
+    const dbqEl = $("#cnt-dbq");
+    if (dbqEl) {
+      dbqEl.textContent = dbqLab.loaded ? getFilteredDbqStimulusCount() : 25;
+    }
   }
 
   function updateMasteryRing() {
@@ -420,6 +434,9 @@
         if (state.mode === "photoid") {
           state.photoIdMod = state.cp;
           state.photoIdQuiz = null;
+        }
+        if (state.mode === "dbq") {
+          state.dbqMod = state.cp;
         }
         if (state.mode === "mc") {
           state.mcTopic = MC_TOPIC_DEFS.some((t) => t.code === state.cp) ? state.cp : "ALL";
@@ -1635,8 +1652,27 @@
       return;
     }
 
+    if (root === "dbq") {
+      state.mode = "dbq";
+      const sub = (parts[1] || "").toLowerCase();
+      if (["gallery", "stimuli", "handling"].includes(sub)) {
+        state.dbqView = sub;
+      } else if (parts[1] && isRailCode(parts[1].toUpperCase())) {
+        state.cp = parts[1].toUpperCase();
+        state.dbqMod = state.cp;
+        renderCpRail();
+      }
+      syncActiveModeTab();
+      return;
+    }
+
     if (root === "skills") {
       const sub = (parts[1] || "").toLowerCase();
+      if (sub === "dbq") {
+        state.mode = "dbq";
+        syncActiveModeTab();
+        return;
+      }
       const target = isSkillsMode(sub) ? sub : (state.lastSkillMode || "matrices");
       state.mode = target;
       state.lastSkillMode = target;
@@ -1733,6 +1769,19 @@
         }).join("")
       : `<div style="padding:14px;font-size:13px;color:var(--ink-muted)">No notes in ${esc(activeMod.code)} match &ldquo;${esc(state.search)}&rdquo;.</div>`;
 
+    const cp7DbqCallout = activeMod.code === "CP7"
+      ? `
+        <div class="notes-dbq-callout">
+          <div class="notes-dbq-callout-title">CP7 DBQ Data Lab (2012PP&ndash;2026)</div>
+          <p class="notes-dbq-callout-sub">9 official DBQs &middot; 25 cropped figures &middot; 44 sub-parts (162m)</p>
+          <div class="notes-dbq-callout-actions">
+            <a class="btn btn-sm btn-primary" style="text-decoration:none" href="dbq/CP7_DBQ_Data_Lab_Guide.pdf" download="F6-Geography-CP7-DBQ-Data-Lab-Guide-2012PP-2026.pdf" target="_blank" rel="noopener">PDF Guide</a>
+            <button id="notesJumpDbqBtn" class="btn btn-sm" type="button">Open Lab &rarr;</button>
+          </div>
+        </div>
+      `
+      : "";
+
     stage.innerHTML = `
       <div class="section-bar">
         <div>
@@ -1747,6 +1796,7 @@
             <h3>${esc(activeMod.code)} &mdash; ${esc(activeMod.name)}</h3>
             <p>${visibleNotes.length} note${visibleNotes.length === 1 ? "" : "s"} &middot; ${activeMod.figureCount} visuals</p>
           </div>
+          ${cp7DbqCallout}
           <div class="notes-toc-list">${tocHtml}</div>
         </aside>
         <article class="notes-reader" id="notesReaderPane">
@@ -1777,6 +1827,16 @@
         renderNotes(stage);
         $("#notesReaderPane")?.scrollIntoView({ behavior: "smooth", block: "start" });
       });
+    });
+
+    $("#notesJumpDbqBtn")?.addEventListener("click", () => {
+      state.mode = "dbq";
+      state.cp = "CP7";
+      state.dbqMod = "CP7";
+      syncActiveModeTab();
+      renderCpRail();
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
     const reader = $("#notesReaderPane");
@@ -2954,6 +3014,537 @@
     else if (subId === "workouts") renderWorkouts(body);
   }
 
+  // ==================== VIEW: DBQ DATA LAB ====================
+  async function loadDbqLab() {
+    try {
+      const resp = await fetch("dbq/dbq-lab.json", { cache: "no-store" });
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      const data = await resp.json();
+      dbqLab = { loaded: true, error: false, data };
+    } catch {
+      dbqLab = { loaded: true, error: true, data: null };
+    }
+    updateTabCounts();
+    if (state.mode === "dbq") render();
+  }
+
+  function getDbqActiveModule() {
+    return state.cp !== "ALL" ? state.cp : (state.dbqMod || "ALL");
+  }
+
+  function getFilteredDbqPapers() {
+    if (!dbqLab.loaded || !dbqLab.data || !Array.isArray(dbqLab.data.papers)) return [];
+    const mod = getDbqActiveModule();
+    const q = (state.search || "").trim().toLowerCase();
+    let list = dbqLab.data.papers.filter((p) => {
+      if (mod !== "ALL" && p.module !== mod) return false;
+      if (state.dbqYear !== "ALL" && p.year !== state.dbqYear) return false;
+      if (state.dbqModality !== "ALL" && !(p.stimuli || []).some((s) => (s.modalities || []).includes(state.dbqModality))) {
+        return false;
+      }
+      if (state.dbqCategory !== "ALL" && !(p.subparts || []).some((sp) => sp.category === state.dbqCategory)) {
+        return false;
+      }
+      if (q) {
+        const hay = [
+          p.module, p.year, p.qNum, p.caseAnchor, p.introFrame, p.narrativeArc, p.designNotes,
+          ...(p.stimuli || []).flatMap((s) => [s.label, s.caption, s.kind]),
+          ...(p.subparts || []).flatMap((sp) => [sp.part, sp.command, sp.stem, sp.demand, sp.trapNote, ...(sp.anchors || [])]),
+        ].filter(Boolean).join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    list = [...list].sort((a, b) =>
+      state.dbqSort === "desc" ? (b.yearSort - a.yearSort) : (a.yearSort - b.yearSort)
+    );
+    return list;
+  }
+
+  function getFilteredDbqStimulusCount() {
+    const papers = getFilteredDbqPapers();
+    return papers.reduce((sum, p) => {
+      const stims = state.dbqModality === "ALL"
+        ? (p.stimuli || [])
+        : (p.stimuli || []).filter((s) => (s.modalities || []).includes(state.dbqModality));
+      return sum + stims.length;
+    }, 0);
+  }
+
+  function renderDbqLab(stage) {
+    if (!dbqLab.loaded) {
+      stage.innerHTML = `<div class="empty-state"><h3>Loading CP7 DBQ Data Lab...</h3></div>`;
+      return;
+    }
+    if (dbqLab.error || !dbqLab.data) {
+      stage.innerHTML = `<div class="empty-state"><h3>Could not load DBQ Data Lab</h3><p>Check that <code>dbq/dbq-lab.json</code> is present.</p></div>`;
+      return;
+    }
+
+    const d = dbqLab.data;
+    const modLabelMap = Object.fromEntries((d.modalities || []).map((m) => [m.id, m.label]));
+    const catMap = Object.fromEntries((d.categories || []).map((c) => [c.id, c]));
+    const activeMod = getDbqActiveModule();
+    const papers = getFilteredDbqPapers();
+    const stimCount = getFilteredDbqStimulusCount();
+    const q = (state.search || "").trim().toLowerCase();
+
+    const viewPills = [
+      { id: "gallery", label: `Cropped Data Gallery (${d.summary.totalStimuli})` },
+      { id: "stimuli", label: "How HKEAA Brings Data" },
+      { id: "handling", label: "How HKEAA Tests Handling" },
+    ];
+
+    let html = `
+      <div class="section-bar">
+        <div>
+          <h2>HKDSE DBQ Data Lab &mdash; CP7 Stimulus &amp; Cognitive Audit</h2>
+          <p class="section-desc">Explore every cropped HKEAA figure &amp; table (2012PP&ndash;2026), how data stimuli are designed, and how all 44 sub-parts (162 marks) test data handling.</p>
+        </div>
+        <div class="controls-inline">
+          <a class="btn btn-primary" style="text-decoration:none" href="dbq/CP7_DBQ_Data_Lab_Guide.pdf" download="F6-Geography-CP7-DBQ-Data-Lab-Guide-2012PP-2026.pdf" target="_blank" rel="noopener">Download PDF</a>
+          ${state.dbqView === "gallery" ? `
+            <button id="dbqNotesToggleBtn" class="btn ${state.dbqShowNotes ? "btn-primary" : ""}" type="button">${state.dbqShowNotes ? "Hide Examiner Notes" : "Show All Examiner Notes"}</button>
+            <button id="dbqSortBtn" class="btn" type="button">${state.dbqSort === "asc" ? "Order: 2012PP &rarr; 2026" : "Order: 2026 &rarr; 2012PP"}</button>
+          ` : ""}
+        </div>
+      </div>
+
+      <div class="dbq-subnav">
+        <div class="dbq-view-pills" role="tablist" aria-label="DBQ Data Lab views">
+          ${viewPills.map((v) => `
+            <button class="dbq-view-pill ${state.dbqView === v.id ? "active" : ""}" data-dbq-view="${v.id}" type="button" role="tab" aria-selected="${state.dbqView === v.id}">${esc(v.label)}</button>
+          `).join("")}
+        </div>
+      </div>
+
+      <div class="dbq-summary-strip">
+        <span><strong>Scope:</strong> ${esc((d.modulesCovered || ["CP7"]).join(", "))} Global Warming (2012PP&ndash;2026)</span>
+        <span>&middot;</span>
+        <span><strong>${d.summary.totalPapers}</strong> DBQs</span>
+        <span>&middot;</span>
+        <span><strong>${d.summary.totalStimuli}</strong> Cropped Figures/Tables</span>
+        <span>&middot;</span>
+        <span><strong>${d.summary.totalSubparts}</strong> Sub-parts (<strong>${d.summary.totalMarks}</strong> marks)</span>
+        <span>&middot;</span>
+        <span><strong>${d.summary.higherOrderPct}%</strong> Higher-Order vs <strong>${d.summary.literalPct}%</strong> Literal Read-off</span>
+      </div>
+    `;
+
+    if (activeMod !== "ALL" && !(d.modulesCovered || []).includes(activeMod)) {
+      html += `
+        <div class="empty-state">
+          <h3>DBQ Data Lab currently covers CP7 (Global Warming)</h3>
+          <p>All 9 official CP7 Paper 1 DBQs (2012PP&ndash;2026, 25 cropped figures &amp; tables) are ready below. Other modules (CP1&ndash;CP6, EP1&ndash;EP2) can be added next.</p>
+          <div style="margin-top:12px">
+            <button id="dbqSwitchCp7Btn" class="btn btn-primary" type="button">Switch to CP7 DBQ Data Lab</button>
+          </div>
+        </div>
+      `;
+      stage.innerHTML = html;
+      bindDbqControls(stage);
+      return;
+    }
+
+    if (state.dbqView === "gallery") {
+      const years = ["ALL", ...(d.papers || []).map((p) => p.year)];
+      const hasFilters = state.dbqYear !== "ALL" || state.dbqModality !== "ALL" || state.dbqCategory !== "ALL";
+
+      html += `
+        <div class="dbq-filter-bar">
+          <div class="dbq-year-rail" role="group" aria-label="Filter by exam sitting">
+            <span class="subrail-label">Sitting:</span>
+            ${years.map((yr) => `
+              <button class="dbq-year-chip ${state.dbqYear === yr ? "active" : ""}" data-dbq-year="${esc(yr)}" type="button">${yr === "ALL" ? "All (9)" : esc(yr)}</button>
+            `).join("")}
+          </div>
+          <div class="dbq-filter-controls">
+            <select id="dbqModalitySel" class="select-pill" aria-label="Filter by stimulus format">
+              <option value="ALL" ${state.dbqModality === "ALL" ? "selected" : ""}>All Stimulus Formats (25)</option>
+              ${(d.modalities || []).map((m) => `
+                <option value="${esc(m.id)}" ${state.dbqModality === m.id ? "selected" : ""}>${esc(m.label)}</option>
+              `).join("")}
+            </select>
+            <select id="dbqCatSel" class="select-pill" aria-label="Filter by data-handling category">
+              <option value="ALL" ${state.dbqCategory === "ALL" ? "selected" : ""}>All Cognitive Categories (44 parts)</option>
+              ${(d.categories || []).map((c) => `
+                <option value="${esc(c.id)}" ${state.dbqCategory === c.id ? "selected" : ""}>${esc(c.code)}: ${esc(c.shortLabel)} (${c.marks}m)</option>
+              `).join("")}
+            </select>
+            ${hasFilters ? `<button id="dbqClearBtn" class="btn" type="button">Reset Filters</button>` : ""}
+            <span style="margin-left:auto;font-size:12.5px;color:var(--ink-muted)">Showing <strong>${papers.length}</strong> papers &middot; <strong>${stimCount}</strong> crops</span>
+          </div>
+        </div>
+      `;
+
+      if (!papers.length) {
+        html += `<div class="empty-state"><h3>No CP7 DBQ papers match these filters</h3><p>Try resetting the year, stimulus format, cognitive category, or clearing search.</p></div>`;
+        stage.innerHTML = html;
+        bindDbqControls(stage);
+        return;
+      }
+
+      html += `<div class="dbq-paper-stack">` + papers.map((p) => {
+        const meta = cpMeta(p.module);
+        const notesOpen = state.dbqShowNotes || Boolean(state.dbqOpenNotes[p.id]);
+        const stimList = p.stimuli || [];
+        const subList = p.subparts || [];
+
+        const stimHtml = stimList.map((s) => {
+          const isMatch = state.dbqModality !== "ALL" && (s.modalities || []).includes(state.dbqModality);
+          const modTags = (s.modalities || []).map((mid) => `<span class="dbq-mod-tag">${esc(modLabelMap[mid] || mid)}</span>`).join("");
+          return `
+            <figure class="dbq-fig-card ${isMatch ? "is-match" : ""}">
+              <div class="dbq-fig-frame">
+                <img
+                  src="${esc(s.img)}"
+                  alt="${esc(p.year)} ${esc(s.label)}: ${esc(s.caption)}"
+                  loading="lazy"
+                  data-kind="${esc(s.kind || "Figure")}"
+                  data-caption="${esc(p.year + " " + p.qNum + " " + s.label + " — " + s.caption)}"
+                  data-credit="${esc(s.credit || "HKEAA HKDSE Geography Paper 1")}"
+                />
+              </div>
+              <figcaption class="dbq-fig-meta">
+                <div class="dbq-fig-top">
+                  <span class="dbq-fig-label">${esc(s.label)}</span>
+                  <div class="dbq-mod-tags">${modTags}</div>
+                </div>
+                <p class="dbq-fig-cap">${esc(s.caption)}</p>
+              </figcaption>
+            </figure>
+          `;
+        }).join("");
+
+        const subHtml = subList.map((sp) => {
+          const cat = catMap[sp.category] || { code: sp.category, shortLabel: sp.category, color: "#475569" };
+          const trapKey = `${p.id}::${sp.part}`;
+          const trapOpen = state.dbqShowNotes || Boolean(state.dbqOpenTraps[trapKey]);
+          const isMatch = (state.dbqCategory !== "ALL" && sp.category === state.dbqCategory)
+            || (q && [sp.part, sp.command, sp.stem, sp.demand, sp.trapNote].join(" ").toLowerCase().includes(q));
+          const anchorsHtml = (sp.anchors || []).map((a) => `<span class="dbq-anchor-chip">${esc(a)}</span>`).join("");
+          return `
+            <div class="dbq-subpart-row ${isMatch ? "is-match" : ""}">
+              <div class="dbq-subpart-top">
+                <div class="dbq-subpart-left">
+                  <span class="dbq-part-code">${esc(sp.part)}</span>
+                  <span class="dbq-marks-pill">${sp.marks} ${sp.marks === 1 ? "mark" : "marks"}</span>
+                  <span class="dbq-cat-pill" style="background:${esc(cat.color)}" title="${esc(cat.label)}">${esc(cat.code)} &middot; ${esc(cat.shortLabel)}</span>
+                  ${anchorsHtml}
+                </div>
+                <button class="btn dbq-trap-toggle" data-trap-key="${esc(trapKey)}" type="button" style="padding:3px 9px;font-size:11.5px">${trapOpen ? "Hide Demand" : "Demand &amp; Trap"}</button>
+              </div>
+              <p class="dbq-subpart-stem"><strong>[${esc(sp.command)}]</strong> ${esc(sp.stem)}</p>
+              ${trapOpen ? `
+                <div class="dbq-trap-box">
+                  <div><strong>Cognitive Demand:</strong> ${esc(sp.demand)}</div>
+                  ${sp.trapNote ? `<div class="dbq-trap-warn"><strong>Examiner Trap / MS Note:</strong> ${esc(sp.trapNote)}</div>` : ""}
+                </div>
+              ` : ""}
+            </div>
+          `;
+        }).join("");
+
+        return `
+          <article class="dbq-paper-card" id="dbq-paper-${esc(p.id)}">
+            <div class="dbq-paper-head">
+              <div class="dbq-paper-title-wrap">
+                <div class="dbq-paper-badges">
+                  <span class="badge" style="background:${meta.color}18;color:${meta.color}">${esc(p.module)}</span>
+                  <span class="badge">${esc(p.year)} &middot; ${esc(p.qNum)}</span>
+                  <span class="badge">${p.totalMarks} marks</span>
+                  ${p.popularity ? `<span class="badge badge-hk">Candidate Popularity: ${esc(p.popularity)}</span>` : ""}
+                </div>
+                <h3 class="dbq-paper-title">${esc(p.year)} ${esc(p.qNum)} &mdash; ${esc(p.caseAnchor)}</h3>
+              </div>
+              <button class="btn dbq-note-toggle ${notesOpen ? "btn-primary" : ""}" data-note-paper="${esc(p.id)}" type="button">
+                ${notesOpen ? "Hide Design Notes" : "Design &amp; Examiner Notes"}
+              </button>
+            </div>
+
+            <blockquote class="dbq-intro-frame">${esc(p.introFrame)}</blockquote>
+            <div class="dbq-arc-ribbon">
+              <span class="dbq-arc-label">Narrative Ladder:</span>
+              <span>${esc(p.narrativeArc)}</span>
+            </div>
+
+            <div class="dbq-stimuli-grid">${stimHtml}</div>
+            <div class="dbq-subparts-wrap">${subHtml}</div>
+
+            ${notesOpen ? `
+              <div class="dbq-design-notes">
+                <strong>HKEAA Design &amp; Discussion Notes:</strong> ${esc(p.designNotes)}
+              </div>
+            ` : ""}
+          </article>
+        `;
+      }).join("") + `</div>`;
+    } else if (state.dbqView === "stimuli") {
+      html += `
+        <div class="section-bar" style="margin-bottom:10px">
+          <div>
+            <h3>1. Six Stimulus Formats in HKEAA CP7 DBQs</h3>
+            <p class="section-desc">25 numbered Figures &amp; Tables across 9 papers (plus embedded sub-panels inside composite figures = 30 total visual artefacts).</p>
+          </div>
+        </div>
+        <div class="dbq-tax-grid">
+          ${(d.modalities || []).map((m) => `
+            <div class="dbq-tax-card">
+              <div class="dbq-tax-head">
+                <h3>${esc(m.label)}</h3>
+                <span class="badge">${m.numberedCount} numbered${m.embeddedCount ? ` + ${m.embeddedCount} embedded` : ""}</span>
+              </div>
+              <p>${esc(m.designFeatures)}</p>
+              <div class="dbq-occ-list">
+                ${(m.occurrences || []).map((oc) => `<span class="dbq-occ-chip">${esc(oc)}</span>`).join("")}
+              </div>
+              <div style="margin-top:auto;padding-top:4px">
+                <button class="btn btn-primary dbq-jump-mod" data-jump-modality="${esc(m.id)}" type="button">View matching crops &rarr;</button>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="section-bar" style="margin-bottom:10px">
+          <div>
+            <h3>2. HKEAA&rsquo;s 4-Rung &ldquo;Narrative Ladder&rdquo; Architecture</h3>
+            <p class="section-desc">Every 18-mark CP7 DBQ bundles 2&ndash;4 complementary stimuli that move students sequentially from global driver to local evaluation.</p>
+          </div>
+        </div>
+        <div class="dbq-ladder">
+          ${(d.narrativeLadder || []).map((r) => `
+            <div class="dbq-rung">
+              <span class="dbq-rung-num">Rung ${r.rung}</span>
+              <h4>${esc(r.title)}</h4>
+              <p>${esc(r.description)}</p>
+              <p style="font-size:11.5px;color:var(--ink-muted);margin-top:auto">${esc(r.examples)}</p>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="section-bar" style="margin-bottom:10px">
+          <div>
+            <h3>3. Four Signature HKEAA Data-Design Moves &amp; Hidden Traps</h3>
+            <p class="section-desc">Recurring exam-setting patterns verified across 2012PP&ndash;2026 papers and official examiner reports.</p>
+          </div>
+        </div>
+        <div class="dbq-tax-grid">
+          ${(d.designMoves || []).map((mv) => `
+            <div class="dbq-tax-card">
+              <h3>${esc(mv.title)}</h3>
+              <p>${esc(mv.summary)}</p>
+              <div class="dbq-trap-warn" style="font-size:12.5px"><strong>Key Evidence:</strong> ${esc(mv.examples)}</div>
+            </div>
+          `).join("")}
+        </div>
+      `;
+    } else if (state.dbqView === "handling") {
+      const cats = d.categories || [];
+      const totalMarks = d.summary.totalMarks || 162;
+
+      html += `
+        <div class="dbq-kpi-row">
+          <div class="dbq-kpi-box"><strong>${d.summary.higherOrderPct}%</strong><span>Higher-Order Marks (Cats 3&ndash;6: 144/162)</span></div>
+          <div class="dbq-kpi-box"><strong>${d.summary.literalPct}%</strong><span>Literal Extraction &amp; Trends (Cats 1&ndash;2: 18/162)</span></div>
+          <div class="dbq-kpi-box"><strong>45.1%</strong><span>Mechanism &amp; Causal Synthesis Alone (Cat 3: 73m)</span></div>
+          <div class="dbq-kpi-box"><strong>19.8%</strong><span>Fixed 4-Mark Closing Evaluation (Cat 6: 32m)</span></div>
+        </div>
+
+        <div class="dbq-weight-bar-wrap">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+            <strong style="font-size:14px">Mark-Weight Distribution Across All 162 CP7 DBQ Marks (Click any segment to view crops)</strong>
+            <span style="font-size:12px;color:var(--ink-muted)">44 verbatim sub-parts &middot; 9 papers</span>
+          </div>
+          <div class="dbq-weight-bar" role="group" aria-label="Mark weight bar by cognitive category">
+            ${cats.map((c) => {
+              const pct = ((c.marks / totalMarks) * 100).toFixed(1);
+              return `<button class="dbq-weight-seg" data-jump-cat="${esc(c.id)}" type="button" style="width:${pct}%;background:${esc(c.color)}" title="${esc(c.code + ': ' + c.label + ' — ' + c.marks + ' marks (' + pct + '%)')}">${c.pctMarks >= 6 ? `${esc(c.code)} (${c.pctMarks}%)` : ""}</button>`;
+            }).join("")}
+          </div>
+          <div class="dbq-weight-legend">
+            ${cats.map((c) => `
+              <span class="dbq-legend-item">
+                <span class="dbq-legend-dot" style="background:${esc(c.color)}"></span>
+                <span><strong>${esc(c.code)}:</strong> ${esc(c.shortLabel)} (${c.marks}m &middot; ${c.pctMarks}%)</span>
+              </span>
+            `).join("")}
+          </div>
+        </div>
+
+        <div class="dbq-tax-grid">
+          ${cats.map((c) => `
+            <div class="dbq-tax-card" style="border-top:4px solid ${esc(c.color)}">
+              <div class="dbq-tax-head">
+                <h3>${esc(c.code)} &mdash; ${esc(c.label)}</h3>
+                <span class="dbq-cat-pill" style="background:${esc(c.color)}">${c.subparts} parts &middot; ${c.marks}m (${c.pctMarks}%)</span>
+              </div>
+              <p><strong>What HKEAA asks (${esc(c.typicalMarks)}):</strong> ${esc(c.whatHkeaaAsks)}</p>
+              <div class="dbq-trap-warn" style="font-size:12.5px"><strong>Examiner Pitfalls:</strong> ${esc(c.examinerPitfalls)}</div>
+              <div style="margin-top:auto;padding-top:4px">
+                <button class="btn btn-primary dbq-jump-cat" data-jump-cat="${esc(c.id)}" type="button">Filter ${c.subparts} sub-parts in Gallery &rarr;</button>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="section-bar" style="margin-bottom:10px">
+          <div>
+            <h3>Complete 44-Sub-Part Master Matrix (2012PP&ndash;2026)</h3>
+            <p class="section-desc">Click any sitting year to inspect the cropped figures and full question context.</p>
+          </div>
+        </div>
+        <div class="dbq-matrix-wrap">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Sitting</th>
+                <th>Part</th>
+                <th>Marks</th>
+                <th>Category</th>
+                <th>Data Anchor(s)</th>
+                <th>Verbatim Stem &amp; Cognitive Demand</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${papers.flatMap((p) => (p.subparts || []).map((sp) => {
+                const cat = catMap[sp.category] || { code: sp.category, shortLabel: sp.category, color: "#475569" };
+                return `
+                  <tr>
+                    <td data-label="Sitting"><button class="dbq-year-jump" data-jump-year="${esc(p.year)}" type="button">${esc(p.year)} ${esc(p.qNum)}</button></td>
+                    <td data-label="Part"><strong>${esc(sp.part)}</strong></td>
+                    <td data-label="Marks">${sp.marks}</td>
+                    <td data-label="Category"><span class="dbq-cat-pill" style="background:${esc(cat.color)}">${esc(cat.code)} &middot; ${esc(cat.shortLabel)}</span></td>
+                    <td data-label="Data Anchor">${esc((sp.anchors || []).join(", ") || "Diagram")}</td>
+                    <td data-label="Stem &amp; Demand">
+                      <div><strong>[${esc(sp.command)}]</strong> ${esc(sp.stem)}</div>
+                      <div style="font-size:12px;color:var(--ink-secondary);margin-top:3px">${esc(sp.demand)}</div>
+                    </td>
+                  </tr>
+                `;
+              })).join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    if (d.boundaryNote) {
+      html += `<p style="margin-top:16px;font-size:12px;color:var(--ink-muted)">${esc(d.boundaryNote)}</p>`;
+    }
+
+    stage.innerHTML = html;
+    bindDbqControls(stage);
+  }
+
+  function bindDbqControls(stage) {
+    stage.querySelectorAll(".dbq-view-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextView = btn.dataset.dbqView;
+        if (!["gallery", "stimuli", "handling"].includes(nextView)) return;
+        state.dbqView = nextView;
+        window.history.replaceState(null, "", nextView === "gallery" ? "#dbq" : `#dbq/${nextView}`);
+        render();
+      });
+    });
+
+    $("#dbqSwitchCp7Btn")?.addEventListener("click", () => {
+      state.cp = "CP7";
+      state.dbqMod = "CP7";
+      renderCpRail();
+      render();
+    });
+
+    $("#dbqNotesToggleBtn")?.addEventListener("click", () => {
+      state.dbqShowNotes = !state.dbqShowNotes;
+      render();
+    });
+
+    $("#dbqSortBtn")?.addEventListener("click", () => {
+      state.dbqSort = state.dbqSort === "asc" ? "desc" : "asc";
+      render();
+    });
+
+    stage.querySelectorAll(".dbq-year-chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.dbqYear = btn.dataset.dbqYear;
+        render();
+      });
+    });
+
+    $("#dbqModalitySel")?.addEventListener("change", (e) => {
+      state.dbqModality = e.target.value;
+      render();
+    });
+
+    $("#dbqCatSel")?.addEventListener("change", (e) => {
+      state.dbqCategory = e.target.value;
+      render();
+    });
+
+    $("#dbqClearBtn")?.addEventListener("click", () => {
+      state.dbqYear = "ALL";
+      state.dbqModality = "ALL";
+      state.dbqCategory = "ALL";
+      render();
+    });
+
+    stage.querySelectorAll(".dbq-note-toggle").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const pid = btn.dataset.notePaper;
+        state.dbqOpenNotes[pid] = !state.dbqOpenNotes[pid];
+        render();
+      });
+    });
+
+    stage.querySelectorAll(".dbq-trap-toggle").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.trapKey;
+        state.dbqOpenTraps[key] = !state.dbqOpenTraps[key];
+        render();
+      });
+    });
+
+    stage.querySelectorAll(".dbq-fig-frame img").forEach((img) => {
+      img.addEventListener("click", () => openLightbox(img));
+    });
+
+    stage.querySelectorAll("[data-jump-modality]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.dbqModality = btn.dataset.jumpModality;
+        state.dbqYear = "ALL";
+        state.dbqCategory = "ALL";
+        state.dbqView = "gallery";
+        window.history.replaceState(null, "", "#dbq");
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    stage.querySelectorAll("[data-jump-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.dbqCategory = btn.dataset.jumpCat;
+        state.dbqYear = "ALL";
+        state.dbqModality = "ALL";
+        state.dbqView = "gallery";
+        window.history.replaceState(null, "", "#dbq");
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    stage.querySelectorAll("[data-jump-year]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.dbqYear = btn.dataset.jumpYear;
+        state.dbqModality = "ALL";
+        state.dbqCategory = "ALL";
+        state.dbqView = "gallery";
+        window.history.replaceState(null, "", "#dbq");
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  }
+
   // ==================== MAIN RENDER ====================
   function render() {
     syncActiveModeTab();
@@ -2966,6 +3557,7 @@
     else if (state.mode === "maps") renderMaps(stage);
     else if (state.mode === "notes") renderNotes(stage);
     else if (state.mode === "mc") renderMc(stage);
+    else if (state.mode === "dbq") renderDbqLab(stage);
   }
 
   // ==================== INIT EVENTS ====================
@@ -2990,6 +3582,7 @@
     loadNotesIndex();
     loadPhotoIdBank();
     loadMcBank();
+    loadDbqLab();
 
     $("#closeLightboxModal")?.addEventListener("click", closeLightbox);
     $("#lightboxModal")?.addEventListener("click", (e) => {
@@ -3040,6 +3633,9 @@
           state.photoIdMod = state.cp;
           state.photoIdQuiz = null;
         }
+        if (state.mode === "dbq") {
+          state.dbqMod = state.cp;
+        }
         if (state.mode === "mc") {
           const prevTopic = state.mcTopic;
           if (!["EP1", "MAP"].includes(state.mcTopic) || state.cp !== "ALL") {
@@ -3056,9 +3652,11 @@
             ? (state.mcTopic && state.mcTopic !== "ALL" ? `#mc/${state.mcTopic}` : "#mc")
             : state.mode === "notes"
               ? (state.activeNoteId ? `#notes/${state.activeNoteId}` : "#notes")
-              : isSkillsMode(state.mode)
-                ? `#skills/${state.mode}`
-                : `#${state.mode}`;
+              : state.mode === "dbq"
+                ? (state.dbqView && state.dbqView !== "gallery" ? `#dbq/${state.dbqView}` : "#dbq")
+                : isSkillsMode(state.mode)
+                  ? `#skills/${state.mode}`
+                  : `#${state.mode}`;
         window.history.replaceState(null, "", nextHash);
         render();
       });

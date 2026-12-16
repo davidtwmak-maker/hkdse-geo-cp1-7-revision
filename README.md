@@ -14,11 +14,18 @@ Online active-recall revision web app for **Po Leung Kuk Ngan Po Ling College** 
 - **40 Spot-the-Exam-Trap Surgery Drills**
 - **20 Weak-to-Top-Band Answer Upgrade Labs**
 - **12 Timed Exam Workouts** (7-min DBQ a–b & 8-min DBQ c / Essay) with live countdown timers & self-marking checklists
-- **132 Illustrated Study Notes & 335 Visuals**, **5 Interactive Leaflet GIS Maps**, **70-Case Daily Issue Scanner**, **1,018-Question MC Drilling Bank**, Global Search, 9-Topic Filter Rail & Light/Dark Reading Mode
+- **132 Illustrated Study Notes & 335 Visuals**, **5 Interactive Leaflet GIS Maps**, **70-Case Daily Issue Scanner**, **1,018-Question MC Drilling Bank**, **CP7 DBQ Data Lab (2012PP–2026)**, Global Search, 9-Topic Filter Rail & Light/Dark Reading Mode
 
 ## Live Site & Video Guide
 - **Interactive Revision Hub:** https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/
 - **Student Video Guide (3m 10s 1080p MP4):** Click **▶ Study Guide** inside the website header, or stream directly at https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/media/study-guide.mp4
+
+## DBQ Data Lab (CP7 Past-Paper Stimulus & Data-Handling Corpus)
+Accessible directly via the **DBQ Data Lab** tab (`#dbq`) inside the Revision Hub:
+- **Cropped Data Gallery (`9` Papers · `25` HKEAA Stimuli):** High-clarity WebP crops of every figure, table, polar map, thematic map, photograph, and cross-section from all 9 CP7 Paper 1 DBQs (**2012 Practice Paper through 2026**), paired with verbatim sub-parts, mark allocations, lightboxes, and examiner-report traps.
+- **How HKEAA Brings Data & Tests Data Handling:** Interactive Stimulus Presentation Taxonomy (6 modalities, 4-rung narrative ladder, signature design moves) and 6-category Cognitive Data-Handling Taxonomy mapping all **44 sub-parts / 162 marks** (`88.9%` higher-order synthesis, inference, diagram construction & evaluation vs `11.1%` literal extraction).
+- **Printable A4 PDF Notes Guide (`dbq/CP7_DBQ_Data_Lab_Guide.pdf`):** 23-page self-contained booklet combining the Stimulus & Cognitive Taxonomies, 44-sub-part Master Matrix, and all 9 annotated 2-page Paper Dossiers with crisp cropped figures/tables (downloadable directly inside **DBQ Data Lab** & **Study Notes → CP7**, or at https://davidtwmak-maker.github.io/hkdse-geo-cp1-7-revision/dbq/CP7_DBQ_Data_Lab_Guide.pdf).
+- Rebuilt reproducibly via `scripts/build_cp7_dbq_lab.py` into `dbq/dbq-lab.json` + `dbq/assets/cp7/*.webp`, and exported to PDF via `scripts/build_cp7_dbq_pdf.py`.
 
 ## Automated Daily HKDSE Issue Scanner
 - Runs automatically every morning at **07:30 HKT** via GitHub Actions (`.github/workflows/daily-issue-scanner.yml`) and can also be triggered manually under **Actions → Daily HKDSE Geography Issue Scanner → Run workflow**.
