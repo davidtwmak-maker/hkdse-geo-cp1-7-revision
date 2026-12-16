@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16 00:54 HKT",
+  "updatedAt": "2026-12-16 18:14 HKT",
   "aiEnabled": false,
-  "totalCount": 73,
-  "newToday": 53,
+  "totalCount": 78,
+  "newToday": 54,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -74,16 +74,303 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 6
+      "matched": 8
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
       "region": "global",
       "ok": true,
-      "matched": 8
+      "matched": 7
     }
   ],
   "issues": [
+    {
+      "id": "2072e2f362e5",
+      "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
+      "url": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/",
+      "summary": "This story was produced in partnership with the Pulitzer Center’s Rainforest Investigations Network. As governments around the world face rising pressure to clean up their supply chains, Gov. Kathy Hochul in the U.S. state of New York rejected a bill on Monday night that would stop state government contractors from pur",
+      "published": "2026-12-16",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 4,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "rainforest",
+        "tropical rainforest"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "2f33d053ada4",
+      "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
+      "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
+      "summary": "HONG KONG — In September 2025, Super Typhoon Ragasa, one of the strongest storms that ever hit the city, brought the Asian financial hub to a halt for more than 42 hours, toppled more than 1,200 trees, and caused landslides and flooding in urban and rural areas. Luckily, Mai Po Nature Reserve, in Hong Kong’s […]",
+      "published": "2026-12-16",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "hk_gov",
+      "cp": "CP2",
+      "cps": [
+        "CP2"
+      ],
+      "subtopic": "river",
+      "subtopicLabel": "River (HK Local)",
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "flooding"
+      ],
+      "relatedCards": [
+        "c-9",
+        "c-10",
+        "c-12",
+        "e-10",
+        "e-11",
+        "e-12"
+      ],
+      "examHook": "Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "a524ff179066",
+      "title": "Editorial | Successful Northern Metropolis land bids mark a milestone - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDE3S0ozeVFxS284cUVTd09WTW5vNmxEQktXMEZJbzNibC1XX3JyRi1aZmlWdlZuZVhLdVlkVS1DSjlKZGRLOVRmbUo5akVueXAxWlp3cFZZR1F2eC1za3l1MVlnVDJSbUxEQmVyY1dYN0Fab0g0cUJhdDNtMGQ0MVp4OGVtVWZPXzlXMnp3SndiX3I1OTFoMElHTlJJckJscWN6VU9sczBHakxV0gGsAUFVX3lxTFBBZkhtejJUNXRUcnNudlBYWEZRM1lCbnRTa0JTQzRrYzZWUXhERGFzdEZJblVLQnhNcE43d2ZSY3BSSnRmaFAwSmxxZ2JFaF9DOFpmVXRQRFpZMlllbWZiTi1qOGNMbEFva3podjk4OXZrLUtLendScWJnNkhxTTRJMG1OZ0M1QjFsNUI2dkNJU0g2TzNjOVRYUjktcEF1dnVfX2l5Z1NiZEFrcng?oc=5",
+      "summary": "Editorial | Successful Northern Metropolis land bids mark a milestone South China Morning Post",
+      "published": "2026-12-16",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "598805bc6000",
+      "title": "Kick-Starting a Phased Transition to Green Hydrogen for China Steel Industry - RMI",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckVBRmpmd0c5c3Y2M3dFRUJtWWVTUGhCRUlsODdTWDVJRmRTVnlmSDMyQWRTSlVOZTd5VjcwUGh3RDhQZGg3bFREZGRVLWdOS0g1VnVoMFgwV1REVHMwSjUzb3NTZUdJRHQyNTNwWlZsbW9WVm9tUjZ3ZXpHTm1ha2RoYi0zT1ZpNWhza0hRTjNmZWRobGp6UGtfUVloYS1LZ2FqVE9n?oc=5",
+      "summary": "Kick-Starting a Phased Transition to Green Hydrogen for China Steel Industry RMI",
+      "published": "2026-12-16",
+      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "iron_steel",
+      "subtopicLabel": "Iron & Steel",
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "steel industry"
+      ],
+      "relatedCards": [
+        "c-17",
+        "c-18",
+        "c-21",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23"
+      ],
+      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "5c94747c3c85",
+      "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
+      "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
+      "summary": "NADI, Fiji — Amplified by long-term ocean warming, the impacts of the strongest El Niño since modern records began in 1950 are being felt across the Pacific Islands, where drought is drying up rivers, wildfires are burning through upland forests, and wildlife and agriculture are under threat. Pacific Island governments",
+      "published": "2026-12-16",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "drought"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "b7b40581007e",
+      "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
+      "url": "https://news.mongabay.com/2026/12/fatal-clash-in-indonesia-as-decades-long-conflict-flares-at-aceh-palm-oil-plantation/",
+      "summary": "EAST ACEH, Indonesia — A farmer from the Jambo Reuhat community in East Aceh district, North Sumatra, died on Dec. 5 after an encounter with Indonesian police, which local people have described as a recurrence of a decades-long conflict with a palm oil company. Police officers who attended the scene have since been pla",
+      "published": "2026-12-16",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "palm oil"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c35a6bddca89",
+      "title": "Peru reveals route for bioceanic railway to Brazil through the Amazon",
+      "url": "https://news.mongabay.com/2026/12/peru-bioceanic-railway-brazil-amazon/",
+      "summary": "The Southern Interoceanic Highway, a roughly 2,600-kilometer (1,600-mile) road connecting Peru to Brazil, has been beset by scandal, labeled by some as “the most corrupt highway in the world”. Long enough to cover a distance such as the entire Mexico-United States border, its construction led to the imprisonment of for",
+      "published": "2026-12-16",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "a4cb6f31b397",
+      "title": "How illegal cattle from Colombia’s national parks reach international markets",
+      "url": "https://news.mongabay.com/2026/12/how-illegal-cattle-from-colombias-national-parks-reach-international-markets/",
+      "summary": "Armed groups are laundering cattle raised illegally in the Colombian Amazon, including inside the Chiribiquete, Nukak and La Macarena protected areas, into legal supply chains, reveals a new investigation by Earth League International (ELI). Ranchers, auction houses, exporters and corrupt officials are complicit in hel",
+      "published": "2026-12-16",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "8e8f3e491b0c",
+      "title": "Indigenous leader Chief Raoni’s body transported to Amazon village for traditional burial",
+      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-leader-chief-raonis-body-transported-to-amazon-village-for-traditional-burial/",
+      "summary": "SAO PAULO (AP) — The body of Indigenous leader Raoni Metuktire was being transported Tuesday to his family’s Amazonian village for traditional funeral rites and burial, a day after he died at an estimated age of 94. Hundreds of supporters, community members and local officials attended an initial public wake that began",
+      "published": "2026-12-16",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "ddcdc48ddb95",
       "title": "Seminar explores building I&T ecosystem in Northern Metropolis - chinadailyhk",
@@ -147,6 +434,71 @@
         "e-31"
       ],
       "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "04535b541dc2",
+      "title": "Hong Kong Regional Headquarters: Northern Metropolis and Asia Expansion - Vistra",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSm9yWllIR2RQckluQy1zXzh6NGpFcVROXzBRTWFPUTZNdDY3MG9SdFZyNEN5SG4zbXZsX0NGZjFDRDU4NTdtb1VKeTQxdGJqSi1tOF9rM2R5SnBMOTdNOVNWelZjX2UxOVRJanNYZER2YVJMbnpnZHhaWUt1MnlzanRhLU4?oc=5",
+      "summary": "Hong Kong Regional Headquarters: Northern Metropolis and Asia Expansion Vistra",
+      "published": "2026-12-15",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "41ac814177c0",
+      "title": "Tackling China’s Blast-Furnace Steelmaking Emissions: The Least-Cost Pathway - BloombergNEF",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWJJYnRoVkl1Zl9ReVBLemF4Ymc3UlRhei1ZaHkwUENGWmlMVnk5clJuWU9EakNlOTRnY25Oc3hjZUZTSnRhSWlOODlPek1LOVphRkE3Y2tzUHlpQ3JLNm5WZ1dySnVKYXhjTlBuVlpVS3BfRVlWeldWRjhQMld6LUEyQVZkbm5wOUFjYUdDSG5Idw?oc=5",
+      "summary": "Tackling China’s Blast-Furnace Steelmaking Emissions: The Least-Cost Pathway BloombergNEF",
+      "published": "2026-12-15",
+      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "iron_steel",
+      "subtopicLabel": "Iron & Steel",
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "steelmaking"
+      ],
+      "relatedCards": [
+        "c-17",
+        "c-18",
+        "c-21",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23"
+      ],
+      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -629,37 +981,6 @@
       "aiAngle": null
     },
     {
-      "id": "313997761002",
-      "title": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
-      "url": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/",
-      "summary": "JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by prolonged drought. “Statistics for November over the past five years show that rainfall is the most frequent disaster,” said Berto",
-      "published": "2026-12-11",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP5",
-      "cps": [
-        "CP5"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "drought"
-      ],
-      "relatedCards": [
-        "c-34",
-        "c-36",
-        "c-38",
-        "e-34",
-        "e-37",
-        "e-39"
-      ],
-      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "c0ed9e3cc84b",
       "title": "In Brazil’s burning Amazon, residents take a growing role in fighting fires",
       "url": "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires/",
@@ -1103,38 +1424,6 @@
       "aiAngle": null
     },
     {
-      "id": "918ec4c01680",
-      "title": "MOL signs comprehensive collaboration MOU and charter deal with China's Baowu resources - Dry Bulk",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONzU2WWMzdXp3cUxvQnM1dko5OTgzc1l5NUgwT2NReG4tQ3hGRHVlVmMwM0NzN1JCZHNnX0xuSFdIcDh3YUl6UXZuZ3daYWFnV0JXbGRqaGN3WkNReks4WTcwTU9ZazlKdGUwbzR1OEs0Y0t1SlVnNXppS3NtaUhKNkNHVFNpR0tKYXdfbHB2eUo0VE5kVGpsNmhYTV9XOGFhUDdZaWxVNHd0a01OSkJnSVBMUThGUU5iR2tTMTFTT0JVWUw0V2tEQVkyY2pRSnlDSjIw?oc=5",
-      "summary": "MOL signs comprehensive collaboration MOU and charter deal with China's Baowu resources Dry Bulk",
-      "published": "2026-12-09",
-      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "iron_steel",
-      "subtopicLabel": "Iron & Steel",
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "baowu"
-      ],
-      "relatedCards": [
-        "c-17",
-        "c-18",
-        "c-21",
-        "e-20",
-        "e-21",
-        "e-22",
-        "e-23"
-      ],
-      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "02aa06d7fcd5",
       "title": "Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong - The Standard (HK)",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa2dobUNLbDNZVzJPMFFhQlVNOHNMYTNhNHVQWWp0QXNVWGpqUlBYakMyNDBvdTdaM2gzOHlGdW5tOUY3c2paZTFBbHczX2NqUzUyMkotRHBIZ1JfY0FzOFJoMDdKUEJSX0toR3BBTFVNTENlcm5tTnVDdER2Z3hOTjQtVEd2VzVybnRHdENGNmFoTWQzYzY1VHRzbFdxU19xeHNUOXlma2dNZ29scWVNdFBQeG96UkJQVDNFWE90OTBsTU9yZUdCc1BkQW8xUQ?oc=5",
@@ -1198,37 +1487,6 @@
       "aiAngle": null
     },
     {
-      "id": "7ad9a38025fa",
-      "title": "5 bidders pay HK$1.2b for sites at Northern Metropolis tech park - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT0RRc1lqdldTemQ2TllzX3dYNng0dDF4ZkhONWZPZ0tNcjBaOHNkYWdKTDQ1a3IwQXVDYnhSdnZfLXJ4a25YY2NMdHVTNkRjc0RYOVdkajYzbHdwNlo2LU1seVVSajJud2JHOHhpdk1hWVNMYTJyMElSYzRVRmlTYnQ0S3k5dDE4TExpc0xSNGFlTTFDbFB5Y0NJdG1OT0xodFIxNkVtdlpMQWI0ZUFkMGwtLXRwamhjY2ZjMmx4aTliUGpVSG5RbzhNWF9BN3BtTlHSAdIBQVVfeXFMTkJvZXY3UXhWYTZoMmRTZ3pzajkyZkFsTV9SaVc0c2htNklrRElxTHE5TnBVMFkwSWdiaFFsNlpJN21OeTFwNlZKOEU3ZUZhbkF3bFlDQnNwaEM0ZDRRZGtsbUZleW4zQ1UxLVBxakhCT1VVQ1g3UlkyLTdqVnhMajNSU2VZTVhzUURHcEJ4cEk1QkRLZm1CN20xZTh4bmFmckFnZGdxLU9Ob0F3c05keGhpalZfeXdKYXQ0ZDFrZ0h1NFM3YVltblBhQlF6SFBpbTZn?oc=5",
-      "summary": "5 bidders pay HK$1.2b for sites at Northern Metropolis tech park South China Morning Post",
-      "published": "2026-12-07",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "4e52f4eab044",
       "title": "USDA Raises Regenerative Agriculture Pilot to $1 Billion for 2027 - Oklahoma Farm Report",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WUDZOakNKdlZ5d1dFeXNPbnR4c185YWxWcTZtaVU0OGRPUms4UF95cnFsM1E2Sl9aVzZkdmxLZEg3VXV6OE1PYWNBOHZTbWFsd19PZEtQaERVN1RjSllr?oc=5",
@@ -1256,37 +1514,6 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "b335fb311048",
-      "title": "Hong Kong’s ESF weighs campus bid in Northern Metropolis as site nears roll-out - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDU3MjZkRHRWakdoaUUwRHdKWWV1WWZhTHI0WDhlZGFWa0twZFVQN0xHdGhLR2xmNVB0VTlxUTVQQTBhbWM0b2RXNEtLZmxWRXh6WklsdWl6dkM0dUtNemYzRjNhUGd5Q2xjYmkySEhZWUtsbFluTnBsZF9MOFVHNUdZN2lRUDhSQVJlN2VLRnhxUEVsSWx6bWh1SWZGV3ZObDJvaHQzN04tQTFwb0h3OG5fYjF6OTBZY1Uwd2xVbklYUHB5VUtuN1pUcmFERW0tZmZMQXRB0gHWAUFVX3lxTE5MMmR1SkptQlFsWVZ1c2liTWdfYmlTdUxsUzFvZkZmeEJvcHEzTENmc1Y0ZEJVZ01XdXVNbzdoaWNtV3pSVE4zMjlMY2hwb1lRRDdNcVdfOVhYN1pMOGdHdHl5czBvaFZaN05rb2xaQlBKc3NoNEczblZnQksxUGpZWjlKa2JCTVNsRTRLc0VCbUxzbGVWMzF0SzA0UkgwbzIxTjlnT2V5UGVWSDNqSG1EQ1B4NGV4NUUxV1IzRzh2Znh0VUh6YjNYVGN1U1l2RTVWZkxDSXc?oc=5",
-      "summary": "Hong Kong’s ESF weighs campus bid in Northern Metropolis as site nears roll-out South China Morning Post",
-      "published": "2026-12-04",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1665,38 +1892,6 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "11de794cb64f",
-      "title": "Canada’s steel industry urges caution as Carney signs new deal with China - iPolitics",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXF2Z3JfeWpiLU95M0ZNNk9DeVJpYV9MWWpjZ05KOUNtTEdsQnBkcy1IQ08tQk5LcGpGa2M2OWZvMUJjZzZ4OEVXV2NLSXlIeElUdGR0YWNsdTloTHRkRnZlQ0txanNkaXpSV3M0Qk01cDhiYkJ1ZDR6X1VCVWpIMkNVZjNCVTdJQ1ZmTVY1Zk9CMmRCcURXaXlvaXQzdmVWMjBNSTBZMGY0dzA0VVE?oc=5",
-      "summary": "Canada’s steel industry urges caution as Carney signs new deal with China iPolitics",
-      "published": "2026-11-17",
-      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "iron_steel",
-      "subtopicLabel": "Iron & Steel",
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "steel industry"
-      ],
-      "relatedCards": [
-        "c-17",
-        "c-18",
-        "c-21",
-        "e-20",
-        "e-21",
-        "e-22",
-        "e-23"
-      ],
-      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -2298,39 +2493,6 @@
       ],
       "keywords": [
         "flood management",
-        "flood"
-      ],
-      "relatedCards": [
-        "c-9",
-        "c-10",
-        "c-12",
-        "e-10",
-        "e-11",
-        "e-12"
-      ],
-      "examHook": "Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "7e0557fbb40a",
-      "title": "Hong Kong braces for typhoon season with 50,000 sandbags and new flood barriers - Young Post",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWms2aU4xZkJSZkhtZ21IdmpWTnVOZ1RHUHhtaU5SUUlYT29DUVcxR2FfcWRLS2ZVcUotS1dkaHRhQThLdTlBYVhycDRpR1pIZjhadkxzdm1uVmhUcnNjY3JJYUlWckdUY0ZSQkdVd1RYR1N4eU80RWJHeU5wc3hDQk9DeWRvY0c1NUFLYmF2bkM0N2pwdDJuRzc1TkZmeHBpNmlmWVZFa0JSMDZqdFNEcklGQUZ3c0FMWXJaZ3BRS2RIUlVwN0dYd05sQnF4QQ?oc=5",
-      "summary": "Hong Kong braces for typhoon season with 50,000 sandbags and new flood barriers Young Post",
-      "published": "2026-05-12",
-      "source": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
-      "region": "hk_gov",
-      "cp": "CP2",
-      "cps": [
-        "CP2"
-      ],
-      "subtopic": "river",
-      "subtopicLabel": "River (HK Local)",
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
         "flood"
       ],
       "relatedCards": [
