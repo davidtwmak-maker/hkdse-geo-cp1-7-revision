@@ -2193,63 +2193,63 @@
       },
       {
         id: "CP7-Q4", mod: "CP7", hot: true,
-        shortTitle: "Hong Kong GHG Emission Sources & Renewable Energy for Carbon Neutrality",
-        tag: "HK Climate Action Plan 2050 (Local Emissions + Renewables)",
-        prompt: "Account for the major sources of greenhouse gas emissions in Hong Kong. Discuss whether developing renewable energy can effectively help Hong Kong achieve carbon neutrality in the long run.",
+        shortTitle: "Global Fossil-Fuel Reliance & Renewable Energy Transition",
+        tag: "Global Energy Transition (Fossil Lock-In + Renewables)",
+        prompt: "Account for the continued heavy reliance on fossil fuels in global energy production. Discuss whether developing renewable energy can replace fossil fuels in slowing down global climate change in the long run.",
         tokens: [
-          { text: "Account for", role: "command", tip: "Explain specific emission shares and mechanisms across HK sectors." },
+          { text: "Account for", role: "command", tip: "Explain resource, infrastructure, economic & political drivers locking in coal/oil/gas." },
           { text: " the ", role: "plain" },
-          { text: "major sources of greenhouse gas emissions", role: "umbrella", uId: "u1" },
+          { text: "continued heavy reliance on fossil fuels", role: "umbrella", uId: "u1" },
           { text: " in ", role: "plain" },
-          { text: "Hong Kong", role: "spatial", tip: "Anchor strictly in Hong Kong's urban emission profile (~60%+ power generation, ~19% transport, ~7% landfill CH₄, HFC cooling)." },
+          { text: "global energy production", role: "spatial", tip: "Keep focus at the global power, industry & transport scale (both MDCs and LDCs)." },
           { text: ". ", role: "plain" },
-          { text: "Discuss", role: "command", tip: "Weigh clean local renewable benefits against HK terrain/land, typhoon/intermittency & ~10% share caps." },
+          { text: "Discuss", role: "command", tip: "Weigh zero-emission renewable growth against intermittency, storage, land & heavy-sector barriers." },
           { text: " whether ", role: "plain" },
           { text: "developing renewable energy", role: "umbrella", uId: "u2" },
-          { text: " can ", role: "plain" },
-          { text: "effectively help Hong Kong achieve carbon neutrality in the long run", role: "lens", tip: "Effectiveness + carbon-neutrality lens: unpack solar, offshore wind & waste-to-energy vs. physical limits and zero-carbon imports/EVs." },
+          { text: " can replace fossil fuels in ", role: "plain" },
+          { text: "slowing down global climate change in the long run", role: "lens", tip: "Replacement + long-run lens: examine clean-power scaling vs. grid storage, hard-to-abate industry & LDC finance gaps." },
           { text: ".", role: "plain" }
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "major sources of GHG emissions in HK", lensId: "human",
-            promptHint: "Unpack HK's local emission profile across Power Generation (~60%+), Transport (~19%), Landfills/Waste (~7% CH₄) & Commercial A/C F-Gases.",
+            id: "u1", part: "Part 1 (6m)", phrase: "heavy reliance on fossil fuels globally", lensId: "human",
+            promptHint: "Unpack energy density/reserves, sunk infrastructure inertia, LDC affordability demand, and fossil subsidies.",
             cards: [
-              { id: "c1", valid: true, label: "Electricity Generation (~60%+ · Coal & Gas Power Plants)", detail: "Lamma, Castle Peak & Black Point power stations serve commercial skyscrapers, lighting, lifts and heavy summer A/C loads." },
-              { id: "c2", valid: true, label: "Transport Sector (~18–20% · Road, Marine & Aviation)", detail: "Diesel/petrol trucks, buses, private vehicles, harbour vessels and airport flights emit substantial CO₂ and N₂O." },
-              { id: "c3", valid: true, label: "Strategic Landfills & Sewage (~7–8% · Methane CH₄)", detail: "Organic food and municipal waste decomposing anaerobically inside WENT/NENT/SENT landfills release potent CH₄." },
-              { id: "c4", valid: true, label: "Refrigerant F-Gases & Commercial Urban Consumption", detail: "HFCs leaking from dense commercial/residential air-conditioning intensify high-GWP atmospheric heat trapping." },
-              { id: "t1", valid: false, trapType: "Wrong Sector / Context", label: "Tropical Slash-and-Burn Farming & Amazon Cattle Ranching", detail: "Stem anchors strictly on HONG KONG's urban post-industrial emission profile, NOT tropical rainforest clearing (CP6)!" },
-              { id: "t2", valid: false, trapType: "Too Narrow", label: "Blaming Only Private Car Exhaust Along Nathan Road", detail: "Electricity generation (~60%+), landfills (CH₄) & cooling F-gases account for ~80% of Hong Kong's GHG profile." }
+              { id: "c1", valid: true, label: "Abundant Accessible Reserves & High Energy Density", detail: "Coal, oil and natural gas store concentrated energy, move easily worldwide and supply continuous 24/7 baseload power." },
+              { id: "c2", valid: true, label: "Sunk Capital Inertia in Plants, Refineries & Power Grids", detail: "Trillions sunk into thermal stations, pipelines and combustion fleets make rapid retirement economically costly." },
+              { id: "c3", valid: true, label: "Affordable Power Demand for LDC Industrialisation", detail: "Rapidly growing LDCs rely on cheap coal and gas to electrify cities, heavy manufacturing and poverty relief." },
+              { id: "c4", valid: true, label: "Government Fossil-Fuel Subsidies & Lobby Resistance", detail: "State energy price subsidies and powerful producer interests blunt clean-energy competitiveness." },
+              { id: "t1", valid: false, trapType: "Wrong Spatial Scale", label: "Describing Only Hong Kong's Limited Rooftop Area", detail: "Stem specifies GLOBAL energy production — include global coal/oil reserves, grid inertia and LDC industrialisation!" },
+              { id: "t2", valid: false, trapType: "Too Narrow", label: "Blaming Only Private Cars Without Power Grids or Subsidies", detail: "Electricity/heating coal plants and heavy industry lock-in account for huge shares of global fossil-fuel reliance." }
             ]
           },
           {
-            id: "u2", part: "Part 2 (6m)", phrase: "developing renewable energy (carbon neutrality?)", lensId: "policy",
-            promptHint: "Unpack HK renewable options (solar PV, offshore wind, waste-to-energy) vs. rugged land constraints, typhoons/intermittency & ~10% share caps.",
+            id: "u2", part: "Part 2 (6m)", phrase: "developing renewable energy (replace fossil fuels?)", lensId: "policy",
+            promptHint: "Compare zero-carbon clean-power potential vs. intermittency/storage costs, land footprint, hard-to-abate sectors & LDC finance gaps.",
             cards: [
-              { id: "c1", valid: true, label: "Clean Local Power: Solar PV, Offshore Wind & Waste-to-Energy", detail: "Rooftop/floating solar (Feed-in Tariff), SE offshore wind & T·PARK/I·PARK slash local fossil fuel use and smog." },
-              { id: "c2", valid: true, label: "Severe Terrain & Flatland Limits (~40% Country Parks)", detail: "Steep hills, protected country parks, dense high-rise shadowing and scarce land sharply restrict utility-scale arrays." },
-              { id: "c3", valid: true, label: "Intermittency, Typhoon Risks & High Offshore Capex", detail: "Cloudy skies, variable winds and destructive typhoons disrupt 24/7 supply during peak summer A/C loads at steep cost." },
-              { id: "c4", valid: true, label: "~7.5–10% Ceiling Requires Zero-Carbon Imports & Efficiency", detail: "Local renewables must pair with regional nuclear/clean-grid imports, green building retrofits, EVs and waste cuts." },
-              { id: "t1", valid: false, trapType: "Concept Confusion", label: "Counting Higher Coastal Seawalls as Renewable Mitigation", detail: "Seawalls are climate ADAPTATION (coping with sea-level rise), NOT renewable energy decarbonisation!" },
-              { id: "t2", valid: false, trapType: "Too Optimistic", label: "Claiming Rooftop Solar Alone Replaces All HK Power Plants", detail: "Ignores high-density skyscraper power density vs. limited roof area (<10% of city demand under HK Climate Action Plan 2050)." }
+              { id: "c1", valid: true, label: "Zero Operational CO₂ & Falling Solar/Wind Generation Costs", detail: "Economies of scale in solar PV, wind, HEP and geothermal directly cut power-sector emissions cleanly." },
+              { id: "c2", valid: true, label: "Weather Intermittency, Grid Storage & Baseload Limits", detail: "Fluctuating sunlight and wind demand massive battery storage, smart grids and backup capacity for 24/7 reliability." },
+              { id: "c3", valid: true, label: "Land/Relief Footprints & Local Ecological Trade-Offs", detail: "Utility-scale solar arrays, wind farms and mega-HEP reservoirs need huge land/specific climates and alter habitats." },
+              { id: "c4", valid: true, label: "Hard-to-Abate Sectors (Aviation/Steel) & LDC Finance Gaps", detail: "Heavy steel/cement/shipping plus LDC capital shortages mean efficiency, carbon pricing and tech transfer are also needed." },
+              { id: "t1", valid: false, trapType: "Concept Confusion", label: "Calling Higher Coastal Seawalls Renewable Mitigation", detail: "Seawalls are climate ADAPTATION (coping), NOT renewable energy replacing fossil fuels!" },
+              { id: "t2", valid: false, trapType: "Too Optimistic", label: "Claiming Solar Panels Instantly Power Jets & Blast Furnaces", detail: "Ignores intermittency, battery storage limits and hard-to-electrify industrial/aviation fuels." }
             ]
           }
         ],
-        pitfall: "Anchor strictly in HONG KONG's urban GHG breakdown (Power ~60%+ > Transport ~19% > Landfills ~7% CH₄ > F-gases) — do NOT drift into tropical deforestation or coal steel mills. In Part 2, explain WHY local renewable energy only reaches ~7.5–10% of HK demand by 2050 and must combine with clean imports, green buildings & EVs."
+        pitfall: "Keep both parts clearly separated and global: Part 1 explains WHY coal/oil/gas stay locked in (density, sunk grids, LDC cost, subsidies), while Part 2 judges WHETHER renewables alone can replace them (clean scaling vs. intermittency, storage, land & heavy industry limits)."
       },
       {
         id: "CP7-Q5", mod: "CP7", hot: true,
-        shortTitle: "Obstacles to International Climate Cooperation & Relative Role of MDCs",
-        tag: "11-Yr Cooperation Gap (Last 2016 Q7 · Paris/MDC–LDC)",
-        prompt: "Explain why it is difficult to achieve effective international cooperation in tackling global climate change. Discuss the relative importance of more developed countries in addressing global climate change.",
+        shortTitle: "Climate Vulnerability Divide (LDCs vs. MDCs) & Relative Role of MDCs",
+        tag: "Differential Vulnerability + MDC Leverage",
+        prompt: "Explain why less developed countries are generally more vulnerable to the adverse impacts of global climate change than more developed countries. Discuss the relative importance of more developed countries in addressing global climate change.",
         tokens: [
-          { text: "Explain", role: "command", tip: "Give distinct economic, political, equity and enforcement barriers stalling global accords." },
-          { text: " why it is difficult to achieve ", role: "plain" },
-          { text: "effective international cooperation", role: "umbrella", uId: "u1" },
-          { text: " in tackling ", role: "plain" },
-          { text: "global climate change", role: "spatial", tip: "Examine global climate governance (e.g. UNFCCC / Paris Agreement) across MDCs and LDCs." },
-          { text: ". ", role: "plain" },
+          { text: "Explain", role: "command", tip: "Link geographic hazard exposure, primary-sector livelihoods and weak adaptive capacity in LDCs." },
+          { text: " why ", role: "plain" },
+          { text: "less developed countries are generally more vulnerable", role: "umbrella", uId: "u1" },
+          { text: " to the adverse impacts of ", role: "plain" },
+          { text: "global climate change", role: "spatial", tip: "Contrast exposed LDC deltas/drylands/farming regions with wealthy resilient MDC infrastructure." },
+          { text: " than more developed countries. ", role: "plain" },
           { text: "Discuss", role: "command", tip: "Weigh MDC historical footprint, finance & clean-tech R&D against rising LDC emissions & forest sinks." },
           { text: " the ", role: "plain" },
           { text: "relative importance of more developed countries", role: "umbrella", uId: "u2" },
@@ -2259,15 +2259,15 @@
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "obstacles to international cooperation", lensId: "human",
-            promptHint: "Unpack economic self-interest, MDC-LDC emission equity disputes (CBDR), non-binding enforcement, and climate-finance/tech gaps.",
+            id: "u1", part: "Part 1 (6m)", phrase: "why LDCs are more vulnerable than MDCs", lensId: "human",
+            promptHint: "Unpack physical location exposure, climate-sensitive farming/fisheries dependence, weak protection infrastructure, and scarce finance/warning capacity.",
             cards: [
-              { id: "c1", valid: true, label: "Conflicting Economic Priorities & National Self-Interest", detail: "MDCs guard living standards and industrial competitiveness while LDCs prioritise poverty relief and fossil-fuelled growth." },
-              { id: "c2", valid: true, label: "Historical vs. Current Emission Disputes (CBDR Divide)", detail: "LDCs stress MDC historical cumulative CO₂ stock; MDCs target fast-rising current and future LDC emissions." },
-              { id: "c3", valid: true, label: "Voluntary Non-Binding Pledges & Free-Rider Withdrawals", detail: "Paris Agreement NDCs lack binding legal penalties, letting major emitters stall or exit treaties without sanctions." },
-              { id: "c4", valid: true, label: "Unmet Climate Finance & Clean-Tech Patent Barriers", detail: "Shortfalls in Green Climate Fund pledges and costly IP patents leave LDCs unable to fund green transitions." },
-              { id: "t1", valid: false, trapType: "Wrong Scope", label: "Explaining Natural Milankovitch Cycles & Sunspot Variability", detail: "Part 1 asks WHY international climate COOPERATION fails politically/economically — keep natural climate forcing out!" },
-              { id: "t2", valid: false, trapType: "Too Narrow", label: "Blaming Only One Political Leader Without Structural Causes", detail: "Always examine enduring MDC–LDC equity divides, sovereignty, enforcement limits and finance gaps." }
+              { id: "c1", valid: true, label: "High Physical Exposure (Deltas, Drylands & Cyclone Belts)", detail: "Many LDCs sit in tropical storm tracks, arid Sahel drylands or low-lying Bangladesh/SIDS deltas facing surges & drought." },
+              { id: "c2", valid: true, label: "Heavy Reliance on Rain-Fed Farming & Primary Livelihoods", detail: "High rural workforce dependence on climate-sensitive crops and fisheries leaves households with zero financial buffer." },
+              { id: "c3", valid: true, label: "Weak Seawalls, Drainage & Fragile Informal Housing", detail: "Unplanned squatter settlements and poorly maintained flood defences collapse easily compared with engineered MDC cities." },
+              { id: "c4", valid: true, label: "Scarce Capital, Healthcare, Insurance & Early Warning", detail: "Fiscal deficits restrict weather satellites, evacuation shelters, clinics, crop insurance and post-disaster rebuilding." },
+              { id: "t1", valid: false, trapType: "Part A/B Overlap", label: "Listing Deadlocks & Free-Riders at UN Climate Conferences", detail: "Part 1 asks why LDC populations suffer MORE CLIMATE DAMAGE than MDCs — save global mitigation roles for Part 2!" },
+              { id: "t2", valid: false, trapType: "Too Narrow", label: "Saying Only 'LDCs Are Poor' Without Physical or Farming Links", detail: "Explain HOW poverty interacts with hazard-prone locations, rain-fed agriculture, fragile housing and absent warning systems." }
             ]
           },
           {
@@ -2279,11 +2279,11 @@
               { id: "c3", valid: true, label: "Counterweight: Rapidly Rising LDC Share of Annual CO₂", detail: "Fast-industrialising LDCs now generate over half of annual global emissions and future energy demand." },
               { id: "c4", valid: true, label: "Counterweight: Tropical Carbon Sinks & Global Collective Action", detail: "Sustaining Amazon/Congo forest sinks and domestic LDC transitions is essential — MDCs alone cannot cap warming." },
               { id: "t1", valid: false, trapType: "One-Sided Framing", label: "Claiming LDCs Have Zero Role Because MDCs Polluted First", detail: "Relative importance requires weighing MDC leadership AGAINST indispensable LDC abatement and sink conservation." },
-              { id: "t2", valid: false, trapType: "Part A/B Overlap", label: "Re-Listing Why Voluntary Paris Pledges Fail to Bind States", detail: "Part 2 weighs WHO holds decisive leverage to tackle climate change, rather than repeating Part 1 negotiation barriers." }
+              { id: "t2", valid: false, trapType: "Part A/B Overlap", label: "Re-Describing Why Bangladesh Deltas Flood During Cyclones", detail: "Part 2 evaluates WHO holds decisive leverage to address climate change, rather than repeating Part 1 LDC vulnerability." }
             ]
           }
         ],
-        pitfall: "Notice the clean Part 1 vs. Part 2 split: Part 1 analyses WHY global cooperation stalls (economic conflicts, CBDR equity disputes, voluntary targets, finance/tech gaps), while Part 2 weighs MDC leverage (historic CO₂, capital, clean R&D) against rising LDC annual emissions and forest sinks."
+        pitfall: "Zero overlap between Part 1 and Part 2: Part 1 explains WHY LDCs suffer higher climate vulnerability (exposure + rain-fed livelihoods + weak defence/capital), while Part 2 weighs MDC climate action leverage (historic CO₂, finance, clean tech) against rising LDC annual emissions and forest sinks."
       },
       {
         id: "CP7-Q6", mod: "CP7", hot: true,
