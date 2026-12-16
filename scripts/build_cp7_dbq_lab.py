@@ -50,7 +50,7 @@ def build_payload():
             {
                 "id": "time_series",
                 "label": "Time-Series Line / Anomaly Graphs",
-                "numberedCount": 6,
+                "numberedCount": 7,
                 "embeddedCount": 0,
                 "occurrences": [
                     "2012PP Fig 4b",

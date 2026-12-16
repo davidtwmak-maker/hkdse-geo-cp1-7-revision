@@ -1769,6 +1769,19 @@
         }).join("")
       : `<div style="padding:14px;font-size:13px;color:var(--ink-muted)">No notes in ${esc(activeMod.code)} match &ldquo;${esc(state.search)}&rdquo;.</div>`;
 
+    const cp7DbqCallout = activeMod.code === "CP7"
+      ? `
+        <div class="notes-dbq-callout">
+          <div class="notes-dbq-callout-title">CP7 DBQ Data Lab (2012PP&ndash;2026)</div>
+          <p class="notes-dbq-callout-sub">9 official DBQs &middot; 25 cropped figures &middot; 44 sub-parts (162m)</p>
+          <div class="notes-dbq-callout-actions">
+            <a class="btn btn-sm btn-primary" style="text-decoration:none" href="dbq/CP7_DBQ_Data_Lab_Guide.pdf" download="F6-Geography-CP7-DBQ-Data-Lab-Guide-2012PP-2026.pdf" target="_blank" rel="noopener">PDF Guide</a>
+            <button id="notesJumpDbqBtn" class="btn btn-sm" type="button">Open Lab &rarr;</button>
+          </div>
+        </div>
+      `
+      : "";
+
     stage.innerHTML = `
       <div class="section-bar">
         <div>
@@ -1783,6 +1796,7 @@
             <h3>${esc(activeMod.code)} &mdash; ${esc(activeMod.name)}</h3>
             <p>${visibleNotes.length} note${visibleNotes.length === 1 ? "" : "s"} &middot; ${activeMod.figureCount} visuals</p>
           </div>
+          ${cp7DbqCallout}
           <div class="notes-toc-list">${tocHtml}</div>
         </aside>
         <article class="notes-reader" id="notesReaderPane">
@@ -1813,6 +1827,16 @@
         renderNotes(stage);
         $("#notesReaderPane")?.scrollIntoView({ behavior: "smooth", block: "start" });
       });
+    });
+
+    $("#notesJumpDbqBtn")?.addEventListener("click", () => {
+      state.mode = "dbq";
+      state.cp = "CP7";
+      state.dbqMod = "CP7";
+      syncActiveModeTab();
+      renderCpRail();
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
     const reader = $("#notesReaderPane");
@@ -3078,6 +3102,7 @@
           <p class="section-desc">Explore every cropped HKEAA figure &amp; table (2012PP&ndash;2026), how data stimuli are designed, and how all 44 sub-parts (162 marks) test data handling.</p>
         </div>
         <div class="controls-inline">
+          <a class="btn btn-primary" style="text-decoration:none" href="dbq/CP7_DBQ_Data_Lab_Guide.pdf" download="F6-Geography-CP7-DBQ-Data-Lab-Guide-2012PP-2026.pdf" target="_blank" rel="noopener">Download PDF</a>
           ${state.dbqView === "gallery" ? `
             <button id="dbqNotesToggleBtn" class="btn ${state.dbqShowNotes ? "btn-primary" : ""}" type="button">${state.dbqShowNotes ? "Hide Examiner Notes" : "Show All Examiner Notes"}</button>
             <button id="dbqSortBtn" class="btn" type="button">${state.dbqSort === "asc" ? "Order: 2012PP &rarr; 2026" : "Order: 2026 &rarr; 2012PP"}</button>
