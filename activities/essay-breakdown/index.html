@@ -2239,48 +2239,50 @@
       },
       {
         id: "CP7-Q5", mod: "CP7", hot: true,
-        shortTitle: "Natural Climate Drivers & Relative Role of Human Activities",
-        tag: "15-Yr Untested Pillar (Natural vs. Human Forcing)",
-        prompt: "Explain how natural factors cause global climate change. Discuss the relative importance of human activities in driving the rise in global temperature since the mid-20th century.",
+        shortTitle: "Obstacles to International Climate Cooperation & Relative Role of MDCs",
+        tag: "11-Yr Cooperation Gap (Last 2016 Q7 · Paris/MDC–LDC)",
+        prompt: "Explain why it is difficult to achieve effective international cooperation in tackling global climate change. Discuss the relative importance of more developed countries in addressing global climate change.",
         tokens: [
-          { text: "Explain", role: "command", tip: "Trace exact radiative-forcing pathways for solar, orbital & volcanic drivers." },
-          { text: " how ", role: "plain" },
-          { text: "natural factors", role: "umbrella", uId: "u1" },
-          { text: " cause ", role: "plain" },
-          { text: "global climate change", role: "spatial", tip: "Notice Part 1 covers BOTH warming and cooling across geological/historical timescales." },
+          { text: "Explain", role: "command", tip: "Give distinct economic, political, equity and enforcement barriers stalling global accords." },
+          { text: " why it is difficult to achieve ", role: "plain" },
+          { text: "effective international cooperation", role: "umbrella", uId: "u1" },
+          { text: " in tackling ", role: "plain" },
+          { text: "global climate change", role: "spatial", tip: "Examine global climate governance (e.g. UNFCCC / Paris Agreement) across MDCs and LDCs." },
           { text: ". ", role: "plain" },
-          { text: "Discuss", role: "command", tip: "Weigh post-1950 anthropogenic GHGs against natural drivers via rate, timing & sign." },
+          { text: "Discuss", role: "command", tip: "Weigh MDC historical footprint, finance & clean-tech R&D against rising LDC emissions & forest sinks." },
           { text: " the ", role: "plain" },
-          { text: "relative importance of human activities", role: "umbrella", uId: "u2" },
+          { text: "relative importance of more developed countries", role: "umbrella", uId: "u2" },
           { text: " in ", role: "plain" },
-          { text: "driving the rise in global temperature since the mid-20th century", role: "lens", tip: "Evidence test: exponential post-1950 CO₂/CH₄ curve vs. multi-millennial orbital shifts & flat modern solar output." },
+          { text: "addressing global climate change", role: "lens", tip: "Relative-importance test: compare MDC leverage (finance/tech/historic responsibility) vs. LDC emission growth & joint compliance." },
           { text: ".", role: "plain" }
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "natural factors (climate change)", lensId: "physical",
-            promptHint: "Cover 3 core natural forcing pillars cleanly: Solar Variations, Orbital/Milankovitch Cycles, and Volcanic Eruptions (+ ocean cycles).",
+            id: "u1", part: "Part 1 (6m)", phrase: "obstacles to international cooperation", lensId: "human",
+            promptHint: "Unpack economic self-interest, MDC-LDC emission equity disputes (CBDR), non-binding enforcement, and climate-finance/tech gaps.",
             cards: [
-              { id: "c1", valid: true, label: "Solar Irradiance & Sunspot Activity Cycles", detail: "Cyclical flares & sunspot intensity modulate total incoming short-wave solar radiation reaching Earth." },
-              { id: "c2", valid: true, label: "Orbital & Axial Geometry Cycles (Milankovitch Shifts)", detail: "Slow shifts in orbital eccentricity, axial tilt & precession alter seasonal and latitudinal insolation over millennia." },
-              { id: "c3", valid: true, label: "Volcanic SO₂ Aerosols (Cooling) & Volcanic CO₂", detail: "Explosive eruptions loft stratospheric dust & SO₂ aerosols reflecting sunlight (brief cooling), alongside background CO₂." },
-              { id: "t1", valid: false, trapType: "Part A/B Overlap", label: "Post-1950 Fossil-Fuel Factories & Tropical Logging", detail: "Part 1 asks strictly about NATURAL factors — keep human emissions cleanly in Part 2!" },
-              { id: "t2", valid: false, trapType: "Too Narrow", label: "Discussing Only 'Volcanoes Warm Up Earth With Lava'", detail: "Missing solar irradiance & orbital cycles — and missing volcanic SO₂ aerosol albedo COOLING — misses core marks." }
+              { id: "c1", valid: true, label: "Conflicting Economic Priorities & National Self-Interest", detail: "MDCs guard living standards and industrial competitiveness while LDCs prioritise poverty relief and fossil-fuelled growth." },
+              { id: "c2", valid: true, label: "Historical vs. Current Emission Disputes (CBDR Divide)", detail: "LDCs stress MDC historical cumulative CO₂ stock; MDCs target fast-rising current and future LDC emissions." },
+              { id: "c3", valid: true, label: "Voluntary Non-Binding Pledges & Free-Rider Withdrawals", detail: "Paris Agreement NDCs lack binding legal penalties, letting major emitters stall or exit treaties without sanctions." },
+              { id: "c4", valid: true, label: "Unmet Climate Finance & Clean-Tech Patent Barriers", detail: "Shortfalls in Green Climate Fund pledges and costly IP patents leave LDCs unable to fund green transitions." },
+              { id: "t1", valid: false, trapType: "Wrong Scope", label: "Explaining Natural Milankovitch Cycles & Sunspot Variability", detail: "Part 1 asks WHY international climate COOPERATION fails politically/economically — keep natural climate forcing out!" },
+              { id: "t2", valid: false, trapType: "Too Narrow", label: "Blaming Only One Political Leader Without Structural Causes", detail: "Always examine enduring MDC–LDC equity divides, sovereignty, enforcement limits and finance gaps." }
             ]
           },
           {
-            id: "u2", part: "Part 2 (6m)", phrase: "relative importance of human activities", lensId: "relimp",
-            promptHint: "Prove WHY human GHGs dominate post-1950 warming by checking timescale, direction & rate against each natural driver.",
+            id: "u2", part: "Part 2 (6m)", phrase: "relative importance of MDCs", lensId: "relimp",
+            promptHint: "Prove WHY MDCs hold crucial historical, consumption, financial & R&D leverage AND weigh rising LDC emissions & forest sinks.",
             cards: [
-              { id: "c1", valid: true, label: "Post-1950 CO₂/CH₄ Spikes Match Rapid Modern Warming", detail: "Exponential fossil-fuel combustion, deforestation & farming mirror sharp post-1950 global temperature acceleration." },
-              { id: "c2", valid: true, label: "Orbital Cycles Act Far Too Slowly (10,000–100,000 Yrs)", detail: "Milankovitch shifts operate on glacial millennia and cannot explain a ~1°C jump within 70 years." },
-              { id: "c3", valid: true, label: "Flat Solar Output & Transient Volcanic Cooling Dips", detail: "Satellite data show solar irradiance flat/slightly declining in recent warming decades while volcanoes briefly cool Earth." },
-              { id: "t1", valid: false, trapType: "Evaluation Error", label: "Evaluating Whether Carbon Trading or Paris Accords Work", detail: "Part 2 asks what CAUSED post-1950 warming (human vs. natural forcing), NOT evaluating mitigation policies!" },
-              { id: "t2", valid: false, trapType: "Too Vague", label: "Saying 'Nature Always Changes So Humans Barely Matter'", detail: "Directly contradicts empirical timing/rate evidence matching industrial GHG spikes." }
+              { id: "c1", valid: true, label: "Largest Cumulative Footprint, Per-Capita Use & Offshoring", detail: "MDCs hold historic responsibility, high per-capita energy demand and consume LDC carbon-intensive exports." },
+              { id: "c2", valid: true, label: "Capital, Climate Finance & Clean-Tech R&D Leadership", detail: "MDCs finance multilateral adaptation/mitigation funds and pioneer grid batteries, renewables & CCS tech." },
+              { id: "c3", valid: true, label: "Counterweight: Rapidly Rising LDC Share of Annual CO₂", detail: "Fast-industrialising LDCs now generate over half of annual global emissions and future energy demand." },
+              { id: "c4", valid: true, label: "Counterweight: Tropical Carbon Sinks & Global Collective Action", detail: "Sustaining Amazon/Congo forest sinks and domestic LDC transitions is essential — MDCs alone cannot cap warming." },
+              { id: "t1", valid: false, trapType: "One-Sided Framing", label: "Claiming LDCs Have Zero Role Because MDCs Polluted First", detail: "Relative importance requires weighing MDC leadership AGAINST indispensable LDC abatement and sink conservation." },
+              { id: "t2", valid: false, trapType: "Part A/B Overlap", label: "Re-Listing Why Voluntary Paris Pledges Fail to Bind States", detail: "Part 2 weighs WHO holds decisive leverage to tackle climate change, rather than repeating Part 1 negotiation barriers." }
             ]
           }
         ],
-        pitfall: "In Part 2, don't drift into evaluating Paris/carbon policies! Compare the SPEED, TIMING and DIRECTION of human GHG spikes vs. natural solar/orbital/volcanic factors since 1950."
+        pitfall: "Notice the clean Part 1 vs. Part 2 split: Part 1 analyses WHY global cooperation stalls (economic conflicts, CBDR equity disputes, voluntary targets, finance/tech gaps), while Part 2 weighs MDC leverage (historic CO₂, capital, clean R&D) against rising LDC annual emissions and forest sinks."
       },
       {
         id: "CP7-Q6", mod: "CP7", hot: true,
