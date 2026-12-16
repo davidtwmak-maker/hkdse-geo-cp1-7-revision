@@ -339,9 +339,9 @@
     });
   }
 
-  const BREAKDOWN_COUNTS = { CP1: 3, CP2: 6, CP3: 3, CP4: 6, CP5: 3, CP6: 3, CP7: 6 };
+  const BREAKDOWN_COUNTS = { CP1: 3, CP2: 6, CP3: 3, CP4: 6, CP5: 3, CP6: 3, CP7: 6, EP1: 6, EP2: 6 };
   function getBreakdownCount() {
-    if (state.cp === "ALL") return 30;
+    if (state.cp === "ALL") return 42;
     return BREAKDOWN_COUNTS[state.cp] || 0;
   }
 
@@ -2926,19 +2926,14 @@
     const fullUrl = `activities/essay-breakdown/index.html${isCp ? `?cp=${encodeURIComponent(state.cp)}` : ""}`;
     const embedUrl = `activities/essay-breakdown/index.html?embed=1&theme=${encodeURIComponent(theme)}${cpParam}`;
     const pdfUrl = "activities/essay-breakdown/hkdse_geo_keyword_breakdown_notes.pdf";
-    const epNotice = (state.cp === "EP1" || state.cp === "EP2")
-      ? `<div class="feedback-note" style="margin-bottom:14px;padding:10px 14px;border-radius:var(--radius-sm);background:var(--amber-bg);border:1px solid var(--border-strong);color:var(--ink);font-size:13px;"><strong>Paper 1 (CP1&ndash;CP7) active below:</strong> Displaying all 30 Paper 1 prompts. <strong>${esc(state.cp)}</strong> essay breakdown drills will be integrated here after teacher review of the Paper 2 bank.</div>`
-      : "";
 
     body.innerHTML = `
       <div class="section-bar">
         <div>
-          <h2>Essay Keyword &amp; Concept Breakdown Activity &middot; Paper 1 (CP1&ndash;CP7)</h2>
-          <p class="section-desc">Classroom Whiteboard Mode with timer &amp; progressive reveals, Self-Study Trap Drill (30 prompts), 8 Breakdown Lenses, and printable 21-page A4 Study Notes PDF.</p>
+          <h2>Essay Keyword &amp; Concept Breakdown Activity &middot; Paper 1 &amp; Paper 2 (CP1&ndash;CP7, EP1&ndash;EP2)</h2>
+          <p class="section-desc">Classroom Whiteboard Mode with timer &amp; progressive reveals, Self-Study Trap Drill (42 prompts), 8 Breakdown Lenses, and printable 31-page A4 Study Notes PDF.</p>
         </div>
       </div>
-
-      ${epNotice}
 
       <div class="map-frame-shell breakdown-frame-shell">
         <div class="map-frame-bar">
