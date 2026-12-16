@@ -826,7 +826,7 @@
         name: "Human, Socio-Economic & Political Drivers",
         shortLabel: "Human & Socio-Econ",
         colorVar: "var(--chart-5)",
-        triggers: ["human activities", "socio-economic and political factors", "rising living standards & consumerism"],
+        triggers: ["human activities", "socio-economic and political factors", "continued heavy reliance on fossil fuels"],
         checklist: [
           "Demographic & Lifestyle demand (population growth, urbanisation, affluence, meat/A/C/cars)",
           "Economic & Market forces (agribusiness exports, capital/poverty, debt, industrial relocation)",
@@ -2287,48 +2287,50 @@
       },
       {
         id: "CP7-Q6", mod: "CP7", hot: true,
-        shortTitle: "Rising Living Standards, Consumerism & Low-Carbon Lifestyles",
-        tag: "Demand-Side Gap (Consumerism + Lifestyles)",
-        prompt: "Account for how rising living standards and consumerism increase greenhouse gas emissions. Discuss whether adopting low-carbon lifestyles can effectively reduce greenhouse gas emissions in the long run.",
+        shortTitle: "Polar Physical Feedbacks & Economic Opportunities vs. Challenges",
+        tag: "Polar Amplification & Feedbacks (Cryosphere + Arctic Trade-Offs)",
+        prompt: "Explain how global warming alters the physical environment of polar and high-latitude regions. Discuss whether the economic opportunities brought by global warming in these regions outweigh the challenges in the long run.",
         tokens: [
-          { text: "Account for", role: "command", tip: "Link affluence & spending habits directly to specific GHG pathways." },
-          { text: " how ", role: "plain" },
-          { text: "rising living standards and consumerism", role: "umbrella", uId: "u1" },
-          { text: " increase ", role: "plain" },
-          { text: "greenhouse gas emissions", role: "spatial", tip: "Connect demand habits to CO₂ (power/transport/freight) and CH₄ (meat/landfills)." },
+          { text: "Explain", role: "command", tip: "Trace multi-sphere physical mechanisms including ice-albedo and permafrost feedbacks." },
+          { text: " how global warming alters the ", role: "plain" },
+          { text: "physical environment", role: "umbrella", uId: "u1" },
+          { text: " of ", role: "plain" },
+          { text: "polar and high-latitude regions", role: "spatial", tip: "Anchor in Arctic/Antarctic ice sheets, sea ice, tundra permafrost belts & polar oceans." },
           { text: ". ", role: "plain" },
-          { text: "Discuss", role: "command", tip: "Weigh voluntary individual action vs. structural grid/infrastructure/LDC-growth barriers." },
-          { text: " whether ", role: "plain" },
-          { text: "adopting low-carbon lifestyles", role: "umbrella", uId: "u2" },
-          { text: " can ", role: "plain" },
-          { text: "effectively reduce greenhouse gas emissions in the long run", role: "lens", tip: "Effectiveness lens: low-cost demand cuts vs. comfort inertia, coal-dependent grids & rising LDC middle classes." },
+          { text: "Discuss", role: "command", tip: "Weigh regional shipping/resource/farming gains against permafrost damage, ecosystem loss & global feedbacks." },
+          { text: " whether the ", role: "plain" },
+          { text: "economic opportunities", role: "umbrella", uId: "u2" },
+          { text: " brought by global warming in these regions ", role: "plain" },
+          { text: "outweigh the challenges in the long run", role: "lens", tip: "Compare A vs. B + long-run lens: weigh Arctic shipping, extraction & farming gains vs. infrastructure collapse, ecological toll & runaway warming." },
           { text: ".", role: "plain" }
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "rising living standards & consumerism", lensId: "human",
-            promptHint: "Unpack affluence across 4 everyday consumption streams: Private Mobility/Aviation, Home Energy/A/C, Meat/Dairy Diet, and Fast Goods/Waste.",
+            id: "u1", part: "Part 1 (6m)", phrase: "physical environment", lensId: "impacts",
+            promptHint: "Unpack multi-sphere polar changes: Cryosphere & Ice-Albedo Feedback, Permafrost Thawing (CH₄/CO₂), Freshwater/Ocean Salinity, and Polar Biomes.",
             cards: [
-              { id: "c1", valid: true, label: "Private Car Ownership, Long-Haul Aviation & Household A/C", detail: "Higher incomes surge fossil-fuel mobility and year-round space cooling/heating electricity demand." },
-              { id: "c2", valid: true, label: "Dietary Shift Toward Meat & Dairy Consumption", detail: "Expands cattle pasture clearing (CO₂) and ruminant enteric fermentation (CH₄)." },
-              { id: "c3", valid: true, label: "Fast-Turnover Goods, E-Commerce Freight & Solid Waste", detail: "Short product replacement drives factory/shipping CO₂ plus landfill CH₄ & incineration emissions." },
-              { id: "t1", valid: false, trapType: "Wrong Scale / Cause", label: "Subsistence Famine Peasants Clear Shrubs in the Sahel", detail: "Poverty-driven fuelwood stripping in the Sahel isn't urban 'rising living standards & consumerism'." },
-              { id: "t2", valid: false, trapType: "Too Narrow", label: "Mentioning Only Turning On Air Conditioners in Summer", detail: "Broaden across transport/flights + high-meat diets + fast consumer packaging/waste." }
+              { id: "c1", valid: true, label: "Sea-Ice/Glacier Retreat & Ice-Albedo Positive Feedback", detail: "Melting white ice exposes dark ocean/land, absorbing more solar heat (Arctic amplification) and raising sea levels." },
+              { id: "c2", valid: true, label: "Permafrost Thawing, Subsidence & CH₄/CO₂ Feedback", detail: "Thawing tundra causes thermokarst subsidence and releases trapped methane & CO₂, accelerating global warming." },
+              { id: "c3", valid: true, label: "Meltwater Runoff & Ocean Salinity / Circulation Shifts", detail: "Surging freshwater melt dilutes polar salinity, weakening thermohaline circulation and shifting river regimes." },
+              { id: "c4", valid: true, label: "Poleward Biome Shifts & Polar Food-Web Collapse", detail: "Boreal forest shifts into tundra while shrinking sea ice threatens polar bears, seals and marine food webs." },
+              { id: "t1", valid: false, trapType: "Part A/B Overlap", label: "Explaining Shorter Europe–Asia Shipping Routes Across the Arctic", detail: "Economic shipping gains belong in Part 2; Part 1 asks strictly how warming alters the PHYSICAL ENVIRONMENT." },
+              { id: "t2", valid: false, trapType: "Too Narrow", label: "Writing Only 'Ice Melts and Sea Levels Rise'", detail: "Expand across ice-albedo feedback, permafrost CH₄/CO₂ release, ocean salinity/circulation and polar ecosystems." }
             ]
           },
           {
-            id: "u2", part: "Part 2 (6m)", phrase: "adopting low-carbon lifestyles", lensId: "sustainability",
-            promptHint: "Weigh low-capex demand reductions (transit, energy saving, waste/diet) vs. convenience barriers, coal grids & rising global middle classes.",
+            id: "u2", part: "Part 2 (6m)", phrase: "economic opportunities vs. challenges", lensId: "compare",
+            promptHint: "Weigh Arctic shipping corridors, oil/gas/minerals & longer growing seasons against permafrost damage, indigenous/ecosystem loss & global feedbacks.",
             cards: [
-              { id: "c1", valid: true, label: "Immediate Low-Cost Demand Cuts & Green Supply Pressure", detail: "Public transit, energy conservation, zero-waste habits and plant-forward diets trim end-use emissions rapidly." },
-              { id: "c2", valid: true, label: "Behavioural Comfort Inertia & High Green-Product Costs", detail: "Convenience addiction, status consumption and limited public transit/recycling facilities cap voluntary take-up." },
-              { id: "c3", valid: true, label: "Grid & Industry Lock-In: Requires Clean Power + Regulation", detail: "Even thrifty citizens rely on coal-heavy grids and cement/freight unless paired with decarbonised energy & carbon rules." },
-              { id: "t1", valid: false, trapType: "Wrong Actor", label: "Discussing Only UN Paris Treaties & Carbon Border Taxes", detail: "Part 2 asks specifically about INDIVIDUAL LOW-CARBON LIFESTYLES (complemented by policy, not replaced by treaties)." },
-              { id: "t2", valid: false, trapType: "Too Optimistic", label: "Claiming Unplugging Phone Chargers Solves Global Warming", detail: "Trivial symbolic gestures barely touch heavy industrial/power emissions without systemic clean-energy transitions." }
+              { id: "c1", valid: true, label: "Opportunity: Ice-Free Arctic Shipping Lanes & Trade Savings", detail: "Northern Sea Route & Northwest Passage cut Europe–Asia shipping distance, voyage time and bunker fuel costs." },
+              { id: "c2", valid: true, label: "Opportunity: Offshore Oil/Gas, Minerals & Longer Growing Seasons", detail: "Retreating ice unlocks Arctic seabed energy/minerals and extends sub-Arctic farming, forestry and polar tourism." },
+              { id: "c3", valid: true, label: "Challenge: Permafrost Subsidence, Spill Hazards & Geopolitics", detail: "Thawing ground buckles pipelines, roads and ports while drift ice, oil spills and territorial rivalry hike costs." },
+              { id: "c4", valid: true, label: "Challenge: Indigenous/Ecosystem Loss & Global Climate Backlash", detail: "Loss of indigenous hunting, polar habitats and global sea-level/CH₄ feedbacks outweigh regional gains long-term." },
+              { id: "t1", valid: false, trapType: "Wrong Scope", label: "Evaluating Carbon Trading Quotas & Urban Solar Panels", detail: "Part 2 weighs polar ECONOMIC OPPORTUNITIES vs. CHALLENGES, not global carbon trading or urban mitigation tools." },
+              { id: "t2", valid: false, trapType: "One-Sided Framing", label: "Counting Only Shipping Fuel Savings Without Long-Run Costs", detail: "Must weigh Arctic trade/extraction gains against permafrost collapse, ecosystem harm and global climate feedbacks." }
             ]
           }
         ],
-        pitfall: "Avoid flattening Part 2 into 'everyone should just recycle'. Compare concrete lifestyle shifts (transit/diet/power thrift) against behavioural inertia, scarce green infrastructure, and coal-grid dependency."
+        pitfall: "Zero overlap: Part 1 traces multi-sphere physical feedbacks (ice-albedo, permafrost CH₄/CO₂, meltwater circulation, biomes), while Part 2 weighs regional Arctic economic gains (shipping, oil/gas, farming) against permafrost damage, indigenous/ecological toll and long-run global climate costs."
       }
     ];
 
