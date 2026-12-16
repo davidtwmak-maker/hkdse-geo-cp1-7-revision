@@ -339,8 +339,15 @@
     });
   }
 
+  const BREAKDOWN_COUNTS = { CP1: 3, CP2: 6, CP3: 3, CP4: 6, CP5: 3, CP6: 3, CP7: 6, EP1: 6, EP2: 6 };
+  function getBreakdownCount() {
+    if (state.cp === "ALL") return 42;
+    return BREAKDOWN_COUNTS[state.cp] || 0;
+  }
+
   const SKILLS_MODES = [
     { id: "photoid", label: "Photo Identification", countFn: () => (photoIdBank.loaded ? getFilteredPhotoIds().length : 68) },
+    { id: "breakdown", label: "Essay Breakdown", countFn: () => getBreakdownCount() },
     { id: "matrices", label: "Matrices", countFn: () => getFilteredMatrices().length },
     { id: "compare", label: "Compare Pairs", countFn: () => getFilteredCompares().length },
     { id: "drills", label: "Case Drills", countFn: () => getFilteredDrills().length },
@@ -2911,6 +2918,36 @@
     });
   }
 
+  // ==================== VIEW: ESSAY KEYWORD BREAKDOWN ====================
+  function renderBreakdown(body) {
+    const theme = progress.theme || "light";
+    const isCp = Boolean(BREAKDOWN_COUNTS[state.cp]);
+    const cpParam = isCp ? `&cp=${encodeURIComponent(state.cp)}` : "";
+    const fullUrl = `activities/essay-breakdown/index.html${isCp ? `?cp=${encodeURIComponent(state.cp)}` : ""}`;
+    const embedUrl = `activities/essay-breakdown/index.html?embed=1&theme=${encodeURIComponent(theme)}${cpParam}`;
+    const pdfUrl = "activities/essay-breakdown/hkdse_geo_keyword_breakdown_notes.pdf";
+
+    body.innerHTML = `
+      <div class="section-bar">
+        <div>
+          <h2>Essay Keyword &amp; Concept Breakdown Activity &middot; Paper 1 &amp; Paper 2 (CP1&ndash;CP7, EP1&ndash;EP2)</h2>
+          <p class="section-desc">Classroom Whiteboard Mode with timer &amp; progressive reveals, Self-Study Trap Drill (42 prompts), 8 Breakdown Lenses, and printable 31-page A4 Study Notes PDF.</p>
+        </div>
+      </div>
+
+      <div class="map-frame-shell breakdown-frame-shell">
+        <div class="map-frame-bar">
+          <strong>${isCp ? `${esc(state.cp)} &middot; ` : ""}Whiteboard Class &amp; Self-Study Concept Lab</strong>
+          <div class="controls-inline">
+            <a class="btn" href="${pdfUrl}" download="HKDSE-Geo-Essay-Keyword-Breakdown-Notes.pdf">Download A4 Study Notes PDF &#8681;</a>
+            <a class="btn btn-primary" href="${fullUrl}" target="_blank" rel="noopener">Open Full-Screen Whiteboard &nearr;</a>
+          </div>
+        </div>
+        <iframe id="breakdownFrame" class="breakdown-iframe" src="${embedUrl}" title="HKDSE Geography Essay Keyword Breakdown Activity" loading="lazy"></iframe>
+      </div>
+    `;
+  }
+
   // ==================== VIEW: EXAM SKILLS (GROUPED) ====================
   function renderSkillsView(stage) {
     const subId = isSkillsMode(state.mode) ? state.mode : (state.lastSkillMode || "matrices");
@@ -2946,6 +2983,7 @@
 
     const body = $("#skillsStageBody");
     if (subId === "photoid") renderPhotoId(body);
+    else if (subId === "breakdown") renderBreakdown(body);
     else if (subId === "matrices") renderMatrices(body);
     else if (subId === "compare") renderCompare(body);
     else if (subId === "drills") renderDrills(body);
@@ -2972,10 +3010,12 @@
   function applyTheme(theme) {
     document.documentElement.setAttribute("data-theme", theme);
     $("#themeIcon").innerHTML = theme === "dark" ? "&#9728;" : "&#9790;";
-    const frame = $("#gisMapFrame");
-    if (frame && frame.contentWindow) {
-      frame.contentWindow.postMessage({ type: "setTheme", theme }, "*");
-    }
+    ["#gisMapFrame", "#breakdownFrame"].forEach((sel) => {
+      const frame = $(sel);
+      if (frame && frame.contentWindow) {
+        frame.contentWindow.postMessage({ type: "setTheme", theme }, "*");
+      }
+    });
   }
 
   function init() {
