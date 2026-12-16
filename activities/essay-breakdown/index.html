@@ -826,7 +826,7 @@
         name: "Human, Socio-Economic & Political Drivers",
         shortLabel: "Human & Socio-Econ",
         colorVar: "var(--chart-5)",
-        triggers: ["human activities", "socio-economic and political factors", "continued heavy reliance on fossil fuels"],
+        triggers: ["human activities", "human factors", "continued heavy reliance on fossil fuels"],
         checklist: [
           "Demographic & Lifestyle demand (population growth, urbanisation, affluence, meat/A/C/cars)",
           "Economic & Market forces (agribusiness exports, capital/poverty, debt, industrial relocation)",
@@ -841,7 +841,7 @@
         name: "Policy & Planning Unpacking (Who Does What)",
         shortLabel: "Policy / Planning",
         colorVar: "var(--chart-4)",
-        triggers: ["government policies", "sustainable urban planning", "new town / urban renewal / zoning"],
+        triggers: ["government policies", "sustainable urban planning", "newly developed areas / zoning"],
         checklist: [
           "Regulatory & Zoning controls (land-use segregation, protected marine/country parks, building codes)",
           "Economic & Market incentives (subsidies, R&D grants, tariffs, carbon cap-and-trade pricing)",
@@ -864,7 +864,7 @@
           "Long-run time filter (maintenance durability, climate change escalation, irreversible ecological lock-in)"
         ],
         mistake: "Equating 'sustainable' solely with 'environmentally friendly' and forgetting economic viability, social equity, and multi-decade maintenance limits.",
-        sampleQId: "CP4-Q4"
+        sampleQId: "CP4-Q2"
       },
       {
         id: "impacts",
@@ -1492,9 +1492,9 @@
       // CP4 (6 Hot)
       {
         id: "CP4-Q1", mod: "CP4", hot: true,
-        shortTitle: "NT Suburbanisation Conflicts & New Town Balance",
+        shortTitle: "NT Suburbanisation Conflicts & Newly Developed Areas in the NT",
         tag: "13-Yr Essay Gap (Last 2014 Q5 + 2027 Sec B)",
-        prompt: "Explain how suburbanisation and urban encroachment have generated land use conflicts in the New Territories of Hong Kong. Discuss whether new town development can strike a balance between urban development and environmental conservation in the long run.",
+        prompt: "Explain how suburbanisation and urban encroachment have generated land use conflicts in the New Territories of Hong Kong. Discuss whether newly developed areas in the New Territories can strike a balance between urban development and environmental conservation in the long run.",
         tokens: [
           { text: "Explain", role: "command", tip: "Trace push/pull drivers of urban spillout into specific rural NT environmental & social clashes." },
           { text: " how ", role: "plain" },
@@ -1502,11 +1502,11 @@
           { text: " have generated land use conflicts in ", role: "plain" },
           { text: "the New Territories of Hong Kong", role: "spatial", tip: "Anchor in rural-urban fringes (Yuen Long/Kam Tin/Tin Shui Wai brownfields & village fringes)." },
           { text: ". ", role: "plain" },
-          { text: "Discuss", role: "command", tip: "Weigh planned zoning/green buffers vs. farmland clearance, villager disputes & ongoing sprawl." },
+          { text: "Discuss", role: "command", tip: "Weigh planned zoning/green buffers vs. farmland clearance, villager disputes & habitat loss." },
           { text: " whether ", role: "plain" },
-          { text: "new town development", role: "umbrella", uId: "u2" },
+          { text: "newly developed areas in the New Territories", role: "umbrella", uId: "u2" },
           { text: " can ", role: "plain" },
-          { text: "strike a balance between urban development and environmental conservation in the long run", role: "lens", tip: "Balance lens: planned high-density housing & wetland buffers vs. irreversible rural ecological loss." },
+          { text: "strike a balance between urban development and environmental conservation in the long run", role: "lens", tip: "Balance lens: planned high-density housing & wetland buffers vs. irreversible rural ecological & heritage loss." },
           { text: ".", role: "plain" }
         ],
         umbrellas: [
@@ -1523,19 +1523,19 @@
             ]
           },
           {
-            id: "u2", part: "Part 2 (6m)", phrase: "new town development (balance?)", lensId: "policy",
-            promptHint: "Evaluate general master-planned New Towns (zoning, rail-linked flats, sewage upgrades, green belts) without collapsing only into one NDA name.",
+            id: "u2", part: "Part 2 (6m)", phrase: "newly developed areas in the NT (balance?)", lensId: "policy",
+            promptHint: "Evaluate master-planned newly developed areas in the NT (zoning, rail-linked flats, sewage upgrades, green/wetland buffers) vs. rural farmland, heritage & habitat tensions.",
             cards: [
               { id: "c1", valid: true, label: "Comprehensive Master Zoning & Brownfield Consolidation", detail: "Replaces messy fragmented open-storage yards with planned housing, sewage infrastructure & clean buffers." },
-              { id: "c2", valid: true, label: "Protected Wetland / Green-Belt Parks & Eco-Town Design", detail: "Country-park fringes and Wetland Park buffers preserve habitats beside compact high-density public housing." },
-              { id: "c3", valid: true, label: "Tension: Permanent Clearance of Active Farms & Rural Heritage", detail: "Mass site formation converts fertile soils and rural villages irreversibly while sparking compensation disputes." },
-              { id: "c4", valid: true, label: "High Infrastructure Capex & Secondary Sprawl Pressures", detail: "New highways/utilities encourage further rural fringe land speculation unless green belts hold firm." },
+              { id: "c2", valid: true, label: "Protected Wetland / Green-Belt Parks & Eco-Community Design", detail: "Country-park fringes and wetland buffers preserve habitats beside compact high-density public housing." },
+              { id: "c3", valid: true, label: "Tension: Permanent Clearance of Active Farms & Rural Heritage", detail: "Mass site formation converts fertile soils and rural villages irreversibly while sparking resumption disputes." },
+              { id: "c4", valid: true, label: "Wetland Stress, High Capex & Secondary Sprawl Pressures", detail: "Upfront highway/utility outlay and rural fringe speculation risk encroaching near Deep Bay ecosystems." },
               { id: "t1", valid: false, trapType: "Wrong Module Bleed", label: "Focusing Mainly on EP3 Metro Fare Discounts & Traffic Congestion", detail: "CP4 tests urban land-use balance and conservation — keep EP3 urban transport policy out of CP4 essays!" },
-              { id: "t2", valid: false, trapType: "Too Narrow", label: "Treating the Prompt as Only Naming 'Kwu Tung North NDA'", detail: "Assess NEW TOWN DEVELOPMENT broadly across HK planning principles (zoning, buffers, resumption, heritage)." }
+              { id: "t2", valid: false, trapType: "One-Sided Framing", label: "Claiming Newly Developed Areas Solve Housing With Zero Ecological Loss", detail: "Must weigh planned buffers & brownfield consolidation AGAINST permanent farmland loss, heritage clashes & capex." }
             ]
           }
         ],
-        pitfall: "In Part 2, keep 'new town development' anchored in CP4 land-use zoning, wetland/green-belt protection & rural compensation — avoid over-narrowing to just one NDA name or drifting into EP3 traffic issues."
+        pitfall: "In Part 2, evaluate 'newly developed areas in the New Territories' broadly across CP4 land-use zoning, brownfield consolidation, wetland/green-belt protection & rural resumption conflicts — never drift into EP3 transport policy."
       },
       {
         id: "CP4-Q2", mod: "CP4", hot: true,
@@ -1633,58 +1633,60 @@
       },
       {
         id: "CP4-Q4", mod: "CP4", hot: true,
-        shortTitle: "Compact Urban Form & Sustainability of Coastal Reclamation",
-        tag: "Untested Essay (Compact Form + Reclamation)",
-        prompt: "Explain how physical constraints and keen land use competition shape the compact urban form of Hong Kong. Discuss whether coastal reclamation is a sustainable way to provide land for Hong Kong's future urban development.",
+        shortTitle: "High-Rise, High-Density Development & Urban Intensification vs. Developing the NT",
+        tag: "Untested Essay (High-Density Development vs. NT)",
+        prompt: "Account for the high-rise and high-density urban development in Hong Kong. Discuss whether further high-density development in existing urban areas is more sustainable than developing the New Territories in the long run.",
         tokens: [
-          { text: "Explain", role: "command", tip: "Connect steep hills/country parks + bid-rent outbidding to extreme vertical high-density morphology." },
-          { text: " how ", role: "plain" },
-          { text: "physical constraints and keen land use competition", role: "umbrella", uId: "u1" },
-          { text: " shape the ", role: "plain" },
-          { text: "compact urban form of Hong Kong", role: "spatial", tip: "Keep focus on HK Victoria Harbour / inner vertical high-density morphology." },
+          { text: "Account for", role: "command", tip: "Combine terrain/country-park scarcity with demand, bid-rent & building engineering." },
+          { text: " the ", role: "plain" },
+          { text: "high-rise and high-density urban development", role: "umbrella", uId: "u1" },
+          { text: " in ", role: "plain" },
+          { text: "Hong Kong", role: "spatial", tip: "Anchor in HK harbour-core morphology (~40% country parks + dense urban blocks)." },
           { text: ". ", role: "plain" },
-          { text: "Discuss", role: "command", tip: "Evaluate coastal reclamation rigorously across Env, Econ & Soc + climate risk." },
+          { text: "Discuss", role: "command", tip: "Compare urban intensification vs. developing the NT across all 3 sustainability pillars." },
           { text: " whether ", role: "plain" },
-          { text: "coastal reclamation", role: "umbrella", uId: "u2" },
-          { text: " is ", role: "plain" },
-          { text: "a sustainable way to provide land for Hong Kong's future urban development", role: "lens", tip: "Sustainability lens: state land-bank speed vs. marine ecosystem loss, huge marine-sand capex & sea-level risk." },
+          { text: "further high-density development in existing urban areas is more sustainable than developing the New Territories", role: "umbrella", uId: "u2" },
+          { text: " ", role: "plain" },
+          { text: "in the long run", role: "lens", tip: "1-vs-1 + 3-pillar check: existing utility/countryside protection vs. crowding, resumption & NT habitat loss." },
           { text: ".", role: "plain" }
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "physical constraints & land use competition", lensId: "physical",
-            promptHint: "Combine BOTH physical relief/coastline limits (~40% country parks) AND economic bid-rent verticality around high-accessibility nodes.",
+            id: "u1", part: "Part 1 (6m)", phrase: "high-rise and high-density urban development", lensId: "human",
+            promptHint: "Unpack BOTH physical/statutory land scarcity (steep relief, ~40% country parks) AND human/economic drivers (population/service demand, bid-rent, high-rise engineering).",
             cards: [
-              { id: "c1", valid: true, label: "Steep Hilly Relief & Indented Harbour Coastline", detail: "Rugged volcanic mountains plunge straight to narrow coastal flats, compressing early urban growth tightly around Victoria Harbour." },
-              { id: "c2", valid: true, label: "Statutory ~40% Country Park Protection Confines Growth", detail: "Strict watershed and hill conservation keeps most slopes off-limits to urban sprawl, reinforcing dense cores." },
-              { id: "c3", valid: true, label: "Keen Bid-Rent Competition Drives Vertical High-Density Infill", detail: "Central CBD offices outbid other users for prime transport nodes, pushing apartments skyward & space-extensive depots outward." },
-              { id: "t1", valid: false, trapType: "Wrong Spatial Feature", label: "Blaming Flat Continental Prairies With Cheap Unlimited Highways", detail: "Hong Kong's ultra-compact skyline is the exact opposite of sprawling US prairie cities." },
-              { id: "t2", valid: false, trapType: "Too Narrow", label: "Explaining Only Steep Slopes Without Bid-Rent Competition", detail: "Prompt explicitly links BOTH physical constraints AND keen land use competition." }
+              { id: "c1", valid: true, label: "Steep Hilly Relief & Indented Harbour Coastline", detail: "Rugged volcanic mountains plunge straight to narrow coastal flats around Victoria Harbour." },
+              { id: "c2", valid: true, label: "Statutory ~40% Country Parks Confining Buildable Land", detail: "Strict hill and watershed conservation keeps large areas off-limits, concentrating urban growth." },
+              { id: "c3", valid: true, label: "Population/Economic Demand & Keen Bid-Rent Competition", detail: "High accessibility draws intense office and residential demand, driving land rents and floor intensity upward." },
+              { id: "c4", valid: true, label: "High-Rise Building Engineering & High Plot-Ratio Planning", detail: "Reinforced steel-concrete structures, lifts and high-plot-ratio zoning allow vertical concentration." },
+              { id: "t1", valid: false, trapType: "Too Narrow", label: "Explaining Only Steep Hills Without Bid-Rent or Population Demand", detail: "Account for BOTH physical/park terrain limits AND urban economic bid-rent + high-rise engineering." },
+              { id: "t2", valid: false, trapType: "Wrong Spatial Feature", label: "Claiming Flat Prairie Land Encourages Vertical Towers", detail: "Flat boundless prairies produce low-rise urban sprawl — verticality reflects acute HK flatland scarcity." }
             ]
           },
           {
-            id: "u2", part: "Part 2 (6m)", phrase: "coastal reclamation (sustainable?)", lensId: "sustainability",
-            promptHint: "Assess reclamation as ONE clear land-supply policy across state-bank assembly ease vs. marine ecology, tidal narrowing, sand capex & sea-level rise.",
+            id: "u2", part: "Part 2 (6m)", phrase: "further high-density urban development vs. developing the NT", lensId: "compare",
+            promptHint: "Compare 1-vs-1 across Env/Econ/Soc: urban intensification (spares countryside, taps existing rails/utilities vs. overcrowding, slow assembly) vs. developing the NT.",
             cards: [
-              { id: "c1", valid: true, label: "Yields Large Flat State Land Near Existing Rail / Utilities", detail: "Avoids multi-owner NT private title resumption fights and supports high-density transit-served housing." },
-              { id: "c2", valid: true, label: "Env Cost: Marine Habitat Loss (Dolphins / Corals) & Turbidity", detail: "Buries shallow intertidal ecosystems, suspends seabed silt and constricts harbour tidal flushing." },
-              { id: "c3", valid: true, label: "Econ & Climate Limits: Huge Sand Capex & Storm-Surge Risk", detail: "Deep-water fill costs skyrocket while low reclaimed flats demand heightened seawalls under rising sea levels." },
-              { id: "t1", valid: false, trapType: "Wrong Module Bleed", label: "Praising Congestion Charges & Cross-Harbour Bus Tolls", detail: "Congestion charges sit in EP3 — evaluate COASTAL RECLAMATION's environmental/economic/social land sustainability." },
-              { id: "t2", valid: false, trapType: "Part A/B Overlap", label: "Re-Describing Old Kowloon Steep Hills Limiting Flatland", detail: "Hills justify needing land, NOT whether future offshore reclamation is environmentally/economically sustainable." }
+              { id: "c1", valid: true, label: "Existing Urban: Taps Existing Utilities & Spares NT Countryside", detail: "Reuses existing water, rail and sewage networks while sparing NT farmland, green belts and wetlands." },
+              { id: "c2", valid: true, label: "Existing Urban Limit: Overcrowding, Scarce Parks & Slow Resumption", detail: "Deepens cramped flats, open-space deficits and waste/noise strain while multi-owner assembly delays delivery." },
+              { id: "c3", valid: true, label: "Developing NT: Larger Land Reserves & Spacious Planned Communities", detail: "Unlocks contiguous sites for lower-density housing, open parks and population decentralisation." },
+              { id: "c4", valid: true, label: "Developing NT Limit: Farmland/Wetland Loss, Heritage & High Capex", detail: "Permanently clears active farms and rural villages, threatens Deep Bay wetlands & demands costly new trunks." },
+              { id: "t1", valid: false, trapType: "Wrong Module Bleed", label: "Focusing Mainly on CP7 Urban Heat Island & EP3 Road Gridlock", detail: "Keep comparisons inside CP4 land supply, overcrowding, open space, countryside habitats & infrastructure capex!" },
+              { id: "t2", valid: false, trapType: "One-Sided Framing", label: "Praising Only NT Space While Ignoring Rural Encroachment & Resumption", detail: "Evaluate trade-offs of BOTH existing urban intensification AND developing the NT across all 3 pillars." }
             ]
           }
         ],
-        pitfall: "In Part 1, pair terrain/park barriers with the urban bid-rent mechanism to explain WHY Hong Kong built vertically and densely. In Part 2, balance land-assembly advantages against marine loss, deep-fill capex and climate sea-level exposure."
+        pitfall: "Avoid repeating Part 1 terrain descriptions in Part 2. Weigh urban intensification (efficiency, rail access vs. overcrowding, slow assembly) head-to-head against NT expansion (larger land banks vs. farmland/wetland loss and infrastructure capex)."
       },
       {
         id: "CP4-Q5", mod: "CP4", hot: true,
-        shortTitle: "Old Inner-City Conflicts & Rehabilitation vs. Redevelopment",
-        tag: "Urban Renewal Angle (Rehabilitation vs. Redevelopment)",
-        prompt: "Describe and explain the land use conflicts and social problems in the old inner-city areas of Hong Kong. Discuss whether building rehabilitation is more effective than redevelopment in improving living conditions in these areas in the long run.",
+        shortTitle: "Inner-City Urban Decay & Building Rehabilitation vs. Redevelopment",
+        tag: "Urban Renewal Angle (Urban Decay + Rehab vs. Redev)",
+        prompt: "Explain the causes of urban decay in the old inner-city areas of Hong Kong. Discuss whether building rehabilitation is more effective than redevelopment in improving living conditions in these areas in the long run.",
         tokens: [
-          { text: "Describe and explain", role: "command", tip: "Detail historical mixed-use nuisance AND ageing social/housing distress." },
+          { text: "Explain", role: "command", tip: "Trace historical, economic & demographic CAUSES of decay — never just describe old flats." },
           { text: " the ", role: "plain" },
-          { text: "land use conflicts and social problems", role: "umbrella", uId: "u1" },
+          { text: "causes of urban decay", role: "umbrella", uId: "u1" },
           { text: " in the ", role: "plain" },
           { text: "old inner-city areas of Hong Kong", role: "spatial", tip: "Anchor in old Kowloon / HK Island districts (e.g. Sham Shui Po, To Kwa Wan, Wan Chai)." },
           { text: ". ", role: "plain" },
@@ -1697,15 +1699,15 @@
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "land use conflicts & social problems", lensId: "impacts",
-            promptHint: "Cover BOTH mixed residential–workshop/garage conflicts (fire, noise, odour, kerb loading) AND ageing tenement social distress (no lifts, subdivided flats, scarce parks).",
+            id: "u1", part: "Part 1 (6m)", phrase: "causes of urban decay", lensId: "human",
+            promptHint: "Explain WHY decay occurred (2020 HKEAA MS): early low standards & outdated planning, ageing fabric & costly repairs, suburbanisation hollow-out, and low-income in-migration/subdivided flats.",
             cards: [
-              { id: "c1", valid: true, label: "Incompatible Mixed Residential–Workshop / Garage Uses", detail: "Lack of early zoning mixes flats directly above noisy metal workshops, tyre garages and smelly restaurants." },
-              { id: "c2", valid: true, label: "Fire Hazards, Air/Noise Nuisance & Kerbside Loading Obstruction", detail: "Flammable workshop storage under flats plus narrow streets choked by goods loading threaten safety." },
-              { id: "c3", valid: true, label: "Dilapidated Tenements, Subdivided Flats & Missing Facilities", detail: "Ageing tong lau lack lifts/fire exits, trapping low-income & elderly residents in cramped units." },
-              { id: "c4", valid: true, label: "Severe Open-Space Deficit & Community Welfare Strain", detail: "Tiny building plots yield near-zero neighbourhood greenery, worsening mental & physical stress." },
-              { id: "t1", valid: false, trapType: "Wrong Module Bleed", label: "Adding EP3 Private Car Peak-Hour Highway Gridlock & UHI", detail: "Keep Part 1 in pure CP4! Focus on incompatible tenement-workshop land uses, cramped ageing flats & open-space shortages — not EP3/CP7." },
-              { id: "t2", valid: false, trapType: "Wrong Location", label: "Describing Rural NT Container Storage Depots on Paddy Fields", detail: "Stem specifies OLD INNER-CITY AREAS (tong lau districts), NOT rural New Territories fringes." }
+              { id: "c1", valid: true, label: "Early Low Building Standards & Outdated Mixed-Use Planning", detail: "Post-war tenements built without lifts, open space or zoning separation age poorly alongside workshops." },
+              { id: "c2", valid: true, label: "Ageing Structures, High Repair Costs & Fragmented Ownership", detail: "Deferred maintenance under complex multi-owner titles accelerates concrete spalling and facility breakdown." },
+              { id: "c3", valid: true, label: "Suburbanisation Draining Population & Economic Vitality", detail: "Out-migration of wealthier families and businesses to new towns shrinks reinvestment in inner districts." },
+              { id: "c4", valid: true, label: "Low-Income In-Migration & Proliferation of Subdivided Flats", detail: "Acute affordable housing shortage packs subdivided units into old blocks, overloading building services." },
+              { id: "t1", valid: false, trapType: "Prompt Misread", label: "Only Describing Shabby Buildings Without Explaining Causes", detail: "2020 HKEAA examiner trap: explain WHY inner districts decayed (outdated planning, suburbanisation, filtering), not just symptoms!" },
+              { id: "t2", valid: false, trapType: "Concept Misconception", label: "Blaming Gentrification as a Cause of Urban Decay", detail: "2020 examiner trap: gentrification is a CONSEQUENCE of urban renewal/redevelopment, NOT a cause of urban decay!" }
             ]
           },
           {
@@ -1721,53 +1723,54 @@
             ]
           }
         ],
-        pitfall: "In Part 1 of inner-city urban decay, split cleanly between 'Land-use conflicts' (incompatible workshops/garages/markets -> noise, odour, fire, kerbside loading) and 'Social problems' (ageing structures, subdivided flats, scarce parks, trapped elderly/poor)."
+        pitfall: "HKEAA 2020 Part 1 trap: do NOT just describe crumbling buildings or list gentrification as a cause! Explain outdated early standards + suburbanisation hollow-out + low-income/subdivided-flat filtering before weighing rehabilitation vs. redevelopment."
       },
       {
         id: "CP4-Q6", mod: "CP4", hot: true,
-        shortTitle: "Old Industrial Land-Use Succession & Industrial Building Revitalisation",
-        tag: "Untested Essay (Old Industrial Succession + Revitalisation)",
-        prompt: "Account for the changing land use pattern in the old urban industrial areas of Hong Kong since the 1980s. Discuss whether revitalisation of old industrial buildings can promote sustainable urban development in Hong Kong.",
+        shortTitle: "Hong Kong Solid Waste Problem & Source Reduction vs. Treatment Facilities",
+        tag: "0 P1 Essays in 15 Yrs (Solid Waste + 2027 Sec B)",
+        prompt: "Account for the serious solid waste problem in Hong Kong. Discuss whether waste reduction at source is more effective than expanding waste treatment and disposal facilities in tackling the solid waste problem in Hong Kong in the long run.",
         tokens: [
-          { text: "Account for", role: "command", tip: "Trace economic hollowing-out + MTR/rezoning pulls transforming old factory districts." },
+          { text: "Account for", role: "command", tip: "Pair waste-generation drivers (consumption/construction) with weak recycling & landfill scarcity." },
           { text: " the ", role: "plain" },
-          { text: "changing land use pattern", role: "umbrella", uId: "u1" },
-          { text: " in the ", role: "plain" },
-          { text: "old urban industrial areas of Hong Kong since the 1980s", role: "spatial", tip: "Reference Kwun Tong / Kowloon Bay / San Po Kong / Wong Chuk Hang transformation." },
+          { text: "serious solid waste problem", role: "umbrella", uId: "u1" },
+          { text: " in ", role: "plain" },
+          { text: "Hong Kong", role: "spatial", tip: "Anchor in HK WENT/SENT/NENT landfills, consumer habits, construction waste & I·PARK1." },
           { text: ". ", role: "plain" },
-          { text: "Discuss", role: "command", tip: "3-pillar sustainability check on adaptive reuse of old flatted factory buildings." },
+          { text: "Discuss", role: "command", tip: "1-vs-1 waste hierarchy evaluation: source reduction vs. downstream treatment/disposal capacity." },
           { text: " whether ", role: "plain" },
-          { text: "revitalisation of old industrial buildings", role: "umbrella", uId: "u2" },
-          { text: " can ", role: "plain" },
-          { text: "promote sustainable urban development in Hong Kong", role: "lens", tip: "Check Env (demolition waste cut), Econ (SMEs vs. rent hikes), Soc (heritage/jobs vs. no public housing gain)." },
+          { text: "waste reduction at source is more effective than expanding waste treatment and disposal facilities", role: "umbrella", uId: "u2" },
+          { text: " in ", role: "plain" },
+          { text: "tackling the solid waste problem in Hong Kong in the long run", role: "lens", tip: "Compare root volume prevention & land saving vs. quick bulk treatment, NIMBY siting & landfill exhaustion." },
           { text: ".", role: "plain" }
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "changing industrial land use pattern", lensId: "human",
-            promptHint: "Explain BOTH why factories emptied (1980s Mainland relocation) AND what replaced them (service restructuring + MTR + lower rent than CBD + rezoning).",
+            id: "u1", part: "Part 1 (6m)", phrase: "serious solid waste problem", lensId: "human",
+            promptHint: "Cover BOTH high generation (dense population/affluence/packaging + construction debris) AND disposal bottlenecks (weak recycling/export limits + landfill land scarcity).",
             cards: [
-              { id: "c1", valid: true, label: "1980s+ Manufacturing Relocation to Mainland China", detail: "Rising HK wages, rents and pollution controls pushed labour-intensive light factories north, leaving flatted blocks vacant." },
-              { id: "c2", valid: true, label: "Post-Industrial Restructuring Toward Services & Creative Hubs", detail: "Economy shifted to producer services, design, logistics and back-office operations seeking large floor plates." },
-              { id: "c3", valid: true, label: "MTR Expansion, Lower Rent Than CBD & 'Other Specified Uses' Rezoning", detail: "Kowloon East / Wong Chuk Hang rail links & government rezoning drew offices, cafes, studios and hotels." },
-              { id: "t1", valid: false, trapType: "Wrong Industry / Case", label: "Explaining Coal & Iron Ore Shifts in Northern China Steel", detail: "Part 1 asks about Hong Kong's URBAN INDUSTRIAL LAND USE SUCCESSION (CP4), not Chinese heavy steel (CP3)!" },
-              { id: "t2", valid: false, trapType: "Too Vague", label: "Saying 'Factories Just Got Old So Cafes Appeared'", detail: "Account explicitly for push factors (Mainland wage/land gap) AND pull factors (MTR, CBD rent gap, rezoning)." }
+              { id: "c1", valid: true, label: "Dense Population, Affluence & Throwaway Packaging/Food Waste", detail: "High living standards, e-commerce packaging and dining-out habits generate massive daily municipal waste." },
+              { id: "c2", valid: true, label: "Frequent Urban Redevelopment Generating Heavy Construction Waste", detail: "Continuous building demolition and public infrastructure works produce large inert/mixed rubble loads." },
+              { id: "c3", valid: true, label: "Low Source-Separation Compliance & Weak Local Recycling Recovery", detail: "High rents limit local recyclers while contaminated bins and external import bans shrink recovery rates." },
+              { id: "c4", valid: true, label: "Acute Land Scarcity Pushing Strategic Landfills to Saturation", detail: "Steep relief and NIMBY opposition leave WENT, SENT and NENT running out of disposal capacity." },
+              { id: "t1", valid: false, trapType: "Wrong Module Bleed", label: "Explaining CP7 Greenhouse Gas Warming & EP3 Peak-Hour Traffic Congestion", detail: "Keep Part 1 laser-focused on CP4 SOLID WASTE generation and landfill/recycling bottlenecks!" },
+              { id: "t2", valid: false, trapType: "Too Narrow", label: "Blaming Only Plastic Shopping Bags While Ignoring Construction Waste & Landfills", detail: "Unpack municipal + food + construction waste streams alongside weak recycling and acute land scarcity." }
             ]
           },
           {
-            id: "u2", part: "Part 2 (6m)", phrase: "revitalisation of old industrial buildings", lensId: "sustainability",
-            promptHint: "Evaluate adaptive reuse across Env (waste/embodied carbon cut), Econ (affordable studios vs. rent inflation), and Soc (heritage vs. housing limits).",
+            id: "u2", part: "Part 2 (6m)", phrase: "source reduction vs. expanding waste treatment/disposal", lensId: "compare",
+            promptHint: "Head-to-head 1-vs-1: Source reduction (MSW charge, producer schemes, plastic bans, clean recycling) vs. expanding treatment/disposal (landfill extensions, I·PARK1 incineration).",
             cards: [
-              { id: "c1", valid: true, label: "Env: Adaptive Reuse Cuts Demolition Waste & Embodied Carbon", detail: "Retrofitting existing concrete frames slashes landfill construction rubble compared with wholesale demolition." },
-              { id: "c2", valid: true, label: "Econ & Soc: Flexible Startup / Arts Space & Industrial Heritage", detail: "Supplies affordable multi-use studios and SME offices while preserving local working-class street character." },
-              { id: "c3", valid: true, label: "Limits: Structural/Fire Retrofits & Commercial Gentrification", detail: "Low ceilings/fire codes restrict conversion while upscale boutique offices price out traditional workshops and indie artists." },
-              { id: "c4", valid: true, label: "Piecemeal Lot-by-Lot Renewal Lacking District Parks & Flats", detail: "Individual building reuse adds few residential homes and misses integrated district open-space replanning." },
-              { id: "t1", valid: false, trapType: "Wrong Strategy", label: "Evaluating Building Entirely New Offshore Coastal Islands", detail: "Keep Part 2 laser-focused on REVITALISING OLD INDUSTRIAL BUILDINGS inside existing urban fabric." },
-              { id: "t2", valid: false, trapType: "Wrong Claim", label: "Claiming Revitalisation Solves HK Residential Subdivided Flats Alone", detail: "Industrial-to-commercial/creative conversion rarely yields compliant permanent public residential flats." }
+              { id: "c1", valid: true, label: "Source Reduction: Cuts Root Waste Generation at Low Land Cost", detail: "MSW charging, producer responsibility and plastic bans shrink waste upstream and save scarce land." },
+              { id: "c2", valid: true, label: "Source Reduction Limit: Behavioural Inertia, Illegal Dumping & Recycling", detail: "Throwaway habits resist levies while poor enforcement and thin recycling markets slow reductions." },
+              { id: "c3", valid: true, label: "Facilities (Landfills / I·PARK1 Incineration): Bulk Volume Cut & Energy", detail: "Modern incineration slashes unavoidable residual volume by ~90% and recovers electricity cleanly." },
+              { id: "c4", valid: true, label: "Facilities Limit: Huge Reclamation Capex, NIMBY Opposition & Ash", detail: "Requires multi-billion seabed reclamation, triggers siting protests & leaves toxic ash/methane burdens." },
+              { id: "t1", valid: false, trapType: "One-Sided Framing", label: "Claiming Incinerators Solve Waste Alone Without Moving Up the Waste Hierarchy", detail: "Land-scarce HK must prioritise source reduction upstream while using modern treatment for unavoidable residue." },
+              { id: "t2", valid: false, trapType: "Off-Scope Strategy", label: "Discussing Harbour Sewage Tunnels & Marine Park Zoning Instead of Solid Waste", detail: "Part 2 strictly compares SOLID WASTE source reduction against waste treatment and disposal facilities." }
             ]
           }
         ],
-        pitfall: "In Part 1, make sure BOTH sides of the 1980s land-use succession are clear (why factories left + why offices/creative uses moved in). In Part 2, explicitly weigh environmental waste reduction against gentrification rent hikes and missing housing gains."
+        pitfall: "In Part 1, cover BOTH generation (consumer + construction waste) and bottlenecks (weak recycling + scarce landfill space). In Part 2, evaluate waste hierarchy logic directly: source reduction prevents waste upstream while treatment/disposal handles unavoidable residue."
       },
 
       // CP5 (3)
@@ -1775,11 +1778,11 @@
         id: "CP5-Q1", mod: "CP5", hot: false,
         shortTitle: "Sahel Land Degradation & Nomadic vs. Arable Sustainability",
         tag: "14-Yr Gap (Last 2013 Q6)",
-        prompt: "Explain how harsh physical constraints and unsustainable human farming practices interact to accelerate land degradation in the Sahel. Discuss whether nomadic herding is more environmentally sustainable than sedentary arable farming in this region.",
+        prompt: "Explain how physical and human factors interact to accelerate land degradation in the Sahel. Discuss whether nomadic herding is more environmentally sustainable than sedentary arable farming in this region.",
         tokens: [
           { text: "Explain", role: "command", tip: "Explicitly link natural fragility + human overuse in a reinforcing degradation spiral." },
           { text: " how ", role: "plain" },
-          { text: "harsh physical constraints and unsustainable human farming practices interact", role: "umbrella", uId: "u1" },
+          { text: "physical and human factors interact", role: "umbrella", uId: "u1" },
           { text: " to accelerate land degradation in ", role: "plain" },
           { text: "the Sahel", role: "spatial", tip: "Anchor in Africa's semi-arid Sahara transition zone (short erratic summer rain, sandy soil)." },
           { text: ". ", role: "plain" },
@@ -1792,14 +1795,14 @@
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "physical constraints & human farming interact", lensId: "human",
+            id: "u1", part: "Part 1 (6m)", phrase: "physical and human factors interact", lensId: "human",
             promptHint: "Show how semi-arid rainfall/sandy soils amplify harm when population growth triggers overgrazing, over-cultivation & firewood stripping.",
             cards: [
               { id: "c1", valid: true, label: "Semi-Arid Fragility: Low Erratic Rain & High Evaporation", detail: "Short uncertain wet seasons, intense drought cycles and thin sandy soils restrict low natural carrying capacity." },
               { id: "c2", valid: true, label: "Overgrazing & Trampling Stripping Protective Grass Crust", detail: "Expanding cattle/goat herds beyond carrying capacity expose bare dry sand to wind erosion." },
               { id: "c3", valid: true, label: "Over-Cultivation, Shortened Fallow & Deforestation", detail: "Expanding marginal cropping exhausts soil fertility while firewood gathering accelerates sheet/gully erosion." },
               { id: "t1", valid: false, trapType: "Wrong Region", label: "Excess Summer Irrigation Waterlogging in Southern California", detail: "Aqueduct irrigation salinisation is Southern California commercial farming, not Sahel dryland degradation." },
-              { id: "t2", valid: false, trapType: "Incomplete Answer", label: "Blaming Only Periodic Drought With Zero Human Role", detail: "Stem requires showing how physical fragility and unsustainable human farming INTERACT." }
+              { id: "t2", valid: false, trapType: "Incomplete Answer", label: "Blaming Only Periodic Drought With Zero Human Role", detail: "Stem requires showing how physical fragility and human farming pressures INTERACT." }
             ]
           },
           {
@@ -1821,11 +1824,11 @@
         id: "CP5-Q2", mod: "CP5", hot: false,
         shortTitle: "Sahel Human Famine Drivers & Appropriate Technology vs. Food Aid",
         tag: "9-Yr Strategy Gap (Human Famine + Tech vs. Aid)",
-        prompt: "Account for the socio-economic and political factors that heighten the risk of famine in the Sahel. Discuss whether adopting appropriate farming technology is more effective than international food aid in alleviating famine in the Sahel in the long run.",
+        prompt: "Account for the human factors that heighten the risk of famine in the Sahel. Discuss whether adopting appropriate farming technology is more effective than international food aid in alleviating famine in the Sahel in the long run.",
         tokens: [
           { text: "Account for", role: "command", tip: "Trace poverty, demographic, market & governance factors straight to food unavailability/inaccessibility." },
           { text: " the ", role: "plain" },
-          { text: "socio-economic and political factors", role: "umbrella", uId: "u1" },
+          { text: "human factors", role: "umbrella", uId: "u1" },
           { text: " that heighten the risk of famine in ", role: "plain" },
           { text: "the Sahel", role: "spatial", tip: "Anchor in Sahelian LDC rural food insecurity — zero physical drought lists in Part 1!" },
           { text: ". ", role: "plain" },
@@ -1838,14 +1841,14 @@
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "socio-economic and political factors", lensId: "human",
+            id: "u1", part: "Part 1 (6m)", phrase: "human factors", lensId: "human",
             promptHint: "Keep Part 1 strictly HUMAN! Cover poverty/capital shortage, population pressure, civil conflict/corruption, cash-crop debt bias & poor transport.",
             cards: [
               { id: "c1", valid: true, label: "Poverty, Lack of Credit & Low Agricultural Education", detail: "Poor farmers cannot buy drought-tolerant seeds, small pumps or organic inputs and struggle to recover from crop failure." },
               { id: "c2", valid: true, label: "Rapid Population Growth vs. Stagnant Food Supply", detail: "High birth rates multiply food demand per hectare, pushing marginal grazing plots into exhaustion." },
               { id: "c3", valid: true, label: "Civil Wars, Displacement & Weak Governance / Corruption", detail: "Armed conflict disrupts planting, burns granaries, displaces villagers and diverts rural relief funds." },
               { id: "c4", valid: true, label: "Export Cash-Crop Bias & Poor Rural Transport / Storage", detail: "Debt-service crops occupy prime land while bad roads block market supply and lack of silos triggers post-harvest rot." },
-              { id: "t1", valid: false, trapType: "Part A/B Overlap / Prompt Misread", label: "Blaming Harmattan Dry Winds & Erratic Sahel Rainfall", detail: "WATCH OUT! Stem asks for SOCIO-ECONOMIC AND POLITICAL factors — spending half of Part 1 on physical climate loses easy marks!" },
+              { id: "t1", valid: false, trapType: "Part A/B Overlap / Prompt Misread", label: "Blaming Harmattan Dry Winds & Erratic Sahel Rainfall", detail: "WATCH OUT! Stem asks strictly for HUMAN factors — spending half of Part 1 on physical climate loses easy marks!" },
               { id: "t2", valid: false, trapType: "Wrong Region", label: "High Precision Drip Irrigation Costs in California", detail: "California capital-intensive agribusiness sits on the opposite end of farming systems." }
             ]
           },
@@ -1862,7 +1865,7 @@
             ]
           }
         ],
-        pitfall: "Read 'socio-economic and political factors' carefully — do NOT spend Part 1 explaining physical drought! Keep Part 2 strictly a 1-vs-1 contrast between appropriate technology (long-run root cure) and food aid (emergency life-saver)."
+        pitfall: "Read 'human factors' carefully — do NOT spend Part 1 explaining physical drought! Keep Part 2 strictly a 1-vs-1 contrast between appropriate technology (long-run root cure) and food aid (emergency life-saver)."
       },
       {
         id: "CP5-Q3", mod: "CP5", hot: false,
@@ -1960,15 +1963,15 @@
       },
       {
         id: "CP6-Q2", mod: "CP6", hot: false,
-        shortTitle: "Socio-Economic & Ecological Costs & Relative Importance of MDCs",
+        shortTitle: "Adverse Ecological Impacts of Deforestation & Relative Importance of MDCs",
         tag: "12-Yr Essay Gap (Last 2015 Q7)",
-        prompt: "Describe and explain the negative socio-economic and ecological consequences of large-scale tropical rainforest deforestation. Discuss the relative importance of more developed countries in slowing down global rainforest loss.",
+        prompt: "Describe and explain the adverse ecological impacts of large-scale tropical rainforest deforestation. Discuss the relative importance of more developed countries in slowing down global rainforest loss.",
         tokens: [
-          { text: "Describe and explain", role: "command", tip: "Give BOTH ecological damage AND human socio-economic fallout (3 + 3 marks balance)." },
+          { text: "Describe and explain", role: "command", tip: "Focus strictly on ecosystem structure, food chains, nutrient cycling & habitat degradation." },
           { text: " the ", role: "plain" },
-          { text: "negative socio-economic and ecological consequences", role: "umbrella", uId: "u1" },
+          { text: "adverse ecological impacts", role: "umbrella", uId: "u1" },
           { text: " of large-scale ", role: "plain" },
-          { text: "tropical rainforest deforestation", role: "spatial", tip: "Stay grounded in tropical humid equatorial forest regions and downstream watersheds." },
+          { text: "tropical rainforest deforestation", role: "spatial", tip: "Stay grounded in tropical humid equatorial forest ecosystems and forest watersheds." },
           { text: ". ", role: "plain" },
           { text: "Discuss", role: "command", tip: "Weigh MDC demand/finance power vs. LDC domestic governance & poverty realities." },
           { text: " the ", role: "plain" },
@@ -1979,15 +1982,15 @@
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "socio-economic and ecological consequences", lensId: "impacts",
-            promptHint: "Unpack BOTH ecological (nutrient cycle rupture, biodiversity loss, soil leaching, carbon release) AND socio-economic harms.",
+            id: "u1", part: "Part 1 (6m)", phrase: "adverse ecological impacts", lensId: "impacts",
+            promptHint: "Keep Part 1 100% ECOLOGICAL! Cover 5-layer habitat loss & extinction, food-chain/energy collapse, biomass-litter-soil nutrient rupture, and fragmentation/aquatic harm.",
             cards: [
-              { id: "c1", valid: true, label: "Ecological: Species Extinction & Nutrient Cycle Rupture", detail: "Removal of dense biomass breaks the tight biomass->litter->soil loop, causing rapid leaching of thin acidic oxisols." },
-              { id: "c2", valid: true, label: "Ecological: Reduced Carbon Sink & Regional Drying", detail: "Slash-and-burn releases CO₂ while slashed evapotranspiration reduces recycled convectional rainfall." },
-              { id: "c3", valid: true, label: "Socio-Economic: Indigenous Displacement & Lost Medicines", detail: "Forest tribes lose ancestral hunting grounds, cultural survival and untapped pharmaceutical biodiversity." },
-              { id: "c4", valid: true, label: "Socio-Economic: Downstream Flooding & Reservoir Siltation", detail: "Unbound topsoil washes into rivers, silting HEP reservoirs and inflicting costly flood damage on valley towns." },
-              { id: "t1", valid: false, trapType: "Too Narrow", label: "Listing Only Ecological Impacts (Zero Socio-Economic Points)", detail: "Omitting indigenous communities, lost medicinal resources and downstream siltation costs drops ~3 marks!" },
-              { id: "t2", valid: false, trapType: "Wrong Module Bleed", label: "Inner-City Urban Decay & Subdivided Flat Overcrowding", detail: "Housing decay belongs to CP4 HK urban areas, not tropical deforestation consequences." }
+              { id: "c1", valid: true, label: "Destruction of 5-Layer Vertical Habitats & Species Extinction", detail: "Clearing emergent/canopy tiers wipes out specialised arboreal niches, endemics and genetic diversity." },
+              { id: "c2", valid: true, label: "Food-Chain Disruption, Energy-Flow Collapse & Lost Pollinators", detail: "Fewer primary producers cut tropical trophic energy transfer and destabilise ecological equilibrium." },
+              { id: "c3", valid: true, label: "Rupture of Rapid Biomass–Litter–Soil Nutrient Cycling & Leaching", detail: "Removing biomass halts litter return while intense rain leaches thin acidic oxisols, blocking recovery." },
+              { id: "c4", valid: true, label: "Habitat Fragmentation, Dry Edge Microclimates & River Siltation", detail: "Exposed edges heighten forest fire risk while eroded sediment chokes river habitats and aquatic species." },
+              { id: "t1", valid: false, trapType: "Wrong Category", label: "Discussing Indigenous Tribe Displacement & Lost Timber Export Taxes", detail: "Tribal displacement and tax/tourism revenue are SOCIO-ECONOMIC — Part 1 asks strictly for ECOLOGICAL impacts!" },
+              { id: "t2", valid: false, trapType: "Wrong Module Bleed", label: "Describing Sahel Nomadic Overgrazing or HK Urban Landfills", detail: "Stay anchored in tropical rainforest ecosystems (CP6) rather than dryland Sahel (CP5) or HK waste (CP4)." }
             ]
           },
           {
@@ -2003,7 +2006,7 @@
             ]
           }
         ],
-        pitfall: "In 'socio-economic and ecological consequences', deliberately divide Part 1 50/50 between ecosystem processes (nutrient cycle, extinction, carbon/climate) and human impacts (indigenous livelihoods, medicinal loss, downstream silt flooding)."
+        pitfall: "Strict Part 1 scope guard: 'adverse ecological impacts' excludes indigenous livelihoods, medicine profits and hydro-dam economics — focus cleanly on vertical habitats, extinction, food webs, nutrient-cycle rupture and edge/aquatic degradation."
       },
       {
         id: "CP6-Q3", mod: "CP6", hot: false,
