@@ -2193,49 +2193,50 @@
       },
       {
         id: "CP7-Q4", mod: "CP7", hot: true,
-        shortTitle: "Deforestation, Agricultural GHGs & REDD+",
-        tag: "Untested Mechanism (Forest Carbon Credits)",
-        prompt: "Explain how deforestation and agricultural activities contribute to the enhanced greenhouse effect. Discuss whether international forest carbon-credit schemes such as REDD+ can effectively slow down global warming in the long run.",
+        shortTitle: "Hong Kong GHG Emission Sources & Renewable Energy for Carbon Neutrality",
+        tag: "HK Climate Action Plan 2050 (Local Emissions + Renewables)",
+        prompt: "Account for the major sources of greenhouse gas emissions in Hong Kong. Discuss whether developing renewable energy can effectively help Hong Kong achieve carbon neutrality in the long run.",
         tokens: [
-          { text: "Explain", role: "command", tip: "Name exact GHGs (CO₂, CH₄, N₂O) & physical heat-trapping link for EACH land use." },
-          { text: " how ", role: "plain" },
-          { text: "deforestation and agricultural activities", role: "umbrella", uId: "u1" },
-          { text: " contribute to the ", role: "plain" },
-          { text: "enhanced greenhouse effect", role: "spatial", tip: "Close the loop: more atmospheric GHGs -> trap more outgoing long-wave terrestrial radiation." },
+          { text: "Account for", role: "command", tip: "Explain specific emission shares and mechanisms across HK sectors." },
+          { text: " the ", role: "plain" },
+          { text: "major sources of greenhouse gas emissions", role: "umbrella", uId: "u1" },
+          { text: " in ", role: "plain" },
+          { text: "Hong Kong", role: "spatial", tip: "Anchor strictly in Hong Kong's urban emission profile (~60%+ power generation, ~19% transport, ~7% landfill CH₄, HFC cooling)." },
           { text: ". ", role: "plain" },
-          { text: "Discuss", role: "command", tip: "Weigh results-based forest credit rewards against governance, leakage & fossil-fuel gaps." },
+          { text: "Discuss", role: "command", tip: "Weigh clean local renewable benefits against HK terrain/land, typhoon/intermittency & ~10% share caps." },
           { text: " whether ", role: "plain" },
-          { text: "international forest carbon-credit schemes such as REDD+", role: "umbrella", uId: "u2" },
+          { text: "developing renewable energy", role: "umbrella", uId: "u2" },
           { text: " can ", role: "plain" },
-          { text: "effectively slow down global warming in the long run", role: "lens", tip: "Effectiveness lens: paying LDCs to preserve sinks vs. MRV fraud, logging leakage, governance & fossil emissions." },
+          { text: "effectively help Hong Kong achieve carbon neutrality in the long run", role: "lens", tip: "Effectiveness + carbon-neutrality lens: unpack solar, offshore wind & waste-to-energy vs. physical limits and zero-carbon imports/EVs." },
           { text: ".", role: "plain" }
         ],
         umbrellas: [
           {
-            id: "u1", part: "Part 1 (6m)", phrase: "deforestation and agricultural activities", lensId: "human",
-            promptHint: "Match exact gases to sources: Deforestation -> CO₂ (biomass burning + lost sink); Agriculture -> CH₄ (rice/cattle) + N₂O (fertilisers) + CO₂.",
+            id: "u1", part: "Part 1 (6m)", phrase: "major sources of GHG emissions in HK", lensId: "human",
+            promptHint: "Unpack HK's local emission profile across Power Generation (~60%+), Transport (~19%), Landfills/Waste (~7% CH₄) & Commercial A/C F-Gases.",
             cards: [
-              { id: "c1", valid: true, label: "Deforestation Burning & Halved Photosynthetic CO₂ Sinks", detail: "Slash-and-burn releases stored timber carbon and oxidises humus while wiping out permanent CO₂ absorption." },
-              { id: "c2", valid: true, label: "Paddy Rice & Cattle Farming Emitting Potent CH₄", detail: "Flooded anaerobic paddy decay and livestock enteric fermentation pump high-GWP methane." },
-              { id: "c3", valid: true, label: "Nitrogen Fertilisers (N₂O) & Trapped Long-Wave Radiation", detail: "Synthetic fertilisers release N₂O while farm machinery burns diesel -> higher GHG blankets trap outgoing terrestrial heat." },
-              { id: "t1", valid: false, trapType: "Wrong Source", label: "Discussing Thermal Power Stations & Highway Traffic Tailpipes", detail: "Part 1 asks specifically about DEFORESTATION and AGRICULTURAL activities — keep fossil power grids for fossil questions!" },
-              { id: "t2", valid: false, trapType: "Physics Error", label: "Claiming GHGs Block Incoming Solar UV Ray Reflection", detail: "Greenhouse gases let incoming short-wave insolation pass and trap OUTGOING long-wave infrared radiation!" }
+              { id: "c1", valid: true, label: "Electricity Generation (~60%+ · Coal & Gas Power Plants)", detail: "Lamma, Castle Peak & Black Point power stations serve commercial skyscrapers, lighting, lifts and heavy summer A/C loads." },
+              { id: "c2", valid: true, label: "Transport Sector (~18–20% · Road, Marine & Aviation)", detail: "Diesel/petrol trucks, buses, private vehicles, harbour vessels and airport flights emit substantial CO₂ and N₂O." },
+              { id: "c3", valid: true, label: "Strategic Landfills & Sewage (~7–8% · Methane CH₄)", detail: "Organic food and municipal waste decomposing anaerobically inside WENT/NENT/SENT landfills release potent CH₄." },
+              { id: "c4", valid: true, label: "Refrigerant F-Gases & Commercial Urban Consumption", detail: "HFCs leaking from dense commercial/residential air-conditioning intensify high-GWP atmospheric heat trapping." },
+              { id: "t1", valid: false, trapType: "Wrong Sector / Context", label: "Tropical Slash-and-Burn Farming & Amazon Cattle Ranching", detail: "Stem anchors strictly on HONG KONG's urban post-industrial emission profile, NOT tropical rainforest clearing (CP6)!" },
+              { id: "t2", valid: false, trapType: "Too Narrow", label: "Blaming Only Private Car Exhaust Along Nathan Road", detail: "Electricity generation (~60%+), landfills (CH₄) & cooling F-gases account for ~80% of Hong Kong's GHG profile." }
             ]
           },
           {
-            id: "u2", part: "Part 2 (6m)", phrase: "forest carbon-credit schemes (REDD+)", lensId: "policy",
-            promptHint: "Evaluate performance-based REDD+ forest payments rigorously: verification fraud, leakage, LDC land tenure & unchanged fossil fuel use.",
+            id: "u2", part: "Part 2 (6m)", phrase: "developing renewable energy (carbon neutrality?)", lensId: "policy",
+            promptHint: "Unpack HK renewable options (solar PV, offshore wind, waste-to-energy) vs. rugged land constraints, typhoons/intermittency & ~10% share caps.",
             cards: [
-              { id: "c1", valid: true, label: "Results-Based MDC Finance Rewards Preserving Carbon Sinks", detail: "Pays tropical LDCs & forest communities for verified avoided deforestation, turning standing trees into revenue." },
-              { id: "c2", valid: true, label: "MRV Accounting Fraud & Logging Leakage to Unmonitored Zones", detail: "Inflated 'threat baselines' mint phantom credits while illegal loggers simply shift into unprotected forests nearby." },
-              { id: "c3", valid: true, label: "LDC Governance Gaps, Land-Tenure Conflicts & Price Swings", detail: "Corruption, weak policing and unclear indigenous land rights stall payout reach; cheap credit gluts weaken conservation value." },
-              { id: "c4", valid: true, label: "Cannot Abate Core Fossil Emissions in Power & Transport", detail: "Protecting tropical forests alone leaves industrial coal, oil & steel decarbonisation untouched." },
-              { id: "t1", valid: false, trapType: "Too Narrow", label: "Explaining Only How Selective Timber Cycles Work Locally", detail: "REDD+ is an INTERNATIONAL performance-based carbon-credit & climate-finance framework — evaluate its finance/MRV/leakage mechanics!" },
-              { id: "t2", valid: false, trapType: "Wrong Module Bleed", label: "Evaluating Coastal Beach Nourishment & Coral Zoning", detail: "Keep Part 2 rooted in tropical forest carbon credits & global warming abatement." }
+              { id: "c1", valid: true, label: "Clean Local Power: Solar PV, Offshore Wind & Waste-to-Energy", detail: "Rooftop/floating solar (Feed-in Tariff), SE offshore wind & T·PARK/I·PARK slash local fossil fuel use and smog." },
+              { id: "c2", valid: true, label: "Severe Terrain & Flatland Limits (~40% Country Parks)", detail: "Steep hills, protected country parks, dense high-rise shadowing and scarce land sharply restrict utility-scale arrays." },
+              { id: "c3", valid: true, label: "Intermittency, Typhoon Risks & High Offshore Capex", detail: "Cloudy skies, variable winds and destructive typhoons disrupt 24/7 supply during peak summer A/C loads at steep cost." },
+              { id: "c4", valid: true, label: "~7.5–10% Ceiling Requires Zero-Carbon Imports & Efficiency", detail: "Local renewables must pair with regional nuclear/clean-grid imports, green building retrofits, EVs and waste cuts." },
+              { id: "t1", valid: false, trapType: "Concept Confusion", label: "Counting Higher Coastal Seawalls as Renewable Mitigation", detail: "Seawalls are climate ADAPTATION (coping with sea-level rise), NOT renewable energy decarbonisation!" },
+              { id: "t2", valid: false, trapType: "Too Optimistic", label: "Claiming Rooftop Solar Alone Replaces All HK Power Plants", detail: "Ignores high-density skyscraper power density vs. limited roof area (<10% of city demand under HK Climate Action Plan 2050)." }
             ]
           }
         ],
-        pitfall: "Make the greenhouse mechanism razor sharp in Part 1 (CO₂ + CH₄ + N₂O -> trapping OUTGOING long-wave radiation, NOT blocking incoming sunlight), then link Part 2 directly to MRV integrity, logging leakage, LDC tenure & fossil-fuel dominance."
+        pitfall: "Anchor strictly in HONG KONG's urban GHG breakdown (Power ~60%+ > Transport ~19% > Landfills ~7% CH₄ > F-gases) — do NOT drift into tropical deforestation or coal steel mills. In Part 2, explain WHY local renewable energy only reaches ~7.5–10% of HK demand by 2050 and must combine with clean imports, green buildings & EVs."
       },
       {
         id: "CP7-Q5", mod: "CP7", hot: true,
