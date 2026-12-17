@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W51
-*Auto-generated on 2026-12-16 18:14 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-17 11:22 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -7,24 +7,24 @@
 
 ### 1A. CP2 River & Drainage (Hong Kong Local Only)
 
-### 1. [CP2 · River (HK Local)] SDEV's Blog: Leveraging Technology for Swift Response to Enhance Hong Kong's Flood Resilience - 渠務署 (★★★★★)
+### 1. [CP2 · River (HK Local)] DSD's Flood Resilience Measures and New Floodwater Pumping Station Scheme at Lei Yue Mun Featured in HOY TV Programme "City Focus" - 渠務署 (★★★★★)
+- **Source & Date:** HK DSD — CP2 Rivers, Flooding & Drainage (HK Local) · 2026-11-27 · [Read Original](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wcDhpVS1FQjVLeEFDRGZ4RFE3NElOZmNoMWI1cXdmY0d4Uk9sR0VDSHRWTXdMRGhzYTFfU3ItZkFabk9xRmlpTGRHcjI2YVJKTUNVSTVWZzMzX0ZPNzRsQWZSc0hqZmdYN2o0QTNQNA?oc=5)
+- **Summary:** DSD's Flood Resilience Measures and New Floodwater Pumping Station Scheme at Lei Yue Mun Featured in HOY TV Programme "City Focus" 渠務署
+- **Exam Angle:** Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.
+
+### 2. [CP2 · River (HK Local)] SDEV's Blog: Leveraging Technology for Swift Response to Enhance Hong Kong's Flood Resilience - 渠務署 (★★★★★)
 - **Source & Date:** HK DSD — CP2 Rivers, Flooding & Drainage (HK Local) · 2026-11-22 · [Read Original](https://news.google.com/rss/articles/CBMib0FVX3lxTE05S3BFcndVLXBnQXRCRmZzU3lVQmwzN2g3ZXpwRkNDMzhwNTJyUDZJSDVpUXVyM25Bc1p2ZGVWVHVhb0xEU2wtVjJhQVh0Y0kzRUswVks2ek9rUm9uZWplN2t5bGhfbWZoalJ2cEVIbw?oc=5)
 - **Summary:** SDEV's Blog: Leveraging Technology for Swift Response to Enhance Hong Kong's Flood Resilience 渠務署
 - **Exam Angle:** Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.
 
-### 2. [CP2 · River (HK Local)] The Director of Drainage Services Interviewed by Water & Wastewater Asia and Isle Utilities on Hong Kong's Integrated Flood Management Strategy - 渠務署 (★★★★★)
+### 3. [CP2 · River (HK Local)] The Director of Drainage Services Interviewed by Water & Wastewater Asia and Isle Utilities on Hong Kong's Integrated Flood Management Strategy - 渠務署 (★★★★★)
 - **Source & Date:** HK DSD — CP2 Rivers, Flooding & Drainage (HK Local) · 2026-09-15 · [Read Original](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KUUJxdWRiUjRSUFAzTVVqa09WSk1fT0FndS1JTUtSUElKdGdGV29BclctejhydmFiQmMyNzFqMUVjWVRIN0VMcmc5ZElZRjVUWHlObThuMU9yeW5qS0xHYTRYd3pET0txc3VMSG1zUQ?oc=5)
 - **Summary:** The Director of Drainage Services Interviewed by Water & Wastewater Asia and Isle Utilities on Hong Kong's Integrated Flood Management Strategy 渠務署
 - **Exam Angle:** Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.
 
-### 3. [CP2 · River (HK Local)] DSD Signed Contract No. DC/2026/04 “Hong Kong East Drainage Tunnel” - 渠務署 (★★★★★)
+### 4. [CP2 · River (HK Local)] DSD Signed Contract No. DC/2026/04 “Hong Kong East Drainage Tunnel” - 渠務署 (★★★★★)
 - **Source & Date:** HK DSD — CP2 Rivers, Flooding & Drainage (HK Local) · 2026-08-18 · [Read Original](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ySWdneUQ3VXNNT01XMGxkVXctc0c3UjFoZWN4ekVFcUVBakhtdUhJWEhXN0tPYkVtSEZMOW1pdXVJaEp5UUpPMmVvRmtoTXNjaDJfZG5yYXlsWjB0TmlvWl9VVnB6ZVR4R2pLRGluaw?oc=5)
 - **Summary:** DSD Signed Contract No. DC/2026/04 “Hong Kong East Drainage Tunnel” 渠務署
-- **Exam Angle:** Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.
-
-### 4. [CP2 · River (HK Local)] Hong Kong's new AI "Prediction Expert" for flood management is Flood MoXAIC. This platform, powered by explainable AI (XAI) and 3D digital twin technology, predicts and simulates flood risks in advance, enabling early warning and more proactive decision- - LinkedIn (★★★★★)
-- **Source & Date:** HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local) · 2026-06-24 · [Read Original](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZENheUVxZVV0cHlicTh6Z0o4djVBcUNxSEZ0TmREMFFUYndSVmd4b0tjRDhGUERKQnZabzFNRmVqTjVkOHJCVm8wOU1ndmlyMlU2VXBsZ2o0TEpEWWdhaVlNaEZIeWVsTE1sbl91Z0Zva3FMNlVSZjlwTHlha1J5aWFQaVJPNGNpb21HQmJMdERMb3F6Y3g5Qi11cnZpcGhX?oc=5)
-- **Summary:** Hong Kong's new AI "Prediction Expert" for flood management is Flood MoXAIC. This platform, powered by explainable AI (XAI) and 3D digital twin technology, predicts and simulates flood risks in advance, enabling early warning and more proactive decision- LinkedIn
 - **Exam Angle:** Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.
 
 ### 1B. CP2 Coast & Shoreline (Hong Kong Local Only)
@@ -71,9 +71,9 @@
 - **Summary:** Editorial | Successful Northern Metropolis land bids mark a milestone South China Morning Post
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 6. [CP4] Seminar explores building I&T ecosystem in Northern Metropolis - chinadailyhk (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-15 · [Read Original](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iS3h4QmVwNGZJaHhFcWtrbWltenpMTmEwVWk1elFqa29FbWltYVROUHFHS3IzUmxXSDVPR0RIVDA4MmtrR1ZZZ29lREVMTldJVDFGM0dZY1Q?oc=5)
-- **Summary:** Seminar explores building I&T ecosystem in Northern Metropolis chinadailyhk
+### 6. [CP4] Hong Kong adopts ‘15-minute living circle’ for Northern Metropolis planning - China Labour Bulletin (★★★☆☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-16 · [Read Original](https://news.google.com/rss/articles/CBMioAFBVV95cUxOc05DbmxKTzF3YTQ5cTVoV3k5MXZNbHBNbDRHVHBWcHUwX05ZYUZSTFNUbGl4Z0tTQTVlUkt6alZwcExVWkwwZlVSZHdlUXR0ekl4ZHJLbklXc05PX1d2cFN1cmI1TkxjMHcxRl9PWVYwUG9mUmZfWDI1S1pNYlhTS0VtdU4ya2g2alNtakZWTU5BN05LR09HVzVQanZic3pn?oc=5)
+- **Summary:** Hong Kong adopts ‘15-minute living circle’ for Northern Metropolis planning China Labour Bulletin
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
@@ -107,19 +107,19 @@
 - **Summary:** Texoma Semiconductor Tech Hub awarded nearly $24 million in federal funding KXII
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
-### 2. [CP3 · IT Industry] Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony - Crypto Briefing (★★★☆☆)
+### 2. [CP3 · IT Industry] Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure - INDIA New England News (★★★☆☆)
+- **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-17 · [Read Original](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTdzeDBROUhiUVVwdnJIS2tLMXNnV3pCZ01CeXpkQ2RqNEdqb1lObk9TQnZ4b080bkNGQ0trbUdPRGlNQUlZZmdFQ1VzRjNvd1BXVlBuRkJNWnBxbHZFVnBqNnozNk9PbWkwVlZVTDExbElucDZpamJXWGVQVTF0Qks3VU40dmRFczZzeG1ZemNRMVNiQ0d5OTR6MnA0OExMOW9mZXRWbGh3MC1fdTc4ajJTRFM2OGx4bDVNSWZDQQ?oc=5)
+- **Summary:** Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure INDIA New England News
+- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
+
+### 3. [CP3 · IT Industry] Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony - Crypto Briefing (★★★☆☆)
 - **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkQwdFpVVl9pdkxHb0RyVDhtVExXc2JsTXVtUWZWZVdOVWJma0hwNUN4ZDVSS0dJeFFtLWZhWHA4OEE4YVc5OE1LZnFXZGJVR04ySGZLSndCR1dxQ2wtblpzMFVCMndGTjlXclRnMUVXbXN1R1Rndy1kcVZEaC1KZjdOZ3pJdw?oc=5)
 - **Summary:** Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony Crypto Briefing
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
-### 3. [CP3 · IT Industry] Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters - Autocar Professional (★★★☆☆)
+### 4. [CP3 · IT Industry] Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters - Autocar Professional (★★★☆☆)
 - **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0NncTV4UUNJcEswczZzX2dZY2RuNEJ1MFJMdzdtenpUa1Y3TU9pd0QwdmJrNjJUSUYxQVlIOVZfSFI5RjIxT1VQeHh1NTRselhzeEdIRjNQWWUzWFo2Y0FNWWZCeXBzUWFfdEVaa2pzMGc1WHZVRy1nYUp3MWtyaWdzX21lRGtEUzdUX2JWVi1OSHNfeGFISDh2Y0tiUGfSAacBQVVfeXFMTzVZbTIzRnhyeUtfdk1pNVM1SDZiLXo1QzRMYVRzdEVaWUg4U3hPNEFQaHg2SzM2dkRmelIwOEVkbGtNVEVod2RsUXh2QVJ4dG9lYkU4eV9ta2V1dmxBT2xRaDBGM0VyajdxTVlDMElPZERicllTVGVJam5ucUpsT284R1FBZl96WmRiQXBXWHJXSTJ2RE4xMXMxZ2tsMl9SY3BEcHJWYWM?oc=5)
 - **Summary:** Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters Autocar Professional
-- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
-
-### 4. [CP3 · IT Industry] Richardson aims to establish “premier tech hub of Texas” in Innovation Quarter - Community Impact (★★★☆☆)
-- **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-10 · [Read Original](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbS1weXVMSlBUaXdfRWpZSUd5Q3FhOGRVRy10QlVZZGowOURkMjNxbzRkZUdyYTdnOGc2X0gta0RsVFBPNUFMNTdPbGF3Y052T2ROYlUwZVo0RG5GRWlFTVo0S3NUMmlWTl9XdEt5STRLOEpDTVItUzFHN3ZIUENfc2ozSmRUQ216ZFdzWW9KSnpmUXBPTTdPenZtcmxGN3d6MzBBOGpGMmRQNm80VlJRU09wSnprUEVMVUlOT2w1RW15NkxwalE?oc=5)
-- **Summary:** Richardson aims to establish “premier tech hub of Texas” in Innovation Quarter Community Impact
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
 ### 2C. Global Hazards, Farming, Rainforests & Climate (CP1, CP5, CP6, CP7)
@@ -144,32 +144,32 @@
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 5. [CP6] America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds (★★★☆☆)
+### 5. [CP6] The year in rainforests 2026 (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/)
+- **Summary:** Figures released in 2026 offered some grounds for optimism about the state of the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period. Loss of humid tro
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 6. [CP6] In the words of Chief Raoni, defender of the Amazon, who has died (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/)
+- **Summary:** Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conse
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 7. [CP7] Climate change will drive ‘catastrophic’ mass coral bleaching over next six months (★★★☆☆)
+- **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-17 · [Read Original](https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months)
+- **Summary:** The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .
+- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
+
+### 8. [CP6] America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-14 · [Read Original](https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/)
 - **Summary:** JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indo
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 6. [CP5] OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture - FoodBev Media (★★★☆☆)
+### 9. [CP5] OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture - FoodBev Media (★★★☆☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-12-10 · [Read Original](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ2xySWlvOEQ3OE5LTDVHTG1uVlFsXzUxWmRESnl6TUc1V0VqMHl0bldteEM0Tmw1QUN2RHlnOHB3dVNyZ01HVDQtLWRFUkswa2pNVjRpTjRSNFhNd1hWZ3hWSVIycWNZNjZqbWc2MXVFak40U2NTM3VyYVpZc0lLWi1EMHRmcE93TzVEaTFjZkQ0N0lkZlEyeF9USUtORGFPR0k3Q2F4UHo3Rl92cWxJ?oc=5)
 - **Summary:** OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture FoodBev Media
 - **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
 
-### 7. [CP6] Ghana could earn millions from verified reductions in deforestation (★★★☆☆)
+### 10. [CP6] Ghana could earn millions from verified reductions in deforestation (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-10 · [Read Original](https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/)
 - **Summary:** After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an international scheme. The finance will flow through the LEAF Coalition, a partnership of governments and private companies that can now buy carbon credits recently issued to Ghana to
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 8. [CP5] Mars, Danone USA Partner on $2.8M Regenerative Agriculture Program for Dairy Farmers - Food Engineering Magazine (★★★☆☆)
-- **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-12-09 · [Read Original](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRzBjcGI5UmRPVzhmV2J4d2VscExUNVRTZlJMa3NWUTc0VkVlRDctX1dEaF9oVnJrR18taC11a0dtek1BNHBEeHh4aUNfaUhoc2tmaUM4akRNY0dqYnhrWlIxNk9Wa2V1LU1aLUMyb3F1SVJybjNCQm1LX0VBM19EZGF1RlVST1BvdFlPVnp0cXM3V3lxUWk4Z2xsbjVWM1hyWEZGd2JiZlRlWjdMeVU5Tks3LV83R25aUG5wY3FEVExWOGRhNU9GcFpNMnE?oc=5)
-- **Summary:** Mars, Danone USA Partner on $2.8M Regenerative Agriculture Program for Dairy Farmers Food Engineering Magazine
-- **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
-
-### 9. [CP7] Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 (★★★☆☆)
-- **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-08 · [Read Original](https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100)
-- **Summary:** More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be… The post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 appeared first on Carbon Brief .
-- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
-
-### 10. [CP5] USDA Raises Regenerative Agriculture Pilot to $1 Billion for 2027 - Oklahoma Farm Report (★★★☆☆)
-- **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-12-06 · [Read Original](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WUDZOakNKdlZ5d1dFeXNPbnR4c185YWxWcTZtaVU0OGRPUms4UF95cnFsM1E2Sl9aVzZkdmxLZEg3VXV6OE1PYWNBOHZTbWFsd19PZEtQaERVN1RjSllr?oc=5)
-- **Summary:** USDA Raises Regenerative Agriculture Pilot to $1 Billion for 2027 Oklahoma Farm Report
-- **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).

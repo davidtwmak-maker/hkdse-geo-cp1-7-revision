@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16 18:14 HKT",
+  "updatedAt": "2026-12-17 11:22 HKT",
   "aiEnabled": false,
   "totalCount": 78,
-  "newToday": 54,
+  "newToday": 55,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -85,6 +85,201 @@
   ],
   "issues": [
     {
+      "id": "277cbfc6587a",
+      "title": "Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure - INDIA New England News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTdzeDBROUhiUVVwdnJIS2tLMXNnV3pCZ01CeXpkQ2RqNEdqb1lObk9TQnZ4b080bkNGQ0trbUdPRGlNQUlZZmdFQ1VzRjNvd1BXVlBuRkJNWnBxbHZFVnBqNnozNk9PbWkwVlZVTDExbElucDZpamJXWGVQVTF0Qks3VU40dmRFczZzeG1ZemNRMVNiQ0d5OTR6MnA0OExMOW9mZXRWbGh3MC1fdTc4ajJTRFM2OGx4bDVNSWZDQQ?oc=5",
+      "summary": "Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure INDIA New England News",
+      "published": "2026-12-17",
+      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "it_industry",
+      "subtopicLabel": "IT Industry",
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "silicon valley"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-20",
+        "c-22",
+        "c-23",
+        "c-24",
+        "e-17",
+        "e-18",
+        "e-24"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "ef7564d6a9e8",
+      "title": "The year in rainforests 2026",
+      "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
+      "summary": "Figures released in 2026 offered some grounds for optimism about the state of the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period. Loss of humid tro",
+      "published": "2026-12-17",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "deforestation"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "7aa3b8402313",
+      "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
+      "url": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/",
+      "summary": "Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conse",
+      "published": "2026-12-17",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "rainforest",
+        "amazon",
+        "indigenous land"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "6aad4044004e",
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .",
+      "published": "2026-12-17",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "climate change",
+        "coral bleaching"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "10b2ee8e5554",
+      "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
+      "url": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
+      "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful projects,” said Javier Macedo, an apu, Indigenous leader, and president of the Federation of Native Communities of the Lower Ucayali (FECONBU), after learning that the Peruvian ",
+      "published": "2026-12-17",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "a7e419000485",
+      "title": "In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others",
+      "url": "https://news.mongabay.com/short-article/2026/12/in-the-arid-mojave-desert-a-decades-long-groundwater-plan-raises-fears-for-some-and-hope-for-others/",
+      "summary": "In Southern California’s arid Mojave Desert, a controversial groundwater pumping project finds new momentum. For decades, Cadiz Inc. has been trying to pump and export groundwater from a desert aquifer, saying it would provide a reliable water source to underserved communities on the front lines of climate change and c",
+      "published": "2026-12-17",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "climate change"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "2072e2f362e5",
       "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
       "url": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/",
@@ -156,6 +351,105 @@
       "title": "Editorial | Successful Northern Metropolis land bids mark a milestone - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDE3S0ozeVFxS284cUVTd09WTW5vNmxEQktXMEZJbzNibC1XX3JyRi1aZmlWdlZuZVhLdVlkVS1DSjlKZGRLOVRmbUo5akVueXAxWlp3cFZZR1F2eC1za3l1MVlnVDJSbUxEQmVyY1dYN0Fab0g0cUJhdDNtMGQ0MVp4OGVtVWZPXzlXMnp3SndiX3I1OTFoMElHTlJJckJscWN6VU9sczBHakxV0gGsAUFVX3lxTFBBZkhtejJUNXRUcnNudlBYWEZRM1lCbnRTa0JTQzRrYzZWUXhERGFzdEZJblVLQnhNcE43d2ZSY3BSSnRmaFAwSmxxZ2JFaF9DOFpmVXRQRFpZMlllbWZiTi1qOGNMbEFva3podjk4OXZrLUtLendScWJnNkhxTTRJMG1OZ0M1QjFsNUI2dkNJU0g2TzNjOVRYUjktcEF1dnVfX2l5Z1NiZEFrcng?oc=5",
       "summary": "Editorial | Successful Northern Metropolis land bids mark a milestone South China Morning Post",
+      "published": "2026-12-16",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "5fc0bf753d62",
+      "title": "Hong Kong adopts ‘15-minute living circle’ for Northern Metropolis planning - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc05DbmxKTzF3YTQ5cTVoV3k5MXZNbHBNbDRHVHBWcHUwX05ZYUZSTFNUbGl4Z0tTQTVlUkt6alZwcExVWkwwZlVSZHdlUXR0ekl4ZHJLbklXc05PX1d2cFN1cmI1TkxjMHcxRl9PWVYwUG9mUmZfWDI1S1pNYlhTS0VtdU4ya2g2alNtakZWTU5BN05LR09HVzVQanZic3pn?oc=5",
+      "summary": "Hong Kong adopts ‘15-minute living circle’ for Northern Metropolis planning China Labour Bulletin",
+      "published": "2026-12-16",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "5812121051ae",
+      "title": "Hong Kong Gold Exchange Plans 500-Tonne Vault in Tsuen Wan; Haywood Cheung Proposes Gold Industrial Park in Northern Metropolis - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LTVlNZFJTRnZlMEstWXlmak9iTmRhOGpuNUYxbXlrcDlORXpUakRQM19ManJ6ZjEyLU02Q1d3YjJSQVc3RkxVUU1IVHI5bUxMdXdVRFNiU2NFTVBHV2FZUHhkWFlhWVB5YWtfYWlfZTkxS0ZsdGc?oc=5",
+      "summary": "Hong Kong Gold Exchange Plans 500-Tonne Vault in Tsuen Wan; Haywood Cheung Proposes Gold Industrial Park in Northern Metropolis BigGo Finance",
+      "published": "2026-12-16",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "f803b48702ca",
+      "title": "Hong Kong prepares international school site in Northern Metropolis as ESF signals interest - https://educationist.com/",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSjNEZ0R1MkI2ZDAyVEt4Q0xWckxaX0IwQnptXzZ2MWw3NVhFT2FNbDVhZ1drS0lUXzZCZlRPS3BfRnJlWjM5czZ3S0hLYVprbEplTGNBb1dYRkZ3RXBZS0VHZFpiazFSQjJkRnBzdl9RcDFMajdTSW1pVE44cE03cGZwOVJJTm9wazhhbXZ5c2FwZ3VtTkpEOHJiTG1GR0d1Mi1NZFA2ZkFRWEpuVDl4MGRPaXV0aDFjd1E?oc=5",
+      "summary": "Hong Kong prepares international school site in Northern Metropolis as ESF signals interest https://educationist.com/",
       "published": "2026-12-16",
       "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
       "region": "hk_gov",
@@ -405,39 +699,6 @@
       "aiAngle": null
     },
     {
-      "id": "a7854851d8d0",
-      "title": "Hong Kong Gold Exchange plans Tsuen Wan vault in early 2027, eyes Northern Metropolis gold park - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMXhPb1JUSVIxaGowVldnSk1xeXhaZTEtdDRrbVR6eWRwV0dVZVdCWlh6dVR4aG5PWWxnVlplRmZvaHh5TFNnSjJUM1RHekRfdVJnTXd5OWlaZ255LXQteTF4Wk92TmkzVkc0NVVRSHJFTExsXzFfbmdnQ3BMcVc5TFZkYTUtVE9VYUpsVFV1OXNSSmowOUJjRWdHUTlvc2RBT2ZUNHdTcnlGdktzVkt5WGQ3Y2xUWVEtY0l3M0VIXzU1Z3FrYzhxNDhRVnlKR09saVQya0JnbEIwQU0tZnNyMjB3?oc=5",
-      "summary": "Hong Kong Gold Exchange plans Tsuen Wan vault in early 2027, eyes Northern Metropolis gold park The Standard (HK)",
-      "published": "2026-12-15",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "04535b541dc2",
       "title": "Hong Kong Regional Headquarters: Northern Metropolis and Asia Expansion - Vistra",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSm9yWllIR2RQckluQy1zXzh6NGpFcVROXzBRTWFPUTZNdDY3MG9SdFZyNEN5SG4zbXZsX0NGZjFDRDU4NTdtb1VKeTQxdGJqSi1tOF9rM2R5SnBMOTdNOVNWelZjX2UxOVRJanNYZER2YVJMbnpnZHhaWUt1MnlzanRhLU4?oc=5",
@@ -630,39 +891,6 @@
       "aiAngle": null
     },
     {
-      "id": "ff3ed18b3950",
-      "title": "Public urged to report flooding - info.gov.hk",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOaVZ3NHJaX1daQ19fUHBuaC1JU1hPNXppb2pnNl80REg0Z01PTWI1bDZBV2FjZTEzMVJyQ2JsMTdFZHl6bE92MUxueHAySmxxQldJeEhndGFuMlllSGVjcFhBaUtOaVFhRmN4OXhZaGpOd28?oc=5",
-      "summary": "Public urged to report flooding info.gov.hk",
-      "published": "2026-12-14",
-      "source": "HKSAR Gov (info.gov.hk) Technical Archive",
-      "region": "hk_gov",
-      "cp": "CP2",
-      "cps": [
-        "CP2"
-      ],
-      "subtopic": "river",
-      "subtopicLabel": "River (HK Local)",
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "flooding"
-      ],
-      "relatedCards": [
-        "c-9",
-        "c-10",
-        "c-12",
-        "e-10",
-        "e-11",
-        "e-12"
-      ],
-      "examHook": "Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "f5a35a144a00",
       "title": "HKSTP, CEDD step up tech application for Northern Metropolis - chinadailyhk",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92YVczZ28ta3lhMkc4UDNTdzIxOF9xUGc0YVMtSGFwcUNBWVBQOWg3ZnhoWVlTcGZ1V1A4am1zSDhMb0YybmFHWHhEQW9DclpydWw0cXp0VVljQQ?oc=5",
@@ -829,39 +1057,6 @@
       "aiAngle": null
     },
     {
-      "id": "8800a2051126",
-      "title": "Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates - China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjU0aVMwWjFyZ05BR3NUOEtETGhZVjUyRW4xR0F0OWxUX3MtVDZLM3FNYWQtRlFNTnNPTGUtQnhVb1A1clA0NklTQTdnMUJaMXQwNHJBeVlLbm5LbDdncEtEOXFzbl94VkFzT3drN195R1JDWkkyNnAyWGFweWtpcU5GSHZJelA0ZmlpcFg0c1E4XzJOeE4wQ3pjYnZxSzlZ?oc=5",
-      "summary": "Hong Kong plans HK$2.33bn welfare facilities in Northern Metropolis public housing estates China Labour Bulletin",
-      "published": "2026-12-11",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "8456d2b4bff7",
       "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
       "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
@@ -981,64 +1176,6 @@
       "aiAngle": null
     },
     {
-      "id": "c0ed9e3cc84b",
-      "title": "In Brazil’s burning Amazon, residents take a growing role in fighting fires",
-      "url": "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires/",
-      "summary": "When governments fail to stop the flames, Amazon locals take the front lines.",
-      "published": "2026-12-11",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "amazon"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "75325f6e627f",
-      "title": "DNA from soil and streams reveals how life rebounds in a restored rainforest",
-      "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
-      "summary": "In El Silencio Nature Reserve in Colombia, rangers occasionally stumble upon a paw print freshly pressed into the damp rainforest floor, a rare sign of an elusive animal like a jaguar. On the luckiest days, they spot a big cat in action as it lopes through the trees. These chance sightings bode well for this […]",
-      "published": "2026-12-11",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "rainforest"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "3095e168418a",
       "title": "700,000-year-old poop reveals the Arctic’s lost world",
       "url": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
@@ -1056,68 +1193,6 @@
       "signals": [],
       "keywords": [
         "permafrost"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "2ed1fc72cc66",
-      "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
-      "url": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
-      "summary": "Ursula Rakova has been to six U.N. climate summits. She skipped the seventh. As delegates flew to Antalya, Türkiye, in November for the 2026 U.N. climate conference, known as COP31, she stayed home in Bougainville, Papua New Guinea. A seat at the negotiating table would have been worth the trip, she said. Another round",
-      "published": "2026-12-11",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "cop31"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "36d54f39af4f",
-      "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
-      "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
-      "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. … The post ‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks? appeared first on Carbon Brief .",
-      "published": "2026-12-11",
-      "source": "Carbon Brief — Climate Science & Policy",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "cop31"
       ],
       "relatedCards": [
         "c-49",
@@ -1214,35 +1289,6 @@
       ],
       "keywords": [
         "deforestation"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "c9312008f748",
-      "title": "Malaysia touts palm oil-derived coolant that could help data centers cut water use",
-      "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
-      "summary": "KUALA LUMPUR — As concerns grow over the vast amounts of water consumed by Malaysia’s expanding data center industry, an unlikely solution could emerge from one of the country’s most important agricultural commodities: palm oil. Researchers at the Malaysian Palm Oil Board (MPOB), a government agency that promotes and d",
-      "published": "2026-12-10",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "palm oil"
       ],
       "relatedCards": [
         "c-42",
@@ -1358,41 +1404,6 @@
       "aiAngle": null
     },
     {
-      "id": "474a558bd1d4",
-      "title": "AvePoint Establishes New $100 Million SGD International R&D Hub in Singapore - Singapore Economic Development Board (EDB)",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYjJTaHdCSGNYME9fTnFIUnRuTXFiaUNRN3F4SmpZRDJJRkxwdngybEJ0NGhRWVl5MWx1SU4ybmJwZDBMOXVOUFdHRFpDYVNkdXRxdHRnSWttX1pGWFV4OEMzM1dkcUlSeWpjR2NZc0JickhOVDNMV081QVhyWUpaMUJyQ3Q3ZUNua1NjRGV3dl9BQV9sSDNjaGNzY2VCYXVmQ1ZkTk1fNUlOZmlqT2FrZXNoLWxpdTBPb01yOGw2eTJSbUhZQmVvVVdwZ2xLS2tuWlI5LTFtZV8?oc=5",
-      "summary": "AvePoint Establishes New $100 Million SGD International R&D Hub in Singapore Singapore Economic Development Board (EDB)",
-      "published": "2026-12-09",
-      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "it_industry",
-      "subtopicLabel": "IT Industry",
-      "score": 3,
-      "signals": [
-        "Quantitative Figures"
-      ],
-      "keywords": [
-        "r&d hub"
-      ],
-      "relatedCards": [
-        "c-19",
-        "c-20",
-        "c-22",
-        "c-23",
-        "c-24",
-        "e-17",
-        "e-18",
-        "e-24"
-      ],
-      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "61eb4d8e28a9",
       "title": "Mars, Danone USA Partner on $2.8M Regenerative Agriculture Program for Dairy Farmers - Food Engineering Magazine",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRzBjcGI5UmRPVzhmV2J4d2VscExUNVRTZlJMa3NWUTc0VkVlRDctX1dEaF9oVnJrR18taC11a0dtek1BNHBEeHh4aUNfaUhoc2tmaUM4akRNY0dqYnhrWlIxNk9Wa2V1LU1aLUMyb3F1SVJybjNCQm1LX0VBM19EZGF1RlVST1BvdFlPVnp0cXM3V3lxUWk4Z2xsbjVWM1hyWEZGd2JiZlRlWjdMeVU5Tks3LV83R25aUG5wY3FEVExWOGRhNU9GcFpNMnE?oc=5",
@@ -1420,37 +1431,6 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "02aa06d7fcd5",
-      "title": "Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa2dobUNLbDNZVzJPMFFhQlVNOHNMYTNhNHVQWWp0QXNVWGpqUlBYakMyNDBvdTdaM2gzOHlGdW5tOUY3c2paZTFBbHczX2NqUzUyMkotRHBIZ1JfY0FzOFJoMDdKUEJSX0toR3BBTFVNTENlcm5tTnVDdER2Z3hOTjQtVEd2VzVybnRHdENGNmFoTWQzYzY1VHRzbFdxU19xeHNUOXlma2dNZ29scWVNdFBQeG96UkJQVDNFWE90OTBsTU9yZUdCc1BkQW8xUQ?oc=5",
-      "summary": "Northern Metropolis delivers 650,000 jobs to ease deep-seated problems: Michael Wong The Standard (HK)",
-      "published": "2026-12-08",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1793,6 +1773,43 @@
         "e-4"
       ],
       "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "0c601ca578ca",
+      "title": "DSD's Flood Resilience Measures and New Floodwater Pumping Station Scheme at Lei Yue Mun Featured in HOY TV Programme \"City Focus\" - 渠務署",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wcDhpVS1FQjVLeEFDRGZ4RFE3NElOZmNoMWI1cXdmY0d4Uk9sR0VDSHRWTXdMRGhzYTFfU3ItZkFabk9xRmlpTGRHcjI2YVJKTUNVSTVWZzMzX0ZPNzRsQWZSc0hqZmdYN2o0QTNQNA?oc=5",
+      "summary": "DSD's Flood Resilience Measures and New Floodwater Pumping Station Scheme at Lei Yue Mun Featured in HOY TV Programme \"City Focus\" 渠務署",
+      "published": "2026-11-27",
+      "source": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
+      "region": "hk_gov",
+      "cp": "CP2",
+      "cps": [
+        "CP2"
+      ],
+      "subtopic": "river",
+      "subtopicLabel": "River (HK Local)",
+      "score": 5,
+      "signals": [
+        "HK Gov / Technical Data",
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "dsd",
+        "flood resilience",
+        "flood",
+        "lei yue mun"
+      ],
+      "relatedCards": [
+        "c-9",
+        "c-10",
+        "c-12",
+        "e-10",
+        "e-11",
+        "e-12"
+      ],
+      "examHook": "Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.",
       "aiEnriched": false,
       "aiAngle": null
     },
