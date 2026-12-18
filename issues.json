@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17 11:22 HKT",
+  "updatedAt": "2026-12-18 10:31 HKT",
   "aiEnabled": false,
   "totalCount": 78,
-  "newToday": 55,
+  "newToday": 50,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -20,7 +20,7 @@
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 5
+      "matched": 6
     },
     {
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 8
+      "matched": 7
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,68 @@
     }
   ],
   "issues": [
+    {
+      "id": "509e9cc94637",
+      "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+      "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
+      "summary": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the contamination or its health consequences. The pollutants are known as PFAS, or forever chemicals. Exposure can increase the ",
+      "published": "2026-12-18",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "fertilizer"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "a0c0a755a55b",
+      "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
+      "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
+      "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded tires used on buses, trucks, and other vehicles. The retreaded ",
+      "published": "2026-12-18",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "deforestation"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "277cbfc6587a",
       "title": "Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure - INDIA New England News",
@@ -172,6 +234,38 @@
         "rainforest",
         "amazon",
         "indigenous land"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "bab9afdfc3f6",
+      "title": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
+      "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
+      "summary": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research ",
+      "published": "2026-12-17",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "borneo",
+        "tropical forest"
       ],
       "relatedCards": [
         "c-42",
@@ -732,100 +826,6 @@
       "aiAngle": null
     },
     {
-      "id": "41ac814177c0",
-      "title": "Tackling China’s Blast-Furnace Steelmaking Emissions: The Least-Cost Pathway - BloombergNEF",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWJJYnRoVkl1Zl9ReVBLemF4Ymc3UlRhei1ZaHkwUENGWmlMVnk5clJuWU9EakNlOTRnY25Oc3hjZUZTSnRhSWlOODlPek1LOVphRkE3Y2tzUHlpQ3JLNm5WZ1dySnVKYXhjTlBuVlpVS3BfRVlWeldWRjhQMld6LUEyQVZkbm5wOUFjYUdDSG5Idw?oc=5",
-      "summary": "Tackling China’s Blast-Furnace Steelmaking Emissions: The Least-Cost Pathway BloombergNEF",
-      "published": "2026-12-15",
-      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "iron_steel",
-      "subtopicLabel": "Iron & Steel",
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "steelmaking"
-      ],
-      "relatedCards": [
-        "c-17",
-        "c-18",
-        "c-21",
-        "e-20",
-        "e-21",
-        "e-22",
-        "e-23"
-      ],
-      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "f45349244d9b",
-      "title": "Chief Raoni Metuktire spent his life defending the Amazon",
-      "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/",
-      "summary": "Raoni Metuktire, one of the world’s most recognizable Indigenous leaders, has died. Raoni spent a lifetime defending the Kayapó’s territories and became a global symbol of efforts to save the Amazon. Raoni was born in the 1930s in Kayapó territory in what is now Mato Grosso. The Kayapó, who also call themselves Mẽbêngô",
-      "published": "2026-12-15",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "amazon"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "559ea55df97d",
-      "title": "Rio’s ‘pink Amazon’: Fishermen and a biologist team up to document a hidden reef",
-      "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
-      "summary": "Biologist Ricardo Gomes knows the waters off Rio de Janeiro like few others, having documented marine life along the city’s coast for 33 years. In April, he went diving to photograph a group of shortnose guitarfish near the Cagarras Islands, an archipelago easily visible from Ipanema Beach and located just a few kilome",
-      "published": "2026-12-15",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "amazon"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "96f7a46f96c9",
       "title": "Indonesia must provide more information before moving Javan rhinos (commentary)",
       "url": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary/",
@@ -1130,38 +1130,6 @@
       "signals": [],
       "keywords": [
         "food security"
-      ],
-      "relatedCards": [
-        "c-34",
-        "c-36",
-        "c-38",
-        "e-34",
-        "e-37",
-        "e-39"
-      ],
-      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "c1c18b0270b7",
-      "title": "Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon",
-      "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
-      "summary": "The sky looks slightly overcast, but there are no signs of rain. Efraín Alvarado walks through his chakra — a traditional agroforestry system — in the Kichwa community of Santa Rita, in Napo province. A breeze carries the scent of fruit trees, while bird songs echo across this part of the Ecuadorian Amazon forest. Here",
-      "published": "2026-12-11",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP5",
-      "cps": [
-        "CP5",
-        "CP6"
-      ],
-      "score": 2,
-      "signals": [
-        "Cross-Topic (CP5 + CP6)"
-      ],
-      "keywords": [
-        "agroforestry"
       ],
       "relatedCards": [
         "c-34",
@@ -2238,6 +2206,39 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "881e4dcd8bb2",
+      "title": "Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1pNYl81ODVSOXJpZXBMSmZCZFFmTWlGSUxJelRiMXBxZlhldzVfRzg1U1F6d0tzU2d2MVRyTnFWSW95U1lLcE16Si1oSzloT3NWdUF6UG1EMkduR3FUUnZqVHpiZk5rUUcxVy1CWlJOOXBaUzc0VkdhTkpMS1FKOHpDd00zbld3NXFhNW1oMzBCcU43SUxGQmM4N09oWUpUTEFB?oc=5",
+      "summary": "Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant Mining.com",
+      "published": "2026-09-28",
+      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "iron_steel",
+      "subtopicLabel": "Iron & Steel",
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "steel plant",
+        "shougang"
+      ],
+      "relatedCards": [
+        "c-17",
+        "c-18",
+        "c-21",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23"
+      ],
+      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
       "aiEnriched": false,
       "aiAngle": null
     },

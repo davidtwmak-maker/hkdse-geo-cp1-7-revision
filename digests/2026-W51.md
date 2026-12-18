@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W51
-*Auto-generated on 2026-12-17 11:22 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-18 10:31 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -90,14 +90,14 @@
 - **Summary:** China’s Steel Industry Shifts from Volume to Technology SteelRadar
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
-### 3. [CP3 · Iron & Steel] BHP and China Baowu renew steel decarbonization partnership for another five years - SteelOrbis (★★★☆☆)
-- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-09-22 · [Read Original](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ2ZFZVBDRjlnbVFmeHFaMlhTeW4tQ1BHSEtmTWswdVFqUW1JMmJ2UlFoSFB2OS1PcWtDVUNwRnFDNVhUclpEZ29DMkxUZ0hYZWk0czlIZ3N3cEVqMngwcl8tRlM4X2RZakdzcEJDSF9iOWdQQ0JIcmJrUjFYckxvemJ0ejFCZUV1aHBQWjN1ZXJaU3l6dXNjYjVYUWdveEdyaW9pRmprc1AyWUpSNnl2dDV4bWxDSHFFYXphalNLdlMwemhxOURPbk9lQ3J5Z0RyYmxSRFVZZWc1bkMy?oc=5)
-- **Summary:** BHP and China Baowu renew steel decarbonization partnership for another five years SteelOrbis
+### 3. [CP3 · Iron & Steel] Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant - Mining.com (★★★☆☆)
+- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-09-28 · [Read Original](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1pNYl81ODVSOXJpZXBMSmZCZFFmTWlGSUxJelRiMXBxZlhldzVfRzg1U1F6d0tzU2d2MVRyTnFWSW95U1lLcE16Si1oSzloT3NWdUF6UG1EMkduR3FUUnZqVHpiZk5rUUcxVy1CWlJOOXBaUzc0VkdhTkpMS1FKOHpDd00zbld3NXFhNW1oMzBCcU43SUxGQmM4N09oWUpUTEFB?oc=5)
+- **Summary:** Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant Mining.com
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
-### 4. [CP3 · Iron & Steel] BHP, China Baowu extend steel decarbonisation work - Mining.com.au (★★★☆☆)
-- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-09-21 · [Read Original](https://news.google.com/rss/articles/CBMifEFVX3lxTE5lSkZKT2trTVR2b1ljcU1tUUdxNDR0YmduU2VxNXhiZVhidlB6cWxyMjh1Ull5TUpyVGNqQ05Lc1hBb0lFS0RnLTduY3NIWkhzdGtLZVdkbDBEZ1ZvS3lfY1l3SnVnT01TdDhnWDBJa0Riem1HNU91OWtKZng?oc=5)
-- **Summary:** BHP, China Baowu extend steel decarbonisation work Mining.com.au
+### 4. [CP3 · Iron & Steel] BHP and China Baowu renew steel decarbonization partnership for another five years - SteelOrbis (★★★☆☆)
+- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-09-22 · [Read Original](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ2ZFZVBDRjlnbVFmeHFaMlhTeW4tQ1BHSEtmTWswdVFqUW1JMmJ2UlFoSFB2OS1PcWtDVUNwRnFDNVhUclpEZ29DMkxUZ0hYZWk0czlIZ3N3cEVqMngwcl8tRlM4X2RZakdzcEJDSF9iOWdQQ0JIcmJrUjFYckxvemJ0ejFCZUV1aHBQWjN1ZXJaU3l6dXNjYjVYUWdveEdyaW9pRmprc1AyWUpSNnl2dDV4bWxDSHFFYXphalNLdlMwemhxOURPbk9lQ3J5Z0RyYmxSRFVZZWc1bkMy?oc=5)
+- **Summary:** BHP and China Baowu renew steel decarbonization partnership for another five years SteelOrbis
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
 ### 2B. CP3 IT Industry & High-Tech Clusters
@@ -154,22 +154,22 @@
 - **Summary:** Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conse
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 7. [CP7] Climate change will drive ‘catastrophic’ mass coral bleaching over next six months (★★★☆☆)
+### 7. [CP6] In logged forests, leaving nature alone may be better for the birds, Borneo study shows (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/)
+- **Summary:** There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research 
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 8. [CP7] Climate change will drive ‘catastrophic’ mass coral bleaching over next six months (★★★☆☆)
 - **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-17 · [Read Original](https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months)
 - **Summary:** The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 8. [CP6] America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds (★★★☆☆)
+### 9. [CP6] America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-14 · [Read Original](https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/)
 - **Summary:** JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indo
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 9. [CP5] OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture - FoodBev Media (★★★☆☆)
+### 10. [CP5] OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture - FoodBev Media (★★★☆☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-12-10 · [Read Original](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ2xySWlvOEQ3OE5LTDVHTG1uVlFsXzUxWmRESnl6TUc1V0VqMHl0bldteEM0Tmw1QUN2RHlnOHB3dVNyZ01HVDQtLWRFUkswa2pNVjRpTjRSNFhNd1hWZ3hWSVIycWNZNjZqbWc2MXVFak40U2NTM3VyYVpZc0lLWi1EMHRmcE93TzVEaTFjZkQ0N0lkZlEyeF9USUtORGFPR0k3Q2F4UHo3Rl92cWxJ?oc=5)
 - **Summary:** OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture FoodBev Media
 - **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
-
-### 10. [CP6] Ghana could earn millions from verified reductions in deforestation (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-10 · [Read Original](https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/)
-- **Summary:** After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an international scheme. The finance will flow through the LEAF Coalition, a partnership of governments and private companies that can now buy carbon credits recently issued to Ghana to
-- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
