@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18 10:31 HKT",
+  "updatedAt": "2026-12-19 10:24 HKT",
   "aiEnabled": false,
-  "totalCount": 78,
-  "newToday": 50,
+  "totalCount": 79,
+  "newToday": 51,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -20,7 +20,7 @@
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 6
+      "matched": 5
     },
     {
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 7
+      "matched": 4
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,175 @@
     }
   ],
   "issues": [
+    {
+      "id": "463544f3a49e",
+      "title": "M7.1 Earthquake — East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+      "summary": "USGS Significant Event: Magnitude 7.1 earthquake near East of Hokkaido, Japan. Focus depth: 79.7 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-12-18",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "earthquake",
+        "tsunami"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c1798ab725d0",
+      "title": "Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole - www.info.gov.hk",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5USDRaM0REWlhtRWRsWUpnXzVXN2FrRG1TQUVLYmI2ejRmTXN4aVdzdnlMdV9WSHRwZUZxcGR4R3cxRmNvbE40dEppQzVwUTZyaHl3aTgzY3lRLUFLV1d6QnVLWVpGUWwwb1c0WW5SNTc4QQ?oc=5",
+      "summary": "Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole www.info.gov.hk",
+      "published": "2026-12-18",
+      "source": "HKSAR Gov (info.gov.hk) Technical Archive",
+      "region": "hk_gov",
+      "cp": "CP3",
+      "cps": [
+        "CP3",
+        "CP4"
+      ],
+      "subtopic": "it_industry",
+      "subtopicLabel": "IT Industry",
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data",
+        "Policy / Measure Evaluation",
+        "Cross-Topic (CP3 + CP4)"
+      ],
+      "keywords": [
+        "san tin technopole"
+      ],
+      "relatedCards": [
+        "c-19",
+        "c-20",
+        "c-22",
+        "c-23",
+        "c-24",
+        "e-17",
+        "e-18",
+        "e-24"
+      ],
+      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "16ddefe15c69",
+      "title": "Hong Kong opens tender for green mass transit system in Northern Metropolis - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFl2ZnR1b1V4NThLMk1rSndhSUNCbVIybkRhVDhsWmc4aDRDVnNUSXE5c3pZdWx6R1JaM0tCZFZmTmtJVVFZN0F5Vi1BZ1pJaHNjQS1NNHUwOWhHR2VLQVlnaFlycHhEeWoyWVVNUjA4NVJYTlFIYjlwWDM0elF3cU84MHlwT3EzTGVMS2ZqRzJid2hrcldsMlJ4TFY3d3M3Snk3NklOUFhhbm9zVFdqVzdja1JrUGpaUXZaY1l2bV9hV0ZRbmx0ZGl30gHKAUFVX3lxTE1CaUpzb3I1a2VmWm1ud0dWUHhJcXpBOEo0alJ3NzFuYXp2bTFPdU5BUkJRVWQ3dVFzZ2g4aHNyWGM1WTh0RFYteFoxM29IQ1oyMkdxZlVRRGViU2NoeTNyOTA3U29RWUVBMGM2TGprUVFwQUtJbU0tS1A2bThpU0UtQVNsME5aTE80aEdxMGh1NHNSNEROTTA0SVBVclFyYjAtTVROSWgzbElfSXJ3bmhOZjBDY0w2R2tLbHdISi14dGoxVXgyOUNIQXc?oc=5",
+      "summary": "Hong Kong opens tender for green mass transit system in Northern Metropolis South China Morning Post",
+      "published": "2026-12-18",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "180aba0181e6",
+      "title": "HK launches tender for Northern Metropolis transit line, offers land rights to offset costs - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLThUTXVVZzhBR1c0UGJ3ZHFOclU4UnVmYnl3VzFvOUJsSVQ0YlQ2Tmk0ajNfSmdORTExeDVOWHRqM2lLUnZ6TGVzYXBrM3RoQnVlMzgtNlpIZjFVU0RvYkhDZTlRNmxHb3dQblV2aEE5UXlTbXZlcVVDSDJaY091Q3ZBaW11OUtxdVF3TVY5dkRpa195MkhScWVjUlZZZ2NrdjIxSzdKQkdUQ0xZTExaR1Q2TkhuR3d4M0E2VDZoTUhPTjJIQzlNSXlvYkRHX0l1clF0ODRvMkRMeWlU?oc=5",
+      "summary": "HK launches tender for Northern Metropolis transit line, offers land rights to offset costs The Standard (HK)",
+      "published": "2026-12-18",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "8c17584dc64f",
+      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+      "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The… The post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests appeared first on Carbon Brief .",
+      "published": "2026-12-18",
+      "source": "Carbon Brief — Climate Science & Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "greenhouse gas"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "509e9cc94637",
       "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
@@ -102,6 +271,37 @@
       "signals": [],
       "keywords": [
         "fertilizer"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "1d3fd2507803",
+      "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
+      "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
+      "summary": "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled there. Mongabay contributor Ata Ullah for reports that Rohingya families are reviving ancestral farming techniques to rehabilitate hillsides stripped by shelter construction. Following",
+      "published": "2026-12-18",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "agroforestry"
       ],
       "relatedCards": [
         "c-34",
@@ -143,6 +343,37 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "3eba613098f7",
+      "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
+      "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
+      "summary": "Yolanda Polo Campo navigates the páramo with ease. Walking briskly across this high-mountain wetland ecosystem, more than 4,200 meters (13,800 feet) above sea level in northern Peru, she keeps her eyes on the ground. She can recognize a plant’s leaves at first glance, even from a long distance. “This is chinchango (Cli",
+      "published": "2026-12-18",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "sea level"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -826,37 +1057,6 @@
       "aiAngle": null
     },
     {
-      "id": "96f7a46f96c9",
-      "title": "Indonesia must provide more information before moving Javan rhinos (commentary)",
-      "url": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary/",
-      "summary": "Indonesia’s proposal to create a second habitat for the critically endangered Javan rhinoceros deserves serious consideration. It should also invite serious scrutiny. At COP31 in Antalya, presidential special envoy Hashim Djojohadikusumo raised the prospect of moving some Javan rhinos (Rhinoceros sondaicus) from Ujung ",
-      "published": "2026-12-15",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "cop31"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "74efac773a11",
       "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
       "url": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
@@ -887,39 +1087,6 @@
         "e-55"
       ],
       "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "f5a35a144a00",
-      "title": "HKSTP, CEDD step up tech application for Northern Metropolis - chinadailyhk",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92YVczZ28ta3lhMkc4UDNTdzIxOF9xUGc0YVMtSGFwcUNBWVBQOWg3ZnhoWVlTcGZ1V1A4am1zSDhMb0YybmFHWHhEQW9DclpydWw0cXp0VVljQQ?oc=5",
-      "summary": "HKSTP, CEDD step up tech application for Northern Metropolis chinadailyhk",
-      "published": "2026-12-14",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1024,39 +1191,6 @@
       "aiAngle": null
     },
     {
-      "id": "5507b53c00b3",
-      "title": "Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global - People's Daily Online",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHdTRXelQtek9HOWRkbFBZYUx0d21WSDN3WXVXVFZrRkozTTVMWXhPc1loVmVERzIzLUdIWVd1UUdXYXZnTnBhNkJTNEhkOWxDVW5pdzhCOGd1Uk41M1Fqd3BsaEU?oc=5",
-      "summary": "Hong Kong's Northern Metropolis: a new launchpad for mainland firms going global People's Daily Online",
-      "published": "2026-12-11",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "8456d2b4bff7",
       "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
       "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
@@ -1111,66 +1245,6 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "d0973889a9f8",
-      "title": "Scientists predict when to plant native nuts in Southern Africa",
-      "url": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/",
-      "summary": "Scientists studying indigenous crops recently completed a study to advise farmers on the best time to plant bambara groundnuts, a neglected African crop. Such underutilized native plants have the potential to diversify crop production and improve food security in Southern Africa.",
-      "published": "2026-12-11",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP5",
-      "cps": [
-        "CP5"
-      ],
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "food security"
-      ],
-      "relatedCards": [
-        "c-34",
-        "c-36",
-        "c-38",
-        "e-34",
-        "e-37",
-        "e-39"
-      ],
-      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "3095e168418a",
-      "title": "700,000-year-old poop reveals the Arctic’s lost world",
-      "url": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
-      "summary": "Scientists found DNA from woolly mammoths, ancient predators, and more than 200 groups of plants and other organisms … in the 700,000-year-old poop of a ground squirrel. Preserved in Canada’s permafrost, these fossilized droppings are revealing an Arctic ecosystem that disappeared hundreds of thousands of years ago. Th",
-      "published": "2026-12-11",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "permafrost"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1333,41 +1407,6 @@
         "e-23"
       ],
       "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "4d0e6ffd28bb",
-      "title": "San Jose tech hub is bought for $150 million-plus by Oakland investors - The Mercury News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1ZUaEdjclNhVjFfRkNmRGV3OER1OWpDMlktakxxNEh2cEE5NC1jZUxjakF1NnFlYi1XYnUyYUphTjB4Q1JrYW5RdUpVRFpMNGpjbW9RbE12NjJ6WmtxYlBCaXdHMnU4Yng2UWxGMlZlVnVCMlkwaVNqVFBIYW12Y3FXNzdIRldpMU56MjlONGd5aFpUUGxTWWFGTXdKYmdKcjdrOUNzaEFXODA?oc=5",
-      "summary": "San Jose tech hub is bought for $150 million-plus by Oakland investors The Mercury News",
-      "published": "2026-12-09",
-      "source": "Global CP3 — IT Industry, Silicon Valley & Tech Clusters",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "it_industry",
-      "subtopicLabel": "IT Industry",
-      "score": 3,
-      "signals": [
-        "Quantitative Figures"
-      ],
-      "keywords": [
-        "tech hub"
-      ],
-      "relatedCards": [
-        "c-19",
-        "c-20",
-        "c-22",
-        "c-23",
-        "c-24",
-        "e-17",
-        "e-18",
-        "e-24"
-      ],
-      "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
       "aiEnriched": false,
       "aiAngle": null
     },

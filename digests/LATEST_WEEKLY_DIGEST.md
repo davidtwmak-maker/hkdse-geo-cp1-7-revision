@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W51
-*Auto-generated on 2026-12-18 10:31 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-19 10:24 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -66,14 +66,14 @@
 - **Summary:** Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed Hong Kong Free Press HKFP
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 5. [CP4] Editorial | Successful Northern Metropolis land bids mark a milestone - South China Morning Post (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-16 · [Read Original](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDE3S0ozeVFxS284cUVTd09WTW5vNmxEQktXMEZJbzNibC1XX3JyRi1aZmlWdlZuZVhLdVlkVS1DSjlKZGRLOVRmbUo5akVueXAxWlp3cFZZR1F2eC1za3l1MVlnVDJSbUxEQmVyY1dYN0Fab0g0cUJhdDNtMGQ0MVp4OGVtVWZPXzlXMnp3SndiX3I1OTFoMElHTlJJckJscWN6VU9sczBHakxV0gGsAUFVX3lxTFBBZkhtejJUNXRUcnNudlBYWEZRM1lCbnRTa0JTQzRrYzZWUXhERGFzdEZJblVLQnhNcE43d2ZSY3BSSnRmaFAwSmxxZ2JFaF9DOFpmVXRQRFpZMlllbWZiTi1qOGNMbEFva3podjk4OXZrLUtLendScWJnNkhxTTRJMG1OZ0M1QjFsNUI2dkNJU0g2TzNjOVRYUjktcEF1dnVfX2l5Z1NiZEFrcng?oc=5)
-- **Summary:** Editorial | Successful Northern Metropolis land bids mark a milestone South China Morning Post
-- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+### 5. [CP3 · IT Industry] Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole - www.info.gov.hk (★★★☆☆)
+- **Source & Date:** HKSAR Gov (info.gov.hk) Technical Archive · 2026-12-18 · [Read Original](https://news.google.com/rss/articles/CBMickFVX3lxTE5USDRaM0REWlhtRWRsWUpnXzVXN2FrRG1TQUVLYmI2ejRmTXN4aVdzdnlMdV9WSHRwZUZxcGR4R3cxRmNvbE40dEppQzVwUTZyaHl3aTgzY3lRLUFLV1d6QnVLWVpGUWwwb1c0WW5SNTc4QQ?oc=5)
+- **Summary:** Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole www.info.gov.hk
+- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
-### 6. [CP4] Hong Kong adopts ‘15-minute living circle’ for Northern Metropolis planning - China Labour Bulletin (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-16 · [Read Original](https://news.google.com/rss/articles/CBMioAFBVV95cUxOc05DbmxKTzF3YTQ5cTVoV3k5MXZNbHBNbDRHVHBWcHUwX05ZYUZSTFNUbGl4Z0tTQTVlUkt6alZwcExVWkwwZlVSZHdlUXR0ekl4ZHJLbklXc05PX1d2cFN1cmI1TkxjMHcxRl9PWVYwUG9mUmZfWDI1S1pNYlhTS0VtdU4ya2g2alNtakZWTU5BN05LR09HVzVQanZic3pn?oc=5)
-- **Summary:** Hong Kong adopts ‘15-minute living circle’ for Northern Metropolis planning China Labour Bulletin
+### 6. [CP4] Hong Kong opens tender for green mass transit system in Northern Metropolis - South China Morning Post (★★★☆☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-18 · [Read Original](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFl2ZnR1b1V4NThLMk1rSndhSUNCbVIybkRhVDhsWmc4aDRDVnNUSXE5c3pZdWx6R1JaM0tCZFZmTmtJVVFZN0F5Vi1BZ1pJaHNjQS1NNHUwOWhHR2VLQVlnaFlycHhEeWoyWVVNUjA4NVJYTlFIYjlwWDM0elF3cU84MHlwT3EzTGVMS2ZqRzJid2hrcldsMlJ4TFY3d3M3Snk3NklOUFhhbm9zVFdqVzdja1JrUGpaUXZaY1l2bV9hV0ZRbmx0ZGl30gHKAUFVX3lxTE1CaUpzb3I1a2VmWm1ud0dWUHhJcXpBOEo0alJ3NzFuYXp2bTFPdU5BUkJRVWQ3dVFzZ2g4aHNyWGM1WTh0RFYteFoxM29IQ1oyMkdxZlVRRGViU2NoeTNyOTA3U29RWUVBMGM2TGprUVFwQUtJbU0tS1A2bThpU0UtQVNsME5aTE80aEdxMGh1NHNSNEROTTA0SVBVclFyYjAtTVROSWgzbElfSXJ3bmhOZjBDY0w2R2tLbHdISi14dGoxVXgyOUNIQXc?oc=5)
+- **Summary:** Hong Kong opens tender for green mass transit system in Northern Metropolis South China Morning Post
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
@@ -107,19 +107,19 @@
 - **Summary:** Texoma Semiconductor Tech Hub awarded nearly $24 million in federal funding KXII
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
-### 2. [CP3 · IT Industry] Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure - INDIA New England News (★★★☆☆)
+### 2. [CP3 · IT Industry] Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole - www.info.gov.hk (★★★☆☆)
+- **Source & Date:** HKSAR Gov (info.gov.hk) Technical Archive · 2026-12-18 · [Read Original](https://news.google.com/rss/articles/CBMickFVX3lxTE5USDRaM0REWlhtRWRsWUpnXzVXN2FrRG1TQUVLYmI2ejRmTXN4aVdzdnlMdV9WSHRwZUZxcGR4R3cxRmNvbE40dEppQzVwUTZyaHl3aTgzY3lRLUFLV1d6QnVLWVpGUWwwb1c0WW5SNTc4QQ?oc=5)
+- **Summary:** Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole www.info.gov.hk
+- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
+
+### 3. [CP3 · IT Industry] Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure - INDIA New England News (★★★☆☆)
 - **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-17 · [Read Original](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTdzeDBROUhiUVVwdnJIS2tLMXNnV3pCZ01CeXpkQ2RqNEdqb1lObk9TQnZ4b080bkNGQ0trbUdPRGlNQUlZZmdFQ1VzRjNvd1BXVlBuRkJNWnBxbHZFVnBqNnozNk9PbWkwVlZVTDExbElucDZpamJXWGVQVTF0Qks3VU40dmRFczZzeG1ZemNRMVNiQ0d5OTR6MnA0OExMOW9mZXRWbGh3MC1fdTc4ajJTRFM2OGx4bDVNSWZDQQ?oc=5)
 - **Summary:** Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure INDIA New England News
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
-### 3. [CP3 · IT Industry] Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony - Crypto Briefing (★★★☆☆)
+### 4. [CP3 · IT Industry] Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony - Crypto Briefing (★★★☆☆)
 - **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkQwdFpVVl9pdkxHb0RyVDhtVExXc2JsTXVtUWZWZVdOVWJma0hwNUN4ZDVSS0dJeFFtLWZhWHA4OEE4YVc5OE1LZnFXZGJVR04ySGZLSndCR1dxQ2wtblpzMFVCMndGTjlXclRnMUVXbXN1R1Rndy1kcVZEaC1KZjdOZ3pJdw?oc=5)
 - **Summary:** Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony Crypto Briefing
-- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
-
-### 4. [CP3 · IT Industry] Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters - Autocar Professional (★★★☆☆)
-- **Source & Date:** Global CP3 — IT Industry, Silicon Valley & Tech Clusters · 2026-12-11 · [Read Original](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0NncTV4UUNJcEswczZzX2dZY2RuNEJ1MFJMdzdtenpUa1Y3TU9pd0QwdmJrNjJUSUYxQVlIOVZfSFI5RjIxT1VQeHh1NTRselhzeEdIRjNQWWUzWFo2Y0FNWWZCeXBzUWFfdEVaa2pzMGc1WHZVRy1nYUp3MWtyaWdzX21lRGtEUzdUX2JWVi1OSHNfeGFISDh2Y0tiUGfSAacBQVVfeXFMTzVZbTIzRnhyeUtfdk1pNVM1SDZiLXo1QzRMYVRzdEVaWUg4U3hPNEFQaHg2SzM2dkRmelIwOEVkbGtNVEVod2RsUXh2QVJ4dG9lYkU4eV9ta2V1dmxBT2xRaDBGM0VyajdxTVlDMElPZERicllTVGVJam5ucUpsT284R1FBZl96WmRiQXBXWHJXSTJ2RE4xMXMxZ2tsMl9SY3BEcHJWYWM?oc=5)
-- **Summary:** Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters Autocar Professional
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
 ### 2C. Global Hazards, Farming, Rainforests & Climate (CP1, CP5, CP6, CP7)
@@ -144,32 +144,32 @@
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 5. [CP6] The year in rainforests 2026 (★★★☆☆)
+### 5. [CP1] M7.1 Earthquake — East of Hokkaido, Japan (★★★☆☆)
+- **Source & Date:** USGS Significant Earthquakes · 2026-12-18 · [Read Original](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727)
+- **Summary:** USGS Significant Event: Magnitude 7.1 earthquake near East of Hokkaido, Japan. Focus depth: 79.7 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.
+- **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
+
+### 6. [CP7] What the Democratic Republic of the Congo’s 2035 climate pledge means for forests (★★★☆☆)
+- **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-18 · [Read Original](https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests)
+- **Summary:** The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The… The post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests appeared first on Carbon Brief .
+- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
+
+### 7. [CP6] The year in rainforests 2026 (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/)
 - **Summary:** Figures released in 2026 offered some grounds for optimism about the state of the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period. Loss of humid tro
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 6. [CP6] In the words of Chief Raoni, defender of the Amazon, who has died (★★★☆☆)
+### 8. [CP6] In the words of Chief Raoni, defender of the Amazon, who has died (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/)
 - **Summary:** Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conse
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 7. [CP6] In logged forests, leaving nature alone may be better for the birds, Borneo study shows (★★★☆☆)
+### 9. [CP6] In logged forests, leaving nature alone may be better for the birds, Borneo study shows (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/)
 - **Summary:** There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research 
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 8. [CP7] Climate change will drive ‘catastrophic’ mass coral bleaching over next six months (★★★☆☆)
+### 10. [CP7] Climate change will drive ‘catastrophic’ mass coral bleaching over next six months (★★★☆☆)
 - **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-17 · [Read Original](https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months)
 - **Summary:** The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
-
-### 9. [CP6] America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-14 · [Read Original](https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/)
-- **Summary:** JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indo
-- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 10. [CP5] OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture - FoodBev Media (★★★☆☆)
-- **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-12-10 · [Read Original](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ2xySWlvOEQ3OE5LTDVHTG1uVlFsXzUxWmRESnl6TUc1V0VqMHl0bldteEM0Tmw1QUN2RHlnOHB3dVNyZ01HVDQtLWRFUkswa2pNVjRpTjRSNFhNd1hWZ3hWSVIycWNZNjZqbWc2MXVFak40U2NTM3VyYVpZc0lLWi1EMHRmcE93TzVEaTFjZkQ0N0lkZlEyeF9USUtORGFPR0k3Q2F4UHo3Rl92cWxJ?oc=5)
-- **Summary:** OFI assesses 745,000 hectares of cocoa farmland under regenerative agriculture FoodBev Media
-- **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
