@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W51
-*Auto-generated on 2026-12-19 10:24 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-20 10:03 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -66,15 +66,15 @@
 - **Summary:** Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed Hong Kong Free Press HKFP
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 5. [CP3 · IT Industry] Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole - www.info.gov.hk (★★★☆☆)
+### 5. [CP4] Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post (★★★☆☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-19 · [Read Original](https://news.google.com/rss/articles/CBMiygFBVV95cUxNMzNHemRDakgxdTdzQld4ZjhWZ2NUSjJWV0oxUGhpcnlQbWRsVktad3JTZjgwdFpQSTc0TktPOTNJUHZtQ1NFb1E0bmZQSF9BZVVQc1RvXzlvRlVfNjd0cHB2R3lvZUtydE12TkdNaGVoRGduemJVbDBGUWJrN1dYVzB0b0ExcVhfUkRZTTFTRllKQ2xSLTZRRGFqSVcxSkNUQkkyU0dDVl9ETS05OGZGRXFEbGpvMjcwRWNvN0xGMzZVSGJEODNSUzFB0gHKAUFVX3lxTE9FbE1aRkdPR1JwYW1BRTNjUlRGODlRSXFXUkN1bDVuNFdGZEFVanBqYlNwQ0l5QUROSzRrUVJzSW8tTTYwY1FPbDdzSURXR2liZnFlZUd2M3dqWm5Uc3RBTXJQWGN0dS1keVNxUWlQUjVDbFBabTBweFFCMGFFS1hKeXkzdUhoeXFIQk5nQnB2MlRFbXFOVmh6VzREcnM3T0FBOXpscWc0NGtvQzVYMERkQzNCV3pBUlhJTmhheTdSeFN0SDY2MXVLYlE?oc=5)
+- **Summary:** Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships South China Morning Post
+- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+
+### 6. [CP3 · IT Industry] Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole - www.info.gov.hk (★★★☆☆)
 - **Source & Date:** HKSAR Gov (info.gov.hk) Technical Archive · 2026-12-18 · [Read Original](https://news.google.com/rss/articles/CBMickFVX3lxTE5USDRaM0REWlhtRWRsWUpnXzVXN2FrRG1TQUVLYmI2ejRmTXN4aVdzdnlMdV9WSHRwZUZxcGR4R3cxRmNvbE40dEppQzVwUTZyaHl3aTgzY3lRLUFLV1d6QnVLWVpGUWwwb1c0WW5SNTc4QQ?oc=5)
 - **Summary:** Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole www.info.gov.hk
 - **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
-
-### 6. [CP4] Hong Kong opens tender for green mass transit system in Northern Metropolis - South China Morning Post (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-18 · [Read Original](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFl2ZnR1b1V4NThLMk1rSndhSUNCbVIybkRhVDhsWmc4aDRDVnNUSXE5c3pZdWx6R1JaM0tCZFZmTmtJVVFZN0F5Vi1BZ1pJaHNjQS1NNHUwOWhHR2VLQVlnaFlycHhEeWoyWVVNUjA4NVJYTlFIYjlwWDM0elF3cU84MHlwT3EzTGVMS2ZqRzJid2hrcldsMlJ4TFY3d3M3Snk3NklOUFhhbm9zVFdqVzdja1JrUGpaUXZaY1l2bV9hV0ZRbmx0ZGl30gHKAUFVX3lxTE1CaUpzb3I1a2VmWm1ud0dWUHhJcXpBOEo0alJ3NzFuYXp2bTFPdU5BUkJRVWQ3dVFzZ2g4aHNyWGM1WTh0RFYteFoxM29IQ1oyMkdxZlVRRGViU2NoeTNyOTA3U29RWUVBMGM2TGprUVFwQUtJbU0tS1A2bThpU0UtQVNsME5aTE80aEdxMGh1NHNSNEROTTA0SVBVclFyYjAtTVROSWgzbElfSXJ3bmhOZjBDY0w2R2tLbHdISi14dGoxVXgyOUNIQXc?oc=5)
-- **Summary:** Hong Kong opens tender for green mass transit system in Northern Metropolis South China Morning Post
-- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
 

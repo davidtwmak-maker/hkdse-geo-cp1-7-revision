@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19 10:24 HKT",
+  "updatedAt": "2026-12-20 10:03 HKT",
   "aiEnabled": false,
-  "totalCount": 79,
-  "newToday": 51,
+  "totalCount": 80,
+  "newToday": 47,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 4
+      "matched": 5
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,101 @@
     }
   ],
   "issues": [
+    {
+      "id": "736eb6ddca90",
+      "title": "M5.8 Earthquake — 34 km ESE of Erciş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+      "summary": "USGS Significant Event: Magnitude 5.8 earthquake near 34 km ESE of Erciş, Turkey. Focus depth: 10.0 km (shallow). Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-12-20",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "earthquake"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "b48f4f5429d5",
+      "title": "Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMzNHemRDakgxdTdzQld4ZjhWZ2NUSjJWV0oxUGhpcnlQbWRsVktad3JTZjgwdFpQSTc0TktPOTNJUHZtQ1NFb1E0bmZQSF9BZVVQc1RvXzlvRlVfNjd0cHB2R3lvZUtydE12TkdNaGVoRGduemJVbDBGUWJrN1dYVzB0b0ExcVhfUkRZTTFTRllKQ2xSLTZRRGFqSVcxSkNUQkkyU0dDVl9ETS05OGZGRXFEbGpvMjcwRWNvN0xGMzZVSGJEODNSUzFB0gHKAUFVX3lxTE9FbE1aRkdPR1JwYW1BRTNjUlRGODlRSXFXUkN1bDVuNFdGZEFVanBqYlNwQ0l5QUROSzRrUVJzSW8tTTYwY1FPbDdzSURXR2liZnFlZUd2M3dqWm5Uc3RBTXJQWGN0dS1keVNxUWlQUjVDbFBabTBweFFCMGFFS1hKeXkzdUhoeXFIQk5nQnB2MlRFbXFOVmh6VzREcnM3T0FBOXpscWc0NGtvQzVYMERkQzNCV3pBUlhJTmhheTdSeFN0SDY2MXVLYlE?oc=5",
+      "summary": "Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships South China Morning Post",
+      "published": "2026-12-19",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "b5d5e214f339",
+      "title": "When the Amazon is your aquarium",
+      "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
+      "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the global aquarium industry, a market estimate",
+      "published": "2026-12-19",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "463544f3a49e",
       "title": "M7.1 Earthquake — East of Hokkaido, Japan",
@@ -960,74 +1055,10 @@
       "aiAngle": null
     },
     {
-      "id": "8e8f3e491b0c",
-      "title": "Indigenous leader Chief Raoni’s body transported to Amazon village for traditional burial",
-      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-leader-chief-raonis-body-transported-to-amazon-village-for-traditional-burial/",
-      "summary": "SAO PAULO (AP) — The body of Indigenous leader Raoni Metuktire was being transported Tuesday to his family’s Amazonian village for traditional funeral rites and burial, a day after he died at an estimated age of 94. Hundreds of supporters, community members and local officials attended an initial public wake that began",
-      "published": "2026-12-16",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "amazon"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "ddcdc48ddb95",
       "title": "Seminar explores building I&T ecosystem in Northern Metropolis - chinadailyhk",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iS3h4QmVwNGZJaHhFcWtrbWltenpMTmEwVWk1elFqa29FbWltYVROUHFHS3IzUmxXSDVPR0RIVDA4MmtrR1ZZZ29lREVMTldJVDFGM0dZY1Q?oc=5",
       "summary": "Seminar explores building I&T ecosystem in Northern Metropolis chinadailyhk",
-      "published": "2026-12-15",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "04535b541dc2",
-      "title": "Hong Kong Regional Headquarters: Northern Metropolis and Asia Expansion - Vistra",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSm9yWllIR2RQckluQy1zXzh6NGpFcVROXzBRTWFPUTZNdDY3MG9SdFZyNEN5SG4zbXZsX0NGZjFDRDU4NTdtb1VKeTQxdGJqSi1tOF9rM2R5SnBMOTdNOVNWelZjX2UxOVRJanNYZER2YVJMbnpnZHhaWUt1MnlzanRhLU4?oc=5",
-      "summary": "Hong Kong Regional Headquarters: Northern Metropolis and Asia Expansion Vistra",
       "published": "2026-12-15",
       "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
       "region": "hk_gov",
