@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20 10:03 HKT",
+  "updatedAt": "2026-12-21 10:24 HKT",
   "aiEnabled": false,
   "totalCount": 80,
-  "newToday": 47,
+  "newToday": 46,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": false,
+      "ok": true,
       "matched": 0
     },
     {
@@ -20,7 +20,7 @@
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 5
+      "matched": 6
     },
     {
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
@@ -1088,6 +1088,38 @@
       "aiAngle": null
     },
     {
+      "id": "41ac814177c0",
+      "title": "Tackling China’s Blast-Furnace Steelmaking Emissions: The Least-Cost Pathway - BloombergNEF",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWJJYnRoVkl1Zl9ReVBLemF4Ymc3UlRhei1ZaHkwUENGWmlMVnk5clJuWU9EakNlOTRnY25Oc3hjZUZTSnRhSWlOODlPek1LOVphRkE3Y2tzUHlpQ3JLNm5WZ1dySnVKYXhjTlBuVlpVS3BfRVlWeldWRjhQMld6LUEyQVZkbm5wOUFjYUdDSG5Idw?oc=5",
+      "summary": "Tackling China’s Blast-Furnace Steelmaking Emissions: The Least-Cost Pathway BloombergNEF",
+      "published": "2026-12-15",
+      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "iron_steel",
+      "subtopicLabel": "Iron & Steel",
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "steelmaking"
+      ],
+      "relatedCards": [
+        "c-17",
+        "c-18",
+        "c-21",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23"
+      ],
+      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "74efac773a11",
       "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
       "url": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
@@ -1536,17 +1568,19 @@
       "aiAngle": null
     },
     {
-      "id": "49b181d99723",
+      "id": "6d94604fe34c",
       "title": "Hong Kong Observatory to launch AI-powered cyclone probability forecast next summer - China Labour Bulletin",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelhIckU2X3U4Wmg1NEtwTmRKU1A2UmJWS0JhQVNmYnNFNWVCa1d5WjhaXzF0cGRIbkR5THpvVEdkLWRkdnNId3RsU1VTenFYR2NLRU5UbDRJZUxGSWUyNXRnSUwtRVRCZTlsdXY2VC1CTFpxTE1US0JGb1ZpYnhTcnRTXzdra1IwZmN0NFJKYmFUMUpEQkJOM0dXNkpuWVZsZjFVRW8tS0ozQ1VsaE5ZWHFxVQ?oc=5",
       "summary": "Hong Kong Observatory to launch AI-powered cyclone probability forecast next summer China Labour Bulletin",
-      "published": "2026-12-03",
+      "published": "2026-12-05",
       "source": "Hong Kong Observatory & Climate Policy",
       "region": "hk_gov",
       "cp": "CP7",
       "cps": [
         "CP7"
       ],
+      "subtopic": null,
+      "subtopicLabel": null,
       "score": 3,
       "signals": [
         "HK Gov / Technical Data"
@@ -2364,42 +2398,6 @@
       "keywords": [
         "baowu",
         "steel decarbonization"
-      ],
-      "relatedCards": [
-        "c-17",
-        "c-18",
-        "c-21",
-        "e-20",
-        "e-21",
-        "e-22",
-        "e-23"
-      ],
-      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "ad0af6727cb9",
-      "title": "BHP, China Baowu extend steel decarbonisation work - Mining.com.au",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lSkZKT2trTVR2b1ljcU1tUUdxNDR0YmduU2VxNXhiZVhidlB6cWxyMjh1Ull5TUpyVGNqQ05Lc1hBb0lFS0RnLTduY3NIWkhzdGtLZVdkbDBEZ1ZvS3lfY1l3SnVnT01TdDhnWDBJa0Riem1HNU91OWtKZng?oc=5",
-      "summary": "BHP, China Baowu extend steel decarbonisation work Mining.com.au",
-      "published": "2026-09-21",
-      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3",
-        "CP7"
-      ],
-      "subtopic": "iron_steel",
-      "subtopicLabel": "Iron & Steel",
-      "score": 3,
-      "signals": [
-        "Cross-Topic (CP3 + CP7)"
-      ],
-      "keywords": [
-        "baowu",
-        "steel decarbonisation"
       ],
       "relatedCards": [
         "c-17",
