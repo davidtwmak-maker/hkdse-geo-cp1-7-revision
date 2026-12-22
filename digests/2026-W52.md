@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W52
-*Auto-generated on 2026-12-21 10:24 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-22 11:59 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -22,9 +22,9 @@
 - **Summary:** The Director of Drainage Services Interviewed by Water & Wastewater Asia and Isle Utilities on Hong Kong's Integrated Flood Management Strategy 渠務署
 - **Exam Angle:** Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.
 
-### 4. [CP2 · River (HK Local)] DSD Signed Contract No. DC/2026/04 “Hong Kong East Drainage Tunnel” - 渠務署 (★★★★★)
-- **Source & Date:** HK DSD — CP2 Rivers, Flooding & Drainage (HK Local) · 2026-08-18 · [Read Original](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ySWdneUQ3VXNNT01XMGxkVXctc0c3UjFoZWN4ekVFcUVBakhtdUhJWEhXN0tPYkVtSEZMOW1pdXVJaEp5UUpPMmVvRmtoTXNjaDJfZG5yYXlsWjB0TmlvWl9VVnB6ZVR4R2pLRGluaw?oc=5)
-- **Summary:** DSD Signed Contract No. DC/2026/04 “Hong Kong East Drainage Tunnel” 渠務署
+### 4. [CP2 · River (HK Local)] Hong Kong East Drainage Tunnel - 渠務署 (★★★★★)
+- **Source & Date:** HK DSD — CP2 Rivers, Flooding & Drainage (HK Local) · 2026-09-02 · [Read Original](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2RZTjZkcE51dnlXbjNYbWNRU3JwYXZsOUxUdmNYaUZLNVpFYXE0YTM5SFlhOUttaWJYc3ROSzQybjZPUVhPZHJrUDJQNTlvUzdrclA1MDgtdl9jaVVsa29taTlqZmhMSWE5WEJ1NThqT2t3cXVvVk5aN1FfU1NDODVscjVieDRNN0JsMlItWFNJaWtJY055b0ZKTQ?oc=5)
+- **Summary:** Hong Kong East Drainage Tunnel 渠務署
 - **Exam Angle:** Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.
 
 ### 1B. CP2 Coast & Shoreline (Hong Kong Local Only)
@@ -95,9 +95,9 @@
 - **Summary:** Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant Mining.com
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
-### 4. [CP3 · Iron & Steel] BHP and China Baowu renew steel decarbonization partnership for another five years - SteelOrbis (★★★☆☆)
-- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-09-22 · [Read Original](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ2ZFZVBDRjlnbVFmeHFaMlhTeW4tQ1BHSEtmTWswdVFqUW1JMmJ2UlFoSFB2OS1PcWtDVUNwRnFDNVhUclpEZ29DMkxUZ0hYZWk0czlIZ3N3cEVqMngwcl8tRlM4X2RZakdzcEJDSF9iOWdQQ0JIcmJrUjFYckxvemJ0ejFCZUV1aHBQWjN1ZXJaU3l6dXNjYjVYUWdveEdyaW9pRmprc1AyWUpSNnl2dDV4bWxDSHFFYXphalNLdlMwemhxOURPbk9lQ3J5Z0RyYmxSRFVZZWc1bkMy?oc=5)
-- **Summary:** BHP and China Baowu renew steel decarbonization partnership for another five years SteelOrbis
+### 4. [CP3 · Iron & Steel] Kick-Starting a Phased Transition to Green Hydrogen for China Steel Industry - RMI (★★☆☆☆)
+- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-16 · [Read Original](https://news.google.com/rss/articles/CBMipgFBVV95cUxPckVBRmpmd0c5c3Y2M3dFRUJtWWVTUGhCRUlsODdTWDVJRmRTVnlmSDMyQWRTSlVOZTd5VjcwUGh3RDhQZGg3bFREZGRVLWdOS0g1VnVoMFgwV1REVHMwSjUzb3NTZUdJRHQyNTNwWlZsbW9WVm9tUjZ3ZXpHTm1ha2RoYi0zT1ZpNWhza0hRTjNmZWRobGp6UGtfUVloYS1LZ2FqVE9n?oc=5)
+- **Summary:** Kick-Starting a Phased Transition to Green Hydrogen for China Steel Industry RMI
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
 ### 2B. CP3 IT Industry & High-Tech Clusters
@@ -139,37 +139,37 @@
 - **Summary:** The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 24 November-2 December. The seismic network recorded 3-15 daily volcanic earthquakes and 2-19 daily rockfalls. Sulfur dioxide emissions averaged 1,766-2,652 tonnes per day. Emissions rose as high as 450 
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
 
-### 4. [CP7] China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post (★★★★☆)
+### 4. [CP5] Philadelphia growers get hands-on training in drip irrigation, food safety - The Pennsylvania State University (★★★★☆)
+- **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-10-19 · [Read Original](https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3E1c0wtRndtQXBSd3RObEMxbEI3elVtVER3WnMtTXpKRHlHelRyQUJDR3NaenZpMDZUa1hRcXZoSG9mZmNucURWSHBac3ZFSnhWQTFTMkk2WjhnRWFTaVZNSlJkbXlHUGE3d1VmRkJ0NFc3aF9HUlFaVDJ0eWdUN0VhTVdUOEZEeDVsUW16VVJpSkZXaXU5UHNaWjl2Yl9xb09aVGJDMEViaHFyaGVpN3BVaktWbkZ1VW1TNw?oc=5)
+- **Summary:** Philadelphia growers get hands-on training in drip irrigation, food safety The Pennsylvania State University
+- **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
+
+### 5. [CP7] China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post (★★★★☆)
 - **Source & Date:** Hong Kong Observatory & Climate Policy · 2026-10-11 · [Read Original](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1g4dzQzSm5lSDdsaGptcEZTcVZBOGVnQkxtOHVVdEhsMERKMHhtNzlHZ1A0ZkZfNHRoMmlpVUQ2YVFIX1N4aFVoRWZ5cUVDSkVxem5sTEpCa1phaThEMzJoR0dsT2tydDl0OGtHRE53MF84VUFseFN6eW1RNWRJU1FUUkZLczNFU09wSWhrcFh5Wm04RE9oR1F0VXp5aTZ1MWJuRnlSZS1NeDE0b253VXVoNWpwNHZ1b1VYUFF2U2h1VDlt0gHEAUFVX3lxTFAtVWxGeDZhY2JULTduUVRsNDBrYXh5b05zMTZjMVB1b2tsYVlSNGk1akItTzBqZTRBcWRlam1Bckc4eEtjaGhpZENPWEp0QW84eGtxOVAyNWI5M182dkR3MWlBSDc4YXhmT05rdEJOZFhjNWJfSDlmb3FPWUJuQVh3Zk9wVVhCMUR5T0pVNE0xM0p1VE9NQ2Q4OE1raWZ3UU1Kc0FBZ2ZyN0xUWHRBdndaVG0yd1daNmxaT2ZDeU5JUk5yUGw?oc=5)
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 5. [CP1] M7.1 Earthquake — East of Hokkaido, Japan (★★★☆☆)
+### 6. [CP7] Kenyan communities take nuclear power plant concerns to UK-based accountability body (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-22 · [Read Original](https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/)
+- **Summary:** In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guideline
+- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
+
+### 7. [CP1] M7.1 Earthquake — East of Hokkaido, Japan (★★★☆☆)
 - **Source & Date:** USGS Significant Earthquakes · 2026-12-18 · [Read Original](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727)
 - **Summary:** USGS Significant Event: Magnitude 7.1 earthquake near East of Hokkaido, Japan. Focus depth: 79.7 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
 
-### 6. [CP7] What the Democratic Republic of the Congo’s 2035 climate pledge means for forests (★★★☆☆)
+### 8. [CP7] What the Democratic Republic of the Congo’s 2035 climate pledge means for forests (★★★☆☆)
 - **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-18 · [Read Original](https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests)
 - **Summary:** The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The… The post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests appeared first on Carbon Brief .
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 7. [CP6] The year in rainforests 2026 (★★★☆☆)
+### 9. [CP6] The year in rainforests 2026 (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/)
 - **Summary:** Figures released in 2026 offered some grounds for optimism about the state of the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period. Loss of humid tro
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 8. [CP6] In the words of Chief Raoni, defender of the Amazon, who has died (★★★☆☆)
+### 10. [CP6] In the words of Chief Raoni, defender of the Amazon, who has died (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/)
 - **Summary:** Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conse
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 9. [CP6] In logged forests, leaving nature alone may be better for the birds, Borneo study shows (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/)
-- **Summary:** There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research 
-- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 10. [CP7] Climate change will drive ‘catastrophic’ mass coral bleaching over next six months (★★★☆☆)
-- **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-17 · [Read Original](https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months)
-- **Summary:** The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .
-- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.

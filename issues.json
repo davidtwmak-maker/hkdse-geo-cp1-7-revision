@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-21 10:24 HKT",
+  "updatedAt": "2026-12-22 11:59 HKT",
   "aiEnabled": false,
   "totalCount": 80,
-  "newToday": 46,
+  "newToday": 45,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": true,
+      "ok": false,
       "matched": 0
     },
     {
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
       "region": "hk_gov",
       "ok": true,
-      "matched": 10
+      "matched": 9
     },
     {
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 6
+      "matched": 7
     },
     {
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 5
+      "matched": 4
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,70 @@
     }
   ],
   "issues": [
+    {
+      "id": "8b2c1da8ee7f",
+      "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
+      "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
+      "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guideline",
+      "published": "2026-12-22",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "nuclear power"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "7a323ba255d2",
+      "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+      "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+      "summary": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was described in a paper published in the journal Zootaxa in November — 15 years a",
+      "published": "2026-12-22",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "rainforest"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "736eb6ddca90",
       "title": "M5.8 Earthquake — 34 km ESE of Erciş, Turkey",
@@ -669,37 +733,6 @@
       "aiAngle": null
     },
     {
-      "id": "a7e419000485",
-      "title": "In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others",
-      "url": "https://news.mongabay.com/short-article/2026/12/in-the-arid-mojave-desert-a-decades-long-groundwater-plan-raises-fears-for-some-and-hope-for-others/",
-      "summary": "In Southern California’s arid Mojave Desert, a controversial groundwater pumping project finds new momentum. For decades, Cadiz Inc. has been trying to pump and export groundwater from a desert aquifer, saying it would provide a reliable water source to underserved communities on the front lines of climate change and c",
-      "published": "2026-12-17",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "climate change"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "2072e2f362e5",
       "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
       "url": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/",
@@ -730,39 +763,6 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "2f33d053ada4",
-      "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
-      "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
-      "summary": "HONG KONG — In September 2025, Super Typhoon Ragasa, one of the strongest storms that ever hit the city, brought the Asian financial hub to a halt for more than 42 hours, toppled more than 1,200 trees, and caused landslides and flooding in urban and rural areas. Luckily, Mai Po Nature Reserve, in Hong Kong’s […]",
-      "published": "2026-12-16",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "hk_gov",
-      "cp": "CP2",
-      "cps": [
-        "CP2"
-      ],
-      "subtopic": "river",
-      "subtopicLabel": "River (HK Local)",
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "flooding"
-      ],
-      "relatedCards": [
-        "c-9",
-        "c-10",
-        "c-12",
-        "e-10",
-        "e-11",
-        "e-12"
-      ],
-      "examHook": "Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1024,37 +1024,6 @@
       "aiAngle": null
     },
     {
-      "id": "a4cb6f31b397",
-      "title": "How illegal cattle from Colombia’s national parks reach international markets",
-      "url": "https://news.mongabay.com/2026/12/how-illegal-cattle-from-colombias-national-parks-reach-international-markets/",
-      "summary": "Armed groups are laundering cattle raised illegally in the Colombian Amazon, including inside the Chiribiquete, Nukak and La Macarena protected areas, into legal supply chains, reveals a new investigation by Earth League International (ELI). Ranchers, auction houses, exporters and corrupt officials are complicit in hel",
-      "published": "2026-12-16",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "amazon"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "ddcdc48ddb95",
       "title": "Seminar explores building I&T ecosystem in Northern Metropolis - chinadailyhk",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iS3h4QmVwNGZJaHhFcWtrbWltenpMTmEwVWk1elFqa29FbWltYVROUHFHS3IzUmxXSDVPR0RIVDA4MmtrR1ZZZ29lREVMTldJVDFGM0dZY1Q?oc=5",
@@ -1279,35 +1248,6 @@
         "e-4"
       ],
       "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "57540ae1b57a",
-      "title": "PepsiCo uses sound to assess soil health for regenerative agriculture - FoodNavigator.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVg0cUhGRFFyQUw0eTZzLXd4SmY0MWdjTW56alllSFg3UzBNVDhwV3o1bWVURGE0ZTNmejlkTkowX1FnUzFTRVNUNE5ON2t3LU5vRzJLNUZoMzM3ZkdwV0E0U0ZtXzJBeE9uRG1BTi1OMUpiejZ4SWpKOW1uSGs2YWNlMjFHQlJuZXVQcFNUQTlvUm1vemdUTGFyQnYzUFNzVXRhRkVlc0kwYnhYLU1LMzZ1QnY4QQ?oc=5",
-      "summary": "PepsiCo uses sound to assess soil health for regenerative agriculture FoodNavigator.com",
-      "published": "2026-12-11",
-      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
-      "region": "global",
-      "cp": "CP5",
-      "cps": [
-        "CP5"
-      ],
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "regenerative agriculture"
-      ],
-      "relatedCards": [
-        "c-34",
-        "c-36",
-        "c-38",
-        "e-34",
-        "e-37",
-        "e-39"
-      ],
-      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1985,6 +1925,38 @@
       "aiAngle": null
     },
     {
+      "id": "11de794cb64f",
+      "title": "Canada’s steel industry urges caution as Carney signs new deal with China - iPolitics",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXF2Z3JfeWpiLU95M0ZNNk9DeVJpYV9MWWpjZ05KOUNtTEdsQnBkcy1IQ08tQk5LcGpGa2M2OWZvMUJjZzZ4OEVXV2NLSXlIeElUdGR0YWNsdTloTHRkRnZlQ0txanNkaXpSV3M0Qk01cDhiYkJ1ZDR6X1VCVWpIMkNVZjNCVTdJQ1ZmTVY1Zk9CMmRCcURXaXlvaXQzdmVWMjBNSTBZMGY0dzA0VVE?oc=5",
+      "summary": "Canada’s steel industry urges caution as Carney signs new deal with China iPolitics",
+      "published": "2026-11-17",
+      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "iron_steel",
+      "subtopicLabel": "Iron & Steel",
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "steel industry"
+      ],
+      "relatedCards": [
+        "c-17",
+        "c-18",
+        "c-21",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23"
+      ],
+      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "bd365a3ff83f",
       "title": "China’s Steel Industry Shifts from Volume to Technology - SteelRadar",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVh2bVdVSTF0RnFJY2RiRjJqUENxSjZzX1V5eTBXT1RDQ0tsQUs0MXVoX1hGSHU0bm9fUUJNZThzdjhaUE9UMkRzRkxwNlNjUXZpdEFIV3dJYnVZdFRveXB0ZTkzV0czczJTa0xadm82V0djamZuNmxHY3NiUjNldU5EMFYyWVNPUmtFSHBkWTg4aUZJRkE?oc=5",
@@ -2186,6 +2158,40 @@
       "aiAngle": null
     },
     {
+      "id": "5d9ef4e9e5ce",
+      "title": "Philadelphia growers get hands-on training in drip irrigation, food safety - The Pennsylvania State University",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3E1c0wtRndtQXBSd3RObEMxbEI3elVtVER3WnMtTXpKRHlHelRyQUJDR3NaenZpMDZUa1hRcXZoSG9mZmNucURWSHBac3ZFSnhWQTFTMkk2WjhnRWFTaVZNSlJkbXlHUGE3d1VmRkJ0NFc3aF9HUlFaVDJ0eWdUN0VhTVdUOEZEeDVsUW16VVJpSkZXaXU5UHNaWjl2Yl9xb09aVGJDMEViaHFyaGVpN3BVaktWbkZ1VW1TNw?oc=5",
+      "summary": "Philadelphia growers get hands-on training in drip irrigation, food safety The Pennsylvania State University",
+      "published": "2026-10-19",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 4,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "drip irrigation",
+        "irrigation"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "1d480b90b467",
       "title": "For Hong Kong, climate change is no longer a distant headline - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTRtTklDcWRFUnNnRUJrc1Y0VlhRUzhuM0pPaWJLbFNsaTBoQzljcFZrOUtHeTJnWHAzMy1kZXJPVlhQQUhsS05GeUhnNHNSeG5LdXREMzdrbjRHMmhsXzJMVXFRTnNnTXVHXzNSYXJKSkJlOUlkZ1FZUWtXOE1NX0dTNW1oRFhBcTl2ZGFBVG9lN00wWDY0OWhacjJ3ckpubThZaklXWdIBpwFBVV95cUxQQmdTUHIzS3FndEplSFgteGNJNkNqS3N2cVFLVUZQQloyalRWb2xMc3VuY1F3LUNvNDFtMkxySVNSVVVFSXF0RHhuWGNBVVZDa1hlUmd0NjR3MnFUZS03MEV4djVQd3RILW5jaVFlM1hIWGM2eXZBNkhXVXh4RTJzNGtUa3p1OW8ySEF2WElYTGpIME9QVG4xRVh1MXdnYm1FYWNyRG9aYw?oc=5",
@@ -2380,39 +2386,6 @@
       "aiAngle": null
     },
     {
-      "id": "cd9c717c1ea0",
-      "title": "BHP and China Baowu renew steel decarbonization partnership for another five years - SteelOrbis",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ2ZFZVBDRjlnbVFmeHFaMlhTeW4tQ1BHSEtmTWswdVFqUW1JMmJ2UlFoSFB2OS1PcWtDVUNwRnFDNVhUclpEZ29DMkxUZ0hYZWk0czlIZ3N3cEVqMngwcl8tRlM4X2RZakdzcEJDSF9iOWdQQ0JIcmJrUjFYckxvemJ0ejFCZUV1aHBQWjN1ZXJaU3l6dXNjYjVYUWdveEdyaW9pRmprc1AyWUpSNnl2dDV4bWxDSHFFYXphalNLdlMwemhxOURPbk9lQ3J5Z0RyYmxSRFVZZWc1bkMy?oc=5",
-      "summary": "BHP and China Baowu renew steel decarbonization partnership for another five years SteelOrbis",
-      "published": "2026-09-22",
-      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "iron_steel",
-      "subtopicLabel": "Iron & Steel",
-      "score": 3,
-      "signals": [],
-      "keywords": [
-        "baowu",
-        "steel decarbonization"
-      ],
-      "relatedCards": [
-        "c-17",
-        "c-18",
-        "c-21",
-        "e-20",
-        "e-21",
-        "e-22",
-        "e-23"
-      ],
-      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "934e5c50efd0",
       "title": "The Director of Drainage Services Interviewed by Water & Wastewater Asia and Isle Utilities on Hong Kong's Integrated Flood Management Strategy - 渠務署",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KUUJxdWRiUjRSUFAzTVVqa09WSk1fT0FndS1JTUtSUElKdGdGV29BclctejhydmFiQmMyNzFqMUVjWVRIN0VMcmc5ZElZRjVUWHlObThuMU9yeW5qS0xHYTRYd3pET0txc3VMSG1zUQ?oc=5",
@@ -2435,6 +2408,41 @@
         "drainage services",
         "flood management",
         "flood",
+        "drainage"
+      ],
+      "relatedCards": [
+        "c-9",
+        "c-10",
+        "c-12",
+        "e-10",
+        "e-11",
+        "e-12"
+      ],
+      "examHook": "Part (a)–(b): Explain how Hong Kong's urbanised river catchments, impermeable surfaces, and intense rainstorms shorten lag time and raise peak discharge. Part (c): Evaluate HK DSD hard engineering (drainage tunnels, underground storage tanks, channelisation) against soft/blue-green measures (sponge city, river revitalisation e.g. Kai Tak / Tsui Ping River) using land cost, maintenance, and extreme-rainstorm limits.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "a13ebb4db06a",
+      "title": "Hong Kong East Drainage Tunnel - 渠務署",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2RZTjZkcE51dnlXbjNYbWNRU3JwYXZsOUxUdmNYaUZLNVpFYXE0YTM5SFlhOUttaWJYc3ROSzQybjZPUVhPZHJrUDJQNTlvUzdrclA1MDgtdl9jaVVsa29taTlqZmhMSWE5WEJ1NThqT2t3cXVvVk5aN1FfU1NDODVscjVieDRNN0JsMlItWFNJaWtJY055b0ZKTQ?oc=5",
+      "summary": "Hong Kong East Drainage Tunnel 渠務署",
+      "published": "2026-09-02",
+      "source": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
+      "region": "hk_gov",
+      "cp": "CP2",
+      "cps": [
+        "CP2"
+      ],
+      "subtopic": "river",
+      "subtopicLabel": "River (HK Local)",
+      "score": 5,
+      "signals": [
+        "HK Gov / Technical Data",
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "drainage tunnel",
         "drainage"
       ],
       "relatedCards": [
