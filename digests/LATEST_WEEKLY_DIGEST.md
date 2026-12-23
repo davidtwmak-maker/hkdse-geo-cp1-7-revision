@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W52
-*Auto-generated on 2026-12-22 11:59 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-23 11:27 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -51,30 +51,30 @@
 - **Summary:** China Merchants Shekou wins tender for HSITP in Northern Metropolis, with total investment of HK$2.6 billion, further advancing its “Rooted in Hong Kong” strategy TradingView
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 2. [CP4] Appointments to Urban Renewal Authority Board announced - www.info.gov.hk (★★★★☆)
+### 2. [CP4] Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom - South China Morning Post (★★★★☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-22 · [Read Original](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeEJnbmZNU2M2WGhrMTEyUWdUYmhYaDYxV3hGck5JYzR1SklBaUx6NkZ1SEplMllJOXBKUTVvN0lnUm9ieHgyeGtPemQwcTNjSGxtSkU5b3hMRmJEZk9pQU1xc2FveGhnNVdnbzgwdjdWYWRWQ1NBWUZPZFpreDJUMjZIaHZaUHFTam03ZmROVnpISXFGdmw0cHRyUEhDMXVYaVZaNklvQXphZ1pzY0J1UHJxRjVRc3JWbkZsRk1PWjlYNGtiUXlzTVpNY1FrUkRmTnJsNjlB0gHWAUFVX3lxTE5FR2hMUzM2SlFjSk5JYXN3SFJhSDhGY2VRekE3RXpiNnhhZ2xONERlOS1HZFdkOVZNWXpKblRUOFNiOEJnY0NfUTJHLXI2XzNvZkpxbUI2ZjM2LW03cW9xTnVsUFVKSVJ1NFhtdVZSNXBpcDdhSVFWRTNsc1NqdzJuMy1kajB1Mlc3c2lRX3h0X3ByMTR5UFVaWTQ5Wm41Yjg1QzdzODdNRG1fUE1ub0UtOHRQS2tmcEVoWG96MU42S1NROWZnY0h1V292ODQ2aG9qUFRsVUE?oc=5)
+- **Summary:** Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom South China Morning Post
+- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+
+### 3. [CP4] Appointments to Urban Renewal Authority Board announced - www.info.gov.hk (★★★★☆)
 - **Source & Date:** HKSAR Gov (info.gov.hk) Technical Archive · 2026-11-30 · [Read Original](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GYVplUHVzTU03RG1udkFXZmVTazF6X3VYdTZkTWhINFJJTEd0QWx2c0lLdDZnVzF6OTJMWUxDYzJVT0xpY3h2T3JaV0IzbEtfVEI5NC02WTF1cUYxZklHWkV6TGxTR1RISVpKQlBtZ3hKaW8?oc=5)
 - **Summary:** Appointments to Urban Renewal Authority Board announced www.info.gov.hk
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 3. [CP4] Hong Kong Northern Metropolis investment targets housing and technology growth - Beinsure (★★★★☆)
+### 4. [CP4] Hong Kong Northern Metropolis investment targets housing and technology growth - Beinsure (★★★★☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-11-29 · [Read Original](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMThiZGFCT240YnBUQzhCZnE2QS1jY3phX044Z09zSFV6Z3R6aUpzdWVmNzJhOHdwTXdfbi1KVWJQdEVNem9kSjJXNVY1ZU1oZTZaWDB3Z1pVa0g2NVF4VHdQcldISWxzYXhTWXZaRE04aDlmcUl0Qm9wazB0V3FBTVZzWDQteEdSVjZN?oc=5)
 - **Summary:** Hong Kong Northern Metropolis investment targets housing and technology growth Beinsure
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 4. [CP4] Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed - Hong Kong Free Press HKFP (★★★★☆)
+### 5. [CP4] Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed - Hong Kong Free Press HKFP (★★★★☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-11-02 · [Read Original](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQempCNHY2T0VfWUR1NjNtWHpHLU5USlF0STY2YzAxTlgteUwxbjBDaWFYS3BUMEhJSFZNcUwwRmV5aU45eDNjS0ljR3JzbXJPbWF1QUlXalJHWEpTVDFXTFBROXVFS1lzVWRZbGd0cXZqeGxhbFNtdUtOZUdPRTRvaDI5dEthcFEzU19oNFp3c0pZaEdGUGN4Tlo0VC1xNWlUMC1NSHhtRjVHQk1YaGQ3OFVkUWJlbl9XeDJMX1B4WWhWYmczaGhqTjk3M19ic1Foa01mZVFrTQ?oc=5)
 - **Summary:** Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed Hong Kong Free Press HKFP
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 5. [CP4] Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post (★★★☆☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-19 · [Read Original](https://news.google.com/rss/articles/CBMiygFBVV95cUxNMzNHemRDakgxdTdzQld4ZjhWZ2NUSjJWV0oxUGhpcnlQbWRsVktad3JTZjgwdFpQSTc0TktPOTNJUHZtQ1NFb1E0bmZQSF9BZVVQc1RvXzlvRlVfNjd0cHB2R3lvZUtydE12TkdNaGVoRGduemJVbDBGUWJrN1dYVzB0b0ExcVhfUkRZTTFTRllKQ2xSLTZRRGFqSVcxSkNUQkkyU0dDVl9ETS05OGZGRXFEbGpvMjcwRWNvN0xGMzZVSGJEODNSUzFB0gHKAUFVX3lxTE9FbE1aRkdPR1JwYW1BRTNjUlRGODlRSXFXUkN1bDVuNFdGZEFVanBqYlNwQ0l5QUROSzRrUVJzSW8tTTYwY1FPbDdzSURXR2liZnFlZUd2M3dqWm5Uc3RBTXJQWGN0dS1keVNxUWlQUjVDbFBabTBweFFCMGFFS1hKeXkzdUhoeXFIQk5nQnB2MlRFbXFOVmh6VzREcnM3T0FBOXpscWc0NGtvQzVYMERkQzNCV3pBUlhJTmhheTdSeFN0SDY2MXVLYlE?oc=5)
-- **Summary:** Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships South China Morning Post
+### 6. [CP4] San Tin section of Northern Metropolis Highway clears environmental review in 14 months, targeting 2034 opening - The Standard (HK) (★★★☆☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-22 · [Read Original](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOElTMjlpQmszTEFPbkthb1lJWEFQYjBRakVXUlQzUlRtUWJuQWxpMEdZd3k4NERDN0o5R3JtTXphTW9Wc3hpTnFvTnItVGhuYmRkcHBXSllSV1ZITWozazcwLU8xanZnQjBsWk1QWHpZUi12OERvUmx0SlFhRjU3OXZfdmlWN2cwOElFLXBZUnhqSDVYWkhOMEFINk85eUJ0enBDSTM2Y3VJRFk3TWttdVdqSE53enJDbnVwZy1FY2o5LUhEU096U0lwTGdHNDVsVkRoS2NoMXR0ZnRPQWFGT24xemhYMUlZMlpwMXAza2s5WU0?oc=5)
+- **Summary:** San Tin section of Northern Metropolis Highway clears environmental review in 14 months, targeting 2034 opening The Standard (HK)
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
-
-### 6. [CP3 · IT Industry] Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole - www.info.gov.hk (★★★☆☆)
-- **Source & Date:** HKSAR Gov (info.gov.hk) Technical Archive · 2026-12-18 · [Read Original](https://news.google.com/rss/articles/CBMickFVX3lxTE5USDRaM0REWlhtRWRsWUpnXzVXN2FrRG1TQUVLYmI2ejRmTXN4aVdzdnlMdV9WSHRwZUZxcGR4R3cxRmNvbE40dEppQzVwUTZyaHl3aTgzY3lRLUFLV1d6QnVLWVpGUWwwb1c0WW5SNTc4QQ?oc=5)
-- **Summary:** Tenders invited for framework contract for provision of mild steel pipe and associated fitting for San Tin Technopole www.info.gov.hk
-- **Exam Angle:** Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
 
@@ -95,9 +95,9 @@
 - **Summary:** Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant Mining.com
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
-### 4. [CP3 · Iron & Steel] Kick-Starting a Phased Transition to Green Hydrogen for China Steel Industry - RMI (★★☆☆☆)
-- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-16 · [Read Original](https://news.google.com/rss/articles/CBMipgFBVV95cUxPckVBRmpmd0c5c3Y2M3dFRUJtWWVTUGhCRUlsODdTWDVJRmRTVnlmSDMyQWRTSlVOZTd5VjcwUGh3RDhQZGg3bFREZGRVLWdOS0g1VnVoMFgwV1REVHMwSjUzb3NTZUdJRHQyNTNwWlZsbW9WVm9tUjZ3ZXpHTm1ha2RoYi0zT1ZpNWhza0hRTjNmZWRobGp6UGtfUVloYS1LZ2FqVE9n?oc=5)
-- **Summary:** Kick-Starting a Phased Transition to Green Hydrogen for China Steel Industry RMI
+### 4. [CP3 · Iron & Steel] China fuels steel industry's green shift with hydrogen - Xinhua (★★☆☆☆)
+- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-22 · [Read Original](https://news.google.com/rss/articles/CBMifEFVX3lxTE9UNzVaQTVwV0ZZUVhtR3BsMnNfMWZDMnJvSlB4eWFmN2NTbjVNRzdCMnFaV0NjZTN6RXVwNHhMcV9Pc2F6YzdmUndnX3pOa21LTmI1eXNSX3hIb2dZcVNaTkVyUXhMSFNCM1JqNkRXaTdyRlBub0k5SlBoV2c?oc=5)
+- **Summary:** China fuels steel industry's green shift with hydrogen Xinhua
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
 ### 2B. CP3 IT Industry & High-Tech Clusters
@@ -139,37 +139,37 @@
 - **Summary:** The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 24 November-2 December. The seismic network recorded 3-15 daily volcanic earthquakes and 2-19 daily rockfalls. Sulfur dioxide emissions averaged 1,766-2,652 tonnes per day. Emissions rose as high as 450 
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
 
-### 4. [CP5] Philadelphia growers get hands-on training in drip irrigation, food safety - The Pennsylvania State University (★★★★☆)
+### 4. [CP5] Mechanisms sustaining stable crop yields under long-term drip irrigation in arid regions - Nature (★★★★☆)
+- **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-11-05 · [Read Original](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EOURNWW5kMDVNb3h1cWJ0WXpobkc2S2RxT0s2dUJabEw3LV9KVU1hSzZYOTZOVzVzSTNzSFplYUVoQ1RCeWRqS1lDTWZHUFhGbEVnblpHVVJjRUZzS19B?oc=5)
+- **Summary:** Mechanisms sustaining stable crop yields under long-term drip irrigation in arid regions Nature
+- **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
+
+### 5. [CP5] Philadelphia growers get hands-on training in drip irrigation, food safety - The Pennsylvania State University (★★★★☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-10-19 · [Read Original](https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3E1c0wtRndtQXBSd3RObEMxbEI3elVtVER3WnMtTXpKRHlHelRyQUJDR3NaenZpMDZUa1hRcXZoSG9mZmNucURWSHBac3ZFSnhWQTFTMkk2WjhnRWFTaVZNSlJkbXlHUGE3d1VmRkJ0NFc3aF9HUlFaVDJ0eWdUN0VhTVdUOEZEeDVsUW16VVJpSkZXaXU5UHNaWjl2Yl9xb09aVGJDMEViaHFyaGVpN3BVaktWbkZ1VW1TNw?oc=5)
 - **Summary:** Philadelphia growers get hands-on training in drip irrigation, food safety The Pennsylvania State University
 - **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
 
-### 5. [CP7] China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post (★★★★☆)
+### 6. [CP7] China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post (★★★★☆)
 - **Source & Date:** Hong Kong Observatory & Climate Policy · 2026-10-11 · [Read Original](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1g4dzQzSm5lSDdsaGptcEZTcVZBOGVnQkxtOHVVdEhsMERKMHhtNzlHZ1A0ZkZfNHRoMmlpVUQ2YVFIX1N4aFVoRWZ5cUVDSkVxem5sTEpCa1phaThEMzJoR0dsT2tydDl0OGtHRE53MF84VUFseFN6eW1RNWRJU1FUUkZLczNFU09wSWhrcFh5Wm04RE9oR1F0VXp5aTZ1MWJuRnlSZS1NeDE0b253VXVoNWpwNHZ1b1VYUFF2U2h1VDlt0gHEAUFVX3lxTFAtVWxGeDZhY2JULTduUVRsNDBrYXh5b05zMTZjMVB1b2tsYVlSNGk1akItTzBqZTRBcWRlam1Bckc4eEtjaGhpZENPWEp0QW84eGtxOVAyNWI5M182dkR3MWlBSDc4YXhmT05rdEJOZFhjNWJfSDlmb3FPWUJuQVh3Zk9wVVhCMUR5T0pVNE0xM0p1VE9NQ2Q4OE1raWZ3UU1Kc0FBZ2ZyN0xUWHRBdndaVG0yd1daNmxaT2ZDeU5JUk5yUGw?oc=5)
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 6. [CP7] Kenyan communities take nuclear power plant concerns to UK-based accountability body (★★★☆☆)
+### 7. [CP6] Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-23 · [Read Original](https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/)
+- **Summary:** Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 8. [CP7] Kenyan communities take nuclear power plant concerns to UK-based accountability body (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-22 · [Read Original](https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/)
 - **Summary:** In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guideline
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 7. [CP1] M7.1 Earthquake — East of Hokkaido, Japan (★★★☆☆)
+### 9. [CP1] M7.1 Earthquake — East of Hokkaido, Japan (★★★☆☆)
 - **Source & Date:** USGS Significant Earthquakes · 2026-12-18 · [Read Original](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727)
 - **Summary:** USGS Significant Event: Magnitude 7.1 earthquake near East of Hokkaido, Japan. Focus depth: 79.7 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
 
-### 8. [CP7] What the Democratic Republic of the Congo’s 2035 climate pledge means for forests (★★★☆☆)
+### 10. [CP7] What the Democratic Republic of the Congo’s 2035 climate pledge means for forests (★★★☆☆)
 - **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-18 · [Read Original](https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests)
 - **Summary:** The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The… The post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests appeared first on Carbon Brief .
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
-
-### 9. [CP6] The year in rainforests 2026 (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/)
-- **Summary:** Figures released in 2026 offered some grounds for optimism about the state of the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period. Loss of humid tro
-- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 10. [CP6] In the words of Chief Raoni, defender of the Amazon, who has died (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-17 · [Read Original](https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/)
-- **Summary:** Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conse
-- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
