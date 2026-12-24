@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23 11:27 HKT",
+  "updatedAt": "2026-12-24 11:31 HKT",
   "aiEnabled": false,
   "totalCount": 80,
-  "newToday": 44,
+  "newToday": 48,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -14,7 +14,7 @@
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
       "region": "hk_gov",
       "ok": true,
-      "matched": 8
+      "matched": 9
     },
     {
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 3
+      "matched": 6
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,104 @@
     }
   ],
   "issues": [
+    {
+      "id": "c0835ba9d6a1",
+      "title": "Getting up close and personal with Tasmania’s tallest trees",
+      "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
+      "summary": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the eucalypt-dominated forests of the Eastern Tiers are essential ",
+      "published": "2026-12-24",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "rainforest"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "25f811933ba9",
+      "title": "Urban Renewal Authority to accelerate city renewal in coming year, says CEO - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3VGNGlFbTVjcE1jYi1DeVJaNUxBX0dtMjdoYktZRDR5akktUkxOOGsxeWJkdjdSMzBTSW9GNHo4dU9lSUQwRWVTaFFZZFFBY014akQ4ZEtVLXlhY0JQU1BCMEw3X0R3WTR1aWdxeFpUdUhuNUk2S25HSnpnQVc5LWZ0UmVUQW9QM2Y0YUZ5c0JhQi1tYk56VGNJTEt5dC1H?oc=5",
+      "summary": "Urban Renewal Authority to accelerate city renewal in coming year, says CEO China Labour Bulletin",
+      "published": "2026-12-23",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 4,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "urban renewal authority",
+        "urban renewal"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "b02583cbf2da",
+      "title": "Hong Kong’s largest transitional housing site may get new life as ‘talent flats’ - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlJHRUhPTURhZWxMRFBVRzljQ1pfWFVzN2RhT2tVbExQRXpPSEZDNUFlQ1FrLW9jR1UxUjVLeUZHQ1pHWWFnLUxobE1zY3VhZTM0VDNuLWFrSGE5d2NxZUJNOXM5QmY4Vkw3VkRwV3liYVBfM2lSU3Vsbl9hR01DOVI4NE5vT1FmWkUxa1EzOHI4cDlZZUgycDRYdXNMNzdvT2RGdEtWdlFjNFpzSFJrQ0xadmZCWUdIYUV1VC1zVVpad9IBwgFBVV95cUxOVlJHRUhPTURhZWxMRFBVRzljQ1pfWFVzN2RhT2tVbExQRXpPSEZDNUFlQ1FrLW9jR1UxUjVLeUZHQ1pHWWFnLUxobE1zY3VhZTM0VDNuLWFrSGE5d2NxZUJNOXM5QmY4Vkw3VkRwV3liYVBfM2lSU3Vsbl9hR01DOVI4NE5vT1FmWkUxa1EzOHI4cDlZZUgycDRYdXNMNzdvT2RGdEtWdlFjNFpzSFJrQ0xadmZCWUdIYUV1VC1zVVpadw?oc=5",
+      "summary": "Hong Kong’s largest transitional housing site may get new life as ‘talent flats’ South China Morning Post",
+      "published": "2026-12-23",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "transitional housing"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "af47ae0f12fd",
       "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
@@ -113,6 +211,102 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "91fb41f97217",
+      "title": "This ancient plant is saving Mali’s herds",
+      "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+      "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during t",
+      "published": "2026-12-23",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5",
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [
+        "Cross-Topic (CP5 + CP7)"
+      ],
+      "keywords": [
+        "sahel"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "970094c9e1cf",
+      "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
+      "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+      "summary": "“I have no doubt that Jeff and Lauren deeply care about nature,” Cristián Samper, a managing director at the Bezos Earth Fund, says of the Amazon.com billionaire and his wife. He cites not only Bezos’s philanthropic spending, but also his own experiences traveling with the tech mogul through some of the world’s most im",
+      "published": "2026-12-23",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "540a48e90695",
+      "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+      "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+      "summary": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic to warm faster than any other region. Arctic meltwater in turn contrib",
+      "published": "2026-12-23",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "climate change"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -544,37 +738,6 @@
       "aiAngle": null
     },
     {
-      "id": "509e9cc94637",
-      "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
-      "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
-      "summary": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the contamination or its health consequences. The pollutants are known as PFAS, or forever chemicals. Exposure can increase the ",
-      "published": "2026-12-18",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP5",
-      "cps": [
-        "CP5"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "fertilizer"
-      ],
-      "relatedCards": [
-        "c-34",
-        "c-36",
-        "c-38",
-        "e-34",
-        "e-37",
-        "e-39"
-      ],
-      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "a0c0a755a55b",
       "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
       "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
@@ -602,37 +765,6 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "3eba613098f7",
-      "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
-      "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
-      "summary": "Yolanda Polo Campo navigates the páramo with ease. Walking briskly across this high-mountain wetland ecosystem, more than 4,200 meters (13,800 feet) above sea level in northern Peru, she keeps her eyes on the ground. She can recognize a plant’s leaves at first glance, even from a long distance. “This is chinchango (Cli",
-      "published": "2026-12-18",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "sea level"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -802,37 +934,6 @@
       "aiAngle": null
     },
     {
-      "id": "10b2ee8e5554",
-      "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
-      "url": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
-      "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful projects,” said Javier Macedo, an apu, Indigenous leader, and president of the Federation of Native Communities of the Lower Ucayali (FECONBU), after learning that the Peruvian ",
-      "published": "2026-12-17",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "amazon"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "2072e2f362e5",
       "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
       "url": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/",
@@ -896,103 +997,6 @@
         "e-31"
       ],
       "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "5fc0bf753d62",
-      "title": "Hong Kong adopts ‘15-minute living circle’ for Northern Metropolis planning - China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc05DbmxKTzF3YTQ5cTVoV3k5MXZNbHBNbDRHVHBWcHUwX05ZYUZSTFNUbGl4Z0tTQTVlUkt6alZwcExVWkwwZlVSZHdlUXR0ekl4ZHJLbklXc05PX1d2cFN1cmI1TkxjMHcxRl9PWVYwUG9mUmZfWDI1S1pNYlhTS0VtdU4ya2g2alNtakZWTU5BN05LR09HVzVQanZic3pn?oc=5",
-      "summary": "Hong Kong adopts ‘15-minute living circle’ for Northern Metropolis planning China Labour Bulletin",
-      "published": "2026-12-16",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "5812121051ae",
-      "title": "Hong Kong Gold Exchange Plans 500-Tonne Vault in Tsuen Wan; Haywood Cheung Proposes Gold Industrial Park in Northern Metropolis - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LTVlNZFJTRnZlMEstWXlmak9iTmRhOGpuNUYxbXlrcDlORXpUakRQM19ManJ6ZjEyLU02Q1d3YjJSQVc3RkxVUU1IVHI5bUxMdXdVRFNiU2NFTVBHV2FZUHhkWFlhWVB5YWtfYWlfZTkxS0ZsdGc?oc=5",
-      "summary": "Hong Kong Gold Exchange Plans 500-Tonne Vault in Tsuen Wan; Haywood Cheung Proposes Gold Industrial Park in Northern Metropolis BigGo Finance",
-      "published": "2026-12-16",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "b7b40581007e",
-      "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
-      "url": "https://news.mongabay.com/2026/12/fatal-clash-in-indonesia-as-decades-long-conflict-flares-at-aceh-palm-oil-plantation/",
-      "summary": "EAST ACEH, Indonesia — A farmer from the Jambo Reuhat community in East Aceh district, North Sumatra, died on Dec. 5 after an encounter with Indonesian police, which local people have described as a recurrence of a decades-long conflict with a palm oil company. Police officers who attended the scene have since been pla",
-      "published": "2026-12-16",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "palm oil"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
       "aiEnriched": false,
       "aiAngle": null
     },
