@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 11:31 HKT",
+  "updatedAt": "2026-12-25 11:15 HKT",
   "aiEnabled": false,
   "totalCount": 80,
   "newToday": 48,
@@ -7,8 +7,8 @@
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": false,
-      "matched": 0
+      "ok": true,
+      "matched": 4
     },
     {
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
@@ -85,6 +85,140 @@
   ],
   "issues": [
     {
+      "id": "644cda1b257d",
+      "title": "Approved Sha Tau Kok Outline Zoning Plan amended",
+      "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400216.htm",
+      "summary": "The Town Planning Board today (December 24) announced amendments to the approved Sha Tau Kok Outline Zoning Plan (OZP). The amendments mainly involve (i) rezoning a site at Tong To Ping Tsuen from \"Village Type Development\" to \"Other Specified Uses\" (\"OU\") annotated \"Columbarium (1)\"; and (ii) rezoning a site at Sha Ta",
+      "published": "2026-12-24",
+      "source": "HKSAR Gov Press Releases",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 4,
+      "signals": [
+        "HK Gov / Technical Data",
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "town planning board"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "dead0e5afceb",
+      "title": "Two approved outline zoning plans referred back for amendment",
+      "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400206.htm",
+      "summary": "The Town Planning Board (the Board) announced today (December 24) that the Secretary for Development has referred two approved outline zoning plans (OZPs), namely the approved Kwu Tung North OZP and the approved Kwu Tung South OZP, to the Board for amendments to reflect the latest land use proposals. Each OZP incorpora",
+      "published": "2026-12-24",
+      "source": "HKSAR Gov Press Releases",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 4,
+      "signals": [
+        "HK Gov / Technical Data",
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "town planning board"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "d28d3d9a6065",
+      "title": "Subsidiary legislation under Northern Metropolis Development Ordinance gazetted",
+      "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400435.htm",
+      "summary": "The subsidiary legislation made under the Northern Metropolis Development Ordinance (Cap. 660) (the Ordinance) was gazetted today (December 24). Upon passage of the Bill by the Legislative Council on November 12, certain provisions of the Ordinance declaring the area of the Northern Metropolis have taken effect since N",
+      "published": "2026-12-24",
+      "source": "HKSAR Gov Press Releases",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "93ea30dca455",
+      "title": "Hong Kong government tenders three New Territories plots for brownfield operators - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa25RWUluMEtpRUhCcVB0ZmlUNjRZelk1a3lkdF8yRExWNExBMUUxdGIzeU9HNllkUFhkdWFIZDdxT1BaZl9qaERNQnBhLTFsWi13RTBlNFRRazZYekhPMVJrdDFYM29CTGRKb0pDdGpXamVFNWVJQjNWaTlITk55cUhSb21udElRMW5YdC00OHc3RmluQUhGakgwNTBlWUV5?oc=5",
+      "summary": "Hong Kong government tenders three New Territories plots for brownfield operators China Labour Bulletin",
+      "published": "2026-12-24",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "brownfield"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "c0835ba9d6a1",
       "title": "Getting up close and personal with Tasmania’s tallest trees",
       "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
@@ -112,6 +246,37 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "6a29e832ee15",
+      "title": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia - Hidropolitik Akademi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHZ0blNLY3lHN1Y2UUdkc3RvUjdBY01XQW41RzNEMGEyYTFIWWFZVVQ4QkMyRjVQSnNvSlRYMFdFM01QSUZ3MVNJTlBzUGxpOEVaTjBVdFB2VXg5T2FIeGdVQUlRY0dQdWZhLUg0MlgzazAzQy1uXzZYUjJyT0JUTnQ1VFRRR1dZcVNMSUVPVDlBM1FscG5NOW9GMHZEaUlhdjRGRk8tYVo3N1RMZUJ1WFRxTldsXzZpTG9v?oc=5",
+      "summary": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia Hidropolitik Akademi",
+      "published": "2026-12-24",
+      "source": "Hong Kong Observatory & Climate Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "rising seas"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -276,37 +441,6 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "540a48e90695",
-      "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
-      "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
-      "summary": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic to warm faster than any other region. Arctic meltwater in turn contrib",
-      "published": "2026-12-23",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "climate change"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -505,39 +639,6 @@
       "aiAngle": null
     },
     {
-      "id": "b48f4f5429d5",
-      "title": "Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMzNHemRDakgxdTdzQld4ZjhWZ2NUSjJWV0oxUGhpcnlQbWRsVktad3JTZjgwdFpQSTc0TktPOTNJUHZtQ1NFb1E0bmZQSF9BZVVQc1RvXzlvRlVfNjd0cHB2R3lvZUtydE12TkdNaGVoRGduemJVbDBGUWJrN1dYVzB0b0ExcVhfUkRZTTFTRllKQ2xSLTZRRGFqSVcxSkNUQkkyU0dDVl9ETS05OGZGRXFEbGpvMjcwRWNvN0xGMzZVSGJEODNSUzFB0gHKAUFVX3lxTE9FbE1aRkdPR1JwYW1BRTNjUlRGODlRSXFXUkN1bDVuNFdGZEFVanBqYlNwQ0l5QUROSzRrUVJzSW8tTTYwY1FPbDdzSURXR2liZnFlZUd2M3dqWm5Uc3RBTXJQWGN0dS1keVNxUWlQUjVDbFBabTBweFFCMGFFS1hKeXkzdUhoeXFIQk5nQnB2MlRFbXFOVmh6VzREcnM3T0FBOXpscWc0NGtvQzVYMERkQzNCV3pBUlhJTmhheTdSeFN0SDY2MXVLYlE?oc=5",
-      "summary": "Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships South China Morning Post",
-      "published": "2026-12-19",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "b5d5e214f339",
       "title": "When the Amazon is your aquarium",
       "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
@@ -635,72 +736,6 @@
         "e-24"
       ],
       "examHook": "Part (a)–(b): Explain the locational pull factors of the IT / high-tech industry (university R&D, skilled talent, venture capital, agglomeration economies) and why TNCs adopt multi-point production or decentralise from congested hubs. Part (c): Evaluate whether high-tech upgrading, R&D clusters, and worker retraining offset rising land/wage diseconomies and job polarisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "16ddefe15c69",
-      "title": "Hong Kong opens tender for green mass transit system in Northern Metropolis - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFl2ZnR1b1V4NThLMk1rSndhSUNCbVIybkRhVDhsWmc4aDRDVnNUSXE5c3pZdWx6R1JaM0tCZFZmTmtJVVFZN0F5Vi1BZ1pJaHNjQS1NNHUwOWhHR2VLQVlnaFlycHhEeWoyWVVNUjA4NVJYTlFIYjlwWDM0elF3cU84MHlwT3EzTGVMS2ZqRzJid2hrcldsMlJ4TFY3d3M3Snk3NklOUFhhbm9zVFdqVzdja1JrUGpaUXZaY1l2bV9hV0ZRbmx0ZGl30gHKAUFVX3lxTE1CaUpzb3I1a2VmWm1ud0dWUHhJcXpBOEo0alJ3NzFuYXp2bTFPdU5BUkJRVWQ3dVFzZ2g4aHNyWGM1WTh0RFYteFoxM29IQ1oyMkdxZlVRRGViU2NoeTNyOTA3U29RWUVBMGM2TGprUVFwQUtJbU0tS1A2bThpU0UtQVNsME5aTE80aEdxMGh1NHNSNEROTTA0SVBVclFyYjAtTVROSWgzbElfSXJ3bmhOZjBDY0w2R2tLbHdISi14dGoxVXgyOUNIQXc?oc=5",
-      "summary": "Hong Kong opens tender for green mass transit system in Northern Metropolis South China Morning Post",
-      "published": "2026-12-18",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "180aba0181e6",
-      "title": "HK launches tender for Northern Metropolis transit line, offers land rights to offset costs - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLThUTXVVZzhBR1c0UGJ3ZHFOclU4UnVmYnl3VzFvOUJsSVQ0YlQ2Tmk0ajNfSmdORTExeDVOWHRqM2lLUnZ6TGVzYXBrM3RoQnVlMzgtNlpIZjFVU0RvYkhDZTlRNmxHb3dQblV2aEE5UXlTbXZlcVVDSDJaY091Q3ZBaW11OUtxdVF3TVY5dkRpa195MkhScWVjUlZZZ2NrdjIxSzdKQkdUQ0xZTExaR1Q2TkhuR3d4M0E2VDZoTUhPTjJIQzlNSXlvYkRHX0l1clF0ODRvMkRMeWlU?oc=5",
-      "summary": "HK launches tender for Northern Metropolis transit line, offers land rights to offset costs The Standard (HK)",
-      "published": "2026-12-18",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -964,39 +999,6 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "a524ff179066",
-      "title": "Editorial | Successful Northern Metropolis land bids mark a milestone - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDE3S0ozeVFxS284cUVTd09WTW5vNmxEQktXMEZJbzNibC1XX3JyRi1aZmlWdlZuZVhLdVlkVS1DSjlKZGRLOVRmbUo5akVueXAxWlp3cFZZR1F2eC1za3l1MVlnVDJSbUxEQmVyY1dYN0Fab0g0cUJhdDNtMGQ0MVp4OGVtVWZPXzlXMnp3SndiX3I1OTFoMElHTlJJckJscWN6VU9sczBHakxV0gGsAUFVX3lxTFBBZkhtejJUNXRUcnNudlBYWEZRM1lCbnRTa0JTQzRrYzZWUXhERGFzdEZJblVLQnhNcE43d2ZSY3BSSnRmaFAwSmxxZ2JFaF9DOFpmVXRQRFpZMlllbWZiTi1qOGNMbEFva3podjk4OXZrLUtLendScWJnNkhxTTRJMG1OZ0M1QjFsNUI2dkNJU0g2TzNjOVRYUjktcEF1dnVfX2l5Z1NiZEFrcng?oc=5",
-      "summary": "Editorial | Successful Northern Metropolis land bids mark a milestone South China Morning Post",
-      "published": "2026-12-16",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
       "aiEnriched": false,
       "aiAngle": null
     },

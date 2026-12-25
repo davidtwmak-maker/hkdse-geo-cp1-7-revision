@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W52
-*Auto-generated on 2026-12-24 11:31 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-25 11:15 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -51,29 +51,29 @@
 - **Summary:** China Merchants Shekou wins tender for HSITP in Northern Metropolis, with total investment of HK$2.6 billion, further advancing its “Rooted in Hong Kong” strategy TradingView
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 2. [CP4] Urban Renewal Authority to accelerate city renewal in coming year, says CEO - China Labour Bulletin (★★★★☆)
+### 2. [CP4] Approved Sha Tau Kok Outline Zoning Plan amended (★★★★☆)
+- **Source & Date:** HKSAR Gov Press Releases · 2026-12-24 · [Read Original](https://www.info.gov.hk/gia/general/202612/24/P2026122400216.htm)
+- **Summary:** The Town Planning Board today (December 24) announced amendments to the approved Sha Tau Kok Outline Zoning Plan (OZP). The amendments mainly involve (i) rezoning a site at Tong To Ping Tsuen from "Village Type Development" to "Other Specified Uses" ("OU") annotated "Columbarium (1)"; and (ii) rezoning a site at Sha Ta
+- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+
+### 3. [CP4] Two approved outline zoning plans referred back for amendment (★★★★☆)
+- **Source & Date:** HKSAR Gov Press Releases · 2026-12-24 · [Read Original](https://www.info.gov.hk/gia/general/202612/24/P2026122400206.htm)
+- **Summary:** The Town Planning Board (the Board) announced today (December 24) that the Secretary for Development has referred two approved outline zoning plans (OZPs), namely the approved Kwu Tung North OZP and the approved Kwu Tung South OZP, to the Board for amendments to reflect the latest land use proposals. Each OZP incorpora
+- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+
+### 4. [CP4] Urban Renewal Authority to accelerate city renewal in coming year, says CEO - China Labour Bulletin (★★★★☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-23 · [Read Original](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3VGNGlFbTVjcE1jYi1DeVJaNUxBX0dtMjdoYktZRDR5akktUkxOOGsxeWJkdjdSMzBTSW9GNHo4dU9lSUQwRWVTaFFZZFFBY014akQ4ZEtVLXlhY0JQU1BCMEw3X0R3WTR1aWdxeFpUdUhuNUk2S25HSnpnQVc5LWZ0UmVUQW9QM2Y0YUZ5c0JhQi1tYk56VGNJTEt5dC1H?oc=5)
 - **Summary:** Urban Renewal Authority to accelerate city renewal in coming year, says CEO China Labour Bulletin
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 3. [CP4] Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom - South China Morning Post (★★★★☆)
+### 5. [CP4] Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom - South China Morning Post (★★★★☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-22 · [Read Original](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeEJnbmZNU2M2WGhrMTEyUWdUYmhYaDYxV3hGck5JYzR1SklBaUx6NkZ1SEplMllJOXBKUTVvN0lnUm9ieHgyeGtPemQwcTNjSGxtSkU5b3hMRmJEZk9pQU1xc2FveGhnNVdnbzgwdjdWYWRWQ1NBWUZPZFpreDJUMjZIaHZaUHFTam03ZmROVnpISXFGdmw0cHRyUEhDMXVYaVZaNklvQXphZ1pzY0J1UHJxRjVRc3JWbkZsRk1PWjlYNGtiUXlzTVpNY1FrUkRmTnJsNjlB0gHWAUFVX3lxTE5FR2hMUzM2SlFjSk5JYXN3SFJhSDhGY2VRekE3RXpiNnhhZ2xONERlOS1HZFdkOVZNWXpKblRUOFNiOEJnY0NfUTJHLXI2XzNvZkpxbUI2ZjM2LW03cW9xTnVsUFVKSVJ1NFhtdVZSNXBpcDdhSVFWRTNsc1NqdzJuMy1kajB1Mlc3c2lRX3h0X3ByMTR5UFVaWTQ5Wm41Yjg1QzdzODdNRG1fUE1ub0UtOHRQS2tmcEVoWG96MU42S1NROWZnY0h1V292ODQ2aG9qUFRsVUE?oc=5)
 - **Summary:** Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom South China Morning Post
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 4. [CP4] Appointments to Urban Renewal Authority Board announced - www.info.gov.hk (★★★★☆)
+### 6. [CP4] Appointments to Urban Renewal Authority Board announced - www.info.gov.hk (★★★★☆)
 - **Source & Date:** HKSAR Gov (info.gov.hk) Technical Archive · 2026-11-30 · [Read Original](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GYVplUHVzTU03RG1udkFXZmVTazF6X3VYdTZkTWhINFJJTEd0QWx2c0lLdDZnVzF6OTJMWUxDYzJVT0xpY3h2T3JaV0IzbEtfVEI5NC02WTF1cUYxZklHWkV6TGxTR1RISVpKQlBtZ3hKaW8?oc=5)
 - **Summary:** Appointments to Urban Renewal Authority Board announced www.info.gov.hk
-- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
-
-### 5. [CP4] Hong Kong Northern Metropolis investment targets housing and technology growth - Beinsure (★★★★☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-11-29 · [Read Original](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMThiZGFCT240YnBUQzhCZnE2QS1jY3phX044Z09zSFV6Z3R6aUpzdWVmNzJhOHdwTXdfbi1KVWJQdEVNem9kSjJXNVY1ZU1oZTZaWDB3Z1pVa0g2NVF4VHdQcldISWxzYXhTWXZaRE04aDlmcUl0Qm9wazB0V3FBTVZzWDQteEdSVjZN?oc=5)
-- **Summary:** Hong Kong Northern Metropolis investment targets housing and technology growth Beinsure
-- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
-
-### 6. [CP4] Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed - Hong Kong Free Press HKFP (★★★★☆)
-- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-11-02 · [Read Original](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQempCNHY2T0VfWUR1NjNtWHpHLU5USlF0STY2YzAxTlgteUwxbjBDaWFYS3BUMEhJSFZNcUwwRmV5aU45eDNjS0ljR3JzbXJPbWF1QUlXalJHWEpTVDFXTFBROXVFS1lzVWRZbGd0cXZqeGxhbFNtdUtOZUdPRTRvaDI5dEthcFEzU19oNFp3c0pZaEdGUGN4Tlo0VC1xNWlUMC1NSHhtRjVHQk1YaGQ3OFVkUWJlbl9XeDJMX1B4WWhWYmczaGhqTjk3M19ic1Foa01mZVFrTQ?oc=5)
-- **Summary:** Technopole to University Towns: Why Hong Kong’s Northern Metropolis shifted focus from hi-tech to higher ed Hong Kong Free Press HKFP
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
