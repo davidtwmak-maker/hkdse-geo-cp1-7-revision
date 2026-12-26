@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W52
-*Auto-generated on 2026-12-25 11:15 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-26 11:12 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -95,9 +95,9 @@
 - **Summary:** Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant Mining.com
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
-### 4. [CP3 · Iron & Steel] China fuels steel industry's green shift with hydrogen - Xinhua (★★☆☆☆)
-- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-22 · [Read Original](https://news.google.com/rss/articles/CBMifEFVX3lxTE9UNzVaQTVwV0ZZUVhtR3BsMnNfMWZDMnJvSlB4eWFmN2NTbjVNRzdCMnFaV0NjZTN6RXVwNHhMcV9Pc2F6YzdmUndnX3pOa21LTmI1eXNSX3hIb2dZcVNaTkVyUXhMSFNCM1JqNkRXaTdyRlBub0k5SlBoV2c?oc=5)
-- **Summary:** China fuels steel industry's green shift with hydrogen Xinhua
+### 4. [CP3 · Iron & Steel] North Korea’s biggest steel plant can’t run without China - 데일리NK (★★☆☆☆)
+- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-23 · [Read Original](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVy1PYlUyN2hsdHdzU09zeW1vaUNROG82ckZoUVRMMDljakttS2NnclZQT1Z2MUVyd1gtcTd2SkVUT1BFWjV4TGJwQ0pNbG9fbDBud1ZWLXZ3dzJlU2hYeU5VeW5oQ3FvZGxwUV9HSk9xQ3Q3aTh5eDdvSGdlLV80cg?oc=5)
+- **Summary:** North Korea’s biggest steel plant can’t run without China 데일리NK
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
 ### 2B. CP3 IT Industry & High-Tech Clusters
@@ -154,22 +154,22 @@
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 7. [CP6] Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns (★★★☆☆)
+### 7. [CP7] Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-25 · [Read Original](https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/)
+- **Summary:** On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine
+- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
+
+### 8. [CP6] Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-23 · [Read Original](https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/)
 - **Summary:** Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 8. [CP7] Kenyan communities take nuclear power plant concerns to UK-based accountability body (★★★☆☆)
+### 9. [CP7] Kenyan communities take nuclear power plant concerns to UK-based accountability body (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-22 · [Read Original](https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/)
 - **Summary:** In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guideline
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 9. [CP1] M7.1 Earthquake — East of Hokkaido, Japan (★★★☆☆)
+### 10. [CP1] M7.1 Earthquake — East of Hokkaido, Japan (★★★☆☆)
 - **Source & Date:** USGS Significant Earthquakes · 2026-12-18 · [Read Original](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727)
 - **Summary:** USGS Significant Event: Magnitude 7.1 earthquake near East of Hokkaido, Japan. Focus depth: 79.7 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
-
-### 10. [CP7] What the Democratic Republic of the Congo’s 2035 climate pledge means for forests (★★★☆☆)
-- **Source & Date:** Carbon Brief — Climate Science & Policy · 2026-12-18 · [Read Original](https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests)
-- **Summary:** The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The… The post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests appeared first on Carbon Brief .
-- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.

@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-25 11:15 HKT",
+  "updatedAt": "2026-12-26 11:12 HKT",
   "aiEnabled": false,
   "totalCount": 80,
-  "newToday": 48,
+  "newToday": 47,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": true,
-      "matched": 4
+      "ok": false,
+      "matched": 0
     },
     {
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
       "region": "hk_gov",
       "ok": true,
-      "matched": 9
+      "matched": 10
     },
     {
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
@@ -84,6 +84,72 @@
     }
   ],
   "issues": [
+    {
+      "id": "4a38e191f09d",
+      "title": "PolyU forum urges community-first approach for Northern Metropolis I&T hub - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVZYU2UyeTZMVzFLQVNidnVHVXFNeTFNREhvMENCbkVYaVNEQVRmejdDRDNtSExaYWNRalV5WXF6N0xPWWh5UEZ6cks5aWp3Si1RVmY0X2Y5WFJMT2pPZ2hOT0dvejBad20wVWFmWkpjZ2pxT3oyRHY4US10VGVwZ09wUk5NUEFBQThCXzNJM2JPeFd1aEk5NnJJOFNYenFW?oc=5",
+      "summary": "PolyU forum urges community-first approach for Northern Metropolis I&T hub China Labour Bulletin",
+      "published": "2026-12-25",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "0ecff11737e6",
+      "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+      "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+      "summary": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine",
+      "published": "2026-12-25",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "climate change"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "644cda1b257d",
       "title": "Approved Sha Tau Kok Outline Zoning Plan amended",
@@ -250,37 +316,6 @@
       "aiAngle": null
     },
     {
-      "id": "6a29e832ee15",
-      "title": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia - Hidropolitik Akademi",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHZ0blNLY3lHN1Y2UUdkc3RvUjdBY01XQW41RzNEMGEyYTFIWWFZVVQ4QkMyRjVQSnNvSlRYMFdFM01QSUZ3MVNJTlBzUGxpOEVaTjBVdFB2VXg5T2FIeGdVQUlRY0dQdWZhLUg0MlgzazAzQy1uXzZYUjJyT0JUTnQ1VFRRR1dZcVNMSUVPVDlBM1FscG5NOW9GMHZEaUlhdjRGRk8tYVo3N1RMZUJ1WFRxTldsXzZpTG9v?oc=5",
-      "summary": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia Hidropolitik Akademi",
-      "published": "2026-12-24",
-      "source": "Hong Kong Observatory & Climate Policy",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "rising seas"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "25f811933ba9",
       "title": "Urban Renewal Authority to accelerate city renewal in coming year, says CEO - China Labour Bulletin",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3VGNGlFbTVjcE1jYi1DeVJaNUxBX0dtMjdoYktZRDR5akktUkxOOGsxeWJkdjdSMzBTSW9GNHo4dU9lSUQwRWVTaFFZZFFBY014akQ4ZEtVLXlhY0JQU1BCMEw3X0R3WTR1aWdxeFpUdUhuNUk2S25HSnpnQVc5LWZ0UmVUQW9QM2Y0YUZ5c0JhQi1tYk56VGNJTEt5dC1H?oc=5",
@@ -380,6 +415,38 @@
       "aiAngle": null
     },
     {
+      "id": "7740c0bc4c01",
+      "title": "North Korea’s biggest steel plant can’t run without China - 데일리NK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVy1PYlUyN2hsdHdzU09zeW1vaUNROG82ckZoUVRMMDljakttS2NnclZQT1Z2MUVyd1gtcTd2SkVUT1BFWjV4TGJwQ0pNbG9fbDBud1ZWLXZ3dzJlU2hYeU5VeW5oQ3FvZGxwUV9HSk9xQ3Q3aTh5eDdvSGdlLV80cg?oc=5",
+      "summary": "North Korea’s biggest steel plant can’t run without China 데일리NK",
+      "published": "2026-12-23",
+      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "iron_steel",
+      "subtopicLabel": "Iron & Steel",
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "steel plant"
+      ],
+      "relatedCards": [
+        "c-17",
+        "c-18",
+        "c-21",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23"
+      ],
+      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "91fb41f97217",
       "title": "This ancient plant is saving Mali’s herds",
       "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
@@ -462,39 +529,6 @@
       "signals": [
         "HK Gov / Technical Data",
         "Quantitative Figures"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "f461fdb7d210",
-      "title": "San Tin section of Northern Metropolis Highway clears environmental review in 14 months, targeting 2034 opening - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOElTMjlpQmszTEFPbkthb1lJWEFQYjBRakVXUlQzUlRtUWJuQWxpMEdZd3k4NERDN0o5R3JtTXphTW9Wc3hpTnFvTnItVGhuYmRkcHBXSllSV1ZITWozazcwLU8xanZnQjBsWk1QWHpZUi12OERvUmx0SlFhRjU3OXZfdmlWN2cwOElFLXBZUnhqSDVYWkhOMEFINk85eUJ0enBDSTM2Y3VJRFk3TWttdVdqSE53enJDbnVwZy1FY2o5LUhEU096U0lwTGdHNDVsVkRoS2NoMXR0ZnRPQWFGT24xemhYMUlZMlpwMXAza2s5WU0?oc=5",
-      "summary": "San Tin section of Northern Metropolis Highway clears environmental review in 14 months, targeting 2034 opening The Standard (HK)",
-      "published": "2026-12-22",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
       ],
       "keywords": [
         "northern metropolis"
@@ -1900,38 +1934,6 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "11de794cb64f",
-      "title": "Canada’s steel industry urges caution as Carney signs new deal with China - iPolitics",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXF2Z3JfeWpiLU95M0ZNNk9DeVJpYV9MWWpjZ05KOUNtTEdsQnBkcy1IQ08tQk5LcGpGa2M2OWZvMUJjZzZ4OEVXV2NLSXlIeElUdGR0YWNsdTloTHRkRnZlQ0txanNkaXpSV3M0Qk01cDhiYkJ1ZDR6X1VCVWpIMkNVZjNCVTdJQ1ZmTVY1Zk9CMmRCcURXaXlvaXQzdmVWMjBNSTBZMGY0dzA0VVE?oc=5",
-      "summary": "Canada’s steel industry urges caution as Carney signs new deal with China iPolitics",
-      "published": "2026-11-17",
-      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "iron_steel",
-      "subtopicLabel": "Iron & Steel",
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "steel industry"
-      ],
-      "relatedCards": [
-        "c-17",
-        "c-18",
-        "c-21",
-        "e-20",
-        "e-21",
-        "e-22",
-        "e-23"
-      ],
-      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
       "aiEnriched": false,
       "aiAngle": null
     },
