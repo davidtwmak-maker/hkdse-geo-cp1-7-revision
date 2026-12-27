@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26 11:12 HKT",
+  "updatedAt": "2026-12-27 10:41 HKT",
   "aiEnabled": false,
   "totalCount": 80,
-  "newToday": 47,
+  "newToday": 46,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -14,13 +14,13 @@
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
       "region": "hk_gov",
       "ok": true,
-      "matched": 10
+      "matched": 8
     },
     {
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 6
+      "matched": 7
     },
     {
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
