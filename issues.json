@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-27 10:41 HKT",
+  "updatedAt": "2026-12-28 11:00 HKT",
   "aiEnabled": false,
   "totalCount": 80,
-  "newToday": 46,
+  "newToday": 50,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": false,
+      "ok": true,
       "matched": 0
     },
     {
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
       "region": "hk_gov",
       "ok": true,
-      "matched": 8
+      "matched": 6
     },
     {
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 7
+      "matched": 6
     },
     {
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
@@ -84,6 +84,72 @@
     }
   ],
   "issues": [
+    {
+      "id": "b3895b554f4f",
+      "title": "Northern Metropolis office vows to accelerate land development in 2027 - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkZlVkRJOWdlVml6MGwwN0pJUmxza0hUSVJuZlJQTFl5R05VRTc2b1o3UjdRWl9iZmE1WWdWWldnYVJSTEFrQjgzRkgwN1gyVm1FWnBTdVhZY3VFSG9xM3VCRTEtNE1EbTFmNVZ3ODZ3dlBaR0l0U2VQWnE4T3U2enNjU0Q3MjRTWjRqclBVaExHN0NRanR6c0hmVlk2Wldw?oc=5",
+      "summary": "Northern Metropolis office vows to accelerate land development in 2027 China Labour Bulletin",
+      "published": "2026-12-28",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "8ee76bafc39d",
+      "title": "HK eyes faster Northern Metropolis push after a breakthrough year - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2lQeGFxaWNZdG5FeWpFcHhrZlQzS3h2RHoyMnVYM205MXNzVjdSc1llbHhEYVM4OTJMTmRNRU9JTkpFbl9pVTREVms5T3F4MVVfSmppRXFPdE5wWV81MXlVVU5DWENiaHNQbVY4YU84UWFxY1N1ckp2Y1d6QnRzV0FYc3V0Z2I0MjdEOGhuaW1fNGFvZEhfOE5oVWNza2NKVk5zYnRqakM1MkxKS0FLWjhiMTBVUFU?oc=5",
+      "summary": "HK eyes faster Northern Metropolis push after a breakthrough year The Standard (HK)",
+      "published": "2026-12-27",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "4a38e191f09d",
       "title": "PolyU forum urges community-first approach for Northern Metropolis I&T hub - China Labour Bulletin",
@@ -252,39 +318,6 @@
       "aiAngle": null
     },
     {
-      "id": "93ea30dca455",
-      "title": "Hong Kong government tenders three New Territories plots for brownfield operators - China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa25RWUluMEtpRUhCcVB0ZmlUNjRZelk1a3lkdF8yRExWNExBMUUxdGIzeU9HNllkUFhkdWFIZDdxT1BaZl9qaERNQnBhLTFsWi13RTBlNFRRazZYekhPMVJrdDFYM29CTGRKb0pDdGpXamVFNWVJQjNWaTlITk55cUhSb21udElRMW5YdC00OHc3RmluQUhGakgwNTBlWUV5?oc=5",
-      "summary": "Hong Kong government tenders three New Territories plots for brownfield operators China Labour Bulletin",
-      "published": "2026-12-24",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "brownfield"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "c0835ba9d6a1",
       "title": "Getting up close and personal with Tasmania’s tallest trees",
       "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
@@ -316,6 +349,37 @@
       "aiAngle": null
     },
     {
+      "id": "6a29e832ee15",
+      "title": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia - Hidropolitik Akademi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHZ0blNLY3lHN1Y2UUdkc3RvUjdBY01XQW41RzNEMGEyYTFIWWFZVVQ4QkMyRjVQSnNvSlRYMFdFM01QSUZ3MVNJTlBzUGxpOEVaTjBVdFB2VXg5T2FIeGdVQUlRY0dQdWZhLUg0MlgzazAzQy1uXzZYUjJyT0JUTnQ1VFRRR1dZcVNMSUVPVDlBM1FscG5NOW9GMHZEaUlhdjRGRk8tYVo3N1RMZUJ1WFRxTldsXzZpTG9v?oc=5",
+      "summary": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia Hidropolitik Akademi",
+      "published": "2026-12-24",
+      "source": "Hong Kong Observatory & Climate Policy",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "rising seas"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "25f811933ba9",
       "title": "Urban Renewal Authority to accelerate city renewal in coming year, says CEO - China Labour Bulletin",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3VGNGlFbTVjcE1jYi1DeVJaNUxBX0dtMjdoYktZRDR5akktUkxOOGsxeWJkdjdSMzBTSW9GNHo4dU9lSUQwRWVTaFFZZFFBY014akQ4ZEtVLXlhY0JQU1BCMEw3X0R3WTR1aWdxeFpUdUhuNUk2S25HSnpnQVc5LWZ0UmVUQW9QM2Y0YUZ5c0JhQi1tYk56VGNJTEt5dC1H?oc=5",
@@ -336,39 +400,6 @@
       "keywords": [
         "urban renewal authority",
         "urban renewal"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "b02583cbf2da",
-      "title": "Hong Kong’s largest transitional housing site may get new life as ‘talent flats’ - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlJHRUhPTURhZWxMRFBVRzljQ1pfWFVzN2RhT2tVbExQRXpPSEZDNUFlQ1FrLW9jR1UxUjVLeUZHQ1pHWWFnLUxobE1zY3VhZTM0VDNuLWFrSGE5d2NxZUJNOXM5QmY4Vkw3VkRwV3liYVBfM2lSU3Vsbl9hR01DOVI4NE5vT1FmWkUxa1EzOHI4cDlZZUgycDRYdXNMNzdvT2RGdEtWdlFjNFpzSFJrQ0xadmZCWUdIYUV1VC1zVVpad9IBwgFBVV95cUxOVlJHRUhPTURhZWxMRFBVRzljQ1pfWFVzN2RhT2tVbExQRXpPSEZDNUFlQ1FrLW9jR1UxUjVLeUZHQ1pHWWFnLUxobE1zY3VhZTM0VDNuLWFrSGE5d2NxZUJNOXM5QmY4Vkw3VkRwV3liYVBfM2lSU3Vsbl9hR01DOVI4NE5vT1FmWkUxa1EzOHI4cDlZZUgycDRYdXNMNzdvT2RGdEtWdlFjNFpzSFJrQ0xadmZCWUdIYUV1VC1zVVpadw?oc=5",
-      "summary": "Hong Kong’s largest transitional housing site may get new life as ‘talent flats’ South China Morning Post",
-      "published": "2026-12-23",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "transitional housing"
       ],
       "relatedCards": [
         "c-27",
@@ -1938,6 +1969,38 @@
       "aiAngle": null
     },
     {
+      "id": "11de794cb64f",
+      "title": "Canada’s steel industry urges caution as Carney signs new deal with China - iPolitics",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXF2Z3JfeWpiLU95M0ZNNk9DeVJpYV9MWWpjZ05KOUNtTEdsQnBkcy1IQ08tQk5LcGpGa2M2OWZvMUJjZzZ4OEVXV2NLSXlIeElUdGR0YWNsdTloTHRkRnZlQ0txanNkaXpSV3M0Qk01cDhiYkJ1ZDR6X1VCVWpIMkNVZjNCVTdJQ1ZmTVY1Zk9CMmRCcURXaXlvaXQzdmVWMjBNSTBZMGY0dzA0VVE?oc=5",
+      "summary": "Canada’s steel industry urges caution as Carney signs new deal with China iPolitics",
+      "published": "2026-11-17",
+      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "iron_steel",
+      "subtopicLabel": "Iron & Steel",
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "steel industry"
+      ],
+      "relatedCards": [
+        "c-17",
+        "c-18",
+        "c-21",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23"
+      ],
+      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "bd365a3ff83f",
       "title": "China’s Steel Industry Shifts from Volume to Technology - SteelRadar",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVh2bVdVSTF0RnFJY2RiRjJqUENxSjZzX1V5eTBXT1RDQ0tsQUs0MXVoX1hGSHU0bm9fUUJNZThzdjhaUE9UMkRzRkxwNlNjUXZpdEFIV3dJYnVZdFRveXB0ZTkzV0czczJTa0xadm82V0djamZuNmxHY3NiUjNldU5EMFYyWVNPUmtFSHBkWTg4aUZJRkE?oc=5",
@@ -2331,72 +2394,6 @@
         "e-39"
       ],
       "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "881e4dcd8bb2",
-      "title": "Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1pNYl81ODVSOXJpZXBMSmZCZFFmTWlGSUxJelRiMXBxZlhldzVfRzg1U1F6d0tzU2d2MVRyTnFWSW95U1lLcE16Si1oSzloT3NWdUF6UG1EMkduR3FUUnZqVHpiZk5rUUcxVy1CWlJOOXBaUzc0VkdhTkpMS1FKOHpDd00zbld3NXFhNW1oMzBCcU43SUxGQmM4N09oWUpUTEFB?oc=5",
-      "summary": "Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant Mining.com",
-      "published": "2026-09-28",
-      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "iron_steel",
-      "subtopicLabel": "Iron & Steel",
-      "score": 3,
-      "signals": [],
-      "keywords": [
-        "steel plant",
-        "shougang"
-      ],
-      "relatedCards": [
-        "c-17",
-        "c-18",
-        "c-21",
-        "e-20",
-        "e-21",
-        "e-22",
-        "e-23"
-      ],
-      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "23ee22178888",
-      "title": "Hong Kong’s changing climate in 7 charts: from quadrupled ‘very hot days’ to record rainfall - Hong Kong Free Press HKFP",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0NlR24tNmd6ZUpZVHZRWXNLREdJQVAwQmlsS1E5QW15N2t5MWtpZFpRUXNsWE8ta05qTmtyUGdpSVVDYndVcTdnbUNVRERiZ1ROTVRHOE5lbk5sMmRhM28ydTFTZXk4a195eE5pNi1zdUFFTVhVZFZpVlZNQ1U2QTJLYzdjZGtaVWd3TU1BVFNJUGdBcUtIZHhLc2dfVVh2QlFsbUt6YUtvNEFZQTNIY2tWQzQ3aWhxZmRZXzUxVnU?oc=5",
-      "summary": "Hong Kong’s changing climate in 7 charts: from quadrupled ‘very hot days’ to record rainfall Hong Kong Free Press HKFP",
-      "published": "2026-09-28",
-      "source": "Hong Kong Observatory & Climate Policy",
-      "region": "hk_gov",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "very hot"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },

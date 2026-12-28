@@ -1,5 +1,5 @@
-# HKDSE Geography Issue Scout Digest — 2026-W52
-*Auto-generated on 2026-12-27 10:41 HKT by the CP1–CP7 Daily Issue Scanner.*
+# HKDSE Geography Issue Scout Digest — 2026-W53
+*Auto-generated on 2026-12-28 11:00 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -90,14 +90,14 @@
 - **Summary:** China’s Steel Industry Shifts from Volume to Technology SteelRadar
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
-### 3. [CP3 · Iron & Steel] Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant - Mining.com (★★★☆☆)
-- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-09-28 · [Read Original](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1pNYl81ODVSOXJpZXBMSmZCZFFmTWlGSUxJelRiMXBxZlhldzVfRzg1U1F6d0tzU2d2MVRyTnFWSW95U1lLcE16Si1oSzloT3NWdUF6UG1EMkduR3FUUnZqVHpiZk5rUUcxVy1CWlJOOXBaUzc0VkdhTkpMS1FKOHpDd00zbld3NXFhNW1oMzBCcU43SUxGQmM4N09oWUpUTEFB?oc=5)
-- **Summary:** Rio Tinto commissions carbon-capture trial at China’s Shougang steel plant Mining.com
-- **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
-
-### 4. [CP3 · Iron & Steel] North Korea’s biggest steel plant can’t run without China - 데일리NK (★★☆☆☆)
+### 3. [CP3 · Iron & Steel] North Korea’s biggest steel plant can’t run without China - 데일리NK (★★☆☆☆)
 - **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-23 · [Read Original](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVy1PYlUyN2hsdHdzU09zeW1vaUNROG82ckZoUVRMMDljakttS2NnclZQT1Z2MUVyd1gtcTd2SkVUT1BFWjV4TGJwQ0pNbG9fbDBud1ZWLXZ3dzJlU2hYeU5VeW5oQ3FvZGxwUV9HSk9xQ3Q3aTh5eDdvSGdlLV80cg?oc=5)
 - **Summary:** North Korea’s biggest steel plant can’t run without China 데일리NK
+- **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
+
+### 4. [CP3 · Iron & Steel] China fuels steel industry's green shift with hydrogen - Xinhua (★★☆☆☆)
+- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-22 · [Read Original](https://news.google.com/rss/articles/CBMifEFVX3lxTE9UNzVaQTVwV0ZZUVhtR3BsMnNfMWZDMnJvSlB4eWFmN2NTbjVNRzdCMnFaV0NjZTN6RXVwNHhMcV9Pc2F6YzdmUndnX3pOa21LTmI1eXNSX3hIb2dZcVNaTkVyUXhMSFNCM1JqNkRXaTdyRlBub0k5SlBoV2c?oc=5)
+- **Summary:** China fuels steel industry's green shift with hydrogen Xinhua
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
 ### 2B. CP3 IT Industry & High-Tech Clusters
