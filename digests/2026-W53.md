@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W53
-*Auto-generated on 2026-12-28 11:00 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-29 12:46 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -154,22 +154,22 @@
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 7. [CP7] Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change (★★★☆☆)
+### 7. [CP6] Conservation storytelling: lessons from the field (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-28 · [Read Original](https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/)
+- **Summary:** What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia, Singapore and Borneo. Over mangrove swamps, into 
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 8. [CP7] Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-25 · [Read Original](https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/)
 - **Summary:** On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 8. [CP6] Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns (★★★☆☆)
+### 9. [CP6] Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-23 · [Read Original](https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/)
 - **Summary:** Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 9. [CP7] Kenyan communities take nuclear power plant concerns to UK-based accountability body (★★★☆☆)
+### 10. [CP7] Kenyan communities take nuclear power plant concerns to UK-based accountability body (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-22 · [Read Original](https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/)
 - **Summary:** In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guideline
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
-
-### 10. [CP1] M7.1 Earthquake — East of Hokkaido, Japan (★★★☆☆)
-- **Source & Date:** USGS Significant Earthquakes · 2026-12-18 · [Read Original](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727)
-- **Summary:** USGS Significant Event: Magnitude 7.1 earthquake near East of Hokkaido, Japan. Focus depth: 79.7 km (intermediate/deep). Tsunami alert issued. Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.
-- **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.

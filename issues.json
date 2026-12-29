@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-28 11:00 HKT",
+  "updatedAt": "2026-12-29 12:46 HKT",
   "aiEnabled": false,
   "totalCount": 80,
-  "newToday": 50,
+  "newToday": 46,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": true,
+      "ok": false,
       "matched": 0
     },
     {
@@ -20,7 +20,7 @@
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 6
+      "matched": 5
     },
     {
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 6
+      "matched": 3
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,39 @@
     }
   ],
   "issues": [
+    {
+      "id": "82901874f31a",
+      "title": "New Committee Established to Drive Development of Northern Metropolis University Town in Hong Kong - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcVUtQkY5LWJaN3RKNk5kc0U5TjlUeFEwUXl2djU1amN4cFcxTVpOU244TUgzTmJSbjIyRExpNDE1TTFKcXBrQlNkLUtmVHdpd3Y1TE1sWUFkZVZyOUVFd192bG5lOVpBQnZDRmRKTmp6Qm83YU5EcE9BVTVxMVVMUHNWNHhDODN6OTJlUTF0VllVYTJSenpfdlVhLWJjMGxuZzhfRzZXZHZWY2p5WURxRDJCcVBLRnNEOVlYeVktNVpJdFRyUHo5QVYteXUtQ2p0SUkzbkhsNlhxWFg3MXJqMnNkbHE?oc=5",
+      "summary": "New Committee Established to Drive Development of Northern Metropolis University Town in Hong Kong 巴士的報",
+      "published": "2026-12-29",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "b3895b554f4f",
       "title": "Northern Metropolis office vows to accelerate land development in 2027 - China Labour Bulletin",
@@ -114,6 +147,39 @@
         "e-31"
       ],
       "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c3b4ef1efd33",
+      "title": "Conservation storytelling: lessons from the field",
+      "url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
+      "summary": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia, Singapore and Borneo. Over mangrove swamps, into ",
+      "published": "2026-12-28",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "borneo"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -271,39 +337,6 @@
       ],
       "keywords": [
         "town planning board"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "d28d3d9a6065",
-      "title": "Subsidiary legislation under Northern Metropolis Development Ordinance gazetted",
-      "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400435.htm",
-      "summary": "The subsidiary legislation made under the Northern Metropolis Development Ordinance (Cap. 660) (the Ordinance) was gazetted today (December 24). Upon passage of the Bill by the Legislative Council on November 12, certain provisions of the Ordinance declaring the area of the Northern Metropolis have taken effect since N",
-      "published": "2026-12-24",
-      "source": "HKSAR Gov Press Releases",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
       ],
       "relatedCards": [
         "c-27",
@@ -834,37 +867,6 @@
         "e-55"
       ],
       "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "a0c0a755a55b",
-      "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
-      "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
-      "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded tires used on buses, trucks, and other vehicles. The retreaded ",
-      "published": "2026-12-18",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "deforestation"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
       "aiEnriched": false,
       "aiAngle": null
     },
