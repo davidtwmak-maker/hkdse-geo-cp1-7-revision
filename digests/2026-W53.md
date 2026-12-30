@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W53
-*Auto-generated on 2026-12-29 12:46 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-30 11:35 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -124,52 +124,52 @@
 
 ### 2C. Global Hazards, Farming, Rainforests & Climate (CP1, CP5, CP6, CP7)
 
-### 1. [CP6] New York governor rejects proposed ban on tropical rainforest wood for public projects (★★★★☆)
+### 1. [CP6] The EUDR is set to commence. Here’s what it will do. (★★★★☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-30 · [Read Original](https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/)
+- **Summary:** After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “game changer” for forest protection, according to Fyfe Strachan, policy lead at the investigative nonprofit Earthsight. She joins the Mongabay Newscast this week to explain 
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 2. [CP6] New York governor rejects proposed ban on tropical rainforest wood for public projects (★★★★☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-16 · [Read Original](https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/)
 - **Summary:** This story was produced in partnership with the Pulitzer Center’s Rainforest Investigations Network. As governments around the world face rising pressure to clean up their supply chains, Gov. Kathy Hochul in the U.S. state of New York rejected a bill on Monday night that would stop state government contractors from pur
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 2. [CP7] What COP31 did (and didn’t) deliver for young Bangladesh climate advocates (★★★★☆)
+### 3. [CP7] What COP31 did (and didn’t) deliver for young Bangladesh climate advocates (★★★★☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-14 · [Read Original](https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/)
 - **Summary:** For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country sits at the frontlines of climate change. And it’s the youth of Bangladesh who are in the center of this rising tide. With nearly a fourth of the country’s population aged
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 3. [CP1] Mayon (Philippines) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity (★★★★☆)
+### 4. [CP1] Mayon (Philippines) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity (★★★★☆)
 - **Source & Date:** Smithsonian GVP Volcanoes · 2026-12-02 · [Read Original](https://volcano.si.edu/reports_weekly.cfm)
 - **Summary:** The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 24 November-2 December. The seismic network recorded 3-15 daily volcanic earthquakes and 2-19 daily rockfalls. Sulfur dioxide emissions averaged 1,766-2,652 tonnes per day. Emissions rose as high as 450 
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
 
-### 4. [CP5] Mechanisms sustaining stable crop yields under long-term drip irrigation in arid regions - Nature (★★★★☆)
+### 5. [CP5] Mechanisms sustaining stable crop yields under long-term drip irrigation in arid regions - Nature (★★★★☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-11-05 · [Read Original](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EOURNWW5kMDVNb3h1cWJ0WXpobkc2S2RxT0s2dUJabEw3LV9KVU1hSzZYOTZOVzVzSTNzSFplYUVoQ1RCeWRqS1lDTWZHUFhGbEVnblpHVVJjRUZzS19B?oc=5)
 - **Summary:** Mechanisms sustaining stable crop yields under long-term drip irrigation in arid regions Nature
 - **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
 
-### 5. [CP5] Philadelphia growers get hands-on training in drip irrigation, food safety - The Pennsylvania State University (★★★★☆)
+### 6. [CP5] Philadelphia growers get hands-on training in drip irrigation, food safety - The Pennsylvania State University (★★★★☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-10-19 · [Read Original](https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3E1c0wtRndtQXBSd3RObEMxbEI3elVtVER3WnMtTXpKRHlHelRyQUJDR3NaenZpMDZUa1hRcXZoSG9mZmNucURWSHBac3ZFSnhWQTFTMkk2WjhnRWFTaVZNSlJkbXlHUGE3d1VmRkJ0NFc3aF9HUlFaVDJ0eWdUN0VhTVdUOEZEeDVsUW16VVJpSkZXaXU5UHNaWjl2Yl9xb09aVGJDMEViaHFyaGVpN3BVaktWbkZ1VW1TNw?oc=5)
 - **Summary:** Philadelphia growers get hands-on training in drip irrigation, food safety The Pennsylvania State University
 - **Exam Angle:** Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).
 
-### 6. [CP7] China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post (★★★★☆)
+### 7. [CP7] China’s rich coastal cities to see sea-level rise 20% higher than global average - South China Morning Post (★★★★☆)
 - **Source & Date:** Hong Kong Observatory & Climate Policy · 2026-10-11 · [Read Original](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1g4dzQzSm5lSDdsaGptcEZTcVZBOGVnQkxtOHVVdEhsMERKMHhtNzlHZ1A0ZkZfNHRoMmlpVUQ2YVFIX1N4aFVoRWZ5cUVDSkVxem5sTEpCa1phaThEMzJoR0dsT2tydDl0OGtHRE53MF84VUFseFN6eW1RNWRJU1FUUkZLczNFU09wSWhrcFh5Wm04RE9oR1F0VXp5aTZ1MWJuRnlSZS1NeDE0b253VXVoNWpwNHZ1b1VYUFF2U2h1VDlt0gHEAUFVX3lxTFAtVWxGeDZhY2JULTduUVRsNDBrYXh5b05zMTZjMVB1b2tsYVlSNGk1akItTzBqZTRBcWRlam1Bckc4eEtjaGhpZENPWEp0QW84eGtxOVAyNWI5M182dkR3MWlBSDc4YXhmT05rdEJOZFhjNWJfSDlmb3FPWUJuQVh3Zk9wVVhCMUR5T0pVNE0xM0p1VE9NQ2Q4OE1raWZ3UU1Kc0FBZ2ZyN0xUWHRBdndaVG0yd1daNmxaT2ZDeU5JUk5yUGw?oc=5)
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 7. [CP6] Conservation storytelling: lessons from the field (★★★☆☆)
+### 8. [CP6] The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-30 · [Read Original](https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/)
+- **Summary:** Record deforestation drops collide with a rightward regional shift, toxic rivers and a brewing super El Niño.
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 9. [CP6] Mongabay’s most-read Southeast Asia stories of 2026 (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-29 · [Read Original](https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/)
+- **Summary:** Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on ro
+- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
+
+### 10. [CP6] Conservation storytelling: lessons from the field (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-28 · [Read Original](https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/)
 - **Summary:** What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia, Singapore and Borneo. Over mangrove swamps, into 
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 8. [CP7] Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-25 · [Read Original](https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/)
-- **Summary:** On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine
-- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
-
-### 9. [CP6] Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-23 · [Read Original](https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/)
-- **Summary:** Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.
-- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 10. [CP7] Kenyan communities take nuclear power plant concerns to UK-based accountability body (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-22 · [Read Original](https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/)
-- **Summary:** In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guideline
-- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.

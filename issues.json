@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29 12:46 HKT",
+  "updatedAt": "2026-12-30 11:35 HKT",
   "aiEnabled": false,
-  "totalCount": 80,
-  "newToday": 46,
+  "totalCount": 81,
+  "newToday": 50,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -26,7 +26,7 @@
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 5
+      "matched": 4
     },
     {
       "name": "HK PlanD / URA / DEVB — Urban & Sustainability",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 3
+      "matched": 7
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,73 @@
     }
   ],
   "issues": [
+    {
+      "id": "6f746c754014",
+      "title": "The EUDR is set to commence. Here’s what it will do.",
+      "url": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/",
+      "summary": "After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “game changer” for forest protection, according to Fyfe Strachan, policy lead at the investigative nonprofit Earthsight. She joins the Mongabay Newscast this week to explain ",
+      "published": "2026-12-30",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 4,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "deforestation",
+        "eudr"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "b51b250f8c47",
+      "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
+      "url": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
+      "summary": "Record deforestation drops collide with a rightward regional shift, toxic rivers and a brewing super El Niño.",
+      "published": "2026-12-30",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "rainforest",
+        "deforestation",
+        "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "82901874f31a",
       "title": "New Committee Established to Drive Development of Northern Metropolis University Town in Hong Kong - 巴士的報",
@@ -114,6 +181,134 @@
         "e-31"
       ],
       "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "138fd9d6c200",
+      "title": "Hong Kong Expands Governance Structure for Northern Metropolis University Town - OpenGov Asia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNGRCeXMxblFZTG9KaVFlSlp5TjBpVU1yQmlBZFZaSVl0QUFPYWMxTDI1QUhvanJhRXNVaTk0Rk15cXNKMHdqLTBCVER2VlAzSjF2bzZvTmtWcUN0S2lGV2kzLWhMLXlmMlVEdlg3ZFlWTm1Kdm5wOXk5Wl9BZDNMaWhIeGh4R3V6TEt5bGJ2MG9INXpIeU5Tc2VqMmROdzNjandmaHVn?oc=5",
+      "summary": "Hong Kong Expands Governance Structure for Northern Metropolis University Town OpenGov Asia",
+      "published": "2026-12-29",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "7b087b47130f",
+      "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+      "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+      "summary": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on ro",
+      "published": "2026-12-29",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "ecotourism"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "1aa20d40b49e",
+      "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+      "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+      "summary": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and reverse deforestation by 2030. “Let’s end this great global chainsaw massacre,” said Boris Johnson, then British prime minister. He was enthusiastic as he celebrated the ev",
+      "published": "2026-12-29",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "deforestation"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "9a51e6f6a474",
+      "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+      "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+      "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The floodwaters have been known to reach over a meter high, or more than 3 feet, in the worst years, washing into homes, swallowing up roads, and leaving cattle trying […]",
+      "published": "2026-12-29",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "climate change"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -189,39 +384,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2lQeGFxaWNZdG5FeWpFcHhrZlQzS3h2RHoyMnVYM205MXNzVjdSc1llbHhEYVM4OTJMTmRNRU9JTkpFbl9pVTREVms5T3F4MVVfSmppRXFPdE5wWV81MXlVVU5DWENiaHNQbVY4YU84UWFxY1N1ckp2Y1d6QnRzV0FYc3V0Z2I0MjdEOGhuaW1fNGFvZEhfOE5oVWNza2NKVk5zYnRqakM1MkxKS0FLWjhiMTBVUFU?oc=5",
       "summary": "HK eyes faster Northern Metropolis push after a breakthrough year The Standard (HK)",
       "published": "2026-12-27",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "4a38e191f09d",
-      "title": "PolyU forum urges community-first approach for Northern Metropolis I&T hub - China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVZYU2UyeTZMVzFLQVNidnVHVXFNeTFNREhvMENCbkVYaVNEQVRmejdDRDNtSExaYWNRalV5WXF6N0xPWWh5UEZ6cks5aWp3Si1RVmY0X2Y5WFJMT2pPZ2hOT0dvejBad20wVWFmWkpjZ2pxT3oyRHY4US10VGVwZ09wUk5NUEFBQThCXzNJM2JPeFd1aEk5NnJJOFNYenFW?oc=5",
-      "summary": "PolyU forum urges community-first approach for Northern Metropolis I&T hub China Labour Bulletin",
-      "published": "2026-12-25",
       "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
       "region": "hk_gov",
       "cp": "CP4",
@@ -347,68 +509,6 @@
         "e-31"
       ],
       "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "c0835ba9d6a1",
-      "title": "Getting up close and personal with Tasmania’s tallest trees",
-      "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
-      "summary": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the eucalypt-dominated forests of the Eastern Tiers are essential ",
-      "published": "2026-12-24",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "rainforest"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "6a29e832ee15",
-      "title": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia - Hidropolitik Akademi",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHZ0blNLY3lHN1Y2UUdkc3RvUjdBY01XQW41RzNEMGEyYTFIWWFZVVQ4QkMyRjVQSnNvSlRYMFdFM01QSUZ3MVNJTlBzUGxpOEVaTjBVdFB2VXg5T2FIeGdVQUlRY0dQdWZhLUg0MlgzazAzQy1uXzZYUjJyT0JUTnQ1VFRRR1dZcVNMSUVPVDlBM1FscG5NOW9GMHZEaUlhdjRGRk8tYVo3N1RMZUJ1WFRxTldsXzZpTG9v?oc=5",
-      "summary": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia Hidropolitik Akademi",
-      "published": "2026-12-24",
-      "source": "Hong Kong Observatory & Climate Policy",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "rising seas"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -545,37 +645,6 @@
       "aiAngle": null
     },
     {
-      "id": "970094c9e1cf",
-      "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
-      "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
-      "summary": "“I have no doubt that Jeff and Lauren deeply care about nature,” Cristián Samper, a managing director at the Bezos Earth Fund, says of the Amazon.com billionaire and his wife. He cites not only Bezos’s philanthropic spending, but also his own experiences traveling with the tech mogul through some of the world’s most im",
-      "published": "2026-12-23",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "amazon"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "668cdd184a03",
       "title": "Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeEJnbmZNU2M2WGhrMTEyUWdUYmhYaDYxV3hGck5JYzR1SklBaUx6NkZ1SEplMllJOXBKUTVvN0lnUm9ieHgyeGtPemQwcTNjSGxtSkU5b3hMRmJEZk9pQU1xc2FveGhnNVdnbzgwdjdWYWRWQ1NBWUZPZFpreDJUMjZIaHZaUHFTam03ZmROVnpISXFGdmw0cHRyUEhDMXVYaVZaNklvQXphZ1pzY0J1UHJxRjVRc3JWbkZsRk1PWjlYNGtiUXlzTVpNY1FrUkRmTnJsNjlB0gHWAUFVX3lxTE5FR2hMUzM2SlFjSk5JYXN3SFJhSDhGY2VRekE3RXpiNnhhZ2xONERlOS1HZFdkOVZNWXpKblRUOFNiOEJnY0NfUTJHLXI2XzNvZkpxbUI2ZjM2LW03cW9xTnVsUFVKSVJ1NFhtdVZSNXBpcDdhSVFWRTNsc1NqdzJuMy1kajB1Mlc3c2lRX3h0X3ByMTR5UFVaWTQ5Wm41Yjg1QzdzODdNRG1fUE1ub0UtOHRQS2tmcEVoWG96MU42S1NROWZnY0h1V292ODQ2aG9qUFRsVUE?oc=5",
@@ -675,37 +744,6 @@
       "aiAngle": null
     },
     {
-      "id": "7a323ba255d2",
-      "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-      "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
-      "summary": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was described in a paper published in the journal Zootaxa in November — 15 years a",
-      "published": "2026-12-22",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "rainforest"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "736eb6ddca90",
       "title": "M5.8 Earthquake — 34 km ESE of Erciş, Turkey",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
@@ -733,37 +771,6 @@
         "e-4"
       ],
       "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "b5d5e214f339",
-      "title": "When the Amazon is your aquarium",
-      "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
-      "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the global aquarium industry, a market estimate",
-      "published": "2026-12-19",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "amazon"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1168,6 +1175,37 @@
       "aiAngle": null
     },
     {
+      "id": "a4badf40d287",
+      "title": "M5.4 Earthquake — 75 km ENE of Dingxi, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+      "summary": "USGS Significant Event: Magnitude 5.4 earthquake near 75 km ENE of Dingxi, China. Focus depth: 10.0 km (shallow). Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-12-14",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "earthquake"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "2c082fdabd38",
       "title": "Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony - Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkQwdFpVVl9pdkxHb0RyVDhtVExXc2JsTXVtUWZWZVdOVWJma0hwNUN4ZDVSS0dJeFFtLWZhWHA4OEE4YVc5OE1LZnFXZGJVR04ySGZLSndCR1dxQ2wtblpzMFVCMndGTjlXclRnMUVXbXN1R1Rndy1kcVZEaC1KZjdOZ3pJdw?oc=5",
@@ -1361,6 +1399,37 @@
       "aiAngle": null
     },
     {
+      "id": "6ff969b6fede",
+      "title": "PepsiCo uses sound to assess soil health for regenerative agriculture - FoodNavigator.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVg0cUhGRFFyQUw0eTZzLXd4SmY0MWdjTW56alllSFg3UzBNVDhwV3o1bWVURGE0ZTNmejlkTkowX1FnUzFTRVNUNE5ON2t3LU5vRzJLNUZoMzM3ZkdwV0E0U0ZtXzJBeE9uRG1BTi1OMUpiejZ4SWpKOW1uSGs2YWNlMjFHQlJuZXVQcFNUQTlvUm1vemdUTGFyQnYzUFNzVXRhRkVlc0kwYnhYLU1LMzZ1QnY4QQ?oc=5",
+      "summary": "PepsiCo uses sound to assess soil health for regenerative agriculture FoodNavigator.com",
+      "published": "2026-12-10",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "regenerative agriculture"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "b361e3d312a9",
       "title": "China Merchants Shekou wins tender for HSITP in Northern Metropolis, with total investment of HK$2.6 billion, further advancing its “Rooted in Hong Kong” strategy - TradingView",
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQeTJ2WHhUWF9UbWNCOTI3b2QyeDlwQzFLd0VrUFRtczZZcjhRR3hBd1ZHY2JKNGhPd05YamFyUkNybUQyMFFtSDZxc3JYUTI5OVN2Ylcwa3hLX1F6RUxNcU1QaU9rZms1OU1oVmx2QzFsY0M5RTFreHV5NVAya1c3a1Fqc1VQTDZPbFBUUmVtaFRvWUc5bTN6S3cwWGpHcDlxS1NfQWNNbW11VWo3Z2VwRGJuNnV4WnUtQVROOWE0LVhIdWRJUDNQc05tLUNxV1dYa2t0WHFxaXBrQTc1REEzb1ItTHBGRUFQUVUyMVdxNTQwTXU1RnNiWEdaU2x6cjZhUG81Z1VCaWd5ZzZ5TG1zTEpJZVB1c1A5OFBIQThPLWhUWlJoM2NsUGdRbFhGcGQ1elBabEpNdw?oc=5",
@@ -1519,6 +1588,38 @@
         "e-55"
       ],
       "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "435a0afb12a8",
+      "title": "MOL Signs Charter Deal for LNG Dual-Fuel Bulker with China's Baowu - Ship & Bunker",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2owcVhxRmI5cXNFNEU2NUN4bHlMVFBYRlNnQ19hT3VwalN4NFZVT2hwcXFkM2ZVUVBPMUxLVU95SjJ4NWFUWXFIWjlZbjFDcm9icXpjRkFHZXZwWGlZWWFRSVM2azhSaXVZTmVJUXRlcDFhTkJXRXU2QmM4a3JBdUhwbXctT01GdmFwZTB6bmRjdGxPRWItM3dZX3pCcjRsT1N3eVdoMGFIRDVi?oc=5",
+      "summary": "MOL Signs Charter Deal for LNG Dual-Fuel Bulker with China's Baowu Ship & Bunker",
+      "published": "2026-12-08",
+      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
+      "region": "global",
+      "cp": "CP3",
+      "cps": [
+        "CP3"
+      ],
+      "subtopic": "iron_steel",
+      "subtopicLabel": "Iron & Steel",
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "baowu"
+      ],
+      "relatedCards": [
+        "c-17",
+        "c-18",
+        "c-21",
+        "e-20",
+        "e-21",
+        "e-22",
+        "e-23"
+      ],
+      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1971,38 +2072,6 @@
       "aiAngle": null
     },
     {
-      "id": "11de794cb64f",
-      "title": "Canada’s steel industry urges caution as Carney signs new deal with China - iPolitics",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXF2Z3JfeWpiLU95M0ZNNk9DeVJpYV9MWWpjZ05KOUNtTEdsQnBkcy1IQ08tQk5LcGpGa2M2OWZvMUJjZzZ4OEVXV2NLSXlIeElUdGR0YWNsdTloTHRkRnZlQ0txanNkaXpSV3M0Qk01cDhiYkJ1ZDR6X1VCVWpIMkNVZjNCVTdJQ1ZmTVY1Zk9CMmRCcURXaXlvaXQzdmVWMjBNSTBZMGY0dzA0VVE?oc=5",
-      "summary": "Canada’s steel industry urges caution as Carney signs new deal with China iPolitics",
-      "published": "2026-11-17",
-      "source": "Global CP3 — Iron & Steel Industry & Green Steel",
-      "region": "global",
-      "cp": "CP3",
-      "cps": [
-        "CP3"
-      ],
-      "subtopic": "iron_steel",
-      "subtopicLabel": "Iron & Steel",
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "steel industry"
-      ],
-      "relatedCards": [
-        "c-17",
-        "c-18",
-        "c-21",
-        "e-20",
-        "e-21",
-        "e-22",
-        "e-23"
-      ],
-      "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "bd365a3ff83f",
       "title": "China’s Steel Industry Shifts from Volume to Technology - SteelRadar",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVh2bVdVSTF0RnFJY2RiRjJqUENxSjZzX1V5eTBXT1RDQ0tsQUs0MXVoX1hGSHU0bm9fUUJNZThzdjhaUE9UMkRzRkxwNlNjUXZpdEFIV3dJYnVZdFRveXB0ZTkzV0czczJTa0xadm82V0djamZuNmxHY3NiUjNldU5EMFYyWVNPUmtFSHBkWTg4aUZJRkE?oc=5",
@@ -2363,39 +2432,6 @@
         "e-55"
       ],
       "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "da09e78302f8",
-      "title": "Perdue Farms backs new regenerative agriculture and environmental initiative - ESG Dive",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEJqYlZJdVlJbFRVR28wVlIxRTloc25LdzFkWkc4NklTRHdIaWxFQWdyTzc2WXlhVlBGNzh5V1B5cHd2U2JYY1BONG0xWnFWbnI4YmZ5aFZUcHlTd1lwdjlQZ29Ccks5UXRnTkJWaDhJTzJYb3A5SnFoQkNWdGU0SkhUb0dZdEJteDZRRmNpWXk1R29BdEtpRVJRRC1zdEVaV2R2N2NkY3hPYmpaSDRDbVJ3?oc=5",
-      "summary": "Perdue Farms backs new regenerative agriculture and environmental initiative ESG Dive",
-      "published": "2026-09-30",
-      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
-      "region": "global",
-      "cp": "CP5",
-      "cps": [
-        "CP5"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "Policy / Measure Evaluation"
-      ],
-      "keywords": [
-        "regenerative agriculture"
-      ],
-      "relatedCards": [
-        "c-34",
-        "c-36",
-        "c-38",
-        "e-34",
-        "e-37",
-        "e-39"
-      ],
-      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
       "aiEnriched": false,
       "aiAngle": null
     },
