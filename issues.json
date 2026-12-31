@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30 11:35 HKT",
+  "updatedAt": "2026-12-31 11:46 HKT",
   "aiEnabled": false,
-  "totalCount": 81,
-  "newToday": 50,
+  "totalCount": 83,
+  "newToday": 46,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -14,7 +14,7 @@
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
       "region": "hk_gov",
       "ok": true,
-      "matched": 6
+      "matched": 4
     },
     {
       "name": "HK DSD — CP2 Rivers, Flooding & Drainage (HK Local)",
@@ -26,7 +26,7 @@
       "name": "HK CEDD / Gov — CP2 Coasts, Shorelines & Storm Surge (HK Local)",
       "region": "hk_gov",
       "ok": true,
-      "matched": 4
+      "matched": 5
     },
     {
       "name": "HK PlanD / URA / DEVB — Urban & Sustainability",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 7
+      "matched": 8
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,71 @@
     }
   ],
   "issues": [
+    {
+      "id": "2c3febbfdaf1",
+      "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+      "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+      "summary": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickly pears, and even the iconic saguaros in the state of Arizona, according to Brian Enquist, a plant ecology professor at the University of Arizona. The deaths rarely come ",
+      "published": "2026-12-31",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "drought"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c60dafd0ff48",
+      "title": "Mayon (Philippines) - Report for 24 December-30 December 2026 - Continuing Eruptive Activity",
+      "url": "https://volcano.si.edu/reports_weekly.cfm",
+      "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported periodic activity at Mayon during 24-30 December. The seismic network recorded 2-16 daily volcanic earthquakes through the week as well as 1-2 daily rockfalls during 27-29 December. Sulfur dioxide emissions averaged 1,087-3,987 tonnes per day. E",
+      "published": "2026-12-30",
+      "source": "Smithsonian GVP Volcanoes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 4,
+      "signals": [
+        "Quantitative Figures"
+      ],
+      "keywords": [
+        "volcanic",
+        "seismic"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "6f746c754014",
       "title": "The EUDR is set to commence. Here’s what it will do.",
@@ -119,6 +184,38 @@
       "aiAngle": null
     },
     {
+      "id": "12e51aff3a53",
+      "title": "Kanlaon (Philippines) - Report for 24 December-30 December 2026 - New Unrest",
+      "url": "https://volcano.si.edu/reports_weekly.cfm",
+      "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported intensifying seismicity at Kanlaon. A swarm of volcano-tectonic (VT) earthquakes beneath the E flank began at 2124 on 22 December and consisted of events with magnitudes of 2.5-4.3. The strongest earthquakes were felt at Intensity V by residents",
+      "published": "2026-12-30",
+      "source": "Smithsonian GVP Volcanoes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "volcano",
+        "tectonic"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "b51b250f8c47",
       "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
       "url": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
@@ -138,6 +235,38 @@
         "rainforest",
         "deforestation",
         "amazon"
+      ],
+      "relatedCards": [
+        "c-42",
+        "c-44",
+        "c-46",
+        "e-41",
+        "e-43",
+        "e-46"
+      ],
+      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "c6470e153f8e",
+      "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
+      "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
+      "summary": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Informati",
+      "published": "2026-12-30",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP6",
+      "cps": [
+        "CP6"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [],
+      "keywords": [
+        "amazon",
+        "indigenous land"
       ],
       "relatedCards": [
         "c-42",
@@ -251,68 +380,6 @@
       "aiAngle": null
     },
     {
-      "id": "1aa20d40b49e",
-      "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
-      "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
-      "summary": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and reverse deforestation by 2030. “Let’s end this great global chainsaw massacre,” said Boris Johnson, then British prime minister. He was enthusiastic as he celebrated the ev",
-      "published": "2026-12-29",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP6",
-      "cps": [
-        "CP6"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "deforestation"
-      ],
-      "relatedCards": [
-        "c-42",
-        "c-44",
-        "c-46",
-        "e-41",
-        "e-43",
-        "e-46"
-      ],
-      "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "9a51e6f6a474",
-      "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
-      "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
-      "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The floodwaters have been known to reach over a meter high, or more than 3 feet, in the worst years, washing into homes, swallowing up roads, and leaving cattle trying […]",
-      "published": "2026-12-29",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "climate change"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "b3895b554f4f",
       "title": "Northern Metropolis office vows to accelerate land development in 2027 - China Labour Bulletin",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkZlVkRJOWdlVml6MGwwN0pJUmxza0hUSVJuZlJQTFl5R05VRTc2b1o3UjdRWl9iZmE1WWdWWldnYVJSTEFrQjgzRkgwN1gyVm1FWnBTdVhZY3VFSG9xM3VCRTEtNE1EbTFmNVZ3ODZ3dlBaR0l0U2VQWnE4T3U2enNjU0Q3MjRTWjRqclBVaExHN0NRanR6c0hmVlk2Wldw?oc=5",
@@ -379,11 +446,11 @@
       "aiAngle": null
     },
     {
-      "id": "8ee76bafc39d",
-      "title": "HK eyes faster Northern Metropolis push after a breakthrough year - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2lQeGFxaWNZdG5FeWpFcHhrZlQzS3h2RHoyMnVYM205MXNzVjdSc1llbHhEYVM4OTJMTmRNRU9JTkpFbl9pVTREVms5T3F4MVVfSmppRXFPdE5wWV81MXlVVU5DWENiaHNQbVY4YU84UWFxY1N1ckp2Y1d6QnRzV0FYc3V0Z2I0MjdEOGhuaW1fNGFvZEhfOE5oVWNza2NKVk5zYnRqakM1MkxKS0FLWjhiMTBVUFU?oc=5",
-      "summary": "HK eyes faster Northern Metropolis push after a breakthrough year The Standard (HK)",
-      "published": "2026-12-27",
+      "id": "13352c1ba082",
+      "title": "PolyU forum explores community-first strategy for Northern Metropolis I&T hub - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaC1EdTBGYWxuS3d3QXUwV21zaDY1UEk4NnU2Rkgyak5Ielh6QnFLOXdtcXl6ZjhFVWxoc1NINDF5dkgzLXQ5MFBicThBZ2tLZEo4U09GUmdlVXYyODlzY1Z1aTk3ajR1bXpMOFBvWnNTWjVVNm5ZVzRvMU8ySlY1OXRHUGtEekFkcndJbXZaYm5hbld6OG9FVF84c1ZtcjkzZ1d2RXgxZ3U0ODJuRTJyM1JsX01mcVdpcmQ1eWR0SW9iXzA2dFE?oc=5",
+      "summary": "PolyU forum explores community-first strategy for Northern Metropolis I&T hub The Standard (HK)",
+      "published": "2026-12-25",
       "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
       "region": "hk_gov",
       "cp": "CP4",
@@ -392,9 +459,10 @@
       ],
       "subtopic": null,
       "subtopicLabel": null,
-      "score": 3,
+      "score": 4,
       "signals": [
-        "HK Gov / Technical Data"
+        "HK Gov / Technical Data",
+        "Policy / Measure Evaluation"
       ],
       "keywords": [
         "northern metropolis"
@@ -1077,6 +1145,39 @@
       "aiAngle": null
     },
     {
+      "id": "6e629cfd93c7",
+      "title": "Electronic version of “Hong Kong Observatory Almanac 2027” now available - Hong Kong Observatory",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVlUxeW9pQXBDSDRFVjlyYmU3aVJ1RnRUUHF6YkhLOU52SHRBbW8yd0tWVUFvZ1preFVFMWVpY1JVNkVGTlFMVENidkpfajRzZnJVZDdLWW04ZktVYW5wMEJ1Sm9od082MEdrbXRYUDNWRjBXUGMtOUpoTzJLeTNkUEtHUGdWRG1GN2xjYXNNM0dGNDdVVHFqZzhybUZPcWE2RXYyMjhSZnFXSThzRWlqbWk4Yw?oc=5",
+      "summary": "Electronic version of “Hong Kong Observatory Almanac 2027” now available Hong Kong Observatory",
+      "published": "2026-12-16",
+      "source": "Hong Kong Observatory & Climate Policy",
+      "region": "hk_gov",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "hong kong observatory"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "41ac814177c0",
       "title": "Tackling China’s Blast-Furnace Steelmaking Emissions: The Least-Cost Pathway - BloombergNEF",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWJJYnRoVkl1Zl9ReVBLemF4Ymc3UlRhei1ZaHkwUENGWmlMVnk5clJuWU9EakNlOTRnY25Oc3hjZUZTSnRhSWlOODlPek1LOVphRkE3Y2tzUHlpQ3JLNm5WZ1dySnVKYXhjTlBuVlpVS3BfRVlWeldWRjhQMld6LUEyQVZkbm5wOUFjYUdDSG5Idw?oc=5",
@@ -1303,6 +1404,37 @@
       "aiAngle": null
     },
     {
+      "id": "cb7d483a940e",
+      "title": "M5.2 Earthquake — 8 km NNW of Minto, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+      "summary": "USGS Significant Event: Magnitude 5.2 earthquake near 8 km NNW of Minto, Alaska. Focus depth: 5.0 km (shallow). Strong CP1 case for focus depth, plate boundary & MDC/LDC vulnerability.",
+      "published": "2026-12-11",
+      "source": "USGS Significant Earthquakes",
+      "region": "global",
+      "cp": "CP1",
+      "cps": [
+        "CP1"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 2,
+      "signals": [],
+      "keywords": [
+        "earthquake"
+      ],
+      "relatedCards": [
+        "c-1",
+        "c-5",
+        "c-6",
+        "e-1",
+        "e-2",
+        "e-4"
+      ],
+      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
       "id": "34973b6b9926",
       "title": "Richardson aims to establish “premier tech hub of Texas” in Innovation Quarter - Community Impact",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbS1weXVMSlBUaXdfRWpZSUd5Q3FhOGRVRy10QlVZZGowOURkMjNxbzRkZUdyYTdnOGc2X0gta0RsVFBPNUFMNTdPbGF3Y052T2ROYlUwZVo0RG5GRWlFTVo0S3NUMmlWTl9XdEt5STRLOEpDTVItUzFHN3ZIUENfc2ozSmRUQ216ZFdzWW9KSnpmUXBPTTdPenZtcmxGN3d6MzBBOGpGMmRQNm80VlJRU09wSnprUEVMVUlOT2w1RW15NkxwalE?oc=5",
@@ -1395,37 +1527,6 @@
         "e-46"
       ],
       "examHook": "Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "6ff969b6fede",
-      "title": "PepsiCo uses sound to assess soil health for regenerative agriculture - FoodNavigator.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVg0cUhGRFFyQUw0eTZzLXd4SmY0MWdjTW56alllSFg3UzBNVDhwV3o1bWVURGE0ZTNmejlkTkowX1FnUzFTRVNUNE5ON2t3LU5vRzJLNUZoMzM3ZkdwV0E0U0ZtXzJBeE9uRG1BTi1OMUpiejZ4SWpKOW1uSGs2YWNlMjFHQlJuZXVQcFNUQTlvUm1vemdUTGFyQnYzUFNzVXRhRkVlc0kwYnhYLU1LMzZ1QnY4QQ?oc=5",
-      "summary": "PepsiCo uses sound to assess soil health for regenerative agriculture FoodNavigator.com",
-      "published": "2026-12-10",
-      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
-      "region": "global",
-      "cp": "CP5",
-      "cps": [
-        "CP5"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [],
-      "keywords": [
-        "regenerative agriculture"
-      ],
-      "relatedCards": [
-        "c-34",
-        "c-36",
-        "c-38",
-        "e-34",
-        "e-37",
-        "e-39"
-      ],
-      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1592,11 +1693,11 @@
       "aiAngle": null
     },
     {
-      "id": "435a0afb12a8",
-      "title": "MOL Signs Charter Deal for LNG Dual-Fuel Bulker with China's Baowu - Ship & Bunker",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2owcVhxRmI5cXNFNEU2NUN4bHlMVFBYRlNnQ19hT3VwalN4NFZVT2hwcXFkM2ZVUVBPMUxLVU95SjJ4NWFUWXFIWjlZbjFDcm9icXpjRkFHZXZwWGlZWWFRSVM2azhSaXVZTmVJUXRlcDFhTkJXRXU2QmM4a3JBdUhwbXctT01GdmFwZTB6bmRjdGxPRWItM3dZX3pCcjRsT1N3eVdoMGFIRDVi?oc=5",
-      "summary": "MOL Signs Charter Deal for LNG Dual-Fuel Bulker with China's Baowu Ship & Bunker",
-      "published": "2026-12-08",
+      "id": "bd37568c2672",
+      "title": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. - 商船三井",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85ZVJaYUZNTWhFWGpwY2NJUEZ5MkZnWEFPRDU5em9XeUVRdFZ0Wk9vMGNTd3hjT2hhaWZ2X0VQY2t2cUNfOVVEUFozR2EyZHpnV05CcF9B?oc=5",
+      "summary": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. 商船三井",
+      "published": "2026-12-07",
       "source": "Global CP3 — Iron & Steel Industry & Green Steel",
       "region": "global",
       "cp": "CP3",
@@ -1605,9 +1706,10 @@
       ],
       "subtopic": "iron_steel",
       "subtopicLabel": "Iron & Steel",
-      "score": 2,
+      "score": 3,
       "signals": [],
       "keywords": [
+        "iron ore",
         "baowu"
       ],
       "relatedCards": [
@@ -1684,38 +1786,6 @@
         "e-55"
       ],
       "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "a4cb4e29174d",
-      "title": "Mayon (Philippines) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity",
-      "url": "https://volcano.si.edu/reports_weekly.cfm",
-      "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 24 November-2 December. The seismic network recorded 3-15 daily volcanic earthquakes and 2-19 daily rockfalls. Sulfur dioxide emissions averaged 1,766-2,652 tonnes per day. Emissions rose as high as 450 ",
-      "published": "2026-12-02",
-      "source": "Smithsonian GVP Volcanoes",
-      "region": "global",
-      "cp": "CP1",
-      "cps": [
-        "CP1"
-      ],
-      "score": 4,
-      "signals": [
-        "Quantitative Figures"
-      ],
-      "keywords": [
-        "volcanic",
-        "seismic"
-      ],
-      "relatedCards": [
-        "c-1",
-        "c-5",
-        "c-6",
-        "e-1",
-        "e-2",
-        "e-4"
-      ],
-      "examHook": "Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.",
       "aiEnriched": false,
       "aiAngle": null
     },

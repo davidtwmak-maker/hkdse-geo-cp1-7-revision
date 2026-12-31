@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W53
-*Auto-generated on 2026-12-30 11:35 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2026-12-31 11:46 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -51,29 +51,29 @@
 - **Summary:** China Merchants Shekou wins tender for HSITP in Northern Metropolis, with total investment of HK$2.6 billion, further advancing its “Rooted in Hong Kong” strategy TradingView
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 2. [CP4] Approved Sha Tau Kok Outline Zoning Plan amended (★★★★☆)
+### 2. [CP4] PolyU forum explores community-first strategy for Northern Metropolis I&T hub - The Standard (HK) (★★★★☆)
+- **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-25 · [Read Original](https://news.google.com/rss/articles/CBMixgFBVV95cUxQaC1EdTBGYWxuS3d3QXUwV21zaDY1UEk4NnU2Rkgyak5Ielh6QnFLOXdtcXl6ZjhFVWxoc1NINDF5dkgzLXQ5MFBicThBZ2tLZEo4U09GUmdlVXYyODlzY1Z1aTk3ajR1bXpMOFBvWnNTWjVVNm5ZVzRvMU8ySlY1OXRHUGtEekFkcndJbXZaYm5hbld6OG9FVF84c1ZtcjkzZ1d2RXgxZ3U0ODJuRTJyM1JsX01mcVdpcmQ1eWR0SW9iXzA2dFE?oc=5)
+- **Summary:** PolyU forum explores community-first strategy for Northern Metropolis I&T hub The Standard (HK)
+- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
+
+### 3. [CP4] Approved Sha Tau Kok Outline Zoning Plan amended (★★★★☆)
 - **Source & Date:** HKSAR Gov Press Releases · 2026-12-24 · [Read Original](https://www.info.gov.hk/gia/general/202612/24/P2026122400216.htm)
 - **Summary:** The Town Planning Board today (December 24) announced amendments to the approved Sha Tau Kok Outline Zoning Plan (OZP). The amendments mainly involve (i) rezoning a site at Tong To Ping Tsuen from "Village Type Development" to "Other Specified Uses" ("OU") annotated "Columbarium (1)"; and (ii) rezoning a site at Sha Ta
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 3. [CP4] Two approved outline zoning plans referred back for amendment (★★★★☆)
+### 4. [CP4] Two approved outline zoning plans referred back for amendment (★★★★☆)
 - **Source & Date:** HKSAR Gov Press Releases · 2026-12-24 · [Read Original](https://www.info.gov.hk/gia/general/202612/24/P2026122400206.htm)
 - **Summary:** The Town Planning Board (the Board) announced today (December 24) that the Secretary for Development has referred two approved outline zoning plans (OZPs), namely the approved Kwu Tung North OZP and the approved Kwu Tung South OZP, to the Board for amendments to reflect the latest land use proposals. Each OZP incorpora
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 4. [CP4] Urban Renewal Authority to accelerate city renewal in coming year, says CEO - China Labour Bulletin (★★★★☆)
+### 5. [CP4] Urban Renewal Authority to accelerate city renewal in coming year, says CEO - China Labour Bulletin (★★★★☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-23 · [Read Original](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3VGNGlFbTVjcE1jYi1DeVJaNUxBX0dtMjdoYktZRDR5akktUkxOOGsxeWJkdjdSMzBTSW9GNHo4dU9lSUQwRWVTaFFZZFFBY014akQ4ZEtVLXlhY0JQU1BCMEw3X0R3WTR1aWdxeFpUdUhuNUk2S25HSnpnQVc5LWZ0UmVUQW9QM2Y0YUZ5c0JhQi1tYk56VGNJTEt5dC1H?oc=5)
 - **Summary:** Urban Renewal Authority to accelerate city renewal in coming year, says CEO China Labour Bulletin
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
-### 5. [CP4] Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom - South China Morning Post (★★★★☆)
+### 6. [CP4] Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom - South China Morning Post (★★★★☆)
 - **Source & Date:** HK PlanD / URA / DEVB — Urban & Sustainability · 2026-12-22 · [Read Original](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeEJnbmZNU2M2WGhrMTEyUWdUYmhYaDYxV3hGck5JYzR1SklBaUx6NkZ1SEplMllJOXBKUTVvN0lnUm9ieHgyeGtPemQwcTNjSGxtSkU5b3hMRmJEZk9pQU1xc2FveGhnNVdnbzgwdjdWYWRWQ1NBWUZPZFpreDJUMjZIaHZaUHFTam03ZmROVnpISXFGdmw0cHRyUEhDMXVYaVZaNklvQXphZ1pzY0J1UHJxRjVRc3JWbkZsRk1PWjlYNGtiUXlzTVpNY1FrUkRmTnJsNjlB0gHWAUFVX3lxTE5FR2hMUzM2SlFjSk5JYXN3SFJhSDhGY2VRekE3RXpiNnhhZ2xONERlOS1HZFdkOVZNWXpKblRUOFNiOEJnY0NfUTJHLXI2XzNvZkpxbUI2ZjM2LW03cW9xTnVsUFVKSVJ1NFhtdVZSNXBpcDdhSVFWRTNsc1NqdzJuMy1kajB1Mlc3c2lRX3h0X3ByMTR5UFVaWTQ5Wm41Yjg1QzdzODdNRG1fUE1ub0UtOHRQS2tmcEVoWG96MU42S1NROWZnY0h1V292ODQ2aG9qUFRsVUE?oc=5)
 - **Summary:** Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom South China Morning Post
-- **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
-
-### 6. [CP4] Appointments to Urban Renewal Authority Board announced - www.info.gov.hk (★★★★☆)
-- **Source & Date:** HKSAR Gov (info.gov.hk) Technical Archive · 2026-11-30 · [Read Original](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GYVplUHVzTU03RG1udkFXZmVTazF6X3VYdTZkTWhINFJJTEd0QWx2c0lLdDZnVzF6OTJMWUxDYzJVT0xpY3h2T3JaV0IzbEtfVEI5NC02WTF1cUYxZklHWkV6TGxTR1RISVpKQlBtZ3hKaW8?oc=5)
-- **Summary:** Appointments to Urban Renewal Authority Board announced www.info.gov.hk
 - **Exam Angle:** Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).
 
 ## 2. Global Issues & New Solutions Radar (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7)
@@ -85,19 +85,19 @@
 - **Summary:** Baowu and MOL sign agreement to transport Simandou iron ore to China SteelRadar
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
-### 2. [CP3 · Iron & Steel] China’s Steel Industry Shifts from Volume to Technology - SteelRadar (★★★☆☆)
+### 2. [CP3 · Iron & Steel] MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. - 商船三井 (★★★☆☆)
+- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-07 · [Read Original](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85ZVJaYUZNTWhFWGpwY2NJUEZ5MkZnWEFPRDU5em9XeUVRdFZ0Wk9vMGNTd3hjT2hhaWZ2X0VQY2t2cUNfOVVEUFozR2EyZHpnV05CcF9B?oc=5)
+- **Summary:** MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. 商船三井
+- **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
+
+### 3. [CP3 · Iron & Steel] China’s Steel Industry Shifts from Volume to Technology - SteelRadar (★★★☆☆)
 - **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-11-15 · [Read Original](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVh2bVdVSTF0RnFJY2RiRjJqUENxSjZzX1V5eTBXT1RDQ0tsQUs0MXVoX1hGSHU0bm9fUUJNZThzdjhaUE9UMkRzRkxwNlNjUXZpdEFIV3dJYnVZdFRveXB0ZTkzV0czczJTa0xadm82V0djamZuNmxHY3NiUjNldU5EMFYyWVNPUmtFSHBkWTg4aUZJRkE?oc=5)
 - **Summary:** China’s Steel Industry Shifts from Volume to Technology SteelRadar
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
-### 3. [CP3 · Iron & Steel] North Korea’s biggest steel plant can’t run without China - 데일리NK (★★☆☆☆)
+### 4. [CP3 · Iron & Steel] North Korea’s biggest steel plant can’t run without China - 데일리NK (★★☆☆☆)
 - **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-23 · [Read Original](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVy1PYlUyN2hsdHdzU09zeW1vaUNROG82ckZoUVRMMDljakttS2NnclZQT1Z2MUVyd1gtcTd2SkVUT1BFWjV4TGJwQ0pNbG9fbDBud1ZWLXZ3dzJlU2hYeU5VeW5oQ3FvZGxwUV9HSk9xQ3Q3aTh5eDdvSGdlLV80cg?oc=5)
 - **Summary:** North Korea’s biggest steel plant can’t run without China 데일리NK
-- **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
-
-### 4. [CP3 · Iron & Steel] China fuels steel industry's green shift with hydrogen - Xinhua (★★☆☆☆)
-- **Source & Date:** Global CP3 — Iron & Steel Industry & Green Steel · 2026-12-22 · [Read Original](https://news.google.com/rss/articles/CBMifEFVX3lxTE9UNzVaQTVwV0ZZUVhtR3BsMnNfMWZDMnJvSlB4eWFmN2NTbjVNRzdCMnFaV0NjZTN6RXVwNHhMcV9Pc2F6YzdmUndnX3pOa21LTmI1eXNSX3hIb2dZcVNaTkVyUXhMSFNCM1JqNkRXaTdyRlBub0k5SlBoV2c?oc=5)
-- **Summary:** China fuels steel industry's green shift with hydrogen Xinhua
 - **Exam Angle:** Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.
 
 ### 2B. CP3 IT Industry & High-Tech Clusters
@@ -124,25 +124,25 @@
 
 ### 2C. Global Hazards, Farming, Rainforests & Climate (CP1, CP5, CP6, CP7)
 
-### 1. [CP6] The EUDR is set to commence. Here’s what it will do. (★★★★☆)
+### 1. [CP1] Mayon (Philippines) - Report for 24 December-30 December 2026 - Continuing Eruptive Activity (★★★★☆)
+- **Source & Date:** Smithsonian GVP Volcanoes · 2026-12-30 · [Read Original](https://volcano.si.edu/reports_weekly.cfm)
+- **Summary:** The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported periodic activity at Mayon during 24-30 December. The seismic network recorded 2-16 daily volcanic earthquakes through the week as well as 1-2 daily rockfalls during 27-29 December. Sulfur dioxide emissions averaged 1,087-3,987 tonnes per day. E
+- **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
+
+### 2. [CP6] The EUDR is set to commence. Here’s what it will do. (★★★★☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-30 · [Read Original](https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/)
 - **Summary:** After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “game changer” for forest protection, according to Fyfe Strachan, policy lead at the investigative nonprofit Earthsight. She joins the Mongabay Newscast this week to explain 
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 2. [CP6] New York governor rejects proposed ban on tropical rainforest wood for public projects (★★★★☆)
+### 3. [CP6] New York governor rejects proposed ban on tropical rainforest wood for public projects (★★★★☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-16 · [Read Original](https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/)
 - **Summary:** This story was produced in partnership with the Pulitzer Center’s Rainforest Investigations Network. As governments around the world face rising pressure to clean up their supply chains, Gov. Kathy Hochul in the U.S. state of New York rejected a bill on Monday night that would stop state government contractors from pur
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 3. [CP7] What COP31 did (and didn’t) deliver for young Bangladesh climate advocates (★★★★☆)
+### 4. [CP7] What COP31 did (and didn’t) deliver for young Bangladesh climate advocates (★★★★☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-14 · [Read Original](https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/)
 - **Summary:** For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country sits at the frontlines of climate change. And it’s the youth of Bangladesh who are in the center of this rising tide. With nearly a fourth of the country’s population aged
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
-
-### 4. [CP1] Mayon (Philippines) - Report for 26 November-2 December 2026 - Continuing Eruptive Activity (★★★★☆)
-- **Source & Date:** Smithsonian GVP Volcanoes · 2026-12-02 · [Read Original](https://volcano.si.edu/reports_weekly.cfm)
-- **Summary:** The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported ongoing eruptive activity at Mayon during 24 November-2 December. The seismic network recorded 3-15 daily volcanic earthquakes and 2-19 daily rockfalls. Sulfur dioxide emissions averaged 1,766-2,652 tonnes per day. Emissions rose as high as 450 
-- **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
 
 ### 5. [CP5] Mechanisms sustaining stable crop yields under long-term drip irrigation in arid regions - Nature (★★★★☆)
 - **Source & Date:** Global Solutions — CP5 Sustainable Farming & Drought · 2026-11-05 · [Read Original](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EOURNWW5kMDVNb3h1cWJ0WXpobkc2S2RxT0s2dUJabEw3LV9KVU1hSzZYOTZOVzVzSTNzSFplYUVoQ1RCeWRqS1lDTWZHUFhGbEVnblpHVVJjRUZzS19B?oc=5)
@@ -159,17 +159,17 @@
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 8. [CP6] The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom (★★★☆☆)
+### 8. [CP1] Kanlaon (Philippines) - Report for 24 December-30 December 2026 - New Unrest (★★★☆☆)
+- **Source & Date:** Smithsonian GVP Volcanoes · 2026-12-30 · [Read Original](https://volcano.si.edu/reports_weekly.cfm)
+- **Summary:** The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported intensifying seismicity at Kanlaon. A swarm of volcano-tectonic (VT) earthquakes beneath the E flank began at 2124 on 22 December and consisted of events with magnitudes of 2.5-4.3. The strongest earthquakes were felt at Intensity V by residents
+- **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
+
+### 9. [CP6] The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-30 · [Read Original](https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/)
 - **Summary:** Record deforestation drops collide with a rightward regional shift, toxic rivers and a brewing super El Niño.
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
 
-### 9. [CP6] Mongabay’s most-read Southeast Asia stories of 2026 (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-29 · [Read Original](https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/)
-- **Summary:** Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on ro
-- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 10. [CP6] Conservation storytelling: lessons from the field (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-28 · [Read Original](https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/)
-- **Summary:** What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia, Singapore and Borneo. Over mangrove swamps, into 
+### 10. [CP6] Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-30 · [Read Original](https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/)
+- **Summary:** Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Informati
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
