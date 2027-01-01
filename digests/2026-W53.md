@@ -1,5 +1,5 @@
 # HKDSE Geography Issue Scout Digest — 2026-W53
-*Auto-generated on 2026-12-31 11:46 HKT by the CP1–CP7 Daily Issue Scanner.*
+*Auto-generated on 2027-01-01 11:52 HKT by the CP1–CP7 Daily Issue Scanner.*
 
 > **How to use:** Scan the 4–5★ cases below for DBQ data stimuli (HK Local CP2 River/Coast, CP4, CP7) and global evaluation measures (CP3 Iron & Steel / IT Industry, CP1, CP5, CP6, CP7).
 
@@ -159,17 +159,17 @@
 - **Summary:** China’s rich coastal cities to see sea-level rise 20% higher than global average South China Morning Post
 - **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
 
-### 8. [CP1] Kanlaon (Philippines) - Report for 24 December-30 December 2026 - New Unrest (★★★☆☆)
+### 8. [CP7] The local costs of mining in 2026 (★★★☆☆)
+- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-31 · [Read Original](https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/)
+- **Summary:** The global energy transition from fossil fuels to renewable energy requires rare earth minerals often found in areas where marginalized communities live. Such minerals are also essential to the development of artificial intelligence, advanced technologies and military systems. Mongabay has reported globally on what the
+- **Exam Angle:** Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.
+
+### 9. [CP1] Kanlaon (Philippines) - Report for 24 December-30 December 2026 - New Unrest (★★★☆☆)
 - **Source & Date:** Smithsonian GVP Volcanoes · 2026-12-30 · [Read Original](https://volcano.si.edu/reports_weekly.cfm)
 - **Summary:** The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported intensifying seismicity at Kanlaon. A swarm of volcano-tectonic (VT) earthquakes beneath the E flank began at 2124 on 22 December and consisted of events with magnitudes of 2.5-4.3. The strongest earthquakes were felt at Intensity V by residents
 - **Exam Angle:** Part (a)–(b): Account for the tectonic process/hazard mechanism behind this event. Part (c): Evaluate whether hard engineering (seismic retrofitting / barriers) or non-structural preparedness (early warning / zoning / drills) is more feasible here.
 
-### 9. [CP6] The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom (★★★☆☆)
+### 10. [CP6] The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom (★★★☆☆)
 - **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-30 · [Read Original](https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/)
 - **Summary:** Record deforestation drops collide with a rightward regional shift, toxic rivers and a brewing super El Niño.
-- **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.
-
-### 10. [CP6] Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land (★★★☆☆)
-- **Source & Date:** Mongabay — Tropical Forests & Solutions · 2026-12-30 · [Read Original](https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/)
-- **Summary:** Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Informati
 - **Exam Angle:** Part (a)–(b): Trace how clearing disrupts the closed Gersmehl nutrient cycle, hydrology, or carbon sink. Part (c): Evaluate the conservation measure's effectiveness against enforcement gaps, leakage, local livelihoods, and sovereign development pressures.

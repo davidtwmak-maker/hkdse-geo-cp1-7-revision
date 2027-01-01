@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31 11:46 HKT",
+  "updatedAt": "2027-01-01 11:52 HKT",
   "aiEnabled": false,
   "totalCount": 83,
-  "newToday": 46,
+  "newToday": 45,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
       "region": "hk_gov",
-      "ok": false,
-      "matched": 0
+      "ok": true,
+      "matched": 1
     },
     {
       "name": "HKSAR Gov (info.gov.hk) Technical Archive",
@@ -74,7 +74,7 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 8
+      "matched": 6
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
@@ -84,6 +84,39 @@
     }
   ],
   "issues": [
+    {
+      "id": "b4cd9e66f321",
+      "title": "The local costs of mining in 2026",
+      "url": "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/",
+      "summary": "The global energy transition from fossil fuels to renewable energy requires rare earth minerals often found in areas where marginalized communities live. Such minerals are also essential to the development of artificial intelligence, advanced technologies and military systems. Mongabay has reported globally on what the",
+      "published": "2026-12-31",
+      "source": "Mongabay — Tropical Forests & Solutions",
+      "region": "global",
+      "cp": "CP7",
+      "cps": [
+        "CP7"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "Policy / Measure Evaluation"
+      ],
+      "keywords": [
+        "renewable energy"
+      ],
+      "relatedCards": [
+        "c-49",
+        "c-52",
+        "c-55",
+        "e-49",
+        "e-52",
+        "e-55"
+      ],
+      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "2c3febbfdaf1",
       "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
@@ -2456,39 +2489,6 @@
       "score": 4,
       "signals": [
         "Quantitative Figures"
-      ],
-      "keywords": [
-        "sea-level rise"
-      ],
-      "relatedCards": [
-        "c-49",
-        "c-52",
-        "c-55",
-        "e-49",
-        "e-52",
-        "e-55"
-      ],
-      "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "80a4af58dc9b",
-      "title": "Sea-level rise in Hong Kong and Shanghai to exceed global average - UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjhrR0dPZlNQNjIwN25tNjJSeTVLaFVHUDhSNFNZdlFEOHI2ZTVIbkJLTDN4TGpGeTNzd1IyZ2lnWURibjhidUdTUEFleHBNd1NjdFhnN0E5RkVEN2R6SUxFa0ZoUWVSNlVaaWhKSFM4RE9neUlTcHBTd3AxUzB5NmZXT0dtSHBqT3pBRHpoUVF5TnZuNzA3ZVBWX1ppeTQ3SElCbzV6VW9UbGt1elE?oc=5",
-      "summary": "Sea-level rise in Hong Kong and Shanghai to exceed global average UA.NEWS",
-      "published": "2026-10-11",
-      "source": "Hong Kong Observatory & Climate Policy",
-      "region": "hk_gov",
-      "cp": "CP7",
-      "cps": [
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
       ],
       "keywords": [
         "sea-level rise"
