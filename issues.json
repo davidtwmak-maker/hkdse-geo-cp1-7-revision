@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01 11:52 HKT",
+  "updatedAt": "2027-01-02 11:33 HKT",
   "aiEnabled": false,
   "totalCount": 83,
-  "newToday": 45,
+  "newToday": 38,
   "feeds": [
     {
       "name": "HKSAR Gov Press Releases",
@@ -49,8 +49,8 @@
     {
       "name": "Smithsonian GVP Volcanoes",
       "region": "global",
-      "ok": true,
-      "matched": 5
+      "ok": false,
+      "matched": 0
     },
     {
       "name": "Global CP3 — Iron & Steel Industry & Green Steel",
@@ -74,16 +74,49 @@
       "name": "Mongabay — Tropical Forests & Solutions",
       "region": "global",
       "ok": true,
-      "matched": 6
+      "matched": 4
     },
     {
       "name": "Carbon Brief — Climate Science & Policy",
       "region": "global",
       "ok": true,
-      "matched": 7
+      "matched": 6
     }
   ],
   "issues": [
+    {
+      "id": "6206fb047729",
+      "title": "Hong Kong to launch gold clearing system this quarter, support northern metropolis and tech growth - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb1EzYUpGaXFreHVucVlBbk1wc0FHdVctbGVlNjE0QVVvM0xMNXJTTGIyZWkxbzVLRXpIQ0ROTUFFYmhfZHJjXzN5MUhrNm4zWGV5VVR5bnRHcnZHaHU1Sjd5VTQxa1l3WnZxbFk0Y1cxT3Nra2JMelA3RFdERkwzalFsS216RzNHUlhsOFlkVDFGX3Q1WDNvU2MtMjVNS0JQ?oc=5",
+      "summary": "Hong Kong to launch gold clearing system this quarter, support northern metropolis and tech growth China Labour Bulletin",
+      "published": "2027-01-01",
+      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
+      "region": "hk_gov",
+      "cp": "CP4",
+      "cps": [
+        "CP4"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 3,
+      "signals": [
+        "HK Gov / Technical Data"
+      ],
+      "keywords": [
+        "northern metropolis"
+      ],
+      "relatedCards": [
+        "c-27",
+        "c-29",
+        "c-31",
+        "e-25",
+        "e-28",
+        "e-31"
+      ],
+      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
     {
       "id": "b4cd9e66f321",
       "title": "The local costs of mining in 2026",
@@ -413,39 +446,6 @@
       "aiAngle": null
     },
     {
-      "id": "b3895b554f4f",
-      "title": "Northern Metropolis office vows to accelerate land development in 2027 - China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkZlVkRJOWdlVml6MGwwN0pJUmxza0hUSVJuZlJQTFl5R05VRTc2b1o3UjdRWl9iZmE1WWdWWldnYVJSTEFrQjgzRkgwN1gyVm1FWnBTdVhZY3VFSG9xM3VCRTEtNE1EbTFmNVZ3ODZ3dlBaR0l0U2VQWnE4T3U2enNjU0Q3MjRTWjRqclBVaExHN0NRanR6c0hmVlk2Wldw?oc=5",
-      "summary": "Northern Metropolis office vows to accelerate land development in 2027 China Labour Bulletin",
-      "published": "2026-12-28",
-      "source": "HK PlanD / URA / DEVB — Urban & Sustainability",
-      "region": "hk_gov",
-      "cp": "CP4",
-      "cps": [
-        "CP4"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 3,
-      "signals": [
-        "HK Gov / Technical Data"
-      ],
-      "keywords": [
-        "northern metropolis"
-      ],
-      "relatedCards": [
-        "c-27",
-        "c-29",
-        "c-31",
-        "e-25",
-        "e-28",
-        "e-31"
-      ],
-      "examHook": "Part (a)–(b): Identify the urban land-use conflict, decay symptom or UHI process evidenced here. Part (c): Evaluate the planning trade-offs (land supply vs ecological/fiscal cost, redevelopment vs rehabilitation & gentrification, compact density vs liveability).",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
       "id": "c3b4ef1efd33",
       "title": "Conservation storytelling: lessons from the field",
       "url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
@@ -708,40 +708,6 @@
         "e-23"
       ],
       "examHook": "Part (a)–(b): Account for the changing location of iron and steel production (raw-material/coal pull → deep-water coastal ports for imported iron ore → cleaner production / EAF scrap recycling). Part (c): Evaluate whether coastal relocation, mill consolidation, and green steel upgrading effectively balance competitiveness, capital cost, and decarbonisation.",
-      "aiEnriched": false,
-      "aiAngle": null
-    },
-    {
-      "id": "91fb41f97217",
-      "title": "This ancient plant is saving Mali’s herds",
-      "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
-      "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during t",
-      "published": "2026-12-23",
-      "source": "Mongabay — Tropical Forests & Solutions",
-      "region": "global",
-      "cp": "CP5",
-      "cps": [
-        "CP5",
-        "CP7"
-      ],
-      "subtopic": null,
-      "subtopicLabel": null,
-      "score": 2,
-      "signals": [
-        "Cross-Topic (CP5 + CP7)"
-      ],
-      "keywords": [
-        "sahel"
-      ],
-      "relatedCards": [
-        "c-34",
-        "c-36",
-        "c-38",
-        "e-34",
-        "e-37",
-        "e-39"
-      ],
-      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
       "aiEnriched": false,
       "aiAngle": null
     },
@@ -1819,6 +1785,42 @@
         "e-55"
       ],
       "examHook": "Part (a)–(b): Link this trend to the enhanced greenhouse effect, positive feedback loops, or local UHI amplification. Part (c): Weigh mitigation (renewables, carbon pricing, CCS) against adaptation, noting MDC–LDC equity and implementation bottlenecks.",
+      "aiEnriched": false,
+      "aiAngle": null
+    },
+    {
+      "id": "5ebb69508f19",
+      "title": "Southern California Drought Early Warning Outlook: December 3, 2026 - Drought.gov",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcWJlcnZhczBzX1Bucko5Rnp5ZmZvV1dUVkdpU0JwTXlIdkNoQUdtWlpiM3dUQlRJN1BDNkR4aE9lYlZRSms3TUM0MTdlZ2lXclNLX25PQ2E4YzFXR1BBaU1iVUZLRUs4Qktubkd1aHVUQ0xHVlR1WWJKbUk3dGozZ0JWZzU1cFFkdEVtbDV0Ynp0WnF6TE5od1Jkb3IzRWp4eTdXRExYRkg?oc=5",
+      "summary": "Southern California Drought Early Warning Outlook: December 3, 2026 Drought.gov",
+      "published": "2026-12-03",
+      "source": "Global Solutions — CP5 Sustainable Farming & Drought",
+      "region": "global",
+      "cp": "CP5",
+      "cps": [
+        "CP5",
+        "CP1"
+      ],
+      "subtopic": null,
+      "subtopicLabel": null,
+      "score": 4,
+      "signals": [
+        "Policy / Measure Evaluation",
+        "Cross-Topic (CP5 + CP1)"
+      ],
+      "keywords": [
+        "drought",
+        "california drought"
+      ],
+      "relatedCards": [
+        "c-34",
+        "c-36",
+        "c-38",
+        "e-34",
+        "e-37",
+        "e-39"
+      ],
+      "examHook": "Part (a)–(b): Explain how physical water constraints interact with human farming pressures here. Part (c): Assess whether this agricultural measure is economically feasible, ecologically sustainable, and suited to local farmers' capital & tech level (LDC vs MDC).",
       "aiEnriched": false,
       "aiAngle": null
     },
